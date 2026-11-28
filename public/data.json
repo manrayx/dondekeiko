@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T15:11:23.926218+00:00",
+ "generated_at": "2026-11-28T15:32:38.710504+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -364,6 +364,21 @@
    "next": null
   },
   {
+   "id": "cffe9ef1a40e",
+   "title": "Rafael Rey es nombrado embajador del Perú en España por el gobierno de Keiko Fujimori",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHpwLVhQcU45czVLcVdBM1Y5RnJ5SW95YUxZbUFpTTRkR0ZKODBQNnhieDBTdVFuLWZzZldXQ3pvZktNaFFDUVNTcXFtUjAtdGpMMzl1ekNqZUxNeVhxc0JNS0V0SXB0QzJJdHB4MkN2RUc4QnUzSFRSTUUzOUduNVNUdWVNYkFyQm5YZWtCbG9TR19uTVh3b1BwWm84Zlh2QTBLdzdMZnd1bldBZWZkZFlnMA?oc=5",
+   "date": "2026-11-28T13:36:42+00:00",
+   "state": "posando",
+   "place": {
+    "name": "España",
+    "abroad": true,
+    "city": "España"
+   },
+   "next": null
+  },
+  {
    "id": "e77d1fe490a9",
    "title": "Keiko Fujimori promete bonos a damnificados por inundaciones en Piura: lo que falta definir sobre entrega",
    "excerpt": "",
@@ -461,17 +476,6 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVFSTDhvVDJ2SXJfRmo2MHZ3aTNheGdtUEF1S1I3RjVzc093WHotRUZwS0hGdXk3a1BxaF9TbjJOUDdpb01JWktPdFZtRy1MRHZZV1c0OHJpb2dsVnRlZzl3M29mVy03elNXd21zZU1XVTdDS2hZVGV1ZkZVSnk1TklWeGNaWUJ4YlR0ZVN4NWlaOE85c0lwS1QzZ9IBoAFBVV95cUxOVzdKdnNQcTJ4RFNfaFRlOXJLZU9RYUVqVXdud2hmdWdhNzltRWx0UXVsX0VZMUtaM2lLOVBVaVJPUTlsTGxRRnJGbXJRbmM0RWUzOFRwTXZQN0NEQkhuLWRkV2RraDNka29iZ2kyYjF2MjNmTktsdlBSSi10R2JsTl9vcFdaU0V4djE0QVBpbF9GX1pVWl9NMXlkX2pRUWhY?oc=5",
    "date": "2026-11-28T11:46:52+00:00",
    "state": "entrevista",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "79a5158470ea",
-   "title": "Presidenta Keiko Fujimori anuncia que en próximas horas viajará al norte del país",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjMwUElZUGlST3o1dUNJN0VrN0UzUUthSkM2dFhXb3l1MzJlSHNRazFFWHRiS1hBdzMzcC1tTEVKQ1pSVWN1SlowemxxZnFocHlDdUN0NG5NclB6X2tBQ2psVFlTQ3hCaXczSjBwcjk1ckNSa1Jubjk2R1ZnazdhRmpQSGZuZmV2cUNSbGNMaGt2bFRJLVZ6ZWdBQjVsUF8yX0xtQjNDcVRNcVhSRXdzSWk2cTU2SE5kM0JuVk9IN0ZnUEU?oc=5",
-   "date": "2026-11-28T08:55:23+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   },
@@ -875,6 +879,17 @@
    }
   },
   {
+   "id": "79a5158470ea",
+   "title": "Presidenta Keiko Fujimori anuncia que en próximas horas viajará al norte del país",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnk4bEVmczc0Q2pLVjFPN1JKZmZBNkdFd19kdkxCS2Zwd0pXRHNENnlUSWktVW10ZVFVaW5CN2wzUW45S3lvcDZLa1psRHlsUkU2Q25NT1ZMUGtuUWZPZUdPRzhwSGVoQW54V2VjMWlZa0Z6OEVIYXE4NjY2VTUwYVJ4X3JlUk1VeVkxd3FyR2FIVXNETHBfN0pkSTJlbE1YYjlvMzhvT0J5TVJVMy1fbkFUSzk0QTd1?oc=5",
+   "date": "2026-11-27T22:44:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "28b87deded56",
    "title": "Keiko Fujimori ofrece a Bolivia apertura a los inversionistas: “Bajo las mismas condiciones que los peruanos”",
    "excerpt": "La mandataria destacó el potencial de la relación bilateral para atraer capitales, impulsar proyectos de conectividad y aprovechar la infraestructura portuaria peruana, tras cinco años sin reuniones presidenciales entre ambos…",
@@ -1154,17 +1169,6 @@
   {
    "id": "0c9397704d19",
    "title": "Keiko Fujimori promete estabilidad en Perú mientras PIB baja a 3,1 %",
-   "excerpt": "",
-   "source": "Panorama Ecuador",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUMyMV9hdHBOcVFSVFdudF9lNmk5eGkzUlFmcDItNmhobUF2bWJqVFJlMGM3d3dRWWlhY002YXpmTTVJZERhdjNQdzdlWi0yLUJlRE1hMnlMUmw3dTBfV3BpSnltMEthWWtRNGduWmdmS0RwUTkwWHNDSkc5OENORENqaHhJb01lYm90UFVUeE5pZy0wSDhKSG93T0RmTDR4elFPNDF0Nm8weXlLbThsTzVwLU4?oc=5",
-   "date": "2026-11-27T19:11:20+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "5d37ee48a751",
-   "title": "Keiko Fujimori en CADE promete inversión; PIB baja a 3,1 %",
    "excerpt": "",
    "source": "Panorama Ecuador",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUMyMV9hdHBOcVFSVFdudF9lNmk5eGkzUlFmcDItNmhobUF2bWJqVFJlMGM3d3dRWWlhY002YXpmTTVJZERhdjNQdzdlWi0yLUJlRE1hMnlMUmw3dTBfV3BpSnltMEthWWtRNGduWmdmS0RwUTkwWHNDSkc5OENORENqaHhJb01lYm90UFVUeE5pZy0wSDhKSG93T0RmTDR4elFPNDF0Nm8weXlLbThsTzVwLU4?oc=5",
