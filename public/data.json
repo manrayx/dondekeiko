@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T19:08:31.502168+00:00",
+ "generated_at": "2026-11-28T19:29:47.867803+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -347,6 +347,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "76c571f276bb",
+   "title": "Keiko Fujimori anuncia decreto para que Gobierno central maneje los SARE",
+   "excerpt": "",
+   "source": "Norte Sostenible",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSktPenV1cHlMaV9uNkctMmxUeWJzQ3NPZVQ2eXQ3dDFBcENmaEQ3V19WeXUxUDJQSDNwd2lSRngtWnZONFN0bldMdUdEM1VCOGJfRGpLdXpHTTBqMDdIVEpndmk3bGdlMXFuc0xzM3RkZ3RWQW9lVVd1cl9mZVp2UGZvWlFxbDZDbldZX1ZIdw?oc=5",
+   "date": "2026-11-28T19:19:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "583b184b205a",
    "title": "En su segundo día en Piura, presidenta Keiko Fujimori supervisa zonas afectadas por lluvias en la zona de Chical",
    "excerpt": "",
@@ -563,6 +574,17 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVFSTDhvVDJ2SXJfRmo2MHZ3aTNheGdtUEF1S1I3RjVzc093WHotRUZwS0hGdXk3a1BxaF9TbjJOUDdpb01JWktPdFZtRy1MRHZZV1c0OHJpb2dsVnRlZzl3M29mVy03elNXd21zZU1XVTdDS2hZVGV1ZkZVSnk1TklWeGNaWUJ4YlR0ZVN4NWlaOE85c0lwS1QzZ9IBoAFBVV95cUxOVzdKdnNQcTJ4RFNfaFRlOXJLZU9RYUVqVXdud2hmdWdhNzltRWx0UXVsX0VZMUtaM2lLOVBVaVJPUTlsTGxRRnJGbXJRbmM0RWUzOFRwTXZQN0NEQkhuLWRkV2RraDNka29iZ2kyYjF2MjNmTktsdlBSSi10R2JsTl9vcFdaU0V4djE0QVBpbF9GX1pVWl9NMXlkX2pRUWhY?oc=5",
    "date": "2026-11-28T11:46:52+00:00",
    "state": "entrevista",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "79a5158470ea",
+   "title": "Presidenta Keiko Fujimori anuncia que en próximas horas viajará al norte del país",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjMwUElZUGlST3o1dUNJN0VrN0UzUUthSkM2dFhXb3l1MzJlSHNRazFFWHRiS1hBdzMzcC1tTEVKQ1pSVWN1SlowemxxZnFocHlDdUN0NG5NclB6X2tBQ2psVFlTQ3hCaXczSjBwcjk1ckNSa1Jubjk2R1ZnazdhRmpQSGZuZmV2cUNSbGNMaGt2bFRJLVZ6ZWdBQjVsUF8yX0xtQjNDcVRNcVhSRXdzSWk2cTU2SE5kM0JuVk9IN0ZnUEU?oc=5",
+   "date": "2026-11-28T08:55:23+00:00",
+   "state": "posando",
    "place": null,
    "next": null
   },
@@ -966,17 +988,6 @@
    }
   },
   {
-   "id": "79a5158470ea",
-   "title": "Presidenta Keiko Fujimori anuncia que en próximas horas viajará al norte del país",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnk4bEVmczc0Q2pLVjFPN1JKZmZBNkdFd19kdkxCS2Zwd0pXRHNENnlUSWktVW10ZVFVaW5CN2wzUW45S3lvcDZLa1psRHlsUkU2Q25NT1ZMUGtuUWZPZUdPRzhwSGVoQW54V2VjMWlZa0Z6OEVIYXE4NjY2VTUwYVJ4X3JlUk1VeVkxd3FyR2FIVXNETHBfN0pkSTJlbE1YYjlvMzhvT0J5TVJVMy1fbkFUSzk0QTd1?oc=5",
-   "date": "2026-11-27T22:44:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "28b87deded56",
    "title": "Keiko Fujimori ofrece a Bolivia apertura a los inversionistas: “Bajo las mismas condiciones que los peruanos”",
    "excerpt": "La mandataria destacó el potencial de la relación bilateral para atraer capitales, impulsar proyectos de conectividad y aprovechar la infraestructura portuaria peruana, tras cinco años sin reuniones presidenciales entre ambos…",
@@ -1185,17 +1196,6 @@
     "lng": -80.632,
     "abroad": false
    }
-  },
-  {
-   "id": "f71eb9c7ff98",
-   "title": "Keiko Fujimori cancela encuentro con Abelardo de la Espriella en Barranquilla",
-   "excerpt": "",
-   "source": "Eluniversal.com.co",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSXZxS3J4SVp1MWpsc1poanJ2MmtFVC1yQkM5NWZLMW5tZmlWZy1DbEJCUUFiX2g5T0J1dnd0eVQ2WElzQmFoeVUyZDFhT3k2V1BxUDJ3S25KTXp2QUpZRVQ3TGhhSWJGWmJuR0FNLWZSUm16T3RTcHhhek1MNy1leWNEN011TndGRUtfM0Y4NEF2aElCUkNxVlk1NGNFVUd0ZmFQWDcwWlhfeEU5ZmJ6V05VQkxuNWpFdDd0YTJRRTZLaDdHeVoyRw?oc=5",
-   "date": "2026-11-27T20:17:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
