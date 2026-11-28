@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T15:32:38.710504+00:00",
+ "generated_at": "2026-11-28T15:54:12.428202+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -134,8 +134,8 @@
  "agenda": [
   {
    "start": "2026-11-27T20:50:00-05:00",
-   "end": "2026-11-27T21:10:00-05:00",
-   "minutes": 20,
+   "end": "2026-11-27T21:33:00-05:00",
+   "minutes": 43,
    "subject": "Visita de supervisión a la urbanización Ignacio Merino, una de la más afectadas por las lluvias registradas en la víspera.",
    "lugar": "Distrito de Piura, región Piura",
    "state": "posando",
@@ -327,9 +327,20 @@
    }
   }
  ],
- "agenda_minutes_7d": 428,
+ "agenda_minutes_7d": 451,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "6dd0cc2d979e",
+   "title": "Piura: sistema de evacuación que promovió el Gobierno de Keiko Fujimori no funcionó y generó inundaciones en la ciudad",
+   "excerpt": "Dirigentes vecinales denunciaron demoras en el encendido de los equipos, falta de combustible y escasez de operadores en Veintiséis de Octubre y Piura, lo que provocó la activación de tres…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/11/28/piura-sistema-de-evacuacion-que-promovio-el-gobierno-de-keiko-fujimori-no-funciono-y-genero-inundaciones-en-la-ciudad-1824760",
+   "date": "2026-11-28T15:48:19+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "6526a1bd2a6f",
    "title": "Keiko Fujimori viaja a Piura y anuncia bonos para afectados por las inundaciones",
@@ -476,6 +487,17 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVFSTDhvVDJ2SXJfRmo2MHZ3aTNheGdtUEF1S1I3RjVzc093WHotRUZwS0hGdXk3a1BxaF9TbjJOUDdpb01JWktPdFZtRy1MRHZZV1c0OHJpb2dsVnRlZzl3M29mVy03elNXd21zZU1XVTdDS2hZVGV1ZkZVSnk1TklWeGNaWUJ4YlR0ZVN4NWlaOE85c0lwS1QzZ9IBoAFBVV95cUxOVzdKdnNQcTJ4RFNfaFRlOXJLZU9RYUVqVXdud2hmdWdhNzltRWx0UXVsX0VZMUtaM2lLOVBVaVJPUTlsTGxRRnJGbXJRbmM0RWUzOFRwTXZQN0NEQkhuLWRkV2RraDNka29iZ2kyYjF2MjNmTktsdlBSSi10R2JsTl9vcFdaU0V4djE0QVBpbF9GX1pVWl9NMXlkX2pRUWhY?oc=5",
    "date": "2026-11-28T11:46:52+00:00",
    "state": "entrevista",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "79a5158470ea",
+   "title": "Presidenta Keiko Fujimori anuncia que en próximas horas viajará al norte del país",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjMwUElZUGlST3o1dUNJN0VrN0UzUUthSkM2dFhXb3l1MzJlSHNRazFFWHRiS1hBdzMzcC1tTEVKQ1pSVWN1SlowemxxZnFocHlDdUN0NG5NclB6X2tBQ2psVFlTQ3hCaXczSjBwcjk1ckNSa1Jubjk2R1ZnazdhRmpQSGZuZmV2cUNSbGNMaGt2bFRJLVZ6ZWdBQjVsUF8yX0xtQjNDcVRNcVhSRXdzSWk2cTU2SE5kM0JuVk9IN0ZnUEU?oc=5",
+   "date": "2026-11-28T08:55:23+00:00",
+   "state": "posando",
    "place": null,
    "next": null
   },
@@ -879,17 +901,6 @@
    }
   },
   {
-   "id": "79a5158470ea",
-   "title": "Presidenta Keiko Fujimori anuncia que en próximas horas viajará al norte del país",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnk4bEVmczc0Q2pLVjFPN1JKZmZBNkdFd19kdkxCS2Zwd0pXRHNENnlUSWktVW10ZVFVaW5CN2wzUW45S3lvcDZLa1psRHlsUkU2Q25NT1ZMUGtuUWZPZUdPRzhwSGVoQW54V2VjMWlZa0Z6OEVIYXE4NjY2VTUwYVJ4X3JlUk1VeVkxd3FyR2FIVXNETHBfN0pkSTJlbE1YYjlvMzhvT0J5TVJVMy1fbkFUSzk0QTd1?oc=5",
-   "date": "2026-11-27T22:44:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "28b87deded56",
    "title": "Keiko Fujimori ofrece a Bolivia apertura a los inversionistas: “Bajo las mismas condiciones que los peruanos”",
    "excerpt": "La mandataria destacó el potencial de la relación bilateral para atraer capitales, impulsar proyectos de conectividad y aprovechar la infraestructura portuaria peruana, tras cinco años sin reuniones presidenciales entre ambos…",
@@ -1162,17 +1173,6 @@
    "source": "hoy diario del magdalena",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWjdEVkV4MG1yeG00cFFCU2x6b01IeTQ2T1dESUFrRGZRcl9JUzBZb1RVM3hhcVkzODh2R2t4NnJtUzdzQndvUnVlaG42N3puVjBJM1pOc0JETGRLNFlZUzkxcXdwVFJXOTk3N2VRYWptOV8zdGI2U0ZpS2Y5WWY2WTRWOVBGOE1hbTM4VUgxazE4R0dhaV9ibVFJY1pBYzlWZzlnemREenNOOEI0X3Z1RzVQZmNMaWFrSGpDMlRBNmk?oc=5",
    "date": "2026-11-27T19:13:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0c9397704d19",
-   "title": "Keiko Fujimori promete estabilidad en Perú mientras PIB baja a 3,1 %",
-   "excerpt": "",
-   "source": "Panorama Ecuador",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUMyMV9hdHBOcVFSVFdudF9lNmk5eGkzUlFmcDItNmhobUF2bWJqVFJlMGM3d3dRWWlhY002YXpmTTVJZERhdjNQdzdlWi0yLUJlRE1hMnlMUmw3dTBfV3BpSnltMEthWWtRNGduWmdmS0RwUTkwWHNDSkc5OENORENqaHhJb01lYm90UFVUeE5pZy0wSDhKSG93T0RmTDR4elFPNDF0Nm8weXlLbThsTzVwLU4?oc=5",
-   "date": "2026-11-27T19:11:20+00:00",
    "state": "posando",
    "place": null,
    "next": null
