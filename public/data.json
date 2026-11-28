@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T22:41:00.093339+00:00",
+ "generated_at": "2026-11-28T23:02:17.827133+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,12 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "España",
-   "abroad": true,
-   "city": "España"
+   "name": "Piura",
+   "lat": -5.194,
+   "lng": -80.632,
+   "abroad": false,
+   "city": "Piura"
   },
-  "source": "La República",
-  "date": "2026-11-28T22:32:46+00:00"
+  "source": "Infobae Perú",
+  "date": "2026-11-28T22:48:44+00:00"
  },
  "next": {
   "place": {
@@ -361,6 +363,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "89dc2f435500",
+   "title": "Keiko Fujimori ya gestiona con el MEF adelanto de bonos a familias afectadas por inundaciones",
+   "excerpt": "La presidenta anunció que el mecanismo de entrega y la participación de organismos multilaterales se definirán en los próximos días tras las lluvias en Piura",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/28/keiko-fujimori-ya-gestiona-con-el-mef-adelanto-de-bonos-a-familias-afectadas-por-inundaciones/",
+   "date": "2026-11-28T22:48:44+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "bc75b5e29294",
    "title": "Rafael Rey, exministro del MTC de Fujimori, es designado embajador del Perú en España",
    "excerpt": "El Gobierno también nombró a Madeleine Osterling como representante diplomática en Reino Unido. Las resoluciones supremas incluyen nuevos embajadores para Brasil, Malasia y la Santa Sede.",
@@ -577,6 +596,23 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaXpIUUttNUpxejdLSVplQTdwbXVBNG85SFBLYzE3R0hzRm9jYWFxVFd2ZUY5RGs1NmVNVmVERThneW10T2VycFlJNlBtaWt1dUg1ZlZZRkpLLWRvQUJXVHA4SFQ0b2RrZVFLd2pfSktDZnN0akNsX21CNGs5UkJYdXkybDNiWXJua2RocHcwcHNwN0RZQVd3SmdFWEowc2FaYm15MURNQTBYZGtFYUcwV0RoNmtBQlRBN3dkVEJPY0VrQQ?oc=5",
    "date": "2026-11-28T17:23:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
+   "id": "39b4e6ba0ffd",
+   "title": "Keiko Fujimori anuncia bonos para damnificados por lluvias en Piura, pero no fija monto ni fecha",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVElCOUREZ3czY0ZxZHJBUFdkTVVfTHVKWXA3NXJPSi1DUjZvb1FmNERNd3RVTENEdmoxd2FCaGxwZVhTZ1VUV3FkUTlhUnBFb0JYUHI5Z3FmRXZPOGtIMkJRNEJWR1hiOGQtcVJVbmJMZGFZMFZ4MEFJVTFMZkhhZm1zVGhnYXNmT1dmQkk4dnJuZVBlbW96NThoVzZDbGpOY09FNm1SUHRwV19FNG1Kb3A3ZkZva1o4NERzb0lEX3hHU1B6MjRQTlk3b3pxQQ?oc=5",
+   "date": "2026-11-28T17:00:55+00:00",
    "state": "posando",
    "place": {
     "name": "Piura",
@@ -1171,39 +1207,6 @@
    "date": "2026-11-27T22:31:55+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "62f8daeb16a8",
-   "title": "Presidenta Keiko Fujimori viajará a Piura por emergencia de lluvias y posterga reunión con Colombia",
-   "excerpt": "",
-   "source": "CRprensa.com",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ1R3NzRYTm12djRsUlZkSDdwQzYxclNjakMwLXRUN2FhSzNYYjdMdkFCQ3FSNXFGZWtBMXFSdjZNWk15bkNpTjAyOWRMRjVXTzhQekVXdHA4NWV4MzYxTmNxRk1Jc3RlSk1mSkFfZVRzWGNjeGNpWk1MSmh0UHVXNjBjSWxfZldFSV9SVmpiQzBWekl5ZVYzdUxORVBhZ196S1pGSFZUc3NVUy0xSlJqRFVYWlBtWlVGczJiTXBoWUoxbEJaUFI2SVVDN1g?oc=5",
-   "date": "2026-11-27T22:31:38+00:00",
-   "state": "posando",
-   "place": null,
-   "next": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false
-   }
-  },
-  {
-   "id": "29da2a935f20",
-   "title": "Keiko Fujimori viajará al norte del país para atender emergencia por lluvias en Piura y Tumbes",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUEVLaE5ZS05Fd2IwWl9lcTlYSU1OMWtUMWxDRnRmVldtX3RIQzNfTzVMRWtJeWthM3FLUEpWcTY2MG1ndmlhNWRyalhiS19Mc2ZtaEstVzZBZXREeDBOTnNqdXlLdlBfZ0p1SmZ4bmdZNTFjSlQ4d1RsYTdpNzZmcjBhQlE1eXlURHNYVXdTRWJrTFh3VWpSa0VRemhic3VzUXM2ZTQ1Qld5WVFSQWdjU2plYVVzSzBOVnFsYndHUFU3NW9hV2NvVUxJOWZDRGk5QlHSAeYBQVVfeXFMTkNHRXNpZTRBNGJtdktRd1VlSVlzNkFKbUZ6dDVIZjJzaS1yODc5d2Y0a2xBUmZZNVhIT1c2U3F5M21BNEt6TFBHcERzY3M4bkpCOG1GZ2F1ZTlvc0VQd0pKSlJaVzFfMWRhcUZMbVdhRU5DMi1BTG1ibS12MFNGWmMxc1R2UXBOb0JVRjduX3hkdWRzRjBkTkdkMWl1cGF3ZHl1MzZvYzI5R2FXYWQyZDFxZUZmS18xdEFjODBwWldzYVV4ZWFNdTZjQllFTWtzak9lakpmSEkxeV9wbWhGYlNMd1pHY2c?oc=5",
-   "date": "2026-11-27T21:57:13+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
