@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T18:47:23.429587+00:00",
+ "generated_at": "2026-11-28T19:08:31.502168+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,12 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "España",
-   "abroad": true,
-   "city": "España"
+   "name": "Piura",
+   "lat": -5.194,
+   "lng": -80.632,
+   "abroad": false,
+   "city": "Piura"
   },
-  "source": "La República",
-  "date": "2026-11-28T18:30:54+00:00"
+  "source": "Agencia Andina",
+  "date": "2026-11-28T18:51:24+00:00"
  },
  "next": {
   "place": {
@@ -345,6 +347,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "583b184b205a",
+   "title": "En su segundo día en Piura, presidenta Keiko Fujimori supervisa zonas afectadas por lluvias en la zona de Chical",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSWZnZ21YUXA1TU03TU56MFdreURVRDVMaUJXWjJqT3FtaUlGUlhWMi1xMHpndWZlTTlIMFBvbm9nZlFvaEQyMmdjTmxTVnh3bDVPUXN2S0k0TEJxbmhmNmo0cmtGSjBVRE9zeHNBZXBmVGJXeVc4OWduMUQzSUtIUjRxX1J5VXRVcG5mb040VXpwUlZFbGYxbGxmLVV1R0o0Z3JXY3pOYlRBelA4aE9EeUJUT1FFOVVOSkpoZ0ltMkR0akxBQ0ZKM0JCQmNUYzdNYnRORnlESHVZV3M?oc=5",
+   "date": "2026-11-28T18:51:24+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "bc75b5e29294",
    "title": "Rafael Rey, exministro del MTC de Fujimori, es designado embajador del Perú en España",
    "excerpt": "El Gobierno también nombró a Madeleine Osterling como representante diplomática en Reino Unido. Las resoluciones supremas incluyen nuevos embajadores para Brasil, Malasia y la Santa Sede.",
@@ -367,6 +386,23 @@
    "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
    "date": "2026-11-28T17:51:22+00:00",
    "state": "transmitiendo",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
+   "id": "155cf34ed6b9",
+   "title": "Lluvias en Piura: presidenta Fujimori llega a la región para supervisar atención de emergencias",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaXpIUUttNUpxejdLSVplQTdwbXVBNG85SFBLYzE3R0hzRm9jYWFxVFd2ZUY5RGs1NmVNVmVERThneW10T2VycFlJNlBtaWt1dUg1ZlZZRkpLLWRvQUJXVHA4SFQ0b2RrZVFLd2pfSktDZnN0akNsX21CNGs5UkJYdXkybDNiWXJua2RocHcwcHNwN0RZQVd3SmdFWEowc2FaYm15MURNQTBYZGtFYUcwV0RoNmtBQlRBN3dkVEJPY0VrQQ?oc=5",
+   "date": "2026-11-28T17:23:00+00:00",
+   "state": "posando",
    "place": {
     "name": "Piura",
     "lat": -5.194,
@@ -481,23 +517,6 @@
    "next": null
   },
   {
-   "id": "155cf34ed6b9",
-   "title": "Lluvias en Piura: presidenta Fujimori llega a la región para supervisar atención de emergencias",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaXpIUUttNUpxejdLSVplQTdwbXVBNG85SFBLYzE3R0hzRm9jYWFxVFd2ZUY5RGs1NmVNVmVERThneW10T2VycFlJNlBtaWt1dUg1ZlZZRkpLLWRvQUJXVHA4SFQ0b2RrZVFLd2pfSktDZnN0akNsX21CNGs5UkJYdXkybDNiWXJua2RocHcwcHNwN0RZQVd3SmdFWEowc2FaYm15MURNQTBYZGtFYUcwV0RoNmtBQlRBN3dkVEJPY0VrQQ?oc=5",
-   "date": "2026-11-28T12:28:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
    "id": "340c2fd568ad",
    "title": "Gobierno ya tiene claro los 53 terrenos que posee para realizar megaproyectos de vivienda",
    "excerpt": "Fondo Mivivienda señaló que su meta para este periodo de gobierno de Keiko Fujimori será de 1 millón 250 mil hogares",
@@ -544,17 +563,6 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVFSTDhvVDJ2SXJfRmo2MHZ3aTNheGdtUEF1S1I3RjVzc093WHotRUZwS0hGdXk3a1BxaF9TbjJOUDdpb01JWktPdFZtRy1MRHZZV1c0OHJpb2dsVnRlZzl3M29mVy03elNXd21zZU1XVTdDS2hZVGV1ZkZVSnk1TklWeGNaWUJ4YlR0ZVN4NWlaOE85c0lwS1QzZ9IBoAFBVV95cUxOVzdKdnNQcTJ4RFNfaFRlOXJLZU9RYUVqVXdud2hmdWdhNzltRWx0UXVsX0VZMUtaM2lLOVBVaVJPUTlsTGxRRnJGbXJRbmM0RWUzOFRwTXZQN0NEQkhuLWRkV2RraDNka29iZ2kyYjF2MjNmTktsdlBSSi10R2JsTl9vcFdaU0V4djE0QVBpbF9GX1pVWl9NMXlkX2pRUWhY?oc=5",
    "date": "2026-11-28T11:46:52+00:00",
    "state": "entrevista",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "79a5158470ea",
-   "title": "Presidenta Keiko Fujimori anuncia que en próximas horas viajará al norte del país",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjMwUElZUGlST3o1dUNJN0VrN0UzUUthSkM2dFhXb3l1MzJlSHNRazFFWHRiS1hBdzMzcC1tTEVKQ1pSVWN1SlowemxxZnFocHlDdUN0NG5NclB6X2tBQ2psVFlTQ3hCaXczSjBwcjk1ckNSa1Jubjk2R1ZnazdhRmpQSGZuZmV2cUNSbGNMaGt2bFRJLVZ6ZWdBQjVsUF8yX0xtQjNDcVRNcVhSRXdzSWk2cTU2SE5kM0JuVk9IN0ZnUEU?oc=5",
-   "date": "2026-11-28T08:55:23+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   },
@@ -958,6 +966,17 @@
    }
   },
   {
+   "id": "79a5158470ea",
+   "title": "Presidenta Keiko Fujimori anuncia que en próximas horas viajará al norte del país",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnk4bEVmczc0Q2pLVjFPN1JKZmZBNkdFd19kdkxCS2Zwd0pXRHNENnlUSWktVW10ZVFVaW5CN2wzUW45S3lvcDZLa1psRHlsUkU2Q25NT1ZMUGtuUWZPZUdPRzhwSGVoQW54V2VjMWlZa0Z6OEVIYXE4NjY2VTUwYVJ4X3JlUk1VeVkxd3FyR2FIVXNETHBfN0pkSTJlbE1YYjlvMzhvT0J5TVJVMy1fbkFUSzk0QTd1?oc=5",
+   "date": "2026-11-27T22:44:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "28b87deded56",
    "title": "Keiko Fujimori ofrece a Bolivia apertura a los inversionistas: “Bajo las mismas condiciones que los peruanos”",
    "excerpt": "La mandataria destacó el potencial de la relación bilateral para atraer capitales, impulsar proyectos de conectividad y aprovechar la infraestructura portuaria peruana, tras cinco años sin reuniones presidenciales entre ambos…",
@@ -1176,23 +1195,6 @@
    "date": "2026-11-27T20:17:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "e69ef7db8fc9",
-   "title": "Keiko Fujimori prioriza atención de emergencia por lluvias en Piura %",
-   "excerpt": "",
-   "source": "La Razón",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORnppNlZCYms2eDRySkp0RzcyVlppakN6YzdlUFNsWUlwUEhtY3hKTF9kempJbkxsQUpBOHFxUnU5S3lWNXo4dVlyYkFyQWpYMEp2M2xQNEh6bnJiY1lvMzJkWDVWY0xCOGpmZ3ltM1dRYnB3MExCVWkzeEdhandTRC1QLW5La3Q0d05ONGl6VGNCdG9RV2VIMldBcWNhaEE3TDlXVUdpdllWTGNwc3FDWHVCU0YxZw?oc=5",
-   "date": "2026-11-27T20:00:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
