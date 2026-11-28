@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T19:51:01.245192+00:00",
+ "generated_at": "2026-11-28T20:12:06.464802+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -346,6 +346,28 @@
  "agenda_minutes_7d": 471,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "f2b274f00a49",
+   "title": "Alcalde electo Jorge Muñoz pide a Keiko Fujimori reunirse por el Fenómeno del Niño: \"No puede esperar al 1 de enero\"",
+   "excerpt": "El Enfen prevé que el fenómeno de El Niño costero tendrá una magnitud extraordinaria hasta febrero de 2027, con lluvias intensas en la costa central.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/11/28/alcalde-electo-jorge-munoz-pide-a-keiko-fujimori-reunirse-por-el-fenomeno-del-nino-no-puede-esperar-al-1-de-enero-hnews-2041844",
+   "date": "2026-11-28T20:03:43+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "7fcd8c704d8c",
+   "title": "Keiko Fujimori anunció que solicitará destinar donaciones de Gobierno chino para El Niño a la compra de maquinaria",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTGJhMm40WFhqV1duMjQ0S1RhSk95RDcyRDdTbmtjSEZTbGFIRk5Xc3JlQk5ocE0wUkVtel90MC1EMEQzLUw0a2tXaUtJVU9mSktVLS05WDIzcjFTQVU5UjRTOHFSM01ySzF5cFVQSjkxeUI5VE1OXy03V1o2ZU9RYUVKSGdoSHZPbnlndVp5SC1GcmJReWNpemUyeWljMDV6MzJ5bTNua001ejBYUE1IZk9oR0IxZjJTZVE3QjhGMTFsbDJMdVJqejEwUU1aQXhOcnk0Tk9DTk11ZTVSOV93dVpkY0QzUmxhdjJZcG9wU1VOOFFaaWc?oc=5",
+   "date": "2026-11-28T19:55:41+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "9157f4a986f0",
    "title": "Keiko Fujimori supervisa zonas afectadas por lluvias en Piura durante su segundo día de visita",
@@ -1168,31 +1190,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "07c254382af2",
-   "title": "Keiko Fujimori y Rodrigo Paz relanzan relación en Gabinete Perú-Bolivia",
-   "excerpt": "",
-   "source": "Panorama Ecuador",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORGN6NElOaXA3RWw4ODNnNlNfZGg4bk43blhWdWhYUWJQV3l5SUVEVXY5WEhJWHVsSGNKQTA2OC16R3BXUHNTV0xzUk5BNnJ3TkxXR3pRak1Od2lIU2s5NEl5QXJNX25ndk5qV2JrNFhteDl5TE1CSm92ZG44VjB6bjdVQlF5dkN4aHgtZjFVa3Q4eURqdXlhSmhQbmNfTjVWekcxTHFzTzFvenp2TmtDN3BkVTVCdw?oc=5",
-   "date": "2026-11-27T21:01:16+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "00f5660bb8f0",
-   "title": "Keiko Fujimori ya no viajará a Colombia: mandataria posterga viaje ante emergencia por FEN",
-   "excerpt": "La presidenta acordó con su homólogo colombiano, Abelardo de la Espriella, aplazar el Encuentro Presidencial y VII Gabinete Binacional Perú-Colombia. Además, pidió al premier Luis Galarreta gestionar ante el Senado…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/11/27/keiko-fujimori-ya-no-viajara-a-colombia-mandataria-posterga-viaje-ante-emergencia-por-fen-hnews-371709",
-   "date": "2026-11-27T20:45:38+00:00",
-   "state": "posando",
-   "place": null,
-   "next": {
-    "name": "Colombia",
-    "abroad": true
-   }
   }
  ],
  "geocache": {
