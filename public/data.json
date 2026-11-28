@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T16:59:32.263323+00:00",
+ "generated_at": "2026-11-28T17:21:25.047915+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -132,6 +132,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-11-28T11:00:00-05:00",
+   "end": "2026-11-28T11:20:00-05:00",
+   "minutes": 20,
+   "subject": "Supervisión de acciones para atender emergencias en la Urbanización El Chical, afectada por lluvias.",
+   "lugar": "Distrito de Piura, región Piura",
+   "state": "posando",
+   "place": {
+    "name": "Distrito de Piura",
+    "full": "Distrito de Piura, región Piura",
+    "city": "Piura",
+    "lat": -4.10673,
+    "lng": -81.05207,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-11-27T20:50:00-05:00",
    "end": "2026-11-27T21:33:00-05:00",
@@ -327,7 +343,7 @@
    }
   }
  ],
- "agenda_minutes_7d": 451,
+ "agenda_minutes_7d": 471,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
