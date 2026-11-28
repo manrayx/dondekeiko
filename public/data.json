@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:12:06.464802+00:00",
+ "generated_at": "2026-11-28T20:33:25.276851+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Piura"
   },
-  "source": "Expreso",
-  "date": "2026-11-28T19:47:23+00:00"
+  "source": "El Comercio",
+  "date": "2026-11-28T20:25:03+00:00"
  },
  "next": {
   "place": {
@@ -132,6 +132,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-11-28T13:50:00-05:00",
+   "end": "2026-11-28T14:00:00-05:00",
+   "minutes": 10,
+   "subject": "Continúa supervisión en la Urbanización El Chical, afectada por lluvias. Ofrece balance de acciones.",
+   "lugar": "Distrito de Piura, región Piura",
+   "state": "posando",
+   "place": {
+    "name": "Distrito de Piura",
+    "full": "Distrito de Piura, región Piura",
+    "city": "Piura",
+    "lat": -4.10673,
+    "lng": -81.05207,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-11-28T11:00:00-05:00",
    "end": "2026-11-28T11:20:00-05:00",
@@ -343,9 +359,26 @@
    }
   }
  ],
- "agenda_minutes_7d": 471,
+ "agenda_minutes_7d": 481,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "28bf2797dcb1",
+   "title": "Keiko Fujimori llama a la unidad en Piura: “No es momento de señalar a los responsables”",
+   "excerpt": "La presidenta de la República, Keiko Fujimori, instó a trabajar en unidad sin buscar culpables durante el segundo día de su recorrido por las zonas inundadas en Piura. Tras inspeccionar…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/peru/piura/keiko-fujimori-llama-a-la-unidad-en-piura-no-es-momento-de-senalar-a-los-responsables-ultimas-noticia/",
+   "date": "2026-11-28T20:25:03+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
   {
    "id": "f2b274f00a49",
    "title": "Alcalde electo Jorge Muñoz pide a Keiko Fujimori reunirse por el Fenómeno del Niño: \"No puede esperar al 1 de enero\"",
@@ -1041,9 +1074,9 @@
    "id": "28b87deded56",
    "title": "Keiko Fujimori ofrece a Bolivia apertura a los inversionistas: “Bajo las mismas condiciones que los peruanos”",
    "excerpt": "La mandataria destacó el potencial de la relación bilateral para atraer capitales, impulsar proyectos de conectividad y aprovechar la infraestructura portuaria peruana, tras cinco años sin reuniones presidenciales entre ambos…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/27/keiko-fujimori-ofrece-a-bolivia-apertura-a-los-inversionistas-bajo-las-mismas-condiciones-que-los-peruanos/",
-   "date": "2026-11-27T22:37:18+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQkRWd180dExZa0RCOEZTR0txako0eUR1V0s1emVNYkNDRXVkZ3A3dUNVQzdGa0VQU1hKLUdXdHQ0dGs1bzdveFVVZGxrNlJlU2dBcGQ4M21nVmxwRVZJVnhWQmp6SHVfSXI0LTk2RGw0NVRTQ3U1Vmc5WHB2NW1tMXlBTS02UXQtZFQ5NE12UVRCUV81eWdFaDk4bmFKeHRDM0x5MjJJRVUtWC1uLXE3N1k5SURfeUo0aGFJS0xBbUt4Q1NBQUtEeWJqRThFVHBiVDZuWUtwa3pHbDBTaW90QdIB-wFBVV95cUxQSjBCVDJVVjZET1FJTE1RQW1YTkVUT1RNVEhEVEpSSDhQbnFNc0YtUG92VjZaNXdzcjNmX3FmT1JsQjJ5S0hzOXYzd3Z1T3RJS3JneTdzUU9uVHFuV2I0ZDlpTWlPVDJRRU1hWWs5SWNqa2VjUnlHQUpPcmpTdFFMNDBnTFdfZkEtOERYN2xjZS1peEtJLUstYl9lNzhGTXZ3cGlsWmo5VDNVWDJ3RWFhemE5MlM1MER2VEJlNnoxdWRIdW83eFVmMFM0bFo5b1V5ZXVfbl9wM19Dd1JwRHExbXhpSXhRZXJsNkdlSmg3bVdNZDVrZV9uUFVkbw?oc=5",
+   "date": "2026-11-27T22:37:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1176,17 +1209,6 @@
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTNwTmVDWHFLNDNtZU5Zd25ycWZJaElQZmVaU3YzLWloZjVtWUZabDZDMFhfcnpQdzdxczdUcS1yc2k5NEN6N2ZoUk80NGZ3VzA4UnRHY3FlNjE5VzBjaTB0RWhWa21HaFc1dGl1c1hyZXdINVNwRlFzQ3RfQ1hyclRndlQ2d1Vja0dWdV9xdmFndEtVMHQyRC1Faw?oc=5",
    "date": "2026-11-27T21:12:45+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "acd2d0aaf725",
-   "title": "Keiko Fujimori tras lluvias en el norte del país: \"En las próximas horas estaré viajando a Piura\"",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmVrYXZ6VWhHT3VITXlPdm14X2tyME9EYU55OHN1YkVCV0t2b2tBa0pTb2pXS3ZVbjMwaTg1eU40Smp3VFdXYmRrY3RjVGNCSVB4UVlnbHVJcHZMMldIcmE2TTVJNnFBSlUwN2Vval9MNjcxVEptS0dlRmtFWk9JbFFtNVpFdmwwRnFfTXVmUmh0WnBKYzIwaXd1dkU2T0VqY3FRTVg2d0h1ZmxVTUNFdlgwdXROMjNRcGQwVUZCUnpVZkxERE04c1dsVUdJVDVtQVM0c0NvYW1qVUxYVWhERzh3MUZrOUJhZXlVOExjOA?oc=5",
-   "date": "2026-11-27T21:08:49+00:00",
    "state": "posando",
    "place": null,
    "next": null
