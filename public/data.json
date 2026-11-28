@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T17:21:25.047915+00:00",
+ "generated_at": "2026-11-28T17:42:29.522644+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Piura"
   },
-  "source": "Gestión",
-  "date": "2026-11-28T14:07:34+00:00"
+  "source": "Infobae Perú",
+  "date": "2026-11-28T17:31:59+00:00"
  },
  "next": {
   "place": {
@@ -118,12 +118,12 @@
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0YyOEZ3dXRzSVpyNmNOTjBWOWpleC1wMnZ3YkpfNnlOMWxjbTBKV3p4YUp6RkM5RE1wNWFJeFhVS29lcXdWbWsweGJybExQSS0wZ0FQZ0h5dk1sendYWHp2VS1JT2VzTXh3SVdlWTVVYWhFSkk3MHl1VHU4ZzJUWVVOSHFhYkluX0lubFp4T3VRenJ2QWtGV1dNX0tjSHc1UldCakhBeFhYRE80SEE?oc=5"
  },
  "counts_7d": {
-  "transmitiendo": 2,
+  "transmitiendo": 3,
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 56
+  "posando": 55
  },
  "total_7d": 60,
  "silence": {
@@ -346,6 +346,23 @@
  "agenda_minutes_7d": 471,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "ce9b2e3b3fb0",
+   "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas y rige alerta por crecida del río Tumbes",
+   "excerpt": "La presidenta Keiko Fujimori recorrió zonas afectadas de Piura mientras continúan las lluvias, los aniegos y los cortes preventivos de energía. Las autoridades mantienen la alerta por el incremento del…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
+   "date": "2026-11-28T17:31:59+00:00",
+   "state": "transmitiendo",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
   {
    "id": "6dd0cc2d979e",
    "title": "Piura: sistema de evacuación que promovió el Gobierno de Keiko Fujimori no funcionó y generó inundaciones en la ciudad",
@@ -1180,17 +1197,6 @@
     "lng": -77.0298,
     "abroad": false
    },
-   "next": null
-  },
-  {
-   "id": "b832d65ef506",
-   "title": "Presidenta Keiko Fujimori destaca importancia de integración y cooperación con Bolivia -",
-   "excerpt": "",
-   "source": "Perú Informa",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd0RrRzhmMjk0RS1zWEkxaTBhMWxvRndGSllFeUJQeFlvZW95RWpWZ0xYdEJPX0hiOVI4SEszYm0wblZhRHpmNl9pSHpjYUxITTd4SVdhY0ZLZG5kRWxqdDFEMGxWVGE2MXNsUkRGS1BHeVFMZzhLYmJRU2V1SE1CbVhFQXc0dXNGcUlPR3FZMlgyRElWbldHQVhabTlxaW80TWExNHA3NUR4OVlTZ0h6WUxHMTZPUQ?oc=5",
-   "date": "2026-11-27T19:24:30+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
