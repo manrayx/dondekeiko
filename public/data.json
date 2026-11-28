@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T23:02:17.827133+00:00",
+ "generated_at": "2026-11-28T23:23:39.706862+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Piura"
   },
   "source": "Infobae Perú",
-  "date": "2026-11-28T22:48:44+00:00"
+  "date": "2026-11-28T23:02:01+00:00"
  },
  "next": {
   "place": {
@@ -363,6 +363,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ce9b2e3b3fb0",
+   "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas y rige alerta por crecida del río Tumbes",
+   "excerpt": "La presidenta Keiko Fujimori recorrió zonas afectadas de Piura mientras continúan las lluvias, los aniegos y los cortes preventivos de energía. Las autoridades mantienen la alerta por el incremento del…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
+   "date": "2026-11-28T23:02:01+00:00",
+   "state": "transmitiendo",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "89dc2f435500",
    "title": "Keiko Fujimori ya gestiona con el MEF adelanto de bonos a familias afectadas por inundaciones",
    "excerpt": "La presidenta anunció que el mecanismo de entrega y la participación de organismos multilaterales se definirán en los próximos días tras las lluvias en Piura",
@@ -434,20 +451,14 @@
    "next": null
   },
   {
-   "id": "ce9b2e3b3fb0",
-   "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas y rige alerta por crecida del río Tumbes",
-   "excerpt": "La presidenta Keiko Fujimori recorrió zonas afectadas de Piura mientras continúan las lluvias, los aniegos y los cortes preventivos de energía. Las autoridades mantienen la alerta por el incremento del…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
-   "date": "2026-11-28T20:37:51+00:00",
-   "state": "transmitiendo",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
+   "id": "4128828fad0f",
+   "title": "Presidenta Fujimori anuncia decreto para que Gobierno central gestione equipos de drenaje",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOVVkNGhxMWFTVGw5WDFuaGN1cFp2QU9NYVA2ZERlNUo5U21nWXFrbGQwS05RNGVrc0xzc3ZidGF5VVNPR1lzdFBiNUc5eXNZalE2dUV4Ylk5XzVYN0ZDZ2xxMmduWlBSMTVUbmUtb1RyYTVOWHNzZjN6VEJub1FKY0tGbThLb0xDMFhGeWJQLURIRDRDRzQ2ZXZhQkJmRDlKQmRlakF4TGtBVUxvSlQwYUNOa3JPVkhEZWhqdTQyNDhTLW8?oc=5",
+   "date": "2026-11-28T20:53:00+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -1194,17 +1205,6 @@
    "source": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQkRWd180dExZa0RCOEZTR0txako0eUR1V0s1emVNYkNDRXVkZ3A3dUNVQzdGa0VQU1hKLUdXdHQ0dGs1bzdveFVVZGxrNlJlU2dBcGQ4M21nVmxwRVZJVnhWQmp6SHVfSXI0LTk2RGw0NVRTQ3U1Vmc5WHB2NW1tMXlBTS02UXQtZFQ5NE12UVRCUV81eWdFaDk4bmFKeHRDM0x5MjJJRVUtWC1uLXE3N1k5SURfeUo0aGFJS0xBbUt4Q1NBQUtEeWJqRThFVHBiVDZuWUtwa3pHbDBTaW90QdIB-wFBVV95cUxQSjBCVDJVVjZET1FJTE1RQW1YTkVUT1RNVEhEVEpSSDhQbnFNc0YtUG92VjZaNXdzcjNmX3FmT1JsQjJ5S0hzOXYzd3Z1T3RJS3JneTdzUU9uVHFuV2I0ZDlpTWlPVDJRRU1hWWs5SWNqa2VjUnlHQUpPcmpTdFFMNDBnTFdfZkEtOERYN2xjZS1peEtJLUstYl9lNzhGTXZ3cGlsWmo5VDNVWDJ3RWFhemE5MlM1MER2VEJlNnoxdWRIdW83eFVmMFM0bFo5b1V5ZXVfbl9wM19Dd1JwRHExbXhpSXhRZXJsNkdlSmg3bVdNZDVrZV9uUFVkbw?oc=5",
    "date": "2026-11-27T22:37:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "eaa790fbd036",
-   "title": "Perú y Bolivia suscriben convenios para fortalecer negocios e integración logística",
-   "excerpt": "La presidenta, Keiko Fujimori, y su homólogo de Bolivia, Rodrigo Paz, encabezaron la suscripción de una serie de acuerdos bilaterales durante el Encuentro Presidencial y VII Gabinete Binacional, realizado en…",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/politica/peru-y-bolivia-suscriben-convenios-para-fortalecer-negocios-e-integracion-logistica-noticia/",
-   "date": "2026-11-27T22:31:55+00:00",
    "state": "posando",
    "place": null,
    "next": null
