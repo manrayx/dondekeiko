@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T19:29:47.867803+00:00",
+ "generated_at": "2026-11-28T19:51:01.245192+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Piura"
   },
-  "source": "Agencia Andina",
-  "date": "2026-11-28T18:51:24+00:00"
+  "source": "Expreso",
+  "date": "2026-11-28T19:47:23+00:00"
  },
  "next": {
   "place": {
@@ -347,12 +347,40 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "9157f4a986f0",
+   "title": "Keiko Fujimori supervisa zonas afectadas por lluvias en Piura durante su segundo día de visita",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPbFBRUU43RTdEVXJVamt1R2EwX0JsRms0bUUycDF3WjdjYWpjY0RPZDV4NzhMUFlmdTVPTmgyTF9ZaHF6TjdCWGpwaS1YNGZkdnZQRlZXRW54d3UtUkxCRGJXemxtTEdKQzFucklFUHNDRV9TVTZ1a2F6VU5GOFVWS1B3X0ZQR2NESU41LVFMbmxPdld2SlRaT1FTOEZGc09lQ1pNZDNOYkJWQ2JtS1d6ckRjWXhnNVdoVkpjMlJ1WGVxMjlxVWRBa2dvLVI2N0VZLVU2R1Jhb0tXVk1PWHFpUWZhQkNEeDVQbVNWWUtLaDUwWGptSXhPa2hGY2hkMFdiVElFaTJINldiSEl1ajQ1ZGo1eVc?oc=5",
+   "date": "2026-11-28T19:47:23+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "76c571f276bb",
    "title": "Keiko Fujimori anuncia decreto para que Gobierno central maneje los SARE",
    "excerpt": "",
    "source": "Norte Sostenible",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSktPenV1cHlMaV9uNkctMmxUeWJzQ3NPZVQ2eXQ3dDFBcENmaEQ3V19WeXUxUDJQSDNwd2lSRngtWnZONFN0bldMdUdEM1VCOGJfRGpLdXpHTTBqMDdIVEpndmk3bGdlMXFuc0xzM3RkZ3RWQW9lVVd1cl9mZVp2UGZvWlFxbDZDbldZX1ZIdw?oc=5",
    "date": "2026-11-28T19:19:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "fb328780b0b4",
+   "title": "Piura: presidenta Keiko Fujimori supervisa zonas afectadas por lluvias en la zona de Chical",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPejZGbGVDVHhWNUxKSGRJUnc1Vi1YT2s4QlFXYXhhd0l2aE5hRlBsVGFtdENXaFhVUE52Um85WmNtNFBjNWpRTUpZQzNOcUQ3dFcwUmFSY2hRc2NNeENjcEZYdG5Fb2Y5ZGRuR3ktMFlROEVQTG9aRExhaHZFN2Q4YTY3Z0lxLU1vTWRsY2o4VGxMSDh4RUV0bkFobVk2aDFiVkFPQ0tENWxLZm5sdUxpamlkeFkzbEk1bzNSTWNIUzBUZw?oc=5",
+   "date": "2026-11-28T18:53:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1164,37 +1192,6 @@
    "next": {
     "name": "Colombia",
     "abroad": true
-   }
-  },
-  {
-   "id": "1067b27a49de",
-   "title": "Keiko Fujimori suspende encuentro con Abelardo de la Espriella previsto en Barranquilla",
-   "excerpt": "",
-   "source": "La Opinión Cúcuta",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWhxVXdCUS1qMWlSNFdNOFlzTnpkUEEtYnlMcE5rckpXVkhCNjREcUhCa0ZUcHJTczVNRk5NeWJscVFVdWZHUGF2SUxvdWdqc1V6eExHa0ROMWdSYjc2cndMRy1kR1pVSkQ3bkRmeWljQVFVbTNWS3NoS09JVkNpXzJ4Z1YyOGdxajc1NW9lOGJDVjlYY053ZnBtTHBYdVB2NDdBSU81cVlYekZGTGp4VDRhSEw?oc=5",
-   "date": "2026-11-27T20:42:31+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "1fd5d6ae4303",
-   "title": "Keiko Fujimori anuncia que viajará a Piura por emergencia y suspende su reunión en Colombia",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTlhuQVlFV0RqdTZpeGFlYnR3TlNoUkFSa3FCV09QU3VVT2xfWnAycldYS2VBVWJjLXdDN25EZTlnRkVwVjZRYUUyendnNmJfZ2JUSWRfck5McTRXNTI2TjJhUU90bGlFNk9KaEl1VUlsdV8tSkNWV2RlbnJ6YVllMTkxYm9KNmFvczdsSHhvVXByaVFoQTFvczVENVg2dw?oc=5",
-   "date": "2026-11-27T20:36:49+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Colombia",
-    "abroad": true,
-    "city": "Colombia"
-   },
-   "next": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false
    }
   }
  ],
