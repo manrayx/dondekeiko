@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T18:04:17.120883+00:00",
+ "generated_at": "2026-11-28T18:47:23.429587+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,12 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Piura",
-   "lat": -5.194,
-   "lng": -80.632,
-   "abroad": false,
-   "city": "Piura"
+   "name": "España",
+   "abroad": true,
+   "city": "España"
   },
-  "source": "Infobae Perú",
-  "date": "2026-11-28T17:51:22+00:00"
+  "source": "La República",
+  "date": "2026-11-28T18:30:54+00:00"
  },
  "next": {
   "place": {
@@ -346,6 +344,21 @@
  "agenda_minutes_7d": 471,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "bc75b5e29294",
+   "title": "Rafael Rey, exministro del MTC de Fujimori, es designado embajador del Perú en España",
+   "excerpt": "El Gobierno también nombró a Madeleine Osterling como representante diplomática en Reino Unido. Las resoluciones supremas incluyen nuevos embajadores para Brasil, Malasia y la Santa Sede.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/11/28/rafael-rey-exministro-del-mtc-de-fujimori-es-designado-embajador-del-peru-en-espana-hnews-2688588",
+   "date": "2026-11-28T18:30:54+00:00",
+   "state": "posando",
+   "place": {
+    "name": "España",
+    "abroad": true,
+    "city": "España"
+   },
+   "next": null
+  },
   {
    "id": "ce9b2e3b3fb0",
    "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas y rige alerta por crecida del río Tumbes",
@@ -1179,23 +1192,6 @@
     "lng": -80.632,
     "abroad": false,
     "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "2674489dd5e6",
-   "title": "Presidenta Keiko Fujimori recibió al mandatario boliviano, Rodrigo Paz en Palacio de Gobierno",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzYyLVNBUVplMHk5S2lmQ2lnQ2Etc2c1aTFhRWRrX3ZIOExuXy1nenktR3lueHg4NzN4U1AyWkJQbDUwNi1sYldDSVFxV05nOGdhQmFNOGdSN29leG9DbjBVenNvRGFnZGJTczBIUXVpRmRRZVJKbFEwTDhWVEdqOVZZeDV3Z3pkMUc2VktMLXM2bkltbGxELWFZZVpZVG5zWm00NDFIQnVkUW5CRjh1YlJWa2FXN2ZOZl9sUFVFcURhWEM3M3c3MG5lZw?oc=5",
-   "date": "2026-11-27T19:49:49+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
    },
    "next": null
   }
