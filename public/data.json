@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T22:19:48.851306+00:00",
+ "generated_at": "2026-11-28T22:41:00.093339+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,12 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Piura",
-   "lat": -5.194,
-   "lng": -80.632,
-   "abroad": false,
-   "city": "Piura"
+   "name": "España",
+   "abroad": true,
+   "city": "España"
   },
-  "source": "Infobae Perú",
-  "date": "2026-11-28T20:37:51+00:00"
+  "source": "La República",
+  "date": "2026-11-28T22:32:46+00:00"
  },
  "next": {
   "place": {
@@ -363,6 +361,49 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "bc75b5e29294",
+   "title": "Rafael Rey, exministro del MTC de Fujimori, es designado embajador del Perú en España",
+   "excerpt": "El Gobierno también nombró a Madeleine Osterling como representante diplomática en Reino Unido. Las resoluciones supremas incluyen nuevos embajadores para Brasil, Malasia y la Santa Sede.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/11/28/rafael-rey-exministro-del-mtc-de-fujimori-es-designado-embajador-del-peru-en-espana-hnews-2688588",
+   "date": "2026-11-28T22:32:46+00:00",
+   "state": "posando",
+   "place": {
+    "name": "España",
+    "abroad": true,
+    "city": "España"
+   },
+   "next": null
+  },
+  {
+   "id": "cec94fe912a0",
+   "title": "Keiko Fujimori anuncia decreto de urgencia para centralizar equipos SARES de drenaje en Piura | PERU",
+   "excerpt": "",
+   "source": "Gestión",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYnB1R3gza0h5MnFNc2k2b01iTmV2aDZDT2xEb3dDUjYxY0owZTRIRUJET1IyM0dNNTdnUlZSUmlfX0ZnNWRUbVhLVmdpb0hrb3g4V01tZkZtcDY1Ul8tNWt4WDdsVldHMG9aY0hWR1FOUzBQUFlUM1pKaGJpNlVrOTFHLXFHejRuMzlZanJKSGl1RVVWOVZ4M2RtakM3bU15Z2UtUmpMTUd2dWJPVzJKM2lzT0JTcldUSTg0MG83bmtlOWtnX3ZrNWQ4bWhnR0pC?oc=5",
+   "date": "2026-11-28T22:25:30+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
+   "id": "d324b43260ca",
+   "title": "Fujimori anuncia decreto para centralizar la gestión de equipos de drenaje ante lluvias",
+   "excerpt": "La presidenta Keiko Fujimori anunció que el Gobierno emitirá un decreto de urgencia para que los Sistemas Alternativos de Recolección y Evacuación de Aguas de Lluvia (SARES) y los equipos…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/politica/keiko-fujimori-anuncia-decreto-de-urgencia-para-centralizar-equipos-sares-de-drenaje-en-piura-noticia/",
+   "date": "2026-11-28T22:25:30+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "a4f7175c7cec",
    "title": "Piura: Keiko armó show mediático y genera malestar en población",
    "excerpt": "",
@@ -388,6 +429,17 @@
     "abroad": false,
     "city": "Piura"
    },
+   "next": null
+  },
+  {
+   "id": "791e0da37320",
+   "title": "Keiko Fujimori al Papa: Que la reconciliación sea el regalo que su visita deje al Perú",
+   "excerpt": "",
+   "source": "Catholic.net",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdmpvcllvUmF4TXN6cXB0bUxzdXpVSnoxVi1td18xWkV2Y3JfME91VWFnR25mRVg0d0NVSXEyNWhfNGoySzMxY3BibzdVeFN3cFExNTEycy1jc212TERoa0lBOXI3M2lBbUJKSmIzSW9BNnlTLXNtanFlVDNxekNGMV83X0pZREc0b2tFYTVrMEZyZlN1MDNnbF9IWFJNSmF6S2piNjQyeFVlNjhPY2FGeGZhSXRiazE3VU1aWVV6VUlwTFBEekpLaGlBSHpidw?oc=5",
+   "date": "2026-11-28T20:33:42+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -508,18 +560,14 @@
    "next": null
   },
   {
-   "id": "bc75b5e29294",
-   "title": "Rafael Rey, exministro del MTC de Fujimori, es designado embajador del Perú en España",
-   "excerpt": "El Gobierno también nombró a Madeleine Osterling como representante diplomática en Reino Unido. Las resoluciones supremas incluyen nuevos embajadores para Brasil, Malasia y la Santa Sede.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/11/28/rafael-rey-exministro-del-mtc-de-fujimori-es-designado-embajador-del-peru-en-espana-hnews-2688588",
-   "date": "2026-11-28T18:30:54+00:00",
+   "id": "9636da3e64a4",
+   "title": "Presidenta Keiko Fujimori supervisa zonas afectadas por lluvias en la zona de Chical",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWFVfSXFqazlOQVltVGZHakxYOVN1WmNTQmpPYkdiV0JYdmxGTW9WZnozTG1oT1d3XzY5TllCU3Fvb3hkMFFEMGlIWXhQYWNaVk5qQWR1OTNoQmgwVU5oZTcwTW1nREF4R3oydVRvNWxsYjhSVWRUYldnNEpCWGxtR1FwMjlVajV3WEFaLVNhUkJndnlfcExBMTUxNWRjaFhEbVFKRXlsbG9uOWtIWEhRMUx5WUI2TndoVGhJTE93?oc=5",
+   "date": "2026-11-28T18:44:00+00:00",
    "state": "posando",
-   "place": {
-    "name": "España",
-    "abroad": true,
-    "city": "España"
-   },
+   "place": null,
    "next": null
   },
   {
@@ -1157,56 +1205,6 @@
     "city": "Piura"
    },
    "next": null
-  },
-  {
-   "id": "ade0d2905148",
-   "title": "Presidenta Fujimori destaca integración económica y lucha contra el crimen entre Perú y Bolivia",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGJJc2dTTFhESHNkd2x6cWFRRnljWl9PZTBVdWhCLVA2UVVuZkFmemZYX1BZZHhKMW15WUViRE1nYzRJbkoxVTM1ejFwbDdOYVVuMjhPOHI3bTdPR1BfaTBvdWR4eWpjeHhrMVdVOU9tbG8yWDg4YVNZU3pwaFAyVVUtMFhJRlpqUWExbmU3aXFqS2NhM2VydjJXb2dHN3NPZHNneXdUbzM4VXU2VWFUa0ZNZExfaGp6cm1pRg?oc=5",
-   "date": "2026-11-27T21:56:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "1cf95ad87857",
-   "title": "Keiko Fujimori anunció que en las próximas horas viajará al norte debido a lluvias",
-   "excerpt": "La presidenta de la república, Keiko Fujimori, anunció que en las próximas horas viajará al norte del país y expresó su solidaridad con las poblaciones de Piura y Tumbes, regiones…",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/politica/keiko-fujimori-anuncio-que-en-las-proximas-horas-viajara-al-norte-noticia/",
-   "date": "2026-11-27T21:47:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "56d4fe7e865a",
-   "title": "Keiko Fujimori cancela su viaje a Colombia: Perú se inunda",
-   "excerpt": "",
-   "source": "Los Reporteros MX",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFdiQzZVbmlBOFhwT1I2VEpCNmNUc0FRVEpHbEIyTFYxSDMxSEFHN3Q5Mk05b3ltUUVfT3dxUURKTnpxSkx5TGpDRmVEMWFzYTZuVnB1V0ZEZVhCUG5xWUE2bE50RzFMeXJyZE5sVi02RkNCaXRpeTduUFNKVF9kYjJmcDlURFdaSHB6U19xQQ?oc=5",
-   "date": "2026-11-27T21:45:58+00:00",
-   "state": "posando",
-   "place": null,
-   "next": {
-    "name": "Colombia",
-    "abroad": true
-   }
-  },
-  {
-   "id": "1407adbc33c7",
-   "title": "Keiko Fujimori posterga viaje a Colombia ante...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDFReUZXU1FoUFBuMWhLODExUTZCMTQxOVlQRUdEdHk2Y3djanhIenlVaGdYT0gyaGZLd0JEMGhJM1lPemp0SzJKWXV0UlBoMmlEWFM5X3cxeEE1TUZBTVluSWVOMjVnUi1iMFpXNjlwREdtekY0QUlleFM2VDFpbXIxUWtVbDNDWmVfREU3T1VsS1pzX3Q2Nk42Umo3a1dYV0I2WVF3RjhLMjJTaDVoa01oUUJVRUIzaXNxQXBOczdxZ9IBxwFBVV95cUxQaVFGTjE1cEFiNER5Y3dEbktGLXlUdDEwZzdmYmF5YllURXRycmxvMDY3UmEwd28wSzN5cHFxMnlmUVpZUXpLc0lwaTVuUTh6U3QzUENTQURwZDFycUJpcVlKZkFPcHpHU1g1akl0aUU3cjhFSkVkUFVUVHVFN3Z2aWVGX3dqbXVPSEl2Z2pvU2hEdEprTWFhdEdHaU5SZlE5NXM0ZkdiYldfZGVVNmlBRXlqMVlsNEl5Mm5aU3lfVUNQd2kzTmRr?oc=5",
-   "date": "2026-11-27T21:33:09+00:00",
-   "state": "posando",
-   "place": null,
-   "next": {
-    "name": "Colombia",
-    "abroad": true
-   }
   }
  ],
  "geocache": {
