@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:37:00.118331+00:00",
+ "generated_at": "2026-11-28T21:58:28.168114+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -363,6 +363,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "a4f7175c7cec",
+   "title": "Piura: Keiko armó show mediático y genera malestar en población",
+   "excerpt": "",
+   "source": "Crónica Viva",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXhBbmVuQ05VQUdGTy1yczNvcHNhcDlxXzYzQTFrcC1tRVFkdEFVYndRUHgtX2l0RkpXRktyUXg3QmZyTzl2b2Zwa0tiTGVEV1ltbDNNUlhvNE5mNEZfejZnN2NiZUJuM0JHYUxvYlkweFpXRHZMZmg2SldzUk5uUm9QYTA4M2RYQTdOVGJQbVk4REx3SW1OWEdB?oc=5",
+   "date": "2026-11-28T21:04:56+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ce9b2e3b3fb0",
    "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas y rige alerta por crecida del río Tumbes",
    "excerpt": "La presidenta Keiko Fujimori recorrió zonas afectadas de Piura mientras continúan las lluvias, los aniegos y los cortes preventivos de energía. Las autoridades mantienen la alerta por el incremento del…",
@@ -377,6 +388,17 @@
     "abroad": false,
     "city": "Piura"
    },
+   "next": null
+  },
+  {
+   "id": "791e0da37320",
+   "title": "Keiko Fujimori al Papa: Que la reconciliación sea el regalo que su visita deje al Perú",
+   "excerpt": "",
+   "source": "Catholic.net",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdmpvcllvUmF4TXN6cXB0bUxzdXpVSnoxVi1td18xWkV2Y3JfME91VWFnR25mRVg0d0NVSXEyNWhfNGoySzMxY3BibzdVeFN3cFExNTEycy1jc212TERoa0lBOXI3M2lBbUJKSmIzSW9BNnlTLXNtanFlVDNxekNGMV83X0pZREc0b2tFYTVrMEZyZlN1MDNnbF9IWFJNSmF6S2piNjQyeFVlNjhPY2FGeGZhSXRiazE3VU1aWVV6VUlwTFBEekpLaGlBSHpidw?oc=5",
+   "date": "2026-11-28T20:33:42+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -1185,33 +1207,6 @@
     "name": "Colombia",
     "abroad": true
    }
-  },
-  {
-   "id": "1f2de2f96029",
-   "title": "Keiko Fujimori anunció hoy que viajará a Tumbes y Piura",
-   "excerpt": "",
-   "source": "América TV",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZFBxdTVwSHpacnZLZ1FudWZGU2lVOU1GWDdJeEdROUVBaGxZZS1pMHVkN1hEeWg0cFZNazZIdlRlYUViVEtzazZRUmdwRjNEWHQ0UGdMS3hvYnRKUG5hZ0xQSklsem9PU0ctemdiZV9ITkFLdDlnYm1PNzM0VThUdmNNbWVfdXljTllNN05uV3RRNnFpNkxVMVJlY3I3T2V0NTJGSlF4WjV2X0YyelktNzJ1YVF3VkNhZWhN0gHAAUFVX3lxTE5ST3AxT1BXa2VNbVV5S2tQX1FCNkNTZDVhN2t6dXozUHZXanM2eWFVQ1B2ajYtZEJDSDBIN21KUWdIcHBuWXpjYllSWXdtenFuTTR1ZkRHRnFFQ3lpZGd4UFliS1NZanFmUEZHMUlDOGV3c0hHQUdwVmlzNHNncXpEVGQxSnZsYXAyNGNpeENTaWZCaDI5Yl95eDVYVEVHaTFRNmdyS1dRc1hzOXdXTC02Q0Y1R04wbUkwN0hDZkRRNg?oc=5",
-   "date": "2026-11-27T21:24:08+00:00",
-   "state": "posando",
-   "place": null,
-   "next": {
-    "name": "Tumbes",
-    "lat": -3.566,
-    "lng": -80.451,
-    "abroad": false
-   }
-  },
-  {
-   "id": "9dc7fe03e4d1",
-   "title": "Reggiardo pide implementar medidas de seguridad de la MML tras ataque en la Costa Verde",
-   "excerpt": "El alcalde de Lima, Renzo Reggiardo, solicitó a la presidenta Keiko Fujimori poner en marcha las medidas de seguridad propuestas por la Municipalidad Metropolitana de Lima (MML), luego del asalto…",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/alcalde-renzo-reggiardo-pide-a-keiko-fujimori-implementar-medidas-de-seguridad-de-la-mml-tras-ataque-en-la-costa-verde-noticia/",
-   "date": "2026-11-27T21:22:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
