@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T19:24:35.031265+00:00",
+ "generated_at": "2026-11-29T19:45:39.244059+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -363,6 +363,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "e0726d63c7da",
+   "title": "Motobombas sin combustible",
+   "excerpt": "Hizo bien la presidente Keiko Fujimori en cancelar su viaje a Colombia y trasladarse a Piura. La emergencia de las lluvias lo exigía",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/opinion/columnistas/motobombas-sin-combustible-por-federico-salazar-noticia/",
+   "date": "2026-11-29T19:40:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "3468946905ce",
    "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori y ministros supervisan zonas afectadas por inundaciones",
    "excerpt": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso…",
@@ -377,17 +388,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "e0726d63c7da",
-   "title": "Motobombas sin combustible",
-   "excerpt": "Hizo bien la presidente Keiko Fujimori en cancelar su viaje a Colombia y trasladarse a Piura. La emergencia de las lluvias lo exigía",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/motobombas-sin-combustible-por-federico-salazar-noticia/",
-   "date": "2026-11-29T16:32:48+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
