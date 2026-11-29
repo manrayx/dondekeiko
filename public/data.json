@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:32:52.063624+00:00",
+ "generated_at": "2026-11-29T06:54:12.726414+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -118,12 +118,12 @@
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0YyOEZ3dXRzSVpyNmNOTjBWOWpleC1wMnZ3YkpfNnlOMWxjbTBKV3p4YUp6RkM5RE1wNWFJeFhVS29lcXdWbWsweGJybExQSS0wZ0FQZ0h5dk1sendYWHp2VS1JT2VzTXh3SVdlWTVVYWhFSkk3MHl1VHU4ZzJUWVVOSHFhYkluX0lubFp4T3VRenJ2QWtGV1dNX0tjSHc1UldCakhBeFhYRE80SEE?oc=5"
  },
  "counts_7d": {
-  "transmitiendo": 3,
+  "transmitiendo": 4,
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 55
+  "posando": 54
  },
  "total_7d": 60,
  "silence": {
@@ -363,6 +363,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "dec3b25f26ee",
+   "title": "Presidenta Keiko Fujimori recorre zonas de Piura I TVPerú Noticias EN VIVO hoy 28 de noviembre",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcGRmampTMVhuNEdJSjl3UWswM3hENzRRUjVHRXc3Y0RPTDFiX25rZHBjcThxN0tGOHVjMHc1NEhPQTJoVC1tNW5wREVQZWZNcG5rNGNYMm93OFFiSnZiLWxuS0hOaG1JQUl2eDJvRXhFMmZ5OWh3dUtmTkVndEEzeUxZSEdjcEY3cVNLWjZzeGJIY3pXeUt6YXV3c3lGME9nX2xialloSHhwOVNJYWdPQklnNzByOFNCUl9jRlZMd1B0WTZ0cFNWLXo2LXlsZw?oc=5",
+   "date": "2026-11-29T06:01:46+00:00",
+   "state": "transmitiendo",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e0726d63c7da",
    "title": "Motobombas sin combustible",
    "excerpt": "Hizo bien la presidente Keiko Fujimori en cancelar su viaje a Colombia y trasladarse a Piura. La emergencia de las lluvias lo exigía",
@@ -439,6 +450,17 @@
     "abroad": false,
     "city": "Piura"
    },
+   "next": null
+  },
+  {
+   "id": "f414380c4ffd",
+   "title": "PIURA: KEIKO se SUBE a un BOTE y RECORRE las CALLES INUNDADAS tras fuertes lluvias | Trome",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbmVKNDFGbUlnaVlyZnVxX0RSWWt6T1dyZEdNeUFvNlJKRGdlaExBMXZkMGxGQmJpODRSckp3MmtJSkJfSjU0aU5HMk94b19sMDN2aGtVcFJrc3k1MTZNb2FaSW1lcXdHN1Z3OHRyRjFrTm15bFVYYXhGRVhDcGs2bnU4M1dtTU5TVW5uRGNOdWlFZ2h3MHZFVVVSeVZBdmhzRkpsMS16cWd4c3NtTnhWeFA0WWNQTDNTMldqMUdaTHIwTDhL?oc=5",
+   "date": "2026-11-29T04:52:30+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -1194,28 +1216,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "e477dac01908",
-   "title": "Presidenta Fujimori anuncia que viajará al norte para atender emergencia por lluvias",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTE5ZQm1mWV9OOW1vR2Uyc2NwX2pjUDRKSlhXX2FYMm5yXzFjNmtTbVF2Um80WmZBMXhQa0kwc2cwclQxUmUtNF8tS0xNZ3hfZVQ3Mncyc2s1SExtZ2RTa1IyWE1PTEhlQWVYRDdGLTNfTDVZR2QzQi1aR2IwQ1hTRzVuU1RHQjlMZzN6QjlaZ2dYN254REhpMGNyYXRoZjBlVDFqTEo3NU13MnY5WjZjUjUwYjdDbEQyMEhaNA?oc=5",
-   "date": "2026-11-28T01:41:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "9c77f952aae4",
-   "title": "Presidenta Keiko Fujimori y su homólogo de Bolivia, Rodrigo Paz lideran Encuentro Presidencial y VII Gabinete Binacional",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT0JQbUFYaW44SXU4aHprYkZGMldxRjIxZlViM1pmbkFfZ2p3enZpOTY1UWR4T2ttQjhWdS1RUjA4bVE2VWtrSkhUZklBek5mQkpqMGZ3NUtndk9xX1BrRHFRVFcwRDFVV21pZ0hPSEgyWUZwOHJJMGR5T1ltMXlCU0ZVY1loRFhZY1h3REhrVFoxSXJaTE1vZExrMG1WWHB0alZXZ1FQU0ZSdEpSOVp3U3BXT2wybVNYV0JjbTM5N3hiQQ?oc=5",
-   "date": "2026-11-28T01:41:00+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
