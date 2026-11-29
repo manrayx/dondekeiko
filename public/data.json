@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T05:07:13.325885+00:00",
+ "generated_at": "2026-11-29T05:28:31.846031+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Piura"
   },
-  "source": "www.apnoticias.pe",
-  "date": "2026-11-29T04:51:35+00:00"
+  "source": "Infobae Perú",
+  "date": "2026-11-29T05:25:21+00:00"
  },
  "next": {
   "place": {
@@ -363,13 +363,13 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
-   "id": "bdab0e7b5b12",
-   "title": "'Bonos para familias afectadas': Keiko Fujimori llega a Piura y supervisa labores de rescate",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQzRaRWdfdkdlNDNhVlM5Q25UcmxVcWlfMndrMXU0MHVWY0RieTE1cG1yWjB5VFNZYnRxZWZVSFEwd196YVM2b0EwOUp6T2VZYUtiNVNmTkc0VDI3bEU3bExrVmZwQ3BjSjE2Zzd6aEVId0ZLSGVLR2FMWXEwY3FyY01icldrVFBhN2pFeTRfa183YVNqTjZDeWZoUzJaNndKV2k3RmlHcmpPazRsNkh4bkFwcE1Ob2pCODU2OTNhdmZkaHJJdzJJ?oc=5",
-   "date": "2026-11-29T04:51:35+00:00",
-   "state": "posando",
+   "id": "ce9b2e3b3fb0",
+   "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas por inundaciones que ya causaron un fallecido",
+   "excerpt": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
+   "date": "2026-11-29T05:25:21+00:00",
+   "state": "transmitiendo",
    "place": {
     "name": "Piura",
     "lat": -5.194,
@@ -380,13 +380,13 @@
    "next": null
   },
   {
-   "id": "ce9b2e3b3fb0",
-   "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas por inundaciones que ya causaron un fallecido",
-   "excerpt": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
-   "date": "2026-11-29T04:51:29+00:00",
-   "state": "transmitiendo",
+   "id": "bdab0e7b5b12",
+   "title": "'Bonos para familias afectadas': Keiko Fujimori llega a Piura y supervisa labores de rescate",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQzRaRWdfdkdlNDNhVlM5Q25UcmxVcWlfMndrMXU0MHVWY0RieTE1cG1yWjB5VFNZYnRxZWZVSFEwd196YVM2b0EwOUp6T2VZYUtiNVNmTkc0VDI3bEU3bExrVmZwQ3BjSjE2Zzd6aEVId0ZLSGVLR2FMWXEwY3FyY01icldrVFBhN2pFeTRfa183YVNqTjZDeWZoUzJaNndKV2k3RmlHcmpPazRsNkh4bkFwcE1Ob2pCODU2OTNhdmZkaHJJdzJJ?oc=5",
+   "date": "2026-11-29T04:51:35+00:00",
+   "state": "posando",
    "place": {
     "name": "Piura",
     "lat": -5.194,
