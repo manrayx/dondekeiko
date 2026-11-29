@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:09:12.938628+00:00",
+ "generated_at": "2026-11-29T15:51:46.398235+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -1042,6 +1042,17 @@
    "next": null
   },
   {
+   "id": "f7f215cf7e45",
+   "title": "Presidenta Fujimori: Perú y Bolivia tienen muchos proyectos que los van a beneficiar",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORlBMWE1hWE45bXJES0tqVXhDRkhzbGJHaEh3V0Z6aUJQSW5HSnhRMDJHZVVxd0YzMEVFeVhObGVGM25zRFVXNFF5SmZiNnY2Mncyc0xPdWpIZ0tSZXVxN0ZnblRpV242WkVlVWxCZDhPaGQ5X1ctQ01JNVFjd3ZWTWxDNmZKSHRjV29fbkhGcm4tRlhyVS1wSWZvQVJDQjhqMDdSS2pmODUwbm9KSXZnMnVONHk5UE95N0VvRFFqVmR3YU9H?oc=5",
+   "date": "2026-11-28T09:40:29+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "5bfb30e5247a",
    "title": "Keiko Fujimori llega a Piura en medio de fuertes lluvias por segunda noche consecutiva | El Comercio",
    "excerpt": "",
@@ -1160,14 +1171,20 @@
    "next": null
   },
   {
-   "id": "f7f215cf7e45",
-   "title": "Presidenta Fujimori: Perú y Bolivia tienen muchos proyectos que los van a beneficiar",
+   "id": "bda75d5bd8c6",
+   "title": "Presidenta Fujimori llegó a Piura para supervisar acciones del Gobierno frente a las lluvias",
    "excerpt": "",
    "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORlBMWE1hWE45bXJES0tqVXhDRkhzbGJHaEh3V0Z6aUJQSW5HSnhRMDJHZVVxd0YzMEVFeVhObGVGM25zRFVXNFF5SmZiNnY2Mncyc0xPdWpIZ0tSZXVxN0ZnblRpV242WkVlVWxCZDhPaGQ5X1ctQ01JNVFjd3ZWTWxDNmZKSHRjV29fbkhGcm4tRlhyVS1wSWZvQVJDQjhqMDdSS2pmODUwbm9KSXZnMnVONHk5UE95N0VvRFFqVmR3YU9H?oc=5",
-   "date": "2026-11-28T03:40:29+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVDhOQmdiNXYwcWxsSk9ITk1fOW9hbkQ0N1VmLTdBeG5HRTFUbkx1cUZLNElxZVNRYW9HelBOTmg2ZDc3LU15VFZWWHRQaC05MlRsNnl4cjNWd29UaWhBajJNZmFzVUNUbDZ3bHJsY1ZDYUw0YjlJakZnWE1kVXZzS3ppTTd6Y0RjSXFXUi13RGpGRkFGc0FTeldVTU1HNWlmbUVhOFlmSldvUDZLS05KclBGX2JwaHVIN29yUFhWVWN3OWRhQ2FobW1SNHo2eUJpTU1R?oc=5",
+   "date": "2026-11-28T03:40:55+00:00",
    "state": "posando",
-   "place": null,
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
    "next": null
   },
   {
@@ -1195,17 +1212,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUmU4SHRoRXFsQWdMeUdZWGRKSlNySTlDWDItaldBUjE2dTNMMG5JSkh5dWU3aDRJZW44czFrWXdtYVA0T1NwSVRDc1NuYmFlNkxCOGRWcDRLZHk4WmFWUU1zblhINWtXcThSZ25XUXQ4dWVndVotYkFUM21DbXB4ZFVSRTZLM2FMc3VvMURzTndFeHNnSzl6dW45cW5xRTl2UUo2Y05wMmgyRDduLUQ2RWh0OWplTHptWVdPZV9sWGt2VVJfWVF4T3JoLVVSZ0JHTFZNWGtZMEhRX1RaR3c?oc=5",
    "date": "2026-11-28T03:15:00+00:00",
    "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ec984610abf6",
-   "title": "Presidenta Keiko Fujimori evalúa adelantar bonos para damnificados por las lluvias asociadas al Fenómeno El Niño",
-   "excerpt": "La mandataria planteó acelerar la ayuda económica ante las inundaciones en el norte del Perú y supervisó las labores de rescate en Piura",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZVhJelAyRFk1YmRwTG9MVnhsNnBrbGM3NnNscjJBUlFlMHAtcFI2dWcxZWk3YVdRWTNtaE92VDVldk1Wd3NVa1d5cXFHTmpqUWp0YmJOYXdfd0Z4TXpYaGR0OEZNNzYzM2ItdFhmOW9fQWdZTTU5QWZ5Rk5SOVlVYUl1YUdyTTBTQnA2NlgwSVdESHFJQUZ1dVdDUE4zMFdnRlE4dkFuZEYwN2Q5cHJlMEVHWmxtREFkWHZpck9HWm93cHJiNGZEamotMzgyNGw3NzRqZUQtb2o4SW5WSDRCUTcyN1RHQUlu0gGDAkFVX3lxTE1hcS1VcXpONVdrTzY1Y040TTFWemRBN21tOVhiRnMteGlCSzNjU3dGeUxqWjhHZTJZbGRpb3RxYjU2Wi11d2o1Q3RpVFlOVUtMT2M2NldRYkVUbnB0RFI3WWJwVWtEUXFEWlJveWlJY3BMbXMwWTJTSmZDa0lpMUpRZzRET09aZlBxc2RiQWlVSHk2dUItSEtDeXRJTllzWXBDNWNZMm40RWFRbDR5UDR0RVEtT2FuekEzeDlwQjJwaTNLcTFXdlpKS2JUU3pxbFZCRGlnbVdKc1ROYnhxc3RWbkhORzFPWlRSbEg1eVc0Z3ZwbklGd0xHTmYwdW1hYlhGYWM?oc=5",
-   "date": "2026-11-28T03:05:00+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   }
