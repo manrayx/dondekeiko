@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T20:28:44.973424+00:00",
+ "generated_at": "2026-11-29T20:50:00.230060+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Piura"
   },
   "source": "Infobae Perú",
-  "date": "2026-11-29T18:13:38+00:00"
+  "date": "2026-11-29T20:33:16+00:00"
  },
  "next": {
   "place": {
@@ -363,23 +363,12 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
-   "id": "e0726d63c7da",
-   "title": "Motobombas sin combustible",
-   "excerpt": "Hizo bien la presidente Keiko Fujimori en cancelar su viaje a Colombia y trasladarse a Piura. La emergencia de las lluvias lo exigía",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/motobombas-sin-combustible-por-federico-salazar-noticia/",
-   "date": "2026-11-29T19:40:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "3468946905ce",
    "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori y ministros supervisan zonas afectadas por inundaciones",
    "excerpt": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso…",
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
-   "date": "2026-11-29T18:13:38+00:00",
+   "date": "2026-11-29T20:33:16+00:00",
    "state": "transmitiendo",
    "place": {
     "name": "Piura",
@@ -388,6 +377,17 @@
     "abroad": false,
     "city": "Piura"
    },
+   "next": null
+  },
+  {
+   "id": "e0726d63c7da",
+   "title": "Motobombas sin combustible",
+   "excerpt": "Hizo bien la presidente Keiko Fujimori en cancelar su viaje a Colombia y trasladarse a Piura. La emergencia de las lluvias lo exigía",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/opinion/columnistas/motobombas-sin-combustible-por-federico-salazar-noticia/",
+   "date": "2026-11-29T19:40:00+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
