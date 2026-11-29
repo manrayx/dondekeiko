@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:37:07.843696+00:00",
+ "generated_at": "2026-11-29T07:59:02.842651+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Piura"
   },
   "source": "Infobae Perú",
-  "date": "2026-11-29T06:55:39+00:00"
+  "date": "2026-11-29T07:55:17+00:00"
  },
  "next": {
   "place": {
@@ -118,12 +118,12 @@
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0YyOEZ3dXRzSVpyNmNOTjBWOWpleC1wMnZ3YkpfNnlOMWxjbTBKV3p4YUp6RkM5RE1wNWFJeFhVS29lcXdWbWsweGJybExQSS0wZ0FQZ0h5dk1sendYWHp2VS1JT2VzTXh3SVdlWTVVYWhFSkk3MHl1VHU4ZzJUWVVOSHFhYkluX0lubFp4T3VRenJ2QWtGV1dNX0tjSHc1UldCakhBeFhYRE80SEE?oc=5"
  },
  "counts_7d": {
-  "transmitiendo": 4,
+  "transmitiendo": 5,
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 54
+  "posando": 53
  },
  "total_7d": 60,
  "silence": {
@@ -368,7 +368,7 @@
    "excerpt": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso…",
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
-   "date": "2026-11-29T06:55:39+00:00",
+   "date": "2026-11-29T07:55:17+00:00",
    "state": "transmitiendo",
    "place": {
     "name": "Piura",
@@ -380,14 +380,20 @@
    "next": null
   },
   {
-   "id": "6272b70b821e",
-   "title": "Presidentes Keiko Fujimori y Xi Jinping...",
+   "id": "d43a09b61691",
+   "title": "Presidenta Keiko Fujimori continúa supervisión de la emergencia en Piura I TVPerú Noticias EN VIVO",
    "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ0FSNmlmV0h4ZlozNE1FVEU3b3ByZ0dkWVB4UUQ5YXAzcDEwTHBXYjVlWnJvbDJNTnlhY29oUk9zS2hHNWVxclFrd2FXRk1BYWVDNVlEc1lycktwd3pwYXYxWkNHRUVFVnFscENpTWhtcDBmV0Y2QUhnNXVmS2tvVGZ2TnplYm9XbFRTRjhmT3IyUk1vTnNoZ09hUjZLemlnRXFCaGY0U3RvUE5KSGlwX2hrdVRNOHNjenJpZHhncnnSAcYBQVVfeXFMTTBLR0ZZbmtpWS1CdHIxLTFrUEJ0alhQN241RGtWYkZCMlNuNU9nXzhZcVo5SGlac2FKaGJlX1hUd0hvRHNTR0tUOUpZZFZVX0xRSkZDY3Y1RkF5aUs5SEY4RWFTWkdwb0JHZU9XdUpWbnZNN1lSN2VnMHM2OUJiajBrWGNsLXFzNEdYMVFOc1BCeEZhRElnMHlCbHZSV3J0ZjQyRE5fTEh4cVZYRklRcS13ZEpzaWU5V2N5Q2lOYzUxSm1tN2xn?oc=5",
-   "date": "2026-11-29T06:25:41+00:00",
-   "state": "posando",
-   "place": null,
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa25JZ1poV1dFQ2hYVHNBc0xfQ2JFWHFKRzQ4WjhWSk5WekN2Z2hXejMwcXQzbElsZjRtSjdoTGVSQ1R2U2l2ZVJBMGFJZHBjdG1vUVNvNHFBQUlKMVhzbVdZVTlwa19HQ1FvUjVFTEplZzFKbjJDYmRtQjFiMFBSdEM5ZFFwdHJEMDZWTko5VjFiNVIxalZCX2ZHVm84LWJseTNibWNjUTFuQjNncmJ1YkQtRmEwQ1dIbDVPUU1ZcEw5MHJTdkVpWWlzNDRra3ZqTm5v?oc=5",
+   "date": "2026-11-29T07:03:52+00:00",
+   "state": "transmitiendo",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
    "next": null
   },
   {
