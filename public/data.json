@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:36:47.896322+00:00",
+ "generated_at": "2026-11-29T23:18:54.489637+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,12 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Piura",
-   "lat": -5.194,
-   "lng": -80.632,
-   "abroad": false,
-   "city": "Piura"
+   "name": "España",
+   "abroad": true,
+   "city": "España"
   },
-  "source": "Diario Altavoz",
-  "date": "2026-11-29T22:02:04+00:00"
+  "source": "El Comercio",
+  "date": "2026-11-29T23:09:53+00:00"
  },
  "next": {
   "place": {
@@ -362,6 +360,36 @@
  "agenda_minutes_7d": 481,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "133750f054e1",
+   "title": "Keiko Fujimori felicita a líderes del PP y Vox por resultados electorales en España",
+   "excerpt": "La presidenta Keiko Fujimori felicitó a los líderes del Partido Popular (PP) y Vox de España por los resultados en las elecciones generales en ese país de este domingo 29…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-felicita-a-lideres-del-partido-popular-y-vox-por-resultados-electorales-en-espana-ultimas-noticia/",
+   "date": "2026-11-29T23:09:53+00:00",
+   "state": "posando",
+   "place": {
+    "name": "España",
+    "abroad": true,
+    "city": "España"
+   },
+   "next": null
+  },
+  {
+   "id": "6e7439904986",
+   "title": "Keiko Fujimori felicita a Feijóo y Abascal por su triunfo en España",
+   "excerpt": "",
+   "source": "Diario Altavoz",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnRyWjRvaEx2WkZCc3g0WHFvTGRrVWRBa0c0cmZncDd3ZUJtZ3N5bnF3MTdsTkJfYjZYLXBKTFZsVjBhNXFMOVZBR2U0b1JaU2ppaUkySU9GT2R5U2JVa3ZiYUhGVVp5VU5ZWExaSTQycEF6SGN6TUxWdDRCTnJhYVhjeWxfUXpYbkJtdFVMTFMwOUpIbXlHbXM3QU8?oc=5",
+   "date": "2026-11-29T22:58:46+00:00",
+   "state": "posando",
+   "place": {
+    "name": "España",
+    "abroad": true,
+    "city": "España"
+   },
+   "next": null
+  },
   {
    "id": "bc293871382e",
    "title": "Gobernador de Piura: “Keiko Fujimori y ministros debieron reunirse con las autoridades, pero optaron por la foto”",
@@ -1171,34 +1199,6 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/peru-y-bolivia-retoman-gabinetes-binacionales-tras-cinco-anos-que-acuerdos-suscribieron-keiko-fujimori-y-rodrigo-paz-noticia/",
    "date": "2026-11-28T05:01:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "eab5f0f1c7fb",
-   "title": "Keiko Fujimori llega a Piura, supervisa zonas inundadas y anuncia bonos para las familias damnificadas",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV0U5Qzd3eUJmRUF5M2ZFUmNGcHUwckt1ZFNUdjV6Tkh3aWVJWlZUMHNjVV84enk0VXJrY2FvZEJ1T0Zpc3Zsd09MV0ItZ2xmTURnTWNqc0d3QTFxTmtXeVhnQkNFZ3ZUbDFtX2hjOG5URUtrVjJYZ055VTM0ZVp0S1BQdEROR2MtSWgwMTFzd25DZ0k5UnRkcQ?oc=5",
-   "date": "2026-11-28T04:37:51+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "30db63bf314e",
-   "title": "Keiko Fujimori analiza adelantar pagos de bonos a afectados por lluvias y El Niño",
-   "excerpt": "",
-   "source": "Uruguay Al Día",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeEtfUWlGS08tMVVkZGZCVy1tdHdhUTg2UzZ4Snl2bWNOYWt6UERHV3RMLTFCb25NWklKa2dMQWNMcjhLTjlpRjY3bXZ4V1VlZlpzaUUtMDVrakF5OEFwc3NRT0pONS1wMWpPWFJJRVFEbFJkaXhQYXRPN0hkZmtTTEFaY2xDWDRMWExYaTdpZ3hrRHFvNlVRTWRhY3F1cTExN00wNkw0Y0daVUFZM2dZ?oc=5",
-   "date": "2026-11-28T04:33:42+00:00",
    "state": "posando",
    "place": null,
    "next": null
