@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T03:20:13.862308+00:00",
+ "generated_at": "2026-11-29T04:03:16.520436+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -498,6 +498,23 @@
    "date": "2026-11-28T21:04:56+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "896c91763cb0",
+   "title": "Keiko Fujimori armó un show mediático en Piura y generó malestar en población",
+   "excerpt": "",
+   "source": "Crónica Viva",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXhBbmVuQ05VQUdGTy1yczNvcHNhcDlxXzYzQTFrcC1tRVFkdEFVYndRUHgtX2l0RkpXRktyUXg3QmZyTzl2b2Zwa0tiTGVEV1ltbDNNUlhvNE5mNEZfejZnN2NiZUJuM0JHYUxvYlkweFpXRHZMZmg2SldzUk5uUm9QYTA4M2RYQTdOVGJQbVk4REx3SW1OWEdB?oc=5",
+   "date": "2026-11-28T21:04:56+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
    "next": null
   },
   {
@@ -1191,17 +1208,6 @@
     "lng": -80.632,
     "abroad": false
    }
-  },
-  {
-   "id": "28b87deded56",
-   "title": "Keiko Fujimori ofrece a Bolivia apertura a los inversionistas: “Bajo las mismas condiciones que los peruanos”",
-   "excerpt": "La mandataria destacó el potencial de la relación bilateral para atraer capitales, impulsar proyectos de conectividad y aprovechar la infraestructura portuaria peruana, tras cinco años sin reuniones presidenciales entre ambos…",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQkRWd180dExZa0RCOEZTR0txako0eUR1V0s1emVNYkNDRXVkZ3A3dUNVQzdGa0VQU1hKLUdXdHQ0dGs1bzdveFVVZGxrNlJlU2dBcGQ4M21nVmxwRVZJVnhWQmp6SHVfSXI0LTk2RGw0NVRTQ3U1Vmc5WHB2NW1tMXlBTS02UXQtZFQ5NE12UVRCUV81eWdFaDk4bmFKeHRDM0x5MjJJRVUtWC1uLXE3N1k5SURfeUo0aGFJS0xBbUt4Q1NBQUtEeWJqRThFVHBiVDZuWUtwa3pHbDBTaW90QdIB-wFBVV95cUxQSjBCVDJVVjZET1FJTE1RQW1YTkVUT1RNVEhEVEpSSDhQbnFNc0YtUG92VjZaNXdzcjNmX3FmT1JsQjJ5S0hzOXYzd3Z1T3RJS3JneTdzUU9uVHFuV2I0ZDlpTWlPVDJRRU1hWWs5SWNqa2VjUnlHQUpPcmpTdFFMNDBnTFdfZkEtOERYN2xjZS1peEtJLUstYl9lNzhGTXZ3cGlsWmo5VDNVWDJ3RWFhemE5MlM1MER2VEJlNnoxdWRIdW83eFVmMFM0bFo5b1V5ZXVfbl9wM19Dd1JwRHExbXhpSXhRZXJsNkdlSmg3bVdNZDVrZV9uUFVkbw?oc=5",
-   "date": "2026-11-27T22:37:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
