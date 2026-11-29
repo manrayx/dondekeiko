@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T04:03:16.520436+00:00",
+ "generated_at": "2026-11-29T05:07:13.325885+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Piura"
   },
-  "source": "Infobae Perú",
-  "date": "2026-11-29T03:14:55+00:00"
+  "source": "www.apnoticias.pe",
+  "date": "2026-11-29T04:51:35+00:00"
  },
  "next": {
   "place": {
@@ -363,12 +363,29 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "bdab0e7b5b12",
+   "title": "'Bonos para familias afectadas': Keiko Fujimori llega a Piura y supervisa labores de rescate",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQzRaRWdfdkdlNDNhVlM5Q25UcmxVcWlfMndrMXU0MHVWY0RieTE1cG1yWjB5VFNZYnRxZWZVSFEwd196YVM2b0EwOUp6T2VZYUtiNVNmTkc0VDI3bEU3bExrVmZwQ3BjSjE2Zzd6aEVId0ZLSGVLR2FMWXEwY3FyY01icldrVFBhN2pFeTRfa183YVNqTjZDeWZoUzJaNndKV2k3RmlHcmpPazRsNkh4bkFwcE1Ob2pCODU2OTNhdmZkaHJJdzJJ?oc=5",
+   "date": "2026-11-29T04:51:35+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "ce9b2e3b3fb0",
    "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas por inundaciones que ya causaron un fallecido",
    "excerpt": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso…",
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
-   "date": "2026-11-29T03:14:55+00:00",
+   "date": "2026-11-29T04:51:29+00:00",
    "state": "transmitiendo",
    "place": {
     "name": "Piura",
@@ -416,6 +433,17 @@
     "abroad": false,
     "city": "Piura"
    },
+   "next": null
+  },
+  {
+   "id": "791e0da37320",
+   "title": "Keiko Fujimori al Papa: Que la reconciliación sea el regalo que su visita deje al Perú",
+   "excerpt": "",
+   "source": "Catholic.net",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NDZJY1Zzd0RsRlBJRTRWUmZzTzJwbDNjWmRjaXFYcVdvR1FqaWRBLTlMRnpmNlNFYkdiSEFpYkFQclFVYnEwbUpWOHpPNjhXQUJJODhyemhodXgzT1pnbWJQVzZ3QmJRdTFhWGQ4LXFZc3NEcVE?oc=5",
+   "date": "2026-11-28T23:40:27+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -518,12 +546,12 @@
    "next": null
   },
   {
-   "id": "791e0da37320",
-   "title": "Keiko Fujimori al Papa: Que la reconciliación sea el regalo que su visita deje al Perú",
+   "id": "429b5b62988f",
+   "title": "Keiko Fujimori califica de “muy fructífera...",
    "excerpt": "",
-   "source": "Catholic.net",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdmpvcllvUmF4TXN6cXB0bUxzdXpVSnoxVi1td18xWkV2Y3JfME91VWFnR25mRVg0d0NVSXEyNWhfNGoySzMxY3BibzdVeFN3cFExNTEycy1jc212TERoa0lBOXI3M2lBbUJKSmIzSW9BNnlTLXNtanFlVDNxekNGMV83X0pZREc0b2tFYTVrMEZyZlN1MDNnbF9IWFJNSmF6S2piNjQyeFVlNjhPY2FGeGZhSXRiazE3VU1aWVV6VUlwTFBEekpLaGlBSHpidw?oc=5",
-   "date": "2026-11-28T20:33:42+00:00",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhcEx2MUFzaGJ2V05XSHJzTnBFZUhOZjJrZC1JSHFoYmV0MmgwUjUxbXNSUnFTaHBYME1BOUxFbTBnWjlLVG44QkJHNlNZM1NTODJCQzBqTVhzZUtndU41T1N5NENvSmdYbnZuSWFwb0p4bnZOd1Y1a1czN3dNT0ZlSEt6Q0tHUVhTeHhsR18wOWRrdkR6eF9Ec2ZQaDdXODBVOXlfb3Y5a21xOVHSAbMBQVVfeXFMTXVnTGVQajFGd2ZuVUdic19yNGVPM0daZ2dMRmtoM2EtWUNwMzhKYWc0N2dVNUNfQUhJdEItSDF0cUZHUFV3TnZSbk9nOURES1BLU1JqME9wT3NGbHBOZFZKZUR5Q1lUcjhkb1pKLUZNWW9BclNqT2h3RjBaSm9nYUFZbC1tbHdpYmlZZXYzQ2hIUC1EcGV1Zk9rNVdHdlpvSEMxZ1FBbzYyeW9vYXEtZjFkdmM?oc=5",
+   "date": "2026-11-28T20:43:37+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1176,38 +1204,6 @@
     "city": "Piura"
    },
    "next": null
-  },
-  {
-   "id": "6f12e83817e1",
-   "title": "Keiko Fujimori anuncia viaje a Tumbes y Piura por intensas lluvias e inundaciones: \"En las próximas horas estaré viajando\"",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEtkX29YQ1QyMUVnVllFUTlZTGtTZGhTNl9nV0k3Wl9XZWR0SUcwZXByNWxjNU5Xcl9hYU1UYkltd1E1MFQ5UWlIRHAyZ3k4RmZpZVBJRXhCRk5ZTFFaSUNmUEo4RHVYbEhrenJIN1JTS3VhVEJNb2JSY1A5bDBkSWF1dGtJS0FX?oc=5",
-   "date": "2026-11-27T23:28:50+00:00",
-   "state": "posando",
-   "place": null,
-   "next": {
-    "name": "Tumbes",
-    "lat": -3.566,
-    "lng": -80.451,
-    "abroad": false
-   }
-  },
-  {
-   "id": "213c932467cc",
-   "title": "Keiko Fujimori anuncia viaje a Piura y Tumbes ante inundaciones y lluvias intensas",
-   "excerpt": "La presidenta Keiko Fujimori anunció que viajará a Piura y Tumbes para atender las emergencias ocasionadas por las intensas lluvias e inundaciones. Además, confirmó la postergación del gabinete binacional con…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/lima/sucesos/keiko-fujimori-anuncia-viaje-a-piura-y-tumbes-ante-inundaciones-y-lluvias-intensas-fenomeno-el-nino-ultimas-noticia/",
-   "date": "2026-11-27T23:05:31+00:00",
-   "state": "posando",
-   "place": null,
-   "next": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false
-   }
   }
  ],
  "geocache": {
