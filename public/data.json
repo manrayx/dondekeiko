@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T11:33:50.293290+00:00",
+ "generated_at": "2026-11-29T11:55:24.020537+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -692,6 +692,17 @@
    "next": null
   },
   {
+   "id": "429b5b62988f",
+   "title": "Keiko Fujimori califica de “muy fructífera...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhcEx2MUFzaGJ2V05XSHJzTnBFZUhOZjJrZC1JSHFoYmV0MmgwUjUxbXNSUnFTaHBYME1BOUxFbTBnWjlLVG44QkJHNlNZM1NTODJCQzBqTVhzZUtndU41T1N5NENvSmdYbnZuSWFwb0p4bnZOd1Y1a1czN3dNT0ZlSEt6Q0tHUVhTeHhsR18wOWRrdkR6eF9Ec2ZQaDdXODBVOXlfb3Y5a21xOVHSAbMBQVVfeXFMTXVnTGVQajFGd2ZuVUdic19yNGVPM0daZ2dMRmtoM2EtWUNwMzhKYWc0N2dVNUNfQUhJdEItSDF0cUZHUFV3TnZSbk9nOURES1BLU1JqME9wT3NGbHBOZFZKZUR5Q1lUcjhkb1pKLUZNWW9BclNqT2h3RjBaSm9nYUFZbC1tbHdpYmlZZXYzQ2hIUC1EcGV1Zk9rNVdHdlpvSEMxZ1FBbzYyeW9vYXEtZjFkdmM?oc=5",
+   "date": "2026-11-28T20:43:37+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "28bf2797dcb1",
    "title": "Keiko Fujimori llama a la unidad en Piura: “No es momento de señalar a los responsables”",
    "excerpt": "La presidenta de la República, Keiko Fujimori, instó a trabajar en unidad sin buscar culpables durante el segundo día de su recorrido por las zonas inundadas en Piura. Tras inspeccionar…",
@@ -1189,23 +1200,6 @@
    "url": "https://www.infobae.com/peru/2026/11/26/piura-bajo-agua-lluvias-extremas-inundan-el-centro-de-la-ciudad-y-activan-quebradas/",
    "date": "2026-11-28T02:49:36+00:00",
    "state": "transmitiendo",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "8d90e08bee6d",
-   "title": "Presidenta Fujimori llegó a Piura para atender emergencias por lluvias",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEx4SVR0RWE0bnV6Y05LTjdrczNvdm1CZlJ5cVhvNXlUSzVkX3RsazA4SllhVmRGNDdtWFJYYU1uUDdQR0tFdkUxQUZsSm5DYWxJTkU3cXZpZTNZeU1ja1V2WFo0LXVNTmZ4aEw4Qi1MNVNDRXN2NUFkNldyLV9oSmI5ZzEySXM4UVpseWpmbGxBaXduZENhaGozYm0?oc=5",
-   "date": "2026-11-28T02:04:24+00:00",
-   "state": "posando",
    "place": {
     "name": "Piura",
     "lat": -5.194,
