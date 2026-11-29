@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T01:32:00.653598+00:00",
+ "generated_at": "2026-11-29T01:53:38.378952+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -363,6 +363,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "fb328780b0b4",
+   "title": "Piura: presidenta Keiko Fujimori supervisa zonas afectadas por lluvias en la zona de Chical",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPejZGbGVDVHhWNUxKSGRJUnc1Vi1YT2s4QlFXYXhhd0l2aE5hRlBsVGFtdENXaFhVUE52Um85WmNtNFBjNWpRTUpZQzNOcUQ3dFcwUmFSY2hRc2NNeENjcEZYdG5Fb2Y5ZGRuR3ktMFlROEVQTG9aRExhaHZFN2Q4YTY3Z0lxLU1vTWRsY2o4VGxMSDh4RUV0bkFobVk2aDFiVkFPQ0tENWxLZm5sdUxpamlkeFkzbEk1bzNSTWNIUzBUZw?oc=5",
+   "date": "2026-11-29T00:51:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "155cf34ed6b9",
    "title": "Lluvias en Piura: presidenta Fujimori llega a la región para supervisar atención de emergencias",
    "excerpt": "",
@@ -587,17 +598,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "fb328780b0b4",
-   "title": "Piura: presidenta Keiko Fujimori supervisa zonas afectadas por lluvias en la zona de Chical",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPejZGbGVDVHhWNUxKSGRJUnc1Vi1YT2s4QlFXYXhhd0l2aE5hRlBsVGFtdENXaFhVUE52Um85WmNtNFBjNWpRTUpZQzNOcUQ3dFcwUmFSY2hRc2NNeENjcEZYdG5Fb2Y5ZGRuR3ktMFlROEVQTG9aRExhaHZFN2Q4YTY3Z0lxLU1vTWRsY2o4VGxMSDh4RUV0bkFobVk2aDFiVkFPQ0tENWxLZm5sdUxpamlkeFkzbEk1bzNSTWNIUzBUZw?oc=5",
-   "date": "2026-11-28T18:53:00+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
