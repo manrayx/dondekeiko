@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:47:51.502165+00:00",
+ "generated_at": "2026-11-29T15:09:12.938628+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -975,6 +975,23 @@
    "next": null
   },
   {
+   "id": "4e1172016ccf",
+   "title": "Presidenta Fujimori dispone entrega de alimentos y agua para damnificados en Piura",
+   "excerpt": "",
+   "source": "América TV",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMk1VMF9KdWRzODE1N1lqVDI2T0RwajlaeEYzWG9RUHNJTzR0TVg1cWQzdElTbEJ1VFZyTXJ4c25vWS1KLW5teU1aYS13VU1tYS1LelhjTGEyQmhwbzIyV21KRVY3MXc0R2twbHNqV0RFc3FsNTZtMUxtTG5aRVlRek1BSmNoQ3BwYjBmVTl6bUdPZmkxMzhEYUNxUjZJTDNIRVdxMGRKU0o2NVd6Z04tUWZIaGlIUl9mS2dKczB2bWdDdjRuYlctUDdic1FCZlHSAdQBQVVfeXFMUEZqa1lxR0sySkpxZlJTSjZET3gzZWFVYVc0b29HWHZ1UmZwTXZfcUVEZERsdkRycEhrdjNQcUJIbE9fdlNqUnFYY3dfWktjTDU5RWlUS2RoNm9iQ3BMVXhEekV4VkxQZGc3ZUszVTZMXzJLU3dtdXZ1MkQzamhiLTBzVGZBb2dJaFl5clZpWGtXNkNUOTBMOFpWdFJ4Rl9rajhtQncxdWt6VXo4SWRGa3lydmZEcllRNk1yR0YwVHlobHNVeTNjSFk5NlB4bUZqMHRHdDk?oc=5",
+   "date": "2026-11-28T12:24:45+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "340c2fd568ad",
    "title": "Gobierno ya tiene claro los 53 terrenos que posee para realizar megaproyectos de vivienda",
    "excerpt": "Fondo Mivivienda señaló que su meta para este periodo de gobierno de Keiko Fujimori será de 1 millón 250 mil hogares",
@@ -1190,23 +1207,6 @@
    "date": "2026-11-28T03:05:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "dd188524682d",
-   "title": "Keiko Fujimori llega a Piura en medio de fuertes lluvias y plantea entregar bonos a familias damnificadas",
-   "excerpt": "",
-   "source": "DSN Noticias",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZjFEb3ExRkg3SUpLWmhlRmg1ZWVscEpxYXRiZmk0R0tVb1hSTUR3UV8yc2FqeVJtX1RHYnh5ZVpWclFqQ2NuVXVSUnBiNjhlalNTUVg4c3V4a3dnejd3QU83elZBd2tWUFViUkpvNm1GWFdaak1LdUotYXlHX1luNUc0UDdQT0RFTzA4MEI4ZWNmeVVjd1laUERSb25pZ3k5QWZxdFJhSFpPZ2gtN2ZTV0ZQd0xSMHNfMVJSMW1R?oc=5",
-   "date": "2026-11-28T02:54:28+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
