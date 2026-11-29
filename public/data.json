@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T02:36:28.181410+00:00",
+ "generated_at": "2026-11-29T03:20:13.862308+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Piura"
   },
-  "source": "tvperu.gob.pe",
-  "date": "2026-11-29T00:15:00+00:00"
+  "source": "Infobae Perú",
+  "date": "2026-11-29T03:14:55+00:00"
  },
  "next": {
   "place": {
@@ -363,11 +363,39 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ce9b2e3b3fb0",
+   "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas por inundaciones que ya causaron un fallecido",
+   "excerpt": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
+   "date": "2026-11-29T03:14:55+00:00",
+   "state": "transmitiendo",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "fb328780b0b4",
    "title": "Piura: presidenta Keiko Fujimori supervisa zonas afectadas por lluvias en la zona de Chical",
    "excerpt": "",
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPejZGbGVDVHhWNUxKSGRJUnc1Vi1YT2s4QlFXYXhhd0l2aE5hRlBsVGFtdENXaFhVUE52Um85WmNtNFBjNWpRTUpZQzNOcUQ3dFcwUmFSY2hRc2NNeENjcEZYdG5Fb2Y5ZGRuR3ktMFlROEVQTG9aRExhaHZFN2Q4YTY3Z0lxLU1vTWRsY2o4VGxMSDh4RUV0bkFobVk2aDFiVkFPQ0tENWxLZm5sdUxpamlkeFkzbEk1bzNSTWNIUzBUZw?oc=5",
+   "date": "2026-11-29T00:51:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "4128828fad0f",
+   "title": "Presidenta Fujimori anuncia decreto para que Gobierno central gestione equipos de drenaje",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOVVkNGhxMWFTVGw5WDFuaGN1cFp2QU9NYVA2ZERlNUo5U21nWXFrbGQwS05RNGVrc0xzc3ZidGF5VVNPR1lzdFBiNUc5eXNZalE2dUV4Ylk5XzVYN0ZDZ2xxMmduWlBSMTVUbmUtb1RyYTVOWHNzZjN6VEJub1FKY0tGbThLb0xDMFhGeWJQLURIRDRDRzQ2ZXZhQkJmRDlKQmRlakF4TGtBVUxvSlQwYUNOa3JPVkhEZWhqdTQyNDhTLW8?oc=5",
    "date": "2026-11-29T00:51:00+00:00",
    "state": "posando",
    "place": null,
@@ -381,23 +409,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaXpIUUttNUpxejdLSVplQTdwbXVBNG85SFBLYzE3R0hzRm9jYWFxVFd2ZUY5RGs1NmVNVmVERThneW10T2VycFlJNlBtaWt1dUg1ZlZZRkpLLWRvQUJXVHA4SFQ0b2RrZVFLd2pfSktDZnN0akNsX21CNGs5UkJYdXkybDNiWXJua2RocHcwcHNwN0RZQVd3SmdFWEowc2FaYm15MURNQTBYZGtFYUcwV0RoNmtBQlRBN3dkVEJPY0VrQQ?oc=5",
    "date": "2026-11-29T00:15:00+00:00",
    "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "ce9b2e3b3fb0",
-   "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas y rige alerta por crecida del río Tumbes",
-   "excerpt": "La presidenta Keiko Fujimori recorrió zonas afectadas de Piura mientras continúan las lluvias, los aniegos y los cortes preventivos de energía. Las autoridades mantienen la alerta por el incremento del…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
-   "date": "2026-11-28T23:02:01+00:00",
-   "state": "transmitiendo",
    "place": {
     "name": "Piura",
     "lat": -5.194,
@@ -490,17 +501,6 @@
    "next": null
   },
   {
-   "id": "4128828fad0f",
-   "title": "Presidenta Fujimori anuncia decreto para que Gobierno central gestione equipos de drenaje",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOVVkNGhxMWFTVGw5WDFuaGN1cFp2QU9NYVA2ZERlNUo5U21nWXFrbGQwS05RNGVrc0xzc3ZidGF5VVNPR1lzdFBiNUc5eXNZalE2dUV4Ylk5XzVYN0ZDZ2xxMmduWlBSMTVUbmUtb1RyYTVOWHNzZjN6VEJub1FKY0tGbThLb0xDMFhGeWJQLURIRDRDRzQ2ZXZhQkJmRDlKQmRlakF4TGtBVUxvSlQwYUNOa3JPVkhEZWhqdTQyNDhTLW8?oc=5",
-   "date": "2026-11-28T20:53:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "791e0da37320",
    "title": "Keiko Fujimori al Papa: Que la reconciliación sea el regalo que su visita deje al Perú",
    "excerpt": "",
@@ -544,7 +544,7 @@
    "title": "Keiko Fujimori anuncia decreto para gestionar SARE y equipos de drenaje: evalúa adelanto de bonos a damnificados",
    "excerpt": "",
    "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRmp0NnlWQkZ0WW05eEg5VWhZa0d6Uldhbll0VVctUmluODBSVWRIM0RSTGFJYWdYbTVMbEswMDRvQXYtYklxSUJzdURBa0FWR01GOEJ1TDhFSW9ZNDVFUjhnNG5IRnNSWXY1V05Bd1hla1Y0ZVAtTDRsd1YtUWNQLVUzZjVEbld2UXQwVHR2d2lDT1l3SHNyZ2xGTERjMUhmNGp4YUR0ME1WdHRVMEs1aFBNLXI0Wml6NHFrZjdJUnFvZ2FGQ1JCQVJUcmdTTVlUOGNralBvc0JyYlVNNVNtUDJn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX3p3bDRwTEhaRWt3NXRWTkZPdDUzSzZPNXN0WG1OSUdmOWU4NWg1RTlONXg4cDVKX0J2UmlqQ2ZaTExsMElEcUk2ZG1pYy1lOWMyenliamJ3QWc4T0c1ckRPWjhoeG5sdjU2dFV5eGhCVkgxOUw5Q2hLX0FQYVh0eWg1VTM2LXlEQXZ4WWhBQlZrUjRSbjdBclAwb3hUUGhpdFhJWGVFY0VfSG5GMDN6QmFzVXZheVdfNk1CSzNoZHp0MGp5XzQ1RmhSR094aEtrZWsxeW5yMjNJRHFx?oc=5",
    "date": "2026-11-28T20:04:00+00:00",
    "state": "posando",
    "place": null,
