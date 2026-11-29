@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:18:54.489637+00:00",
+ "generated_at": "2026-11-29T23:40:12.070420+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -100,8 +100,8 @@
    "abroad": true,
    "city": "España"
   },
-  "source": "El Comercio",
-  "date": "2026-11-29T23:09:53+00:00"
+  "source": "Infobae Perú",
+  "date": "2026-11-29T23:22:37+00:00"
  },
  "next": {
   "place": {
@@ -361,6 +361,43 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "bc293871382e",
+   "title": "Gobernador de Piura: “Keiko Fujimori y ministros debieron reunirse con las autoridades, pero optaron por la foto”",
+   "excerpt": "Luis Neyra cuestionó la respuesta del Ejecutivo ante las inundaciones y reclamó mayor articulación, sin detallar las medidas de su gestión regional",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/29/gobernador-de-piura-keiko-fujimori-y-ministros-debieron-reunirse-con-las-autoridades-pero-optaron-por-la-foto/",
+   "date": "2026-11-29T23:24:05+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "26ceae88d28b",
+   "title": "Keiko Fujimori felicitó a Alberto Feijóo y Santiago Abascal tras el triunfo del PP y resultados de Vox en España",
+   "excerpt": "El pronunciamiento de la mandataria peruana se sumó a las reacciones internacionales después de los comicios y puso el foco en la relación bilateral con España",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/29/keiko-fujimori-felicito-a-alberto-feijoo-y-santiago-abascal-tras-el-triunfo-del-pp-y-resultados-de-vox-en-espana/",
+   "date": "2026-11-29T23:22:37+00:00",
+   "state": "posando",
+   "place": {
+    "name": "España",
+    "abroad": true,
+    "city": "España"
+   },
+   "next": null
+  },
+  {
+   "id": "3c8066e14cce",
+   "title": "Presidenta Keiko Fujimori felicita a Feijóo y Abascal por el triunfo de la derecha en las elecciones de España",
+   "excerpt": "",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS2pXSlFsZFBfSUxnTldPZnR6NDVzWjk1eDFvdG5tOTRINjl6U0p4d2lGcDBqWVk0U1pLQ1lqQnRGLXFQOFlBakR6SmZfRUV1c3BzS0lEdzRWVVFVX2w1THYzN1ZNRDVfQm95b3FwRUNSb3I3d0NROElLZmVIOHRyUktKOElrMkkwSWtWMjhrTWg1OFBRamFLMXhocHMwYzAzNTFmX2ZqS1VMcXVsV3RoWjlSWjNrd0lZeXNEUHNsajA1bzlZRGJqVlM3cHp2RGtXVmdMMV9YODQ0bU93?oc=5",
+   "date": "2026-11-29T23:22:08+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "133750f054e1",
    "title": "Keiko Fujimori felicita a líderes del PP y Vox por resultados electorales en España",
    "excerpt": "La presidenta Keiko Fujimori felicitó a los líderes del Partido Popular (PP) y Vox de España por los resultados en las elecciones generales en ese país de este domingo 29…",
@@ -388,17 +425,6 @@
     "abroad": true,
     "city": "España"
    },
-   "next": null
-  },
-  {
-   "id": "bc293871382e",
-   "title": "Gobernador de Piura: “Keiko Fujimori y ministros debieron reunirse con las autoridades, pero optaron por la foto”",
-   "excerpt": "Luis Neyra cuestionó la respuesta del Ejecutivo ante las inundaciones y reclamó mayor articulación, sin detallar las medidas de su gestión regional",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/gobernador-de-piura-keiko-fujimori-y-ministros-debieron-reunirse-con-las-autoridades-pero-optaron-por-la-foto/",
-   "date": "2026-11-29T22:03:22+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
@@ -1171,34 +1197,6 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/opinion/columnistas/la-gente-no-lo-sabe-por-jaime-de-althaus-noticia/",
    "date": "2026-11-28T05:30:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "78b4497cded9",
-   "title": "Keiko Fujimori llegó a Piura para supervisar las labores de emergencia por las fuertes luvias en la región [VIDEO]",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdWk0czh2RUhVQ29CTkp0UFpWWnc4bnhvSnBlamtkSE1QMTdRTzNNUjBaaDgzVDJuRVJjSjBNZTJFbl9XeV9BbVRleXRlSmNJXzVqRDJ0Q183QzZCQmhXS1RWTWVnMVpvTHVFOE9zWDVtQ3lMYmNMQ0dMTjRaaF9wQmh3VFhYM3Q3OHIzcEE3OFh2dUtEZjlMRk1FS1docFpQWEs3QjlEbmlWRVJfdm1rWmpRM1pWTldQVjZ1VXRlM1g4Z3VITjA1ZWExd2xJYXBfM0VjMFJac1VVRWJ0VkVvRUpfcU9HWEl6UkE?oc=5",
-   "date": "2026-11-28T05:01:04+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "560971f5528a",
-   "title": "Perú y Bolivia retoman gabinetes binacionales tras cinco años: ¿qué acuerdos suscribieron Keiko Fujimori y Rodrigo Paz?",
-   "excerpt": "Keiko Fujimori y Rodrigo Paz encabezaron el Encuentro Presidencial y VII Gabinete Binacional Perú-Bolivia.",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/peru-y-bolivia-retoman-gabinetes-binacionales-tras-cinco-anos-que-acuerdos-suscribieron-keiko-fujimori-y-rodrigo-paz-noticia/",
-   "date": "2026-11-28T05:01:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
