@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T00:48:31.158052+00:00",
+ "generated_at": "2026-11-29T01:10:27.190202+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Piura"
   },
-  "source": "Infobae Perú",
-  "date": "2026-11-28T23:02:01+00:00"
+  "source": "tvperu.gob.pe",
+  "date": "2026-11-29T00:15:00+00:00"
  },
  "next": {
   "place": {
@@ -363,6 +363,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "155cf34ed6b9",
+   "title": "Lluvias en Piura: presidenta Fujimori llega a la región para supervisar atención de emergencias",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaXpIUUttNUpxejdLSVplQTdwbXVBNG85SFBLYzE3R0hzRm9jYWFxVFd2ZUY5RGs1NmVNVmVERThneW10T2VycFlJNlBtaWt1dUg1ZlZZRkpLLWRvQUJXVHA4SFQ0b2RrZVFLd2pfSktDZnN0akNsX21CNGs5UkJYdXkybDNiWXJua2RocHcwcHNwN0RZQVd3SmdFWEowc2FaYm15MURNQTBYZGtFYUcwV0RoNmtBQlRBN3dkVEJPY0VrQQ?oc=5",
+   "date": "2026-11-29T00:15:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "ce9b2e3b3fb0",
    "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas y rige alerta por crecida del río Tumbes",
    "excerpt": "La presidenta Keiko Fujimori recorrió zonas afectadas de Piura mientras continúan las lluvias, los aniegos y los cortes preventivos de energía. Las autoridades mantienen la alerta por el incremento del…",
@@ -394,6 +411,17 @@
     "abroad": false,
     "city": "Piura"
    },
+   "next": null
+  },
+  {
+   "id": "a2590d816736",
+   "title": "Keiko Fujimori habló sobre adelanto de bonos ante fuertes lluvias y manda mensaje: \"El que no quiera sumar puede irse a otro lado\"",
+   "excerpt": "",
+   "source": "Willax",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeE9MblJtZUcweTBTclltS3FiOWVqZUhXZW5QSlJRME1MaUhwWmFaMzBSTWtVenM5YmQ4X3lHa2ZONG1vcDdPVmQ2RHJHOHdpSGNXdWp6QTdneUpJakREbWJ3UWRZLWU1QjY3RkllVE1wN0pnS1lQSjJSa1N3REhobkpXU09NdjFhb1EtNXYwY3FRMG5WQXhF?oc=5",
+   "date": "2026-11-28T22:37:27+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -494,7 +522,7 @@
    "title": "Keiko Fujimori anuncia decreto para gestionar SARE y equipos de drenaje: evalúa adelanto de bonos a damnificados",
    "excerpt": "",
    "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRmp0NnlWQkZ0WW05eEg5VWhZa0d6Uldhbll0VVctUmluODBSVWRIM0RSTGFJYWdYbTVMbEswMDRvQXYtYklxSUJzdURBa0FWR01GOEJ1TDhFSW9ZNDVFUjhnNG5IRnNSWXY1V05Bd1hla1Y0ZVAtTDRsd1YtUWNQLVUzZjVEbld2UXQwVHR2d2lDT1l3SHNyZ2xGTERjMUhmNGp4YUR0ME1WdHRVMEs1aFBNLXI0Wml6NHFrZjdJUnFvZ2FGQ1JCQVJUcmdTTVlUOGNralBvc0JyYlVNNVNtUDJn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX3p3bDRwTEhaRWt3NXRWTkZPdDUzSzZPNXN0WG1OSUdmOWU4NWg1RTlONXg4cDVKX0J2UmlqQ2ZaTExsMElEcUk2ZG1pYy1lOWMyenliamJ3QWc4T0c1ckRPWjhoeG5sdjU2dFV5eGhCVkgxOUw5Q2hLX0FQYVh0eWg1VTM2LXlEQXZ4WWhBQlZrUjRSbjdBclAwb3hUUGhpdFhJWGVFY0VfSG5GMDN6QmFzVXZheVdfNk1CSzNoZHp0MGp5XzQ1RmhSR094aEtrZWsxeW5yMjNJRHFx?oc=5",
    "date": "2026-11-28T20:04:00+00:00",
    "state": "posando",
    "place": null,
@@ -598,23 +626,6 @@
    "date": "2026-11-28T18:44:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "155cf34ed6b9",
-   "title": "Lluvias en Piura: presidenta Fujimori llega a la región para supervisar atención de emergencias",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaXpIUUttNUpxejdLSVplQTdwbXVBNG85SFBLYzE3R0hzRm9jYWFxVFd2ZUY5RGs1NmVNVmVERThneW10T2VycFlJNlBtaWt1dUg1ZlZZRkpLLWRvQUJXVHA4SFQ0b2RrZVFLd2pfSktDZnN0akNsX21CNGs5UkJYdXkybDNiWXJua2RocHcwcHNwN0RZQVd3SmdFWEowc2FaYm15MURNQTBYZGtFYUcwV0RoNmtBQlRBN3dkVEJPY0VrQQ?oc=5",
-   "date": "2026-11-28T17:23:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   },
   {
@@ -960,26 +971,9 @@
    "id": "ec984610abf6",
    "title": "Presidenta Keiko Fujimori evalúa adelantar bonos para damnificados por las lluvias asociadas al Fenómeno El Niño",
    "excerpt": "La mandataria planteó acelerar la ayuda económica ante las inundaciones en el norte del Perú y supervisó las labores de rescate en Piura",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/28/presidenta-keiko-fujimori-evalua-adelantar-bonos-para-damnificados-por-las-lluvias-asociadas-al-fenomeno-el-nino/",
-   "date": "2026-11-28T03:05:36+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "a48f239577ef",
-   "title": "Keiko Fujimori anuncia que viajará hoy a Piura ante inundaciones que dejaron viviendas bajo el agua y varias familias afectadas",
-   "excerpt": "La mandataria confirmó que los ministros de Defensa y Agricultura ya se encuentran en la región, donde las inundaciones dejaron viviendas anegadas, calles bajo el agua y miles de familias…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/27/keiko-fujimori-anuncia-que-viajara-hoy-a-piura-ante-inundaciones-que-dejaron-viviendas-bajo-el-agua-y-varias-familias-afectadas/",
-   "date": "2026-11-28T02:55:58+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZVhJelAyRFk1YmRwTG9MVnhsNnBrbGM3NnNscjJBUlFlMHAtcFI2dWcxZWk3YVdRWTNtaE92VDVldk1Wd3NVa1d5cXFHTmpqUWp0YmJOYXdfd0Z4TXpYaGR0OEZNNzYzM2ItdFhmOW9fQWdZTTU5QWZ5Rk5SOVlVYUl1YUdyTTBTQnA2NlgwSVdESHFJQUZ1dVdDUE4zMFdnRlE4dkFuZEYwN2Q5cHJlMEVHWmxtREFkWHZpck9HWm93cHJiNGZEamotMzgyNGw3NzRqZUQtb2o4SW5WSDRCUTcyN1RHQUlu0gGDAkFVX3lxTE1hcS1VcXpONVdrTzY1Y040TTFWemRBN21tOVhiRnMteGlCSzNjU3dGeUxqWjhHZTJZbGRpb3RxYjU2Wi11d2o1Q3RpVFlOVUtMT2M2NldRYkVUbnB0RFI3WWJwVWtEUXFEWlJveWlJY3BMbXMwWTJTSmZDa0lpMUpRZzRET09aZlBxc2RiQWlVSHk2dUItSEtDeXRJTllzWXBDNWNZMm40RWFRbDR5UDR0RVEtT2FuekEzeDlwQjJwaTNLcTFXdlpKS2JUU3pxbFZCRGlnbVdKc1ROYnhxc3RWbkhORzFPWlRSbEg1eVc0Z3ZwbklGd0xHTmYwdW1hYlhGYWM?oc=5",
+   "date": "2026-11-28T03:05:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
