@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T09:25:08.803922+00:00",
+ "generated_at": "2026-11-29T10:07:42.444264+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -447,6 +447,17 @@
    "next": null
   },
   {
+   "id": "f414380c4ffd",
+   "title": "PIURA: KEIKO se SUBE a un BOTE y RECORRE las CALLES INUNDADAS tras fuertes lluvias | Trome",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbmVKNDFGbUlnaVlyZnVxX0RSWWt6T1dyZEdNeUFvNlJKRGdlaExBMXZkMGxGQmJpODRSckp3MmtJSkJfSjU0aU5HMk94b19sMDN2aGtVcFJrc3k1MTZNb2FaSW1lcXdHN1Z3OHRyRjFrTm15bFVYYXhGRVhDcGs2bnU4M1dtTU5TVW5uRGNOdWlFZ2h3MHZFVVVSeVZBdmhzRkpsMS16cWd4c3NtTnhWeFA0WWNQTDNTMldqMUdaTHIwTDhL?oc=5",
+   "date": "2026-11-29T04:55:48+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "21f223d1e7d7",
    "title": "“EN UN DÍA LLOVIÓ LO DE DOS AÑOS”: Keiko IMPACTADA por las LLUVIAS en PIURA | Trome",
    "excerpt": "",
@@ -478,17 +489,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "f414380c4ffd",
-   "title": "PIURA: KEIKO se SUBE a un BOTE y RECORRE las CALLES INUNDADAS tras fuertes lluvias | Trome",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbmVKNDFGbUlnaVlyZnVxX0RSWWt6T1dyZEdNeUFvNlJKRGdlaExBMXZkMGxGQmJpODRSckp3MmtJSkJfSjU0aU5HMk94b19sMDN2aGtVcFJrc3k1MTZNb2FaSW1lcXdHN1Z3OHRyRjFrTm15bFVYYXhGRVhDcGs2bnU4M1dtTU5TVW5uRGNOdWlFZ2h3MHZFVVVSeVZBdmhzRkpsMS16cWd4c3NtTnhWeFA0WWNQTDNTMldqMUdaTHIwTDhL?oc=5",
-   "date": "2026-11-29T04:52:30+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
@@ -644,6 +644,23 @@
    "date": "2026-11-28T22:25:30+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "9c01754291f0",
+   "title": "Presidenta Fujimori lidera ayuda a familias afectadas por lluvias en Piura",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVzRrbEo3QjRIQlBkNEJqOVVQa19nUnktNU5ETmRNQlk5Z2pZaUhJU0dvWUw3OTRNclNKWElaX2c4Z1VTbkFFNzR0UWNmTWd2OU5uaFpQZS1Ddl8tUW5MVnNsaXpvUGt0VW1WSXoyQ0NIWVYzSzJHMmlzcmphZzhGLXdZVl9ET3J3WldHb3VVUUlhU3ZZazcxTHA2ZUpEa2lnRllvd2ZlMHVGM1p4Y1ZoOWxRQQ?oc=5",
+   "date": "2026-11-28T21:37:16+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
    "next": null
   },
   {
@@ -1200,23 +1217,6 @@
     "name": "Colombia",
     "abroad": true
    }
-  },
-  {
-   "id": "8d90e08bee6d",
-   "title": "Presidenta Fujimori llegó a Piura para atender emergencias por lluvias",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEx4SVR0RWE0bnV6Y05LTjdrczNvdm1CZlJ5cVhvNXlUSzVkX3RsazA4SllhVmRGNDdtWFJYYU1uUDdQR0tFdkUxQUZsSm5DYWxJTkU3cXZpZTNZeU1ja1V2WFo0LXVNTmZ4aEw4Qi1MNVNDRXN2NUFkNldyLV9oSmI5ZzEySXM4UVpseWpmbGxBaXduZENhaGozYm0?oc=5",
-   "date": "2026-11-28T02:04:24+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
   }
  ],
  "geocache": {
