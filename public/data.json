@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T05:28:31.846031+00:00",
+ "generated_at": "2026-11-29T05:50:15.516002+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -363,6 +363,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "e0726d63c7da",
+   "title": "Motobombas sin combustible",
+   "excerpt": "Hizo bien la presidente Keiko Fujimori en cancelar su viaje a Colombia y trasladarse a Piura. La emergencia de las lluvias lo exigía",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/opinion/columnistas/motobombas-sin-combustible-por-federico-salazar-noticia/",
+   "date": "2026-11-29T05:32:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ce9b2e3b3fb0",
    "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas por inundaciones que ya causaron un fallecido",
    "excerpt": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso…",
@@ -380,12 +391,63 @@
    "next": null
   },
   {
+   "id": "55b5f7f47597",
+   "title": "¡BONOS para DAMNIFICADOS por LLUVIAS en PIURA! Keiko evalúa adelantar su entrega | Trome",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWkttcDVBdnZ4ODhBN3IwUWVPZnFvTkxXUk0tMjZKV2hXdkg0VUhnVUlRaVBWanlCdEIxZmdGU3pNeHc0bC03bWszM0hWTWpsWkZRbnVJREk3UzFtY2JCazJwUlVjMjVsSWIyV1pTN3NSQmpYLUl3UjBoR3k5eXdkZ1Z5RDNVZG9hTUlHSGxqUjdFSEdsZ2l1NFdWSUtVRnl0c1dZVnFpYjdCbGZIc21QWWRNMTdLSjdWUE9NeEFPOVk?oc=5",
+   "date": "2026-11-29T04:55:48+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
+   "id": "21f223d1e7d7",
+   "title": "“EN UN DÍA LLOVIÓ LO DE DOS AÑOS”: Keiko IMPACTADA por las LLUVIAS en PIURA | Trome",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZTN0aUREVHd4R3NwT2xOQVJLTXdxeWFLclo0bmNYcmczeEE3RHkwNHJZTXJCNk1WYXNGRFZQQzdSTE02WnZJMmg3YVhPbWxBcGpGVVM5ZzgzS242SEp0cUdlQTVyUWNid3RuNEZITVJUcTc2NXBHeFFmVmVJREdCc1MzYmZVR2xhUzMwZG9rcVpzd1ZpMHBJaExiZGtxT1JDRWUxMnBvbzFGSmVQY19CTHFCeXp5Wm9K?oc=5",
+   "date": "2026-11-29T04:55:47+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "bdab0e7b5b12",
    "title": "'Bonos para familias afectadas': Keiko Fujimori llega a Piura y supervisa labores de rescate",
    "excerpt": "",
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQzRaRWdfdkdlNDNhVlM5Q25UcmxVcWlfMndrMXU0MHVWY0RieTE1cG1yWjB5VFNZYnRxZWZVSFEwd196YVM2b0EwOUp6T2VZYUtiNVNmTkc0VDI3bEU3bExrVmZwQ3BjSjE2Zzd6aEVId0ZLSGVLR2FMWXEwY3FyY01icldrVFBhN2pFeTRfa183YVNqTjZDeWZoUzJaNndKV2k3RmlHcmpPazRsNkh4bkFwcE1Ob2pCODU2OTNhdmZkaHJJdzJJ?oc=5",
    "date": "2026-11-29T04:51:35+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
+   "id": "2a962c06004c",
+   "title": "Emergencia por intensas lluvias en Piura y Tumbes: Keiko…",
+   "excerpt": "",
+   "source": "Uruguay Al Día",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTEotbHRrVHdvVlMwSFh5X2Vkb0VGNWxLWklLVVNPaDJJSk41RmRraUFsZjVMeVlWa0hEdG5tSGYyaUlaMzV6LWxaZWxaZTFHZHZRNWJJUjZkVmF5cDZUR0doWVZYYWUzZ25lZVBYTFZXS05md1cxZXFVRUdzdnF2Uk1UU0g4NUo5QmtPSFF3bG5PY1JyU1JPdC1hNkdoQ2tldjRxdVlJSXNPbHA0OHlCWUtMRF9MbVF5WGQyZ0ZtWkFMYkdzUzY4ZjlvQ0h5R2JGSnFLOWhDdmhON1JWYk9YdjZ4VE80MFNTeFVpR1lUT2JtcTBL?oc=5",
+   "date": "2026-11-29T03:57:40+00:00",
    "state": "posando",
    "place": {
     "name": "Piura",
@@ -1148,61 +1210,6 @@
    "date": "2026-11-28T01:41:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "cf51ca791978",
-   "title": "Presidenta Keiko Fujimori: “Acuerdos deben traducirse en beneficios para zonas fronterizas”",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUC0xMldTTjhURnNTaDVmOFNvSkJzbEpFbXdIR1ZWSjN0YVVHZmpZWlh5S2Ixa0Y5U0tOZ1ZYT0ExY2xmc255UDdZYWpuUE9MS2hXOTFZYWY3V2VoXzJjWE1xUTc0SGZrWV9lU2VkdzNtRFd0aTZxRUhabWVlY1NYMl9GLU1wQ2l2VHJYcVlJMFFXbnNCdFQ4dXJ4T1BlYl9LaTZrWklKeElNdlhwTFFNRjVrRnY0MXhmaXFTbWd4UQ?oc=5",
-   "date": "2026-11-28T01:41:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "544bacbeffb4",
-   "title": "Presidenta Keiko Fujimori despide al mandatario de Bolivia, Rodrigo Paz, tras encuentro bilateral",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFpaYmc5blRQeks0MTF5Y2pmbjl5Vld6NHltcHpXNFI1WEQtUmFuOTB2QV9kalRFSjh3UkNud3F6ZUtaeHNjSHR5aGNhTDh4MUxoR2pGdDNaWmtDbDNlQTJjOWptRzV0Y2RhZkltT3hWck96LTV1dFV3UWpfNEI4czVmbjFZc3pXX1U3c0NNeS02cWtZNHNRck92cnJ5clk4a3pWOE02YjFmMjNpOHdzRnVxMS1vVHlTMUtGMnE0ZE1iVEhsRXF1a19GcGZzZzQ?oc=5",
-   "date": "2026-11-28T01:40:45+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0b165c5022bb",
-   "title": "Keiko Fujimori viajará a Piura para atender emergencia por lluvias",
-   "excerpt": "",
-   "source": "Norte Sostenible",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNdjE2aUJVbWQ1UHV2OHhRaG9kcldWZjRPMHExVk1OT0VHVUFqWldrYjJMUm1rUVhsQU9ldS04TEpsV3ByWlBlTHR3MGZUZF9DbERSNWZITFUxSXJEbjlrM3pPdWhJNm1EWXNKYXJHNHVFZGVwSEh0US1DczRNM1U?oc=5",
-   "date": "2026-11-28T00:54:24+00:00",
-   "state": "posando",
-   "place": null,
-   "next": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false
-   }
-  },
-  {
-   "id": "c59eba0af646",
-   "title": "Keiko Fujimori aplaza su visita a Colombia por las inundaciones en Piura",
-   "excerpt": "",
-   "source": "CW+ Noticias",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeDc1UGd3RkZURWZaTkI1QlVVU0I1eWNUQ0pLOUlhLXdZaEkybmJPX2hsUHloWXhCSjVqR0R5Slo4RmpmbEw5UHlwX3l4enBzQ3Q4X2RNcEdxekttYjFtQVBpaXV3a2xOcHZrQXVNV2tTN0ZvdDV0UWJzSUxDbFFvTENEVTY?oc=5",
-   "date": "2026-11-28T00:04:17+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
