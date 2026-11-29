@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T10:07:42.444264+00:00",
+ "generated_at": "2026-11-29T10:29:15.273789+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -692,6 +692,17 @@
    "next": null
   },
   {
+   "id": "429b5b62988f",
+   "title": "Keiko Fujimori califica de “muy fructífera...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhcEx2MUFzaGJ2V05XSHJzTnBFZUhOZjJrZC1JSHFoYmV0MmgwUjUxbXNSUnFTaHBYME1BOUxFbTBnWjlLVG44QkJHNlNZM1NTODJCQzBqTVhzZUtndU41T1N5NENvSmdYbnZuSWFwb0p4bnZOd1Y1a1czN3dNT0ZlSEt6Q0tHUVhTeHhsR18wOWRrdkR6eF9Ec2ZQaDdXODBVOXlfb3Y5a21xOVHSAbMBQVVfeXFMTXVnTGVQajFGd2ZuVUdic19yNGVPM0daZ2dMRmtoM2EtWUNwMzhKYWc0N2dVNUNfQUhJdEItSDF0cUZHUFV3TnZSbk9nOURES1BLU1JqME9wT3NGbHBOZFZKZUR5Q1lUcjhkb1pKLUZNWW9BclNqT2h3RjBaSm9nYUFZbC1tbHdpYmlZZXYzQ2hIUC1EcGV1Zk9rNVdHdlpvSEMxZ1FBbzYyeW9vYXEtZjFkdmM?oc=5",
+   "date": "2026-11-28T20:43:37+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "28bf2797dcb1",
    "title": "Keiko Fujimori llama a la unidad en Piura: “No es momento de señalar a los responsables”",
    "excerpt": "La presidenta de la República, Keiko Fujimori, instó a trabajar en unidad sin buscar culpables durante el segundo día de su recorrido por las zonas inundadas en Piura. Tras inspeccionar…",
@@ -1197,26 +1208,6 @@
     "city": "Piura"
    },
    "next": null
-  },
-  {
-   "id": "e2c6cc89274e",
-   "title": "La presidenta Keiko Fujimori Higuchi llegó a Piura y suspendió su viaje a Colombia",
-   "excerpt": "",
-   "source": "ATV.pe",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVHNkSldGaXdicnZyTGJ0Z0tDUEVNMUFJMXpDazltTVItTnVJYjVqRzV3VWliM1g2ZWk0N1QyMXp1VFQ5LXgyS054NGdpdk92YVNIdWxtOUpjT0NpN0Vta3dXMU1faVgz?oc=5",
-   "date": "2026-11-28T02:25:50+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": {
-    "name": "Colombia",
-    "abroad": true
-   }
   }
  ],
  "geocache": {
