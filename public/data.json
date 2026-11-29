@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:59:02.842651+00:00",
+ "generated_at": "2026-11-29T08:20:42.185125+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -394,6 +394,17 @@
     "abroad": false,
     "city": "Piura"
    },
+   "next": null
+  },
+  {
+   "id": "6272b70b821e",
+   "title": "Presidentes Keiko Fujimori y Xi Jinping...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ0FSNmlmV0h4ZlozNE1FVEU3b3ByZ0dkWVB4UUQ5YXAzcDEwTHBXYjVlWnJvbDJNTnlhY29oUk9zS2hHNWVxclFrd2FXRk1BYWVDNVlEc1lycktwd3pwYXYxWkNHRUVFVnFscENpTWhtcDBmV0Y2QUhnNXVmS2tvVGZ2TnplYm9XbFRTRjhmT3IyUk1vTnNoZ09hUjZLemlnRXFCaGY0U3RvUE5KSGlwX2hrdVRNOHNjenJpZHhncnnSAcYBQVVfeXFMTTBLR0ZZbmtpWS1CdHIxLTFrUEJ0alhQN241RGtWYkZCMlNuNU9nXzhZcVo5SGlac2FKaGJlX1hUd0hvRHNTR0tUOUpZZFZVX0xRSkZDY3Y1RkF5aUs5SEY4RWFTWkdwb0JHZU9XdUpWbnZNN1lSN2VnMHM2OUJiajBrWGNsLXFzNEdYMVFOc1BCeEZhRElnMHlCbHZSV3J0ZjQyRE5fTEh4cVZYRklRcS13ZEpzaWU5V2N5Q2lOYzUxSm1tN2xn?oc=5",
+   "date": "2026-11-29T06:25:41+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -1200,23 +1211,6 @@
     "name": "Colombia",
     "abroad": true
    }
-  },
-  {
-   "id": "8d90e08bee6d",
-   "title": "Presidenta Fujimori llegó a Piura para atender emergencias por lluvias",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEx4SVR0RWE0bnV6Y05LTjdrczNvdm1CZlJ5cVhvNXlUSzVkX3RsazA4SllhVmRGNDdtWFJYYU1uUDdQR0tFdkUxQUZsSm5DYWxJTkU3cXZpZTNZeU1ja1V2WFo0LXVNTmZ4aEw4Qi1MNVNDRXN2NUFkNldyLV9oSmI5ZzEySXM4UVpseWpmbGxBaXduZENhaGozYm0?oc=5",
-   "date": "2026-11-28T02:04:24+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
   }
  ],
  "geocache": {
