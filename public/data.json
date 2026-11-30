@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T03:56:26.034480+00:00",
+ "generated_at": "2026-11-30T04:39:23.018307+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -437,7 +437,7 @@
    "title": "Gabriel Calvo da insólita respuesta cuando le preguntan si Keiko Fujimori le parece guapa: “Es interesante”",
    "excerpt": "",
    "source": "La República",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRXJHeHRueWRIdDlmeHMzUHI3MTJ1enF3T3R2QW83dEVwSnZEaDVSa3ptemE0X011Y3lzSXpoSzhSTFIwbUlMUFVHZVZDNHdNM3hyMndXSVNiSlkxMHAxaENZakYyajZ0VUdMd1haLVVHUTFZbVFNaWljWWVsSk5Vb0NickVYQ0xhRU1tenZ1YlR1RFRBS01jLTc3QzFHbDNKeUVpUVllS0llVG9lVDZOYkFMMk1wRjR5X1piX3haRm92UFNpLUNzUGxzMU5pZE0xQU40Z0UtYXRRMVc0QW0wUWMzNS14TWh1cDJleFNsb9IB9AFBVV95cUxQTGVScmx5NWFvUGUtUDFHOUJoZXozVUF5VDg1amNLS3hNWGRMbkszclVlMlFYRmszX2ZhNlp2MXFwZVhrSG14MEhmY2NoREQ3enBpekY0TmpPREVhbTBBd2VIWE9lOFh5RC1rYk42SHlpcTZVUWh0RzV2S0FLR19nZjlvTVJJYkZ3bDZzTnF2N1VwRGZUUHBpMHNJZUFYOTc4WWVPSzc5MVN3QVJvMmdVa0p3LV9lT0xJcXBWMFRQTERSSE5oOUU3MVhZOWxBa3VXRkdmcjlHeTF4S2FkZEo0aDRzUFlTOTNUNmxZNERRbnF4dVJm?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTGVScmx5NWFvUGUtUDFHOUJoZXozVUF5VDg1amNLS3hNWGRMbkszclVlMlFYRmszX2ZhNlp2MXFwZVhrSG14MEhmY2NoREQ3enBpekY0TmpPREVhbTBBd2VIWE9lOFh5RC1rYk42SHlpcTZVUWh0RzV2S0FLR19nZjlvTVJJYkZ3bDZzTnF2N1VwRGZUUHBpMHNJZUFYOTc4WWVPSzc5MVN3QVJvMmdVa0p3LV9lT0xJcXBWMFRQTERSSE5oOUU3MVhZOWxBa3VXRkdmcjlHeTF4S2FkZEo0aDRzUFlTOTNUNmxZNERRbnF4dVJm0gH0AUFVX3lxTFBMZVJybHk1YW9QZS1QMUc5QmhlejNVQXlUODVqY0tLeE1YZExuSzNyVWUyUVhGazNfZmE2WnYxcXBlWGtIbXgwSGZjY2hERDd6cGl6RjROak9ERWFtMEF3ZUhYT2U4WHlELWtiTjZIeWlxNlVRaHRHNXZLQUtHX2dmOW9NUkliRndsNnNOcXY3VXBEZlRQcGkwc0llQVg5NzhZZU9LNzkxU3dBUm8yZ1VrSnctX2VPTElxcFYwVFBMRFJITmg5RTcxWFk5bEFrdVdGR2ZyOUd5MXhLYWRkSjRoNHNQWVM5M1Q2bFk0RFFucXh1UmY?oc=5",
    "date": "2026-11-30T00:33:04+00:00",
    "state": "posando",
    "place": null,
@@ -779,6 +779,23 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaXpIUUttNUpxejdLSVplQTdwbXVBNG85SFBLYzE3R0hzRm9jYWFxVFd2ZUY5RGs1NmVNVmVERThneW10T2VycFlJNlBtaWt1dUg1ZlZZRkpLLWRvQUJXVHA4SFQ0b2RrZVFLd2pfSktDZnN0akNsX21CNGs5UkJYdXkybDNiWXJua2RocHcwcHNwN0RZQVd3SmdFWEowc2FaYm15MURNQTBYZGtFYUcwV0RoNmtBQlRBN3dkVEJPY0VrQQ?oc=5",
    "date": "2026-11-29T00:51:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
+   "id": "8749b70c2fd3",
+   "title": "Presidenta Keiko Fujimori anuncia la entrega de bonos para damnificados por las lluvias en Piura",
+   "excerpt": "",
+   "source": "Ojo",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ0ZDMnNieWEwbWRlemhKd2t4TVdUTGs0QWtYdFlYZngyUzMxbUc2Z0x1SzhyUDRkN0x1QmFOdFpNSElOcHlmTnc0enBaYmtOVHFpUWlCRGM4WmQ1bTdOMDlkMFEyN1BrRGVCZVdRek1UWGlJOThNdFV0T1Voakp5Wk9mN0YySVVocVVYeUstOWRMRm1EZ1NDOUZGWE5Fa1c1QUhCbUk0U1hDVGw4dUZLenJIM0ZUTk5mVXRKcEF0ODZzZklFcEdtR3p3S3E1SVJvc2FXUF9WWXNmaTQ?oc=5",
+   "date": "2026-11-29T00:44:07+00:00",
    "state": "posando",
    "place": {
     "name": "Piura",
@@ -1202,17 +1219,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "340c2fd568ad",
-   "title": "Gobierno ya tiene claro los 53 terrenos que posee para realizar megaproyectos de vivienda",
-   "excerpt": "Fondo Mivivienda señaló que su meta para este periodo de gobierno de Keiko Fujimori será de 1 millón 250 mil hogares",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/28/gobierno-ya-tiene-claro-los-53-terrenos-que-posee-para-realizar-megaproyectos-de-vivienda/",
-   "date": "2026-11-28T12:23:44+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
