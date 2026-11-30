@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:20:31.605604+00:00",
+ "generated_at": "2026-11-30T15:41:32.102847+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -105,7 +105,16 @@
   "source": "Willax",
   "date": "2026-11-30T12:02:07+00:00"
  },
- "next": null,
+ "next": {
+  "place": {
+   "name": "Colombia",
+   "abroad": true
+  },
+  "source": "ATV.pe",
+  "date": "2026-11-30T03:13:05+00:00",
+  "title": "La presidenta Keiko Fujimori Higuchi llegó a Piura y suspendió su viaje a Colombia",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVHNkSldGaXdicnZyTGJ0Z0tDUEVNMUFJMXpDazltTVItTnVJYjVqRzV3VWliM1g2ZWk0N1QyMXp1VFQ5LXgyS054NGdpdk92YVNIdWxtOUpjT0NpN0Vta3dXMU1faVgz?oc=5"
+ },
  "counts_7d": {
   "transmitiendo": 4,
   "entrevista": 0,
@@ -416,6 +425,26 @@
    "state": "posando",
    "place": null,
    "next": null
+  },
+  {
+   "id": "e2c6cc89274e",
+   "title": "La presidenta Keiko Fujimori Higuchi llegó a Piura y suspendió su viaje a Colombia",
+   "excerpt": "",
+   "source": "ATV.pe",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVHNkSldGaXdicnZyTGJ0Z0tDUEVNMUFJMXpDazltTVItTnVJYjVqRzV3VWliM1g2ZWk0N1QyMXp1VFQ5LXgyS054NGdpdk92YVNIdWxtOUpjT0NpN0Vta3dXMU1faVgz?oc=5",
+   "date": "2026-11-30T03:13:05+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": {
+    "name": "Colombia",
+    "abroad": true
+   }
   },
   {
    "id": "4d53a9a03e33",
@@ -1164,17 +1193,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "9636da3e64a4",
-   "title": "Presidenta Keiko Fujimori supervisa zonas afectadas por lluvias en la zona de Chical",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWFVfSXFqazlOQVltVGZHakxYOVN1WmNTQmpPYkdiV0JYdmxGTW9WZnozTG1oT1d3XzY5TllCU3Fvb3hkMFFEMGlIWXhQYWNaVk5qQWR1OTNoQmgwVU5oZTcwTW1nREF4R3oydVRvNWxsYjhSVWRUYldnNEpCWGxtR1FwMjlVajV3WEFaLVNhUkJndnlfcExBMTUxNWRjaFhEbVFKRXlsbG9uOWtIWEhRMUx5WUI2TndoVGhJTE93?oc=5",
-   "date": "2026-11-28T18:44:00+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
