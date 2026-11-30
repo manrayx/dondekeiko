@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T18:54:17.978889+00:00",
+ "generated_at": "2026-11-30T19:37:12.814946+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -393,6 +393,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "b0cb4d68ee76",
+   "title": "Presidenta Keiko Fujimori inauguró primer complejo híbrido de energía eólica y solar del Perú",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSF9hRTBoZG10VXhVYnZqaWhLOUswbE93Nnk2enIxbWx4amVzc3lVTjJqeHFpVjRlWVJfSUMzRTVEblRSX0g2cEhBa0ZoWjJuckMyOEJTY19DSnZJVWFacHdXSFZJVzM1eURXN2pGN3RQTHBpekZYd0NkejVxOUhJR2loeWpoQkxuLUdlenA1MlJOTmJrUFdJU2ZhbmdvUXJ6UXQzQ3RRd0JPaHB1bFhXbkJqZHd1cXhhQUV0WTEtb3VzSmUyVmlHZUxGRWR4S1pM?oc=5",
+   "date": "2026-11-30T18:57:38+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "703623755865",
    "title": "Keiko Fujimori anuncia que este martes se definirán los bonos para familias afectadas en Piura",
    "excerpt": "",
@@ -427,23 +438,23 @@
    "next": null
   },
   {
+   "id": "b41715f82a55",
+   "title": "Presidenta Keiko Fujimori pone en marcha primer complejo híbrido de energía eólica y solar [video]",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVTZHaVlWcGhXRXV4X1A3M1lvcy1sYnNsWVEtWEl4TU1Dcmd1ckRTeVBTaTUtXzdwWDJZRHV4b1lhSGdkR3ZKMjVzeEtXWVFhVmZGYjNMV0pXNVRtUU5SeGc3Y3ZzVDU1bmpYNG52UUtuclgtc3FSbzI4d3FSX3hDcDNvanNHZFNySkc1bGNhdnFXOFNXYnZIOTVRNS1rNTNNS3RyNWZRWl9UMlFZX0E1VW9oUFdHVC16dXAxbVlxVXVIUTRFa2Ewbnc1aGE?oc=5",
+   "date": "2026-11-30T18:08:13+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "5bdd46f6b618",
    "title": "Fujimori: inversión de US$ 72 millones en parque solar de Ica beneficiará a 230,000 familias",
    "excerpt": "La presidenta de la República, Keiko Fujimori, destacó la puesta en marcha del parque híbrido Wayra Solar, en Marcona, Ica, proyecto que demandó una inversión de US$72 millones y que,…",
    "source": "Gestión",
    "url": "https://gestion.pe/peru/keiko-fujimori-inversion-de-us72-millones-en-parque-solar-beneficiara-a-230000-familias-noticia/",
    "date": "2026-11-30T17:50:56+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b41715f82a55",
-   "title": "Presidenta Keiko Fujimori pone en marcha primer complejo híbrido de energía eólica y solar [video]",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVTZHaVlWcGhXRXV4X1A3M1lvcy1sYnNsWVEtWEl4TU1Dcmd1ckRTeVBTaTUtXzdwWDJZRHV4b1lhSGdkR3ZKMjVzeEtXWVFhVmZGYjNMV0pXNVRtUU5SeGc3Y3ZzVDU1bmpYNG52UUtuclgtc3FSbzI4d3FSX3hDcDNvanNHZFNySkc1bGNhdnFXOFNXYnZIOTVRNS1rNTNNS3RyNWZRWl9UMlFZX0E1VW9oUFdHVC16dXAxbVlxVXVIUTRFa2Ewbnc1aGE?oc=5",
-   "date": "2026-11-30T17:46:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1202,17 +1213,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "52c763694cef",
-   "title": "Keiko Fujimori plantea destinar US$14 millones de China a compra de maquinaria para emergencias",
-   "excerpt": "",
-   "source": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNHRuWGdDOUxSZi1JNHJybXQ2R3pQemRjV0dxMlZyVnZDUlNQdmcyZkZLeHpCVUFGM1ZVTndlNlJZWl92M0NzWF9JMG9uTW5XeHQwSHl2eDdpemZTUUotTzNvZ0hpWnY3Q3lqS3FfQ1U5c2FJTUFSU2pGRXVWYlUxNzJpRFRNb0dKNzRJTnVqNjR0VmM3eWhkVzlta0V1VTFYZG42aU9Ga1piU3FDaHh5Q2dVVFEwVGYyVXplZlg1ajVfRkREUnRlY3c2N2gwMy1hWTFlY3pKRlNucFF0a0hlalA2U0hZNnhZbC1OemI1cmJXQXlsVHM4UlpxQ053Nkd5Z0lTZmE4TjRuMDQ?oc=5",
-   "date": "2026-11-28T21:03:22+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
