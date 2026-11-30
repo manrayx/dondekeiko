@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T12:07:47.684020+00:00",
+ "generated_at": "2026-11-30T12:29:26.701722+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Piura"
   },
-  "source": "Gaceta Perú TV",
-  "date": "2026-11-30T02:20:19+00:00"
+  "source": "Willax",
+  "date": "2026-11-30T12:02:07+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -367,6 +367,23 @@
  "agenda_minutes_7d": 511,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "f74a03d9efc9",
+   "title": "Bonos para afectados por lluvias en Piura: \"Lo más pronto posible\", asegura Keiko Fujimori",
+   "excerpt": "",
+   "source": "Willax",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVFSQ3BGZVFxSXJUX20zdy1KUnJ0SEYxY0pIWVMxTWFJakFYLUc0em14LVFiLXY5U05SVHJSN0ZNTktoRXBFa1RWZzZ1SFBpQTVjS3MzdU5pME1LaU9iR1pHUGRJazR5eWUzQTNsVXlpdi1Gc2p1VGNKdF95bDRzRkRR?oc=5",
+   "date": "2026-11-30T12:02:07+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
   {
    "id": "55a6862532af",
    "title": "Gobiernos regionales exigen a Keiko Fujimori medidas contra el FEN: aseguran que no convocó a Consejo de Estado Regional",
@@ -1065,7 +1082,7 @@
    "title": "Keiko Fujimori anuncia decreto para gestionar SARE y equipos de drenaje: evalúa adelanto de bonos a damnificados",
    "excerpt": "",
    "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX3p3bDRwTEhaRWt3NXRWTkZPdDUzSzZPNXN0WG1OSUdmOWU4NWg1RTlONXg4cDVKX0J2UmlqQ2ZaTExsMElEcUk2ZG1pYy1lOWMyenliamJ3QWc4T0c1ckRPWjhoeG5sdjU2dFV5eGhCVkgxOUw5Q2hLX0FQYVh0eWg1VTM2LXlEQXZ4WWhBQlZrUjRSbjdBclAwb3hUUGhpdFhJWGVFY0VfSG5GMDN6QmFzVXZheVdfNk1CSzNoZHp0MGp5XzQ1RmhSR094aEtrZWsxeW5yMjNJRHFx?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRmp0NnlWQkZ0WW05eEg5VWhZa0d6Uldhbll0VVctUmluODBSVWRIM0RSTGFJYWdYbTVMbEswMDRvQXYtYklxSUJzdURBa0FWR01GOEJ1TDhFSW9ZNDVFUjhnNG5IRnNSWXY1V05Bd1hla1Y0ZVAtTDRsd1YtUWNQLVUzZjVEbld2UXQwVHR2d2lDT1l3SHNyZ2xGTERjMUhmNGp4YUR0ME1WdHRVMEs1aFBNLXI0Wml6NHFrZjdJUnFvZ2FGQ1JCQVJUcmdTTVlUOGNralBvc0JyYlVNNVNtUDJn?oc=5",
    "date": "2026-11-28T20:04:00+00:00",
    "state": "posando",
    "place": null,
@@ -1164,17 +1181,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "6dd0cc2d979e",
-   "title": "Piura: sistema de evacuación que promovió el Gobierno de Keiko Fujimori no funcionó y generó inundaciones en la ciudad",
-   "excerpt": "Dirigentes vecinales denunciaron demoras en el encendido de los equipos, falta de combustible y escasez de operadores en Veintiséis de Octubre y Piura, lo que provocó la activación de tres…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/11/28/piura-sistema-de-evacuacion-que-promovio-el-gobierno-de-keiko-fujimori-no-funciono-y-genero-inundaciones-en-la-ciudad-1824760",
-   "date": "2026-11-28T15:48:19+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
