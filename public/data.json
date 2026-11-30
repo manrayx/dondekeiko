@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:45:57.823982+00:00",
+ "generated_at": "2026-11-30T17:07:54.268355+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -392,6 +392,17 @@
  "agenda_minutes_7d": 559,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "075125c772e3",
+   "title": "Keiko Fujimori apunta a que las energías renovables alcancen el 30% de la generación eléctrica en Perú al 2030",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVDhHeTZaTE9LaEY4eGVHeUt0QVVmc0xHOHZ4RzdLNnE4QXFRcFI2dm5GMGs5RkpjWnVQQ2ZPTjIzUHYzdmluallha2NfT0U2enRzaTU1LU4xcjhBVjlZOExQVW9FTXY5X0d3Z3M5ZzZIMUJUZGR2NGRfVE80Q2I0bXNvOFc4UDl4TGwxLVhSdlRNUnU0M0FYUXlJaF9ZUjJlVjFGUXRzYlFUNTRfajVNNmhqTk9pR1doX2g3dXJ5S0tIQVdBNzFxMHZmMUdNWnkwbHRNZ1hIVGQtV01nVk90Z1lLb3A4RHZONC02MXczRQ?oc=5",
+   "date": "2026-11-30T16:31:38+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "ec2750f74079",
    "title": "Sol y viento en un solo lugar: Keiko Fujimori inaugura complejo energético en Ica",
@@ -1192,23 +1203,6 @@
    "date": "2026-11-28T19:52:55+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "9157f4a986f0",
-   "title": "Keiko Fujimori supervisa zonas afectadas por lluvias en Piura durante su segundo día de visita",
-   "excerpt": "",
-   "source": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPbFBRUU43RTdEVXJVamt1R2EwX0JsRms0bUUycDF3WjdjYWpjY0RPZDV4NzhMUFlmdTVPTmgyTF9ZaHF6TjdCWGpwaS1YNGZkdnZQRlZXRW54d3UtUkxCRGJXemxtTEdKQzFucklFUHNDRV9TVTZ1a2F6VU5GOFVWS1B3X0ZQR2NESU41LVFMbmxPdld2SlRaT1FTOEZGc09lQ1pNZDNOYkJWQ2JtS1d6ckRjWXhnNVdoVkpjMlJ1WGVxMjlxVWRBa2dvLVI2N0VZLVU2R1Jhb0tXVk1PWHFpUWZhQkNEeDVQbVNWWUtLaDUwWGptSXhPa2hGY2hkMFdiVElFaTJINldiSEl1ajQ1ZGo1eVc?oc=5",
-   "date": "2026-11-28T19:48:29+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
