@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:40:12.070420+00:00",
+ "generated_at": "2026-11-30T00:01:21.652067+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -441,6 +441,21 @@
     "lng": -80.632,
     "abroad": false,
     "city": "Piura"
+   },
+   "next": null
+  },
+  {
+   "id": "8683de428f3b",
+   "title": "Presidenta Fujimori felicita a líderes del Partido Popular y Vox por victoria en elecciones en España",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHM4aFV1X0VxTzJzSmdxRzh6QURVQnRSRGNYa3dSNXk5OXFkOHZ0cnk0alI3VURtc0hBZXdOM21SdWwwY2hnNTFCS0JMZDQ0TU1SQzBaUm1Sb2psUkJUWGtHZ3ZFQW40ZEs5bHdUOW5sUGlRZHMwTWJsVEphR05sbUxuRkNMTmZsaGpCeEkzSk1wXzA1cHNWRW5sMmNiLUZBVmQ3OVBuWE13OWtxZHJRNV8yZk9OclpJbjBBMk5fMA?oc=5",
+   "date": "2026-11-29T22:01:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "España",
+    "abroad": true,
+    "city": "España"
    },
    "next": null
   },
@@ -1127,7 +1142,7 @@
    "id": "460b47b7a2c6",
    "title": "Encuesta Ipsos: el 50% de peruanos aprueba viaje de Keiko Fujimori a China",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1h0eVdGMmJFMVFUTlVHZGtHRWstYXVfczEzMUl5V0hDWk1Ybm9oU25DbHJvOTFnWlRKS0xldW1yZXVQdVZwaFNaV0dPWUJSOEVpYXVQNkdTQXdGU0JFODY0SWVVbUM1bkVFQ0t0R0hxajRPeVlKZkVJT09IRVNrNGlzT2gzTDY2Z3VjSFNlejQ0NEY1QXloZGZhWllFWnM?oc=5",
    "date": "2026-11-28T12:05:01+00:00",
    "state": "posando",
@@ -1188,17 +1203,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "b638a8dfbf72",
-   "title": "La gente no lo sabe",
-   "excerpt": "La presidenta Keiko Fujimori aprovechó CADE para hacer un discurso de compromiso claro con el cambio, con la reforma del Estado para resolver los problemas de los peruanos y dar…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/la-gente-no-lo-sabe-por-jaime-de-althaus-noticia/",
-   "date": "2026-11-28T05:30:00+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
