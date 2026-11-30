@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:26:59.414621+00:00",
+ "generated_at": "2026-11-30T23:09:26.189072+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -392,6 +392,28 @@
  "agenda_minutes_7d": 559,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "9839a8f97dba",
+   "title": "Visita del papa León XIV, ¿un bálsamo para Keiko Fujimori a pocos días de cumplir sus primeros 100 días en el poder?",
+   "excerpt": "Su nacionalidad peruana y los años que ejerció como obispo de Chiclayo fortalecen su identificación con la población, una conexión que antecede al actual Gobierno y no puede atribuirse a…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/05/visita-del-papa-leon-xiv-un-balsamo-para-keiko-fujimori-a-pocos-dias-de-cumplir-sus-primeros-100-dias-en-el-poder/",
+   "date": "2026-11-30T22:59:47+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "665dd4c571da",
+   "title": "Más de 10 millones de peruanos en riesgo por metales tóxicos: plan estatal vence en diciembre sin garantía de ampliación",
+   "excerpt": "Organizaciones de afectados exigieron al Gobierno de Keiko Fujimori extender por cinco años el Plan Especial Multisectorial (PEM) y garantizar un presupuesto para atender a la población expuesta. Advirtieron que,…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/11/30/mas-de-10-millones-de-peruanos-en-riesgo-por-metales-toxicos-plan-estatal-vence-en-diciembre-sin-garantia-de-ampliacion-hnews-2030880",
+   "date": "2026-11-30T22:51:03+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "5bdd46f6b618",
    "title": "Fujimori: inversión de US$ 72 millones en parque solar de Ica beneficiará a 230,000 familias",
@@ -1175,32 +1197,6 @@
    "date": "2026-11-28T22:48:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "a2590d816736",
-   "title": "Keiko Fujimori habló sobre adelanto de bonos ante fuertes lluvias y manda mensaje: \"El que no quiera sumar puede irse a otro lado\"",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeE9MblJtZUcweTBTclltS3FiOWVqZUhXZW5QSlJRME1MaUhwWmFaMzBSTWtVenM5YmQ4X3lHa2ZONG1vcDdPVmQ2RHJHOHdpSGNXdWp6QTdneUpJakREbWJ3UWRZLWU1QjY3RkllVE1wN0pnS1lQSjJSa1N3REhobkpXU09NdjFhb1EtNXYwY3FRMG5WQXhF?oc=5",
-   "date": "2026-11-28T22:37:42+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "bc75b5e29294",
-   "title": "Rafael Rey, exministro del MTC de Fujimori, es designado embajador del Perú en España",
-   "excerpt": "El Gobierno también nombró a Madeleine Osterling como representante diplomática en Reino Unido. Las resoluciones supremas incluyen nuevos embajadores para Brasil, Malasia y la Santa Sede.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/11/28/rafael-rey-exministro-del-mtc-de-fujimori-es-designado-embajador-del-peru-en-espana-hnews-2688588",
-   "date": "2026-11-28T22:32:46+00:00",
-   "state": "posando",
-   "place": {
-    "name": "España",
-    "abroad": true,
-    "city": "España"
-   },
    "next": null
   }
  ],
