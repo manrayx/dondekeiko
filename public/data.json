@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:30:28.796426+00:00",
+ "generated_at": "2026-11-30T03:13:50.965023+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -132,6 +132,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-11-29T18:00:00-05:00",
+   "end": "2026-11-29T18:30:00-05:00",
+   "minutes": 30,
+   "subject": "Tras supervisar diversas zonas afectadas, lidera entrega de ayuda humanitaria para familias damnificadas por lluvias en el asentamiento humano El Indio.",
+   "lugar": "Distrito de Castila, región Piura",
+   "state": "posando",
+   "place": {
+    "name": "Distrito de Castila",
+    "full": "Distrito de Castila, región Piura",
+    "city": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-11-28T13:50:00-05:00",
    "end": "2026-11-28T14:00:00-05:00",
@@ -359,7 +375,7 @@
    }
   }
  ],
- "agenda_minutes_7d": 481,
+ "agenda_minutes_7d": 511,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -388,6 +404,21 @@
    "date": "2026-11-30T00:48:52+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "8683de428f3b",
+   "title": "Presidenta Fujimori felicita a líderes del Partido Popular y Vox por victoria en elecciones en España",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHM4aFV1X0VxTzJzSmdxRzh6QURVQnRSRGNYa3dSNXk5OXFkOHZ0cnk0alI3VURtc0hBZXdOM21SdWwwY2hnNTFCS0JMZDQ0TU1SQzBaUm1Sb2psUkJUWGtHZ3ZFQW40ZEs5bHdUOW5sUGlRZHMwTWJsVEphR05sbUxuRkNMTmZsaGpCeEkzSk1wXzA1cHNWRW5sMmNiLUZBVmQ3OVBuWE13OWtxZHJRNV8yZk9OclpJbjBBMk5fMA?oc=5",
+   "date": "2026-11-30T00:45:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "España",
+    "abroad": true,
+    "city": "España"
+   },
    "next": null
   },
   {
@@ -501,21 +532,6 @@
    "next": null
   },
   {
-   "id": "8683de428f3b",
-   "title": "Presidenta Fujimori felicita a líderes del Partido Popular y Vox por victoria en elecciones en España",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHM4aFV1X0VxTzJzSmdxRzh6QURVQnRSRGNYa3dSNXk5OXFkOHZ0cnk0alI3VURtc0hBZXdOM21SdWwwY2hnNTFCS0JMZDQ0TU1SQzBaUm1Sb2psUkJUWGtHZ3ZFQW40ZEs5bHdUOW5sUGlRZHMwTWJsVEphR05sbUxuRkNMTmZsaGpCeEkzSk1wXzA1cHNWRW5sMmNiLUZBVmQ3OVBuWE13OWtxZHJRNV8yZk9OclpJbjBBMk5fMA?oc=5",
-   "date": "2026-11-29T22:01:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "España",
-    "abroad": true,
-    "city": "España"
-   },
-   "next": null
-  },
-  {
    "id": "3468946905ce",
    "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori y ministros supervisan zonas afectadas por inundaciones",
    "excerpt": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso…",
@@ -558,9 +574,9 @@
    "id": "a0aa7b173c61",
    "title": "Keiko Fujimori anuncia DU por emergencia en Piura, bonos, ollas comunes y nuevas máquinas de drenaje para los afectados",
    "excerpt": "La mandataria informó que un decreto de urgencia transferirá al Ejecutivo la administración de los SARE, motobombas y otros equipos para enfrentar las inundaciones",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/keiko-fujimori-anuncia-du-por-emergencia-en-piura-bonos-ollas-comunes-y-nuevas-maquinas-de-drenaje-para-los-afectados/",
-   "date": "2026-11-29T12:32:44+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWDRxSTZISnNXMzFRS0RDWG12Tlo4VGZrR2dtMlZYTjdwdjRpY2NXNndJdld6T1RCV0VSek44T2RMaFVZY2lnbThDSEF5Sm11Y05jb29LUUZSUU5IOVFNRTlsa2h3NHJQTlVJNm5fVU52VDVleWZTU2RfNFVaSlpTaGNWcXU3c1FXb25UZUhHejFhMG5QaENkZktfeHk4akZ2cVJ4VU9RM1hfMWQzWUx5cWJGaHdnOERnRGE2N3pNTFZGTHNZMmk2VWVRYldyX0dqQ1dkaDJWa01UbjlzVmVyeENZSDFER08yRG1pM2FQZ9IBigJBVV95cUxOaDE3bV94YXJPTWtiNzhEdE9xNUlkWG1TSFVMeWdSeEl2eDRlRVpzYVZWaWk2cWZpcHhmZE4yOU1lMjFxY2owaXg5OHdsb0JmNE5zWEZPVml1YzBLR3N2UVBIYkttRmhVLTFMZndqbWs0TkFBVEJnNGNOdzVEdURpVHRPY1VFcjZLQVg4aWFnWERQNUU2RTZWekNXbXpzZEQ4V0pJaHVMa3dYVlVoNXJCX3NEZGdfaGxHMjJsbmwyUGFvZEVDQkNvY04xclZzQVZyQXFkbzhUVkZNam0ydGFTdUt1cVYwZFFVQmxBcElmRTFJTmVpTnZFLXhNY0ktcFlnRkczOTdkX0lpZw?oc=5",
+   "date": "2026-11-29T12:32:00+00:00",
    "state": "posando",
    "place": {
     "name": "Piura",
@@ -1382,6 +1398,7 @@
   "distrito de piura, region piura, peru": [
    -4.10673,
    -81.05207
-  ]
+  ],
+  "distrito de castila, region piura, peru": null
  }
 }
