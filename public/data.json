@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T18:12:09.485515+00:00",
+ "generated_at": "2026-11-30T18:33:17.266087+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Ica",
-   "lat": -14.068,
-   "lng": -75.729,
+   "name": "Piura",
+   "lat": -5.194,
+   "lng": -80.632,
    "abroad": false,
-   "city": "Ica"
+   "city": "Piura"
   },
-  "source": "Perú21",
-  "date": "2026-11-30T16:19:07+00:00"
+  "source": "RPP",
+  "date": "2026-11-30T18:15:10+00:00"
  },
  "next": {
   "place": {
@@ -393,6 +393,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "58321302f206",
+   "title": "Keiko Fujimori afirma que mañana se anunciará quiénes recibirán los bonos y cuándo comenzarán los pagos por las lluvias en Piura",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTGwyQUw3TlJacUNWT0pZYVNrY0lsR09Xd0M2cWxfcTVxMDhScGRvOUFnQ3MxRGt1aUFVS3NvclR5ZGkweklvSVhkQjZZR1p1UDdpTVNXVE9RV0FpSGE0bTlrdUVTejVQaHVZYm9QM3o4Z0RRR3pwOTd2N2Z6b0t1M0w4Yjg4RkswX3Q1Vlk5SUozZUEtUktqRkVNMDg4N0JxeE9yNWpfbTgzbWJ1MU0yUVhkdkJZdWNlVmRIUy1acFBka3pTYmNZaDd6NEFmVzN4aW1nQkRpWmk2eXRPak9DRlRRTnBRSVAxU041Szh6aWl3ZVpYNEQ4c3AxNXFZdEQ4ajRnTVZicmw?oc=5",
+   "date": "2026-11-30T18:15:10+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "5bdd46f6b618",
    "title": "Fujimori: inversión de US$ 72 millones en parque solar de Ica beneficiará a 230,000 familias",
    "excerpt": "La presidenta de la República, Keiko Fujimori, destacó la puesta en marcha del parque híbrido Wayra Solar, en Marcona, Ica, proyecto que demandó una inversión de US$72 millones y que,…",
@@ -636,9 +653,9 @@
    "id": "bc293871382e",
    "title": "Gobernador de Piura: “Keiko Fujimori y ministros debieron reunirse con las autoridades, pero optaron por la foto”",
    "excerpt": "Luis Neyra cuestionó la respuesta del Ejecutivo ante las inundaciones y reclamó mayor articulación, sin detallar las medidas de su gestión regional",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/gobernador-de-piura-keiko-fujimori-y-ministros-debieron-reunirse-con-las-autoridades-pero-optaron-por-la-foto/",
-   "date": "2026-11-29T23:24:05+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYjJ5cWlXNGRMVmZDQzQ2eE9EQ1JCOW5VUXBQV0FzbS1hbldCaEJJVkp2R3dnOGhramdvOUV0bjdtR2N4OW5mWnltRHh3aGFRRjMwLTJpUlhzSkxOUFpuZzNDUDRncXNQNXZEek8zV0tJdGlzbmxKRVNwTjZ3YjFDa2t6a0xjRklTQWtaQkQwNEJId1dlR3B3MUNsWmhrTDNtY2V3LUM4MTBfOTQwNFltUkc0ZXEwZjZoMXNONVVJZTl4dmp1eW11cURTdElyaWV1dXE3WmNNdHhfTDZrX1JVam9GZHLSAf8BQVVfeXFMT09WQ0lxdHZtWUxzY2oxdl9DbzlDTGtSWFBnVG90VC1qWjhJRE41RnQ5aUd0LUtSQk1QLUVaeDdNb3RlTHdCLWZ3eEp3blVkaG9iVWNZMDMyYVdfYUg0S1BhVG5DQnhVV01GdXkzWm5hSUNsdWNSTW5kb2JPRl9zazFhendfWlB3aW9iU3JuN2YtVHc3OFViWV9LMC11c1gyUnBRQTI1M2ZlLTk0NENnNmx0bFUzMUFKb3kyYnkyRlhCTjFHM1pTU3ItRmVnUG54UG9SOUZPb2hZS2hRVXgxSVF3NnQzV3VWdExqYndPZmpRZ1dOSndYRHBiMk81Sjdz?oc=5",
+   "date": "2026-11-29T23:24:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1196,17 +1213,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "429b5b62988f",
-   "title": "Keiko Fujimori califica de “muy fructífera...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhcEx2MUFzaGJ2V05XSHJzTnBFZUhOZjJrZC1JSHFoYmV0MmgwUjUxbXNSUnFTaHBYME1BOUxFbTBnWjlLVG44QkJHNlNZM1NTODJCQzBqTVhzZUtndU41T1N5NENvSmdYbnZuSWFwb0p4bnZOd1Y1a1czN3dNT0ZlSEt6Q0tHUVhTeHhsR18wOWRrdkR6eF9Ec2ZQaDdXODBVOXlfb3Y5a21xOVHSAbMBQVVfeXFMTXVnTGVQajFGd2ZuVUdic19yNGVPM0daZ2dMRmtoM2EtWUNwMzhKYWc0N2dVNUNfQUhJdEItSDF0cUZHUFV3TnZSbk9nOURES1BLU1JqME9wT3NGbHBOZFZKZUR5Q1lUcjhkb1pKLUZNWW9BclNqT2h3RjBaSm9nYUFZbC1tbHdpYmlZZXYzQ2hIUC1EcGV1Zk9rNVdHdlpvSEMxZ1FBbzYyeW9vYXEtZjFkdmM?oc=5",
-   "date": "2026-11-28T20:43:37+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
