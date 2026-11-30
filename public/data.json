@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T03:13:50.965023+00:00",
+ "generated_at": "2026-11-30T03:35:21.768388+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -378,6 +378,17 @@
  "agenda_minutes_7d": 511,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "55a6862532af",
+   "title": "Gobiernos regionales exigen a Keiko Fujimori medidas contra el FEN: aseguran que no convocó a Consejo de Estado Regional",
+   "excerpt": "Los Gores también rechazaron las declaraciones de congresistas oficialistas de Piura, quienes cuestionaron las acciones de las autoridades locales y regionales. Los gobiernos regionales también alertaron que la coordinación del…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/11/29/gobiernos-regionales-exigen-a-keiko-fujimori-medidas-contra-el-fen-aseguran-que-no-convoco-a-consejo-de-estado-hnews-676367",
+   "date": "2026-11-30T03:32:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "4d53a9a03e33",
    "title": "Presidenta Keiko Fujimori llega a El Indio en Piura para asistir a damnificados por inundaciones",
@@ -1202,23 +1213,6 @@
    "date": "2026-11-28T12:23:44+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "c33ec3aaa8ce",
-   "title": "Fujimori llega a Piura tras lluvias extremas y anuncia bonos para damnificados: “Es realmente un meganiño”",
-   "excerpt": "La presidenta Keiko Fujimori llegó a Piura para supervisar la emergencia por las lluvias extremas y anunció bonos para las familias damnificadas, pero estos aún están en planificación.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/11/27/fujimori-llega-a-piura-tras-lluvias-extremas-y-anuncia-bonos-para-damnificados-es-realmente-un-meganino-hnews-570321",
-   "date": "2026-11-28T12:11:16+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
