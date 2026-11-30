@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T00:01:21.652067+00:00",
+ "generated_at": "2026-11-30T00:22:45.639727+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -419,6 +419,21 @@
    "source": "Diario Altavoz",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnRyWjRvaEx2WkZCc3g0WHFvTGRrVWRBa0c0cmZncDd3ZUJtZ3N5bnF3MTdsTkJfYjZYLXBKTFZsVjBhNXFMOVZBR2U0b1JaU2ppaUkySU9GT2R5U2JVa3ZiYUhGVVp5VU5ZWExaSTQycEF6SGN6TUxWdDRCTnJhYVhjeWxfUXpYbkJtdFVMTFMwOUpIbXlHbXM3QU8?oc=5",
    "date": "2026-11-29T22:58:46+00:00",
+   "state": "posando",
+   "place": {
+    "name": "España",
+    "abroad": true,
+    "city": "España"
+   },
+   "next": null
+  },
+  {
+   "id": "4259c2b3a2a5",
+   "title": "Keiko Fujimori felicita a Feijóo y Abascal tras la victoria de la derecha en España",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONkxlZ1M4UkZVeHZjSTB0S3lJVFc5cnRkakQ5WkpnbmdEckdEa3FOZkF4NkhPd3QzN3BtVGNtNXItX1FvNVQ4aFZ3dVVkTTYzWTZwUmhya0RuemxJazZmT1RBNEJYUnNhc2RndmNnLTdVN2VYV2x0X05Zc0NYdUtFeVk1d19NSUh2b282NDRqTjlMRGl2T1BYRXc3TTNhYmdzamYwWnE5c0Q3VXZWdEE?oc=5",
+   "date": "2026-11-29T22:47:03+00:00",
    "state": "posando",
    "place": {
     "name": "España",
@@ -1142,7 +1157,7 @@
    "id": "460b47b7a2c6",
    "title": "Encuesta Ipsos: el 50% de peruanos aprueba viaje de Keiko Fujimori a China",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1h0eVdGMmJFMVFUTlVHZGtHRWstYXVfczEzMUl5V0hDWk1Ybm9oU25DbHJvOTFnWlRKS0xldW1yZXVQdVZwaFNaV0dPWUJSOEVpYXVQNkdTQXdGU0JFODY0SWVVbUM1bkVFQ0t0R0hxajRPeVlKZkVJT09IRVNrNGlzT2gzTDY2Z3VjSFNlejQ0NEY1QXloZGZhWllFWnM?oc=5",
    "date": "2026-11-28T12:05:01+00:00",
    "state": "posando",
@@ -1178,23 +1193,6 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObExZcXhxV2xmRFFQMHdsM0k3TmlDOURURHFMOGQ0blE1eUp2OFZia1d3SmRFdEMtbkJySlotOElFRzlJX0RTYW0tek1CUjNfRTdhT29ZV2VTeFpDZEd1dTAtYmZyQ01EUWFoV2FNSHI4dmlxMTlEZmhWOXdLdm8ySGRsbE92THRoQ21FM3ZJZExzYXVPd2w0dElfYjhVTS1vTnVicWpXVk16WjN2ejNtYXRHc1E5WUVmbGZ6WWtpSTdTX3dxX3lMdzlGZlNUMTkxMUM4?oc=5",
    "date": "2026-11-28T07:11:12+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "24cc996b5c8c",
-   "title": "Keiko Fujimori anuncia medidas de prevención y entrega ayuda humanitaria a damnificados por inundaciones en Piura",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTFNubXRORGltTmZGX3l6bW1Pa0R0MzQwZm5uNHE3eFhtTk1LUFhlVl9VMXcwcnhoRmlVX1RxSFhkSktmX3YwRE1uVTY0Mjh3Sl96dU1JeVJoUGh2NDNmS1psS3hVUmVOWUhHOHpkT0wxVjZNT2ZVVENNLW5JOXVENzNjSVBYWkppblJvdVFxaUkxOE5RRjBKVDl4eHM2em9RaTh6eF91YjdBdEFQODgtSV9DUGczOUdNNEpFdzAzSmpDU1BfcHhRN1JhUFJIUHZxVlNGSmh5cHJIX2YxdXlPRw?oc=5",
-   "date": "2026-11-28T07:09:00+00:00",
    "state": "posando",
    "place": {
     "name": "Piura",
