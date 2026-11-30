@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T06:26:28.495359+00:00",
+ "generated_at": "2026-11-30T06:47:30.129651+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -615,6 +615,17 @@
    "next": null
   },
   {
+   "id": "592bf3cb4aa0",
+   "title": "Keiko Fujimori sobre emergencia por lluvias: “El que no quiera sumar puede irse a otro lado”",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWGNvQ1VBU0Jya1lyd1lDZG5Ubi1aQkgtWlVZbTNfWEhMSFY2Q19QWF9Fb2pIc0FFcFdvT0RqeUFpX2c4NlBkdmw0OGxlbS1obmtuTjNzUlF6QU9tM0d1dGptYkNQWjFTclJNWVdCR3RQbXZ2bHdEUVdsTXJhZm1GVlI3TnJvNHd5N0xOYklhNHktZU15VFltdHNBWlFzbFE3alVKbm1jaV9GaWVWbkdyOEFNLWNtdnNwZUtxbGpoQjE5VFl0ckxSeGhsYjVGeUtKMUZOQy04ajVOTVB3eUFMaHNn?oc=5",
+   "date": "2026-11-29T18:34:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e2a3ca59c2ad",
    "title": "Actriz Mónica Sánchez indignada con gobierno de Keiko Fujimori por falta de acciones contra el Fenómeno del Niño: \"¿En qué manos estamos?\"",
    "excerpt": "",
@@ -1185,21 +1196,6 @@
     "lng": -80.632,
     "abroad": false,
     "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "cffe9ef1a40e",
-   "title": "Rafael Rey es nombrado embajador del Perú en España por el gobierno de Keiko Fujimori",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHpwLVhQcU45czVLcVdBM1Y5RnJ5SW95YUxZbUFpTTRkR0ZKODBQNnhieDBTdVFuLWZzZldXQ3pvZktNaFFDUVNTcXFtUjAtdGpMMzl1ekNqZUxNeVhxc0JNS0V0SXB0QzJJdHB4MkN2RUc4QnUzSFRSTUUzOUduNVNUdWVNYkFyQm5YZWtCbG9TR19uTVh3b1BwWm84Zlh2QTBLdzdMZnd1bldBZWZkZFlnMA?oc=5",
-   "date": "2026-11-28T13:36:42+00:00",
-   "state": "posando",
-   "place": {
-    "name": "España",
-    "abroad": true,
-    "city": "España"
    },
    "next": null
   }
