@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T00:44:03.889226+00:00",
+ "generated_at": "2026-11-30T01:05:10.020423+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -117,11 +117,11 @@
  },
  "counts_7d": {
   "transmitiendo": 4,
-  "entrevista": 1,
+  "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 54
+  "posando": 55
  },
  "total_7d": 60,
  "silence": {
@@ -360,6 +360,17 @@
  "agenda_minutes_7d": 481,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "6e823e620423",
+   "title": "Keiko Fujimori recorre zonas inundadas de Piura y anuncia movilización de equipos para atender la emergencia",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUkdxOTdDZ0ZUN0lndWQxVkFJOUNxZW9DZTdZTG1rQUNkTkZuem5NdVNmbWhoR2tqRi0taHhhOWVLY0NGbGdESWZFMTB3b2M3UzQ4QnJvUDRPaTRBWVdiMzladGRXa0owbE9PQnVsSVY3OS11Tl9lRXp3SUJaTHNhVHozaS1lWlpMSkhoOFE0RVRJT3BWTVRpc3U5SVpkZEVvS1E5aVV3blFBMjlsRDFDdlFCMlNOcmIwc3hNY1RwVi1KY1BReVkyRlI2YlFIS2Jvd3c?oc=5",
+   "date": "2026-11-30T00:48:52+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "ecbb5d13bb85",
    "title": "Gabriel Calvo da insólita respuesta cuando le preguntan si Keiko Fujimori le parece guapa: “Es interesante”",
@@ -899,6 +910,17 @@
    "next": null
   },
   {
+   "id": "4a0ea685bfee",
+   "title": "Jorge Muñoz pide reunión urgente a alcaldes electos y Keiko Fujimori ante riesgo de El Niño costero",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNd0J2Ni1GWUtiMXpLekdXTVRnNHVmSk84SFBEYWFRcm1DRnVZVC1tSV9LdkF6SVhGNDhqX2lYR24zT04yU0NNZGduNkQ5U3BJMzk3ajBwMk9RUkRlck43U2ppVTRJcW11OVg4UHFxUkJ3X1NWbExuamswT0UxdklubmdNb2stOEdOMW9HU3R3aG9NeVhCV3hTZ2szT2FOU2JnRnpzU1lEa1pDa1V1ZWpWaE1QYkFYSmhKdkp3Sm5NZEdXeUd2VEctWlNyNjg0eV9yWWhPOXBOZkF2TU1wSnpkY0h1MURDQWViN0RhWVlNWFEtSGI2T0MyY2ZxVkIzUUkzOGNTbERZMlp6bXhOb0VvdTZqVjFZUG1VS3pNdUdDR0U?oc=5",
+   "date": "2026-11-28T20:20:21+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "76c571f276bb",
    "title": "Keiko Fujimori anuncia decreto para que Gobierno central maneje los SARE",
    "excerpt": "",
@@ -935,7 +957,7 @@
    "id": "7fcd8c704d8c",
    "title": "Keiko Fujimori anunció que solicitará destinar donaciones de Gobierno chino para El Niño a la compra de maquinaria",
    "excerpt": "",
-   "source": "RPP",
+   "source": "RPP Noticias",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTGJhMm40WFhqV1duMjQ0S1RhSk95RDcyRDdTbmtjSEZTbGFIRk5Xc3JlQk5ocE0wUkVtel90MC1EMEQzLUw0a2tXaUtJVU9mSktVLS05WDIzcjFTQVU5UjRTOHFSM01ySzF5cFVQSjkxeUI5VE1OXy03V1o2ZU9RYUVKSGdoSHZPbnlndVp5SC1GcmJReWNpemUyeWljMDV6MzJ5bTNua001ejBYUE1IZk9oR0IxZjJTZVE3QjhGMTFsbDJMdVJqejEwUU1aQXhOcnk0Tk9DTk11ZTVSOV93dVpkY0QzUmxhdjJZcG9wU1VOOFFaaWc?oc=5",
    "date": "2026-11-28T19:55:41+00:00",
    "state": "posando",
@@ -1171,28 +1193,6 @@
    "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1h0eVdGMmJFMVFUTlVHZGtHRWstYXVfczEzMUl5V0hDWk1Ybm9oU25DbHJvOTFnWlRKS0xldW1yZXVQdVZwaFNaV0dPWUJSOEVpYXVQNkdTQXdGU0JFODY0SWVVbUM1bkVFQ0t0R0hxajRPeVlKZkVJT09IRVNrNGlzT2gzTDY2Z3VjSFNlejQ0NEY1QXloZGZhWllFWnM?oc=5",
    "date": "2026-11-28T12:05:01+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "dee8e1036c05",
-   "title": "Entrevista a Alfredo Ferrero sobre la gira de Keiko Fujimori por Asia",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVFSTDhvVDJ2SXJfRmo2MHZ3aTNheGdtUEF1S1I3RjVzc093WHotRUZwS0hGdXk3a1BxaF9TbjJOUDdpb01JWktPdFZtRy1MRHZZV1c0OHJpb2dsVnRlZzl3M29mVy03elNXd21zZU1XVTdDS2hZVGV1ZkZVSnk1TklWeGNaWUJ4YlR0ZVN4NWlaOE85c0lwS1QzZ9IBoAFBVV95cUxOVzdKdnNQcTJ4RFNfaFRlOXJLZU9RYUVqVXdud2hmdWdhNzltRWx0UXVsX0VZMUtaM2lLOVBVaVJPUTlsTGxRRnJGbXJRbmM0RWUzOFRwTXZQN0NEQkhuLWRkV2RraDNka29iZ2kyYjF2MjNmTktsdlBSSi10R2JsTl9vcFdaU0V4djE0QVBpbF9GX1pVWl9NMXlkX2pRUWhY?oc=5",
-   "date": "2026-11-28T11:46:52+00:00",
-   "state": "entrevista",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f7f215cf7e45",
-   "title": "Presidenta Fujimori: Perú y Bolivia tienen muchos proyectos que los van a beneficiar",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORlBMWE1hWE45bXJES0tqVXhDRkhzbGJHaEh3V0Z6aUJQSW5HSnhRMDJHZVVxd0YzMEVFeVhObGVGM25zRFVXNFF5SmZiNnY2Mncyc0xPdWpIZ0tSZXVxN0ZnblRpV242WkVlVWxCZDhPaGQ5X1ctQ01JNVFjd3ZWTWxDNmZKSHRjV29fbkhGcm4tRlhyVS1wSWZvQVJDQjhqMDdSS2pmODUwbm9KSXZnMnVONHk5UE95N0VvRFFqVmR3YU9H?oc=5",
-   "date": "2026-11-28T09:40:29+00:00",
    "state": "posando",
    "place": null,
    "next": null
