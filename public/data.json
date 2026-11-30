@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:37:12.814946+00:00",
+ "generated_at": "2026-11-30T20:19:39.943434+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -803,6 +803,17 @@
    "next": null
   },
   {
+   "id": "f6eec9ff6dad",
+   "title": "Keiko Fujimori tras visitar Piura: “Hay muchas familias que han perdido todo”",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUJNSGoyM0ItZUZtN2NxMjBDMkdmZko4OFFjaWVBNlV4WjREOS1jc2JtNFRuVWpSWm10NUdLRHZmX3pteUl5M2o2UmZQWExudkh1VF9jRGJrdTI1dUxhUVY5VkFEUDl5bm1BS0ZwaC0yVlpicVRobUQyMlBBRC1YSDAzYl85MnVTX0h4b0VGZFF2WnlBVW1rWHA1QkpSTUhLdzhUVw?oc=5",
+   "date": "2026-11-29T20:46:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "3468946905ce",
    "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori y ministros supervisan zonas afectadas por inundaciones",
    "excerpt": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso…",
@@ -1196,23 +1207,6 @@
    "date": "2026-11-28T21:04:56+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "896c91763cb0",
-   "title": "Keiko Fujimori armó un show mediático en Piura y generó malestar en población",
-   "excerpt": "",
-   "source": "Crónica Viva",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXhBbmVuQ05VQUdGTy1yczNvcHNhcDlxXzYzQTFrcC1tRVFkdEFVYndRUHgtX2l0RkpXRktyUXg3QmZyTzl2b2Zwa0tiTGVEV1ltbDNNUlhvNE5mNEZfejZnN2NiZUJuM0JHYUxvYlkweFpXRHZMZmg2SldzUk5uUm9QYTA4M2RYQTdOVGJQbVk4REx3SW1OWEdB?oc=5",
-   "date": "2026-11-28T21:04:56+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
