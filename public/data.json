@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T07:30:29.659109+00:00",
+ "generated_at": "2026-11-30T07:51:24.466301+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -105,18 +105,7 @@
   "source": "Gaceta Perú TV",
   "date": "2026-11-30T02:09:41+00:00"
  },
- "next": {
-  "place": {
-   "name": "Piura",
-   "lat": -5.194,
-   "lng": -80.632,
-   "abroad": false
-  },
-  "source": "Revista Caretas",
-  "date": "2026-11-28T14:10:13+00:00",
-  "title": "Keiko Fujimori viaja a Piura y anuncia bonos para afectados por las inundaciones",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0YyOEZ3dXRzSVpyNmNOTjBWOWpleC1wMnZ3YkpfNnlOMWxjbTBKV3p4YUp6RkM5RE1wNWFJeFhVS29lcXdWbWsweGJybExQSS0wZ0FQZ0h5dk1sendYWHp2VS1JT2VzTXh3SVdlWTVVYWhFSkk3MHl1VHU4ZzJUWVVOSHFhYkluX0lubFp4T3VRenJ2QWtGV1dNX0tjSHc1UldCakhBeFhYRE80SEE?oc=5"
- },
+ "next": null,
  "counts_7d": {
   "transmitiendo": 4,
   "entrevista": 0,
@@ -424,6 +413,17 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT0NzdFdmQy1NU2RrX0NUeVlnZEtObW9zZnBIOTlQVGtpSS1haVJYeXBjTzg3emJ5NU5hTF9wVEM4akxxQzFHWkUwdWlpX2t0QlhBUHVQTWNqckJwQWJPWmdzMngybUVMQm5abzBIVW9lNWp2c0NJbmM0VlNlZUZ6X1pyR0IwRkRvZnNWSmYyRkRZZVct?oc=5",
    "date": "2026-11-30T01:57:56+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "b710e250adc3",
+   "title": "Keiko Fujimori supervisa atención a damnificados y entrega ayuda en Castilla",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWktqZV9Zcml6bkZNbEM2WkdQNzhqUWk0U1lEeDBybTlkZXFhNDUzODdEZ3pTdDJzeGNwRm10TFNYc3RmUVdiaGlJaXViY2dZb0cyX2N2TERXbHRWZXFCU3c4YjNuczFrdU0zaE5ySTZ4MzNaSl94N19NQ2dncEZ2NmwyQmVWaGQtdkt5VDNpUE01VVl2TkNnZkh0YXE3RHRDTjlHdFJrRkFER2dObW5lc0U4eVF3TjNlQ0M4WVNIOWdBckRoUVc3Qm5naWNmaEJNcUNjSWRzMDFnMDZJaER4SHllbE1Eam1VRHkxUGJKNE5JZG80SXc?oc=5",
+   "date": "2026-11-30T01:38:27+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -983,6 +983,17 @@
    "next": null
   },
   {
+   "id": "52c763694cef",
+   "title": "Keiko Fujimori plantea destinar US$14 millones de China a compra de maquinaria para emergencias",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNHRuWGdDOUxSZi1JNHJybXQ2R3pQemRjV0dxMlZyVnZDUlNQdmcyZkZLeHpCVUFGM1ZVTndlNlJZWl92M0NzWF9JMG9uTW5XeHQwSHl2eDdpemZTUUotTzNvZ0hpWnY3Q3lqS3FfQ1U5c2FJTUFSU2pGRXVWYlUxNzJpRFRNb0dKNzRJTnVqNjR0VmM3eWhkVzlta0V1VTFYZG42aU9Ga1piU3FDaHh5Q2dVVFEwVGYyVXplZlg1ajVfRkREUnRlY3c2N2gwMy1hWTFlY3pKRlNucFF0a0hlalA2U0hZNnhZbC1OemI1cmJXQXlsVHM4UlpxQ053Nkd5Z0lTZmE4TjRuMDQ?oc=5",
+   "date": "2026-11-28T21:03:22+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "41b30364739b",
    "title": "En su segundo día en Piura, Keiko Fujimori supervisó áreas afectadas por lluvias en Chilcal",
    "excerpt": "",
@@ -1075,7 +1086,7 @@
    "id": "7fcd8c704d8c",
    "title": "Keiko Fujimori anunció que solicitará destinar donaciones de Gobierno chino para El Niño a la compra de maquinaria",
    "excerpt": "",
-   "source": "RPP Noticias",
+   "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTGJhMm40WFhqV1duMjQ0S1RhSk95RDcyRDdTbmtjSEZTbGFIRk5Xc3JlQk5ocE0wUkVtel90MC1EMEQzLUw0a2tXaUtJVU9mSktVLS05WDIzcjFTQVU5UjRTOHFSM01ySzF5cFVQSjkxeUI5VE1OXy03V1o2ZU9RYUVKSGdoSHZPbnlndVp5SC1GcmJReWNpemUyeWljMDV6MzJ5bTNua001ejBYUE1IZk9oR0IxZjJTZVE3QjhGMTFsbDJMdVJqejEwUU1aQXhOcnk0Tk9DTk11ZTVSOV93dVpkY0QzUmxhdjJZcG9wU1VOOFFaaWc?oc=5",
    "date": "2026-11-28T19:55:41+00:00",
    "state": "posando",
@@ -1164,39 +1175,6 @@
    "date": "2026-11-28T15:48:19+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "6526a1bd2a6f",
-   "title": "Keiko Fujimori viaja a Piura y anuncia bonos para afectados por las inundaciones",
-   "excerpt": "",
-   "source": "Revista Caretas",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0YyOEZ3dXRzSVpyNmNOTjBWOWpleC1wMnZ3YkpfNnlOMWxjbTBKV3p4YUp6RkM5RE1wNWFJeFhVS29lcXdWbWsweGJybExQSS0wZ0FQZ0h5dk1sendYWHp2VS1JT2VzTXh3SVdlWTVVYWhFSkk3MHl1VHU4ZzJUWVVOSHFhYkluX0lubFp4T3VRenJ2QWtGV1dNX0tjSHc1UldCakhBeFhYRE80SEE?oc=5",
-   "date": "2026-11-28T14:10:13+00:00",
-   "state": "posando",
-   "place": null,
-   "next": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false
-   }
-  },
-  {
-   "id": "c82d5fa5cdd7",
-   "title": "Keiko Fujimori anuncia bono para damnificados por lluvias en Piura",
-   "excerpt": "Esta noche, la presidenta Keiko Fujimori llegó a Piura y anunció la entrega de bonos a las familias damnificadas por las intensas lluvias asociadas al fenómeno El Niño.",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/politica/keiko-fujimori-anuncia-bono-para-damnificados-por-lluvias-en-piura-noticia/",
-   "date": "2026-11-28T14:07:34+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
