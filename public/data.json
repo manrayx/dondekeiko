@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:05:53.578282+00:00",
+ "generated_at": "2026-11-30T22:26:59.414621+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -1055,6 +1055,17 @@
    "next": null
   },
   {
+   "id": "69fbc84b3f60",
+   "title": "Keiko Fujimori y Rodrigo Paz abordaron acuerdos...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeXJhM2NLTXp4Z0QzaEdfZGJOd3l4TjhTNWk5aHAwVVM1dW44bE12d1NhZjBOeHRqNXZpTTJ1OHNhZGdoQndjTnoyNVNVQTU4Tks5REhvTXVRLXVnN1ZoMlZpck94Ti1NQTBzU2JURUxXNS14WUpfS2YxMjFlWjFybjdzTzVWNFlGUW9nNG9GaHd1TTNVSVBRZ3NBWF95UWJTSkpEZXZmaTVoaEdJdlNxYV9ucXhpcFhUcGfSAb8BQVVfeXFMUENTNUw5MzVRYTRYdFBNX2t5bmkyNHpYUmJsamk3REtrYjRvS3RHUVJSQ3NBT3RBWDJ0Um95aDlhdHVQLXlxeTVFTHdaS21TWDRPdVBLdEZ5R2o2R0Z2UGduREFhTHdmWU9mS0xsdEdLek1hMElKT1BqMzBHc1ExZHRqYUlhYUlaWXVwNmhWNTU4ZUpKbklIZVJFNUZUVnMwYUFzdXdXdVM4dEhOYzV2dFN0azhlVDRxUkRPSkVVaUk?oc=5",
+   "date": "2026-11-29T04:53:09+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "bdab0e7b5b12",
    "title": "'Bonos para familias afectadas': Keiko Fujimori llega a Piura y supervisa labores de rescate",
    "excerpt": "",
@@ -1189,23 +1200,6 @@
     "name": "España",
     "abroad": true,
     "city": "España"
-   },
-   "next": null
-  },
-  {
-   "id": "cec94fe912a0",
-   "title": "Keiko Fujimori anuncia decreto de urgencia para centralizar equipos SARES de drenaje en Piura | PERU",
-   "excerpt": "",
-   "source": "Gestión",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYnB1R3gza0h5MnFNc2k2b01iTmV2aDZDT2xEb3dDUjYxY0owZTRIRUJET1IyM0dNNTdnUlZSUmlfX0ZnNWRUbVhLVmdpb0hrb3g4V01tZkZtcDY1Ul8tNWt4WDdsVldHMG9aY0hWR1FOUzBQUFlUM1pKaGJpNlVrOTFHLXFHejRuMzlZanJKSGl1RVVWOVZ4M2RtakM3bU15Z2UtUmpMTUd2dWJPVzJKM2lzT0JTcldUSTg0MG83bmtlOWtnX3ZrNWQ4bWhnR0pC?oc=5",
-   "date": "2026-11-28T22:25:30+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
    },
    "next": null
   }
