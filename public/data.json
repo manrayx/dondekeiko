@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:29:23.627393+00:00",
+ "generated_at": "2026-11-30T17:51:03.420953+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -393,6 +393,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "5bdd46f6b618",
+   "title": "Fujimori: inversión de US$ 72 millones en parque solar de Ica beneficiará a 230,000 familias",
+   "excerpt": "La presidenta de la República, Keiko Fujimori, destacó la puesta en marcha del parque híbrido Wayra Solar, en Marcona, Ica, proyecto que demandó una inversión de US$72 millones y que,…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/keiko-fujimori-inversion-de-us72-millones-en-parque-solar-beneficiara-a-230000-familias-noticia/",
+   "date": "2026-11-30T17:50:56+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "a683c5823142",
    "title": "Keiko Fujimori inaugura complejo híbrido Wayra Solar tras inversión de 72 millones de dólares",
    "excerpt": "",
@@ -437,7 +448,7 @@
    "excerpt": "",
    "source": "radio uno 93.7",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQelIycDNQdU9kTnFMQ0d0aGU1dU54QkFxSXhxeEhGemFJdHhHMVB1dEFoaEhpYWtXb3NRNl9oQ3RLeWd4bmtqQjZBX0ZiNEgxdUdRMzZjWDNpeTlPSHB0dVJ1VjN0MXFoQkktWUMtdE1XLUNTQnZYWXpja2MzNzZzWjZDbFNDSjhuUXZ2dlRxb1B5QnhZd3ZtM3p2SC1rSkhnLXNrMkRKb25wUQ?oc=5",
-   "date": "2026-11-30T15:20:29+00:00",
+   "date": "2026-11-30T15:21:16+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -626,6 +637,21 @@
    "next": null
   },
   {
+   "id": "ac2e99923a50",
+   "title": "Keiko Fujimori felicitó al Partido Popular por su victoria electoral en España",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTWh1ZVRmbko3eHd3YjZxc1JCZ3dUZ3praUxGOHFyN3VacDE3R2d0WlFPTVJRVTNrQ2FremY1RjFma0ZDX0JTZUszbTgzOXZoYm5samFSYkMwYm5FWERWeUI3eFB5aXg5RzNvdGt4ZTBfTkI5NDBMSm1UT1RsNDhJRHctWTZfM0VRNnh6Wll1ZGhWZ0xaZlpQc2F4bkdub1BPc1pEVkQ5RHV5N0tFNUEzc2xhQ0pmMk5QejNjT9IB0AFBVV95cUxOS2ZSeEl1ZHR1VHp0RWlXZENQOVlhS0xZdEtlOGZneXZ0dmZMMXFWY0NrSEFMOFdSWU96cm1xZGlsczhaVG5icWlrTDRnM3g0Q0dETTlfV19PcWZyY0Q4aERJSjRUckl4LXBDRUdMZDZOSnl5NVRkS3RncVlkRUZyN1p5VUIwNHY5VEItdUZpMU1PblNLVkNSZ3VCOGVoVUxhQlZhVjhaeHlBaDB4WWNqX0dzTHlWcHFqdU9wcEQ2Q2xkUTBNeFIxMUV5aHBhczgw?oc=5",
+   "date": "2026-11-29T23:18:53+00:00",
+   "state": "posando",
+   "place": {
+    "name": "España",
+    "abroad": true,
+    "city": "España"
+   },
+   "next": null
+  },
+  {
    "id": "133750f054e1",
    "title": "Keiko Fujimori felicita a líderes del PP y Vox por resultados electorales en España",
    "excerpt": "La presidenta Keiko Fujimori felicitó a los líderes del Partido Popular (PP) y Vox de España por los resultados en las elecciones generales en ese país de este domingo 29…",
@@ -755,6 +781,23 @@
    "source": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWDRxSTZISnNXMzFRS0RDWG12Tlo4VGZrR2dtMlZYTjdwdjRpY2NXNndJdld6T1RCV0VSek44T2RMaFVZY2lnbThDSEF5Sm11Y05jb29LUUZSUU5IOVFNRTlsa2h3NHJQTlVJNm5fVU52VDVleWZTU2RfNFVaSlpTaGNWcXU3c1FXb25UZUhHejFhMG5QaENkZktfeHk4akZ2cVJ4VU9RM1hfMWQzWUx5cWJGaHdnOERnRGE2N3pNTFZGTHNZMmk2VWVRYldyX0dqQ1dkaDJWa01UbjlzVmVyeENZSDFER08yRG1pM2FQZ9IBigJBVV95cUxOaDE3bV94YXJPTWtiNzhEdE9xNUlkWG1TSFVMeWdSeEl2eDRlRVpzYVZWaWk2cWZpcHhmZE4yOU1lMjFxY2owaXg5OHdsb0JmNE5zWEZPVml1YzBLR3N2UVBIYkttRmhVLTFMZndqbWs0TkFBVEJnNGNOdzVEdURpVHRPY1VFcjZLQVg4aWFnWERQNUU2RTZWekNXbXpzZEQ4V0pJaHVMa3dYVlVoNXJCX3NEZGdfaGxHMjJsbmwyUGFvZEVDQkNvY04xclZzQVZyQXFkbzhUVkZNam0ydGFTdUt1cVYwZFFVQmxBcElmRTFJTmVpTnZFLXhNY0ktcFlnRkczOTdkX0lpZw?oc=5",
    "date": "2026-11-29T12:32:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
+   "id": "bb9d7787fe86",
+   "title": "Keiko Fujimori anuncia adelanto de bonos y nuevas medidas para atender emergencia en Piura",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOThlaVhpQi1GQUpORnNSdEhkUzdmZE5Pc0drMWhXSFFBTjY3R0tSUnl3YmhOY2NHMEN3RFA4OEdhcV9zbVpBNXM5Z3prNVJKLU5fd0Q4U3RyN0NxSV9XdnZVd3kxc2N6OWJOUy1wWlNNb01pRTVSSHRDUG5Qc245QW40V0F1LXBJRm9yN0pOQTNDQTVCNUx0UFpUYjhuSFZEb1dabW1WOXByMmJLR3BOYkpBRnRKSG9fX0Z3OHJ3NjdJMTd2WmtyM0JIQzdLcFVKVmYzMTJhSEJ1SWPSAe8BQVVfeXFMT3g2bVRqU283M3NXN1l6RVJVX1ByMjdMUWN0elNDZWVQT1dWc3J6LWEyU3dHRWVLN3BWMTF5bXQzRzlxdEdEZXNhNGVyOGJaeHpBYzlHeGpvMVRNQ3pIdlE0SjVwWUhQQ3pLa25xRWoyQ20xVjlDUUxLSmpKaXJBOWFwQklpWnJ0anZ4YjJXcS1hcHJaNkwtN2g4RUxvcFNoRWVPbC1rbWhOTl92ZDhMakVsVExxX0dCZkFRTEN3VWVmQnNsY1NSdTRQb0k5dW9BbW9QVWZlQTJBaGs2engtdE5jQlFOZGhObG9NM2szT2c?oc=5",
+   "date": "2026-11-29T12:23:00+00:00",
    "state": "posando",
    "place": {
     "name": "Piura",
@@ -1168,39 +1211,6 @@
    "source": "Norte Sostenible",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSktPenV1cHlMaV9uNkctMmxUeWJzQ3NPZVQ2eXQ3dDFBcENmaEQ3V19WeXUxUDJQSDNwd2lSRngtWnZONFN0bldMdUdEM1VCOGJfRGpLdXpHTTBqMDdIVEpndmk3bGdlMXFuc0xzM3RkZ3RWQW9lVVd1cl9mZVp2UGZvWlFxbDZDbldZX1ZIdw?oc=5",
    "date": "2026-11-28T20:07:05+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c4711dd08b20",
-   "title": "Keiko Fujimori anuncia decreto para gestionar SARE y equipos de drenaje: evalúa adelanto de bonos a damnificados",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX3p3bDRwTEhaRWt3NXRWTkZPdDUzSzZPNXN0WG1OSUdmOWU4NWg1RTlONXg4cDVKX0J2UmlqQ2ZaTExsMElEcUk2ZG1pYy1lOWMyenliamJ3QWc4T0c1ckRPWjhoeG5sdjU2dFV5eGhCVkgxOUw5Q2hLX0FQYVh0eWg1VTM2LXlEQXZ4WWhBQlZrUjRSbjdBclAwb3hUUGhpdFhJWGVFY0VfSG5GMDN6QmFzVXZheVdfNk1CSzNoZHp0MGp5XzQ1RmhSR094aEtrZWsxeW5yMjNJRHFx?oc=5",
-   "date": "2026-11-28T20:04:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f2b274f00a49",
-   "title": "Alcalde electo Jorge Muñoz pide a Keiko Fujimori reunirse por el Fenómeno del Niño: \"No puede esperar al 1 de enero\"",
-   "excerpt": "El Enfen prevé que el fenómeno de El Niño costero tendrá una magnitud extraordinaria hasta febrero de 2027, con lluvias intensas en la costa central.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/11/28/alcalde-electo-jorge-munoz-pide-a-keiko-fujimori-reunirse-por-el-fenomeno-del-nino-no-puede-esperar-al-1-de-enero-hnews-2041844",
-   "date": "2026-11-28T20:03:43+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7fcd8c704d8c",
-   "title": "Keiko Fujimori anunció que solicitará destinar donaciones de Gobierno chino para El Niño a la compra de maquinaria",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTGJhMm40WFhqV1duMjQ0S1RhSk95RDcyRDdTbmtjSEZTbGFIRk5Xc3JlQk5ocE0wUkVtel90MC1EMEQzLUw0a2tXaUtJVU9mSktVLS05WDIzcjFTQVU5UjRTOHFSM01ySzF5cFVQSjkxeUI5VE1OXy03V1o2ZU9RYUVKSGdoSHZPbnlndVp5SC1GcmJReWNpemUyeWljMDV6MzJ5bTNua001ejBYUE1IZk9oR0IxZjJTZVE3QjhGMTFsbDJMdVJqejEwUU1aQXhOcnk0Tk9DTk11ZTVSOV93dVpkY0QzUmxhdjJZcG9wU1VOOFFaaWc?oc=5",
-   "date": "2026-11-28T19:55:41+00:00",
    "state": "posando",
    "place": null,
    "next": null
