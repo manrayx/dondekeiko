@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T09:59:59.852966+00:00",
+ "generated_at": "2026-11-30T11:03:30.738393+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -368,23 +368,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "55a6862532af",
+   "title": "Gobiernos regionales exigen a Keiko Fujimori medidas contra el FEN: aseguran que no convocó a Consejo de Estado Regional",
+   "excerpt": "Los Gores también rechazaron las declaraciones de congresistas oficialistas de Piura, quienes cuestionaron las acciones de las autoridades locales y regionales. Los gobiernos regionales también alertaron que la coordinación del…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/11/29/gobiernos-regionales-exigen-a-keiko-fujimori-medidas-contra-el-fen-aseguran-que-no-convoco-a-consejo-de-estado-hnews-676367",
+   "date": "2026-11-30T10:51:26+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "30db63bf314e",
    "title": "Keiko Fujimori analiza adelantar pagos de bonos a afectados por lluvias y El Niño",
    "excerpt": "",
    "source": "Uruguay Al Día",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeEtfUWlGS08tMVVkZGZCVy1tdHdhUTg2UzZ4Snl2bWNOYWt6UERHV3RMLTFCb25NWklKa2dMQWNMcjhLTjlpRjY3bXZ4V1VlZlpzaUUtMDVrakF5OEFwc3NRT0pONS1wMWpPWFJJRVFEbFJkaXhQYXRPN0hkZmtTTEFaY2xDWDRMWExYaTdpZ3hrRHFvNlVRTWRhY3F1cTExN00wNkw0Y0daVUFZM2dZ?oc=5",
    "date": "2026-11-30T03:55:24+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "55a6862532af",
-   "title": "Gobiernos regionales exigen a Keiko Fujimori medidas contra el FEN: aseguran que no convocó a Consejo de Estado Regional",
-   "excerpt": "Los Gores también rechazaron las declaraciones de congresistas oficialistas de Piura, quienes cuestionaron las acciones de las autoridades locales y regionales. Los gobiernos regionales también alertaron que la coordinación del…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/11/29/gobiernos-regionales-exigen-a-keiko-fujimori-medidas-contra-el-fen-aseguran-que-no-convoco-a-consejo-de-estado-hnews-676367",
-   "date": "2026-11-30T03:50:59+00:00",
    "state": "posando",
    "place": null,
    "next": null
