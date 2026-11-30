@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:19:39.943434+00:00",
+ "generated_at": "2026-11-30T20:40:38.957254+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -392,6 +392,17 @@
  "agenda_minutes_7d": 559,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "e5fc1e8d0f5a",
+   "title": "Yenifer Paredes, cuñada de Pedro Castillo, promueve extender el Reinfo hasta diciembre de 2028",
+   "excerpt": "El texto abre la puerta al retorno de operadores excluidos y despierta cuestionamientos por un eventual favorecimiento de actividades ilícitas, mientras Keiko Fujimori se opone a la iniciativa",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/30/yenifer-paredes-cunada-de-pedro-castillo-promueve-extender-el-reinfo-hasta-diciembre-de-2028/",
+   "date": "2026-11-30T20:29:38+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "b0cb4d68ee76",
    "title": "Presidenta Keiko Fujimori inauguró primer complejo híbrido de energía eólica y solar del Perú",
@@ -1196,17 +1207,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "a4f7175c7cec",
-   "title": "Piura: Keiko armó show mediático y genera malestar en población",
-   "excerpt": "",
-   "source": "Crónica Viva",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXhBbmVuQ05VQUdGTy1yczNvcHNhcDlxXzYzQTFrcC1tRVFkdEFVYndRUHgtX2l0RkpXRktyUXg3QmZyTzl2b2Zwa0tiTGVEV1ltbDNNUlhvNE5mNEZfejZnN2NiZUJuM0JHYUxvYlkweFpXRHZMZmg2SldzUk5uUm9QYTA4M2RYQTdOVGJQbVk4REx3SW1OWEdB?oc=5",
-   "date": "2026-11-28T21:04:56+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
