@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T05:21:45.302583+00:00",
+ "generated_at": "2026-11-30T06:05:15.980653+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -379,6 +379,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "30db63bf314e",
+   "title": "Keiko Fujimori analiza adelantar pagos de bonos a afectados por lluvias y El Niño",
+   "excerpt": "",
+   "source": "Uruguay Al Día",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeEtfUWlGS08tMVVkZGZCVy1tdHdhUTg2UzZ4Snl2bWNOYWt6UERHV3RMLTFCb25NWklKa2dMQWNMcjhLTjlpRjY3bXZ4V1VlZlpzaUUtMDVrakF5OEFwc3NRT0pONS1wMWpPWFJJRVFEbFJkaXhQYXRPN0hkZmtTTEFaY2xDWDRMWExYaTdpZ3hrRHFvNlVRTWRhY3F1cTExN00wNkw0Y0daVUFZM2dZ?oc=5",
+   "date": "2026-11-30T03:55:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "55a6862532af",
    "title": "Gobiernos regionales exigen a Keiko Fujimori medidas contra el FEN: aseguran que no convocó a Consejo de Estado Regional",
    "excerpt": "Los Gores también rechazaron las declaraciones de congresistas oficialistas de Piura, quienes cuestionaron las acciones de las autoridades locales y regionales. Los gobiernos regionales también alertaron que la coordinación del…",
@@ -450,6 +461,17 @@
    "source": "La República",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTGVScmx5NWFvUGUtUDFHOUJoZXozVUF5VDg1amNLS3hNWGRMbkszclVlMlFYRmszX2ZhNlp2MXFwZVhrSG14MEhmY2NoREQ3enBpekY0TmpPREVhbTBBd2VIWE9lOFh5RC1rYk42SHlpcTZVUWh0RzV2S0FLR19nZjlvTVJJYkZ3bDZzTnF2N1VwRGZUUHBpMHNJZUFYOTc4WWVPSzc5MVN3QVJvMmdVa0p3LV9lT0xJcXBWMFRQTERSSE5oOUU3MVhZOWxBa3VXRkdmcjlHeTF4S2FkZEo0aDRzUFlTOTNUNmxZNERRbnF4dVJm0gH0AUFVX3lxTFBMZVJybHk1YW9QZS1QMUc5QmhlejNVQXlUODVqY0tLeE1YZExuSzNyVWUyUVhGazNfZmE2WnYxcXBlWGtIbXgwSGZjY2hERDd6cGl6RjROak9ERWFtMEF3ZUhYT2U4WHlELWtiTjZIeWlxNlVRaHRHNXZLQUtHX2dmOW9NUkliRndsNnNOcXY3VXBEZlRQcGkwc0llQVg5NzhZZU9LNzkxU3dBUm8yZ1VrSnctX2VPTElxcFYwVFBMRFJITmg5RTcxWFk5bEFrdVdGR2ZyOUd5MXhLYWRkSjRoNHNQWVM5M1Q2bFk0RFFucXh1UmY?oc=5",
    "date": "2026-11-30T00:33:04+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "b6c1308532dc",
+   "title": "Keiko Fujimori felicita a Alberto Núñez Feijóo y Santiago Abascal por sus resultados en las elecciones de España",
+   "excerpt": "",
+   "source": "El Universo",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOHFQLWphUDNFaWRpYXQtUDBLZWp3RmRVNlJMRDRWWThUem5SWXg5ZnRWcVdTak1FRHp6WjJjR0JIdUNNVmxyaUNTVEk0a1RuZ19MQVpDLVRZVlJnQmc4SEpmd3pOZkZmZjRLY1dvdzY1YTFubzlDaGF2akRQRmFVZ0p3OVJuRmdTNTQ4eTBuYlRPZHNKOUlyUUQtcUV6bVkwTDdvdEtGUDFoMFlITWNBSTM5OHpRblVuTUdBV3h2N1FYNFN0VnJaYVpVdW03NkYtRW81cThmMTNhcmpOaTlfUVIyVjNibVJrd25jdG1IVF9aVWJqcXNMZVBCNVFpSFJuYXBr?oc=5",
+   "date": "2026-11-30T00:33:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1179,40 +1201,6 @@
    "date": "2026-11-28T13:25:48+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "e77d1fe490a9",
-   "title": "Keiko Fujimori promete bonos a damnificados por inundaciones en Piura: lo que falta definir sobre entrega",
-   "excerpt": "",
-   "source": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxON2tpVkdRaTdERlpPdGMzVHNKX3pXV2piRXF4TUFLOGYzR0NucFZQU0MzNkhObU9JeWprdndQTkJzVzJZdFlrTGtFcmlWLUI2U01LY3pqaURDM29LX29qblJKYTFOekczdDB5blROd3NqOHEtQVprblZXcmxsOUc3dU5ET24yY3RzSU5wNk1pbFkzaGpTRllZREtlWWg3Q1lRLW5UUm5DOTltbUhtQk12aFMzcDFaV2JqaFZCUHhyV3pVSlY2TXZvc0oxcW1QWHhxczBnNG9lREVtUy1kMG1BeUl4SFNVSHpfSy04NEhIWEE1UDl6WVAybHAzY3lWMWlHUHpZUXZ2M3VRUEhJeGNsRXhUaVNfcmVyb3EtSjA0dHNFQQ?oc=5",
-   "date": "2026-11-28T12:41:57+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "1978de09f5c7",
-   "title": "Keiko Fujimori llega a Piura y anuncia bonos aún en planificación: “Ojalá que la lluvia pare”",
-   "excerpt": "La presidenta Keiko Fujimori llegó a Piura para supervisar la emergencia por las lluvias extremas y anunció bonos para las familias damnificadas, pero estos aún están en planificación.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/11/27/fujimori-llega-a-piura-tras-lluvias-extremas-y-anuncia-bonos-para-damnificados-es-realmente-un-meganino-hnews-570321",
-   "date": "2026-11-28T12:40:11+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
