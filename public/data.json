@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T11:12:23.438570+00:00",
+ "generated_at": "2026-12-01T14:02:54.106648+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -393,6 +393,17 @@
    "source": "Congreso",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYUtTVVJfQTlsdGpXWkUwY2Mta1hNVTRFN3JRYnhRN3RlRE45ZmpxekFxNzhfbHcwckozdm0xa3Uzak1UeE5VeGJJT253NktNWlFpTTR4MzRVQmU0Wk14eFRvUmI1WTdYTzFfdGRmX29tVERnaUJTdFU4WjBCWTdaZktONEdLQ2sxY1pFV0VNcmJfUHFqcEVvMkZTNUw1TnBIT0MzQlJsR2Znd1FQRHY0QVdHRFlJa1RIdGRRT3p4SkVfYmRfNC1BN0w2NGZvMDQ?oc=5",
    "date": "2026-12-01T06:27:11+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "6aa1b1908000",
+   "title": "Keiko Fujimori se reunió con empresarios de Iberoamérica para impulsar inversiones en el país",
+   "excerpt": "",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRkUwa2xjSXEtMk4wTHZNa3ZCOEp5RUprNjMzSzZTUlJGUFQ2bjQ4aE90OTBrdU9XZjZMVk1kVWhfM0FEb3lTeTBPODVWWUJTS2pYM0NVS2lDVkE5TFpOWW9sZUhhelBsakd4UFhJQ1ZGalNsQWUydFp5cDJNZzZOb29kaWlnQlQ1cVBqbnFMamxtSGFQMy1hV2U3TWRDdDc3VEVaR1NNWDRieUl3WXJqZG9POFEwaEpHZnZabGZCajhQMFJya0gxb2RtQ0Z2aW5OaHlydGtublVUeHFLdmtYOXI4QdIB9wFBVV95cUxOM2xCTEliQjFvcW81YVQwWUpkSzNpbG1MU21zWWhubEhvUXFzUThRanBtY1hLbF9qWFBoMGo5d2hEalREYWpsd2RraEdqZ0hEOGhJSjdiOFhuMEgxOC1fZ2hTcWhRU1luX2VDelNIV1RoR2N2ZENud3drWWt6bTNpQV9wTW1wOUwxa3prRmRqYjVtaEdMZ3Fmb2lScDg2OTBtUVl1eEhoRHpMVWtpVFM2bWc5aVdmVF9mX19rVHFOcnZjV1ZiNWtYQ2syX3NNdHo2TGU1VlZXNEFCZU5CMjMxT0hydEE4b1Z1M09jV05sc0MwZ3kxTXh3?oc=5",
+   "date": "2026-12-01T02:27:36+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1149,23 +1160,6 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQzRaRWdfdkdlNDNhVlM5Q25UcmxVcWlfMndrMXU0MHVWY0RieTE1cG1yWjB5VFNZYnRxZWZVSFEwd196YVM2b0EwOUp6T2VZYUtiNVNmTkc0VDI3bEU3bExrVmZwQ3BjSjE2Zzd6aEVId0ZLSGVLR2FMWXEwY3FyY01icldrVFBhN2pFeTRfa183YVNqTjZDeWZoUzJaNndKV2k3RmlHcmpPazRsNkh4bkFwcE1Ob2pCODU2OTNhdmZkaHJJdzJJ?oc=5",
    "date": "2026-11-29T04:51:35+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "2a962c06004c",
-   "title": "Emergencia por intensas lluvias en Piura y Tumbes: Keiko…",
-   "excerpt": "",
-   "source": "Uruguay Al Día",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTEotbHRrVHdvVlMwSFh5X2Vkb0VGNWxLWklLVVNPaDJJSk41RmRraUFsZjVMeVlWa0hEdG5tSGYyaUlaMzV6LWxaZWxaZTFHZHZRNWJJUjZkVmF5cDZUR0doWVZYYWUzZ25lZVBYTFZXS05md1cxZXFVRUdzdnF2Uk1UU0g4NUo5QmtPSFF3bG5PY1JyU1JPdC1hNkdoQ2tldjRxdVlJSXNPbHA0OHlCWUtMRF9MbVF5WGQyZ0ZtWkFMYkdzUzY4ZjlvQ0h5R2JGSnFLOWhDdmhON1JWYk9YdjZ4VE80MFNTeFVpR1lUT2JtcTBL?oc=5",
-   "date": "2026-11-29T03:57:40+00:00",
    "state": "posando",
    "place": {
     "name": "Piura",
