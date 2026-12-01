@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:14:01.603710+00:00",
+ "generated_at": "2026-12-01T01:38:33.650207+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -392,6 +392,28 @@
  "agenda_minutes_7d": 559,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "203e1f6d7d29",
+   "title": "Keiko Fujimori se reunió con 120 empresarios iberoamericanos para impulsar inversiones en el Perú",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGtPeHdEZlQ2TS14RVMza2JMZHdXQ0xfVmZITi1aUWtaaWRTQ29pNnRDM0ZrUUJTWmVRNjZCb1pDNnM2aHhuYUI4ckxfM3NFS3pIcnRpdGV1Qlhfd0lFakJaNDJDcndHUjU4NHlsOW5HT2R6SzZZTXlrREFuTzhCRUFVcktCclFnOXhrV1Y4bi0xSXJXX0ExbWxEWlRzRmxmQnpJNQ?oc=5",
+   "date": "2026-12-01T01:11:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "40dd60dab9e1",
+   "title": "Presidenta Fujimori dialogó con empresarios de Iberoamérica sobre las oportunidades de inversión en Perú",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcUVKOUFVanhLbGlQT0ZwXzNwS1VpclVGbjZnQUNtQnd0dGR6SFdnOWwtcnVITUVoWURRZDM5bTVydkVPWHJfNzloX0I4bm1DSGYyWFRZNUlnX3d5Wk5VS3A2SzNqSG1RR0ZUNFVJZmhrMHFSV1NneDhsekJlZVlXNjI2UHEyUDEyNkVYclRENERzQXVjS04wOExHeU5GS3lsWVBOS0pFMFdVS3JZWm1jZ1dQUEg5cTZ1Ulk3U1JmYmMzTEZ5dDZVOVlxSTdkWFlUNE0tUTVONA?oc=5",
+   "date": "2026-12-01T00:47:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "9839a8f97dba",
    "title": "Visita del papa León XIV, ¿un bálsamo para Keiko Fujimori a pocos días de cumplir sus primeros 100 días en el poder?",
@@ -1169,34 +1191,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "8749b70c2fd3",
-   "title": "Presidenta Keiko Fujimori anuncia la entrega de bonos para damnificados por las lluvias en Piura",
-   "excerpt": "",
-   "source": "Ojo",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ0ZDMnNieWEwbWRlemhKd2t4TVdUTGs0QWtYdFlYZngyUzMxbUc2Z0x1SzhyUDRkN0x1QmFOdFpNSElOcHlmTnc0enBaYmtOVHFpUWlCRGM4WmQ1bTdOMDlkMFEyN1BrRGVCZVdRek1UWGlJOThNdFV0T1Voakp5Wk9mN0YySVVocVVYeUstOWRMRm1EZ1NDOUZGWE5Fa1c1QUhCbUk0U1hDVGw4dUZLenJIM0ZUTk5mVXRKcEF0ODZzZklFcEdtR3p3S3E1SVJvc2FXUF9WWXNmaTQ?oc=5",
-   "date": "2026-11-29T00:44:07+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "791e0da37320",
-   "title": "Keiko Fujimori al Papa: Que la reconciliación sea el regalo que su visita deje al Perú",
-   "excerpt": "",
-   "source": "Catholic.net",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NDZJY1Zzd0RsRlBJRTRWUmZzTzJwbDNjWmRjaXFYcVdvR1FqaWRBLTlMRnpmNlNFYkdiSEFpYkFQclFVYnEwbUpWOHpPNjhXQUJJODhyemhodXgzT1pnbWJQVzZ3QmJRdTFhWGQ4LXFZc3NEcVE?oc=5",
-   "date": "2026-11-28T23:40:27+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
