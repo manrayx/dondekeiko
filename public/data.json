@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:12:23.404542+00:00",
+ "generated_at": "2026-12-01T21:33:33.876369+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -116,12 +116,12 @@
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVHNkSldGaXdicnZyTGJ0Z0tDUEVNMUFJMXpDazltTVItTnVJYjVqRzV3VWliM1g2ZWk0N1QyMXp1VFQ5LXgyS054NGdpdk92YVNIdWxtOUpjT0NpN0Vta3dXMU1faVgz?oc=5"
  },
  "counts_7d": {
-  "transmitiendo": 5,
+  "transmitiendo": 4,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 54
+  "posando": 55
  },
  "total_7d": 60,
  "silence": {
@@ -375,6 +375,17 @@
  "agenda_minutes_7d": 521,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "946b3641f295",
+   "title": "Carlos Espá sería el primer ministro de Keiko Fujimori censurado por el Congreso, advierte Juntos por el Perú",
+   "excerpt": "El portavoz de bancada, Ernesto Zunini, cuestionó el desempeño del canciller y de otros integrantes del gabinete, y pidió cambios en el equipo ministerial",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/01/carlos-espa-seria-el-primer-ministro-de-keiko-fujimori-censurado-por-el-congreso-advierte-juntos-por-el-peru/",
+   "date": "2026-12-01T21:23:22+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "ffcddc13372e",
    "title": "Presidenta Fujimori visita colegio Ricardo Palma para verificar funcionamiento de talleres tecnológicos",
@@ -1150,17 +1161,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ0FSNmlmV0h4ZlozNE1FVEU3b3ByZ0dkWVB4UUQ5YXAzcDEwTHBXYjVlWnJvbDJNTnlhY29oUk9zS2hHNWVxclFrd2FXRk1BYWVDNVlEc1lycktwd3pwYXYxWkNHRUVFVnFscENpTWhtcDBmV0Y2QUhnNXVmS2tvVGZ2TnplYm9XbFRTRjhmT3IyUk1vTnNoZ09hUjZLemlnRXFCaGY0U3RvUE5KSGlwX2hrdVRNOHNjenJpZHhncnnSAcYBQVVfeXFMTTBLR0ZZbmtpWS1CdHIxLTFrUEJ0alhQN241RGtWYkZCMlNuNU9nXzhZcVo5SGlac2FKaGJlX1hUd0hvRHNTR0tUOUpZZFZVX0xRSkZDY3Y1RkF5aUs5SEY4RWFTWkdwb0JHZU9XdUpWbnZNN1lSN2VnMHM2OUJiajBrWGNsLXFzNEdYMVFOc1BCeEZhRElnMHlCbHZSV3J0ZjQyRE5fTEh4cVZYRklRcS13ZEpzaWU5V2N5Q2lOYzUxSm1tN2xn?oc=5",
    "date": "2026-11-29T06:25:41+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "dec3b25f26ee",
-   "title": "Presidenta Keiko Fujimori recorre zonas de Piura I TVPerú Noticias EN VIVO hoy 28 de noviembre",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcGRmampTMVhuNEdJSjl3UWswM3hENzRRUjVHRXc3Y0RPTDFiX25rZHBjcThxN0tGOHVjMHc1NEhPQTJoVC1tNW5wREVQZWZNcG5rNGNYMm93OFFiSnZiLWxuS0hOaG1JQUl2eDJvRXhFMmZ5OWh3dUtmTkVndEEzeUxZSEdjcEY3cVNLWjZzeGJIY3pXeUt6YXV3c3lGME9nX2xialloSHhwOVNJYWdPQklnNzByOFNCUl9jRlZMd1B0WTZ0cFNWLXo2LXlsZw?oc=5",
-   "date": "2026-11-29T06:01:46+00:00",
-   "state": "transmitiendo",
    "place": null,
    "next": null
   }
