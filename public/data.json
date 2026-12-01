@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T04:29:06.665210+00:00",
+ "generated_at": "2026-12-01T05:12:01.396924+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -370,26 +370,9 @@
     "abroad": false,
     "approx": true
    }
-  },
-  {
-   "start": "2026-11-23T08:43:00-05:00",
-   "end": "2026-11-23T09:21:00-05:00",
-   "minutes": 38,
-   "subject": "Lidera ceremonia de entrega de 14 máquinas donadas por el Fondo General de Contravalor Perú-Japón, que serán empleadas en los trabajos de preparación y prevención ante el fenómeno El Niño",
-   "lugar": "Planta de la empresa Komatsu, Pucusana",
-   "state": "posando",
-   "place": {
-    "name": "Planta de la empresa Komatsu",
-    "full": "Planta de la empresa Komatsu, Pucusana",
-    "city": null,
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "approx": true
-   }
   }
  ],
- "agenda_minutes_7d": 559,
+ "agenda_minutes_7d": 521,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
