@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:55:12.508655+00:00",
+ "generated_at": "2026-12-01T22:17:00.306703+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -116,12 +116,12 @@
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVHNkSldGaXdicnZyTGJ0Z0tDUEVNMUFJMXpDazltTVItTnVJYjVqRzV3VWliM1g2ZWk0N1QyMXp1VFQ5LXgyS054NGdpdk92YVNIdWxtOUpjT0NpN0Vta3dXMU1faVgz?oc=5"
  },
  "counts_7d": {
-  "transmitiendo": 4,
+  "transmitiendo": 3,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 55
+  "posando": 56
  },
  "total_7d": 60,
  "silence": {
@@ -392,6 +392,17 @@
  "agenda_minutes_7d": 546,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "14e35203f33a",
+   "title": "Keiko Fujimori anuncia que este jueves se oficializará bono para damnificados por El Niño",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdVBjX0xXTXp5UmExQlNZV3phMXFzc2JYdWJ6aEllYXVuRVlnbGRabHNmdmZNeGExd0x0eWtFZTJaMG5OM3I0eERxMGwxZ1Z1WDF1VW1jZ1RKbDFrQW8xMkVoNlczbnE2bXRVSU04QWVOOUpIOC1VY1VFRlBfdTVpZGxITFd0TVBjZ2VTZWpMOWZHQWk3VURJWlVSTU0yNmR1SkJXb2NJRHJOWjNsbV93OXAzaHd5ZTllaVlWZmYyYnpnejdocklJQmN0MFhpRHpY?oc=5",
+   "date": "2026-12-01T22:05:46+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "79b346df456b",
    "title": "Verónika Mendoza al Gobierno de Fujimori: “Sería triste que bloqueen cosas en Cusco para perjudicarme”",
@@ -1160,23 +1171,6 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
    "date": "2026-11-29T09:12:45+00:00",
-   "state": "transmitiendo",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "d43a09b61691",
-   "title": "Presidenta Keiko Fujimori continúa supervisión de la emergencia en Piura I TVPerú Noticias EN VIVO",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa25JZ1poV1dFQ2hYVHNBc0xfQ2JFWHFKRzQ4WjhWSk5WekN2Z2hXejMwcXQzbElsZjRtSjdoTGVSQ1R2U2l2ZVJBMGFJZHBjdG1vUVNvNHFBQUlKMVhzbVdZVTlwa19HQ1FvUjVFTEplZzFKbjJDYmRtQjFiMFBSdEM5ZFFwdHJEMDZWTko5VjFiNVIxalZCX2ZHVm84LWJseTNibWNjUTFuQjNncmJ1YkQtRmEwQ1dIbDVPUU1ZcEw5MHJTdkVpWWlzNDRra3ZqTm5v?oc=5",
-   "date": "2026-11-29T07:03:52+00:00",
    "state": "transmitiendo",
    "place": {
     "name": "Piura",
