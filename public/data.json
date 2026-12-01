@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:07:32.851052+00:00",
+ "generated_at": "2026-12-01T20:50:25.980602+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -375,6 +375,17 @@
  "agenda_minutes_7d": 521,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "ffcddc13372e",
+   "title": "Presidenta Fujimori visita colegio Ricardo Palma para verificar funcionamiento de talleres tecnológicos",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUF0UkxlejQ3ZDlOck0wVmQ1MUMzdFhRZWc0Wkp0eG1PUTZ2VGhVajByZWF1WnU4cDZsSXpuR0ZyZ01fZ0hJZF8wVTZvTzg3OXJLYUpHYlcyeEJzTGltdlJDV29HYVA1NHRibzVEaG5Jek5SMng5TjI2dVQ4aEkyM1MwOTVISGNpVDdWNjBDRnc4WFNwOFM1RWRNbTFZVFJRcGd0MUlvM1llV0U0dC0zWEtZdUFXS1p6ektROXdGRGQxMjQ?oc=5",
+   "date": "2026-12-01T20:18:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "791e0da37320",
    "title": "Keiko Fujimori al Papa: Que la reconciliación sea el regalo que su visita deje al Perú",
@@ -1151,17 +1162,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "f414380c4ffd",
-   "title": "PIURA: KEIKO se SUBE a un BOTE y RECORRE las CALLES INUNDADAS tras fuertes lluvias | Trome",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbmVKNDFGbUlnaVlyZnVxX0RSWWt6T1dyZEdNeUFvNlJKRGdlaExBMXZkMGxGQmJpODRSckp3MmtJSkJfSjU0aU5HMk94b19sMDN2aGtVcFJrc3k1MTZNb2FaSW1lcXdHN1Z3OHRyRjFrTm15bFVYYXhGRVhDcGs2bnU4M1dtTU5TVW5uRGNOdWlFZ2h3MHZFVVVSeVZBdmhzRkpsMS16cWd4c3NtTnhWeFA0WWNQTDNTMldqMUdaTHIwTDhL?oc=5",
-   "date": "2026-11-29T04:55:48+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
