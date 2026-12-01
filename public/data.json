@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:51:30.957866+00:00",
+ "generated_at": "2026-12-01T16:12:37.749069+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Ica"
   },
-  "source": "Infobae Perú",
-  "date": "2026-11-30T21:30:02+00:00"
+  "source": "Infobae",
+  "date": "2026-11-30T21:30:00+00:00"
  },
  "next": {
   "place": {
@@ -500,9 +500,9 @@
    "id": "bdc456d432ef",
    "title": "Wayra Solar: presidenta Keiko Fujimori inaugura en Ica el primer complejo de energía eólica y solar a gran escala del Perú",
    "excerpt": "La planta de 94,22 MW permitirá abastecer el consumo eléctrico equivalente a 230 mil hogares peruanos y evitará 44 mil toneladas de CO2 al año",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/30/wayra-solar-presidenta-keiko-fujimori-inaugura-en-ica-el-primer-complejo-de-energia-eolica-y-solar-a-gran-escala-del-peru/",
-   "date": "2026-11-30T21:30:02+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeW81ak9BSkJXZzhKbEdoalRqdG1TMGpENXJ2dDRXUGJEZklmNDJzQXVtenFicUpXNEpQbzF6Zjc0UG00blRERW9xWU52NnFTQXdITEZ4N0JwWW1QYkFzWldxUWkyZUx6RjBuQVZhQXl3TFRKTG1DaHE2dElOakgyRUNDNzRnbGU3c21HajhYTUV0SjBoY2s3U3dnMkpybmMwSEFUTWdheXRiZXY3UW5hMkhTc24zeHF1c2lZTmtHYlJfVDhteVNLbWp1a0p2dW1EVGVfaGtiVmowQ3JHLU9VbUdsYng4SDJuOUlPTmNDaXo2UVFC0gGPAkFVX3lxTFBzdTdiUjFINGZjN3hid1BhYklQZ0ZSQ3RFT2RqZVBsZzlraHRRR29qei1vZnFsakptdnUtOGlwNVNWTTQwTmlBaVh5TzZkQ2dsM3k5YXc1YUw0aUtSWng3OGlBMGdqUXkwQzNYSkljTUFXenZ0SDlKUEd0TDM4enBHb0d5Z2RSMWtZX0RrMG5GdWtSQkRHWmljaU0zUWRYd2pLYXY3SmFuR1M2NEMyZFEyN0doRkJYN0ZNVWtBZlpTU1FTWnZpWW1nd3VSUjZJal9aNjlEWkRUcnI0REg0ako1RUJVUjNLUWNyajRmeDBjSnV1ZDFsbFp5S1lzUnVCT2lUV1BxZjkwOGZrcnE0aE0?oc=5",
+   "date": "2026-11-30T21:30:00+00:00",
    "state": "posando",
    "place": {
     "name": "Ica",
@@ -510,6 +510,23 @@
     "lng": -75.729,
     "abroad": false,
     "city": "Ica"
+   },
+   "next": null
+  },
+  {
+   "id": "e6fc17a1e851",
+   "title": "Keiko Fujimori anuncia que mañana se conocerá quiénes accederán a los bonos por lluvias en Piura",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU2QzYmlMNDI4N2Exa1pCM3Vac0RrMkhNSVY5cWtYWGU3MTJleFJyR25lZEUtRG1uRElRa1JzbFJ1RVFqckRVRHBXa2VrUk9PdHBuTTRSQnNjenU2S1lfT3R1ZnF6WDlROUk0bjJmVF9DZlZFaDVWZ25WRktUdXBhbEFMNVZuTmptQW5JTHE4d1hMVWxxcUtvc2k0VDZwYjh3bmpRcWUxeVI2ZlItUWpGZjRzQms0aHBxOWpZLWoxTkxPYm1xcGQ3dzZXa3pzbk9KaHk4S9IB6AFBVV95cUxPVjJqOUVXTGgxRU1XN3A5UGIwZXAyb05DRnY2ZE9xWS1oREkzV3YwVENkNXZHMlZPSGZjRWxQODVWWm1GYUZSQzYwdW9lQUtFemVoSEFIaWhwS2E5Z3VyTjBTbllIYTRvblFVanZ1NGpHbkVYSDRCdndwN0hFM2EwUk9PNk85TDNFMmk3V1Z1NFphTWVzOVBfbWlkTnhIY0pGYUtkUEtWVFF3bF9hVUFrQUhFSFhnbk5sNFRmNXNYSjVMMHFZWURNanJDUkpFbnk3UnFwNVFIeDZrUWs0UVBHb2Jfa1gxQlNo?oc=5",
+   "date": "2026-11-30T20:40:30+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
    },
    "next": null
   },
@@ -1151,17 +1168,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "69fbc84b3f60",
-   "title": "Keiko Fujimori y Rodrigo Paz abordaron acuerdos...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeXJhM2NLTXp4Z0QzaEdfZGJOd3l4TjhTNWk5aHAwVVM1dW44bE12d1NhZjBOeHRqNXZpTTJ1OHNhZGdoQndjTnoyNVNVQTU4Tks5REhvTXVRLXVnN1ZoMlZpck94Ti1NQTBzU2JURUxXNS14WUpfS2YxMjFlWjFybjdzTzVWNFlGUW9nNG9GaHd1TTNVSVBRZ3NBWF95UWJTSkpEZXZmaTVoaEdJdlNxYV9ucXhpcFhUcGfSAb8BQVVfeXFMUENTNUw5MzVRYTRYdFBNX2t5bmkyNHpYUmJsamk3REtrYjRvS3RHUVJSQ3NBT3RBWDJ0Um95aDlhdHVQLXlxeTVFTHdaS21TWDRPdVBLdEZ5R2o2R0Z2UGduREFhTHdmWU9mS0xsdEdLek1hMElKT1BqMzBHc1ExZHRqYUlhYUlaWXVwNmhWNTU4ZUpKbklIZVJFNUZUVnMwYUFzdXdXdVM4dEhOYzV2dFN0azhlVDRxUkRPSkVVaUk?oc=5",
-   "date": "2026-11-29T04:53:09+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
