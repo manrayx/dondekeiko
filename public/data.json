@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T08:22:46.564688+00:00",
+ "generated_at": "2026-12-01T11:12:23.438570+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -375,6 +375,17 @@
  "agenda_minutes_7d": 521,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "d001dc755f33",
+   "title": "La brújula táctica de Keiko Fujimori",
+   "excerpt": "",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/opinion/columnistas/la-brujula-tactica-de-keiko-fujimori-por-juan-paredes-castro-noticia/",
+   "date": "2026-12-01T11:00:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "7eab11a65fea",
    "title": "Marleny Arminta a Keiko Fujimori: “El sur también necesita su mirada y atención”",
@@ -1163,17 +1174,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "e3867055e993",
-   "title": "CADE Ejecutivos 2026: Presidenta Keiko Fujimori reafirma compromiso con la inversión y el crecimiento",
-   "excerpt": "",
-   "source": "Business Empresarial",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNG9ZWnpaUzBlUS1WMDRGWHRZSzRtZFN1eXFUTS1nRHlTZWZGS3ZTZVFtSUJKUEY5OFBnR3p0UFluOUM5NXltcXdPVWxqc0prb2J5T2FxdGNHVEZYYTU0Rk9TNTBVeDJnQUYzMEc2WGlFS2tPbWVXY0VZNmdmLVpWMXNfNHBHa0ZWWXNDX0dQeHM5eWRtNWlJbmc2X25BSGdPcElfWW1pRk9RM2NXU09SY3pBOE1XejdGdGNudWpxLVlnX2RQRnQ0aVFPTWg5Z1BwVmxXcUJXVQ?oc=5",
-   "date": "2026-11-29T03:30:27+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
