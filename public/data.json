@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:24:47.963533+00:00",
+ "generated_at": "2026-12-01T20:07:32.851052+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -375,6 +375,17 @@
  "agenda_minutes_7d": 521,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "791e0da37320",
+   "title": "Keiko Fujimori al Papa: Que la reconciliación sea el regalo que su visita deje al Perú",
+   "excerpt": "",
+   "source": "Catholic.net",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NDZJY1Zzd0RsRlBJRTRWUmZzTzJwbDNjWmRjaXFYcVdvR1FqaWRBLTlMRnpmNlNFYkdiSEFpYkFQclFVYnEwbUpWOHpPNjhXQUJJODhyemhodXgzT1pnbWJQVzZ3QmJRdTFhWGQ4LXFZc3NEcVE?oc=5",
+   "date": "2026-12-01T17:42:32+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "2772a21b250a",
    "title": "Jhon Káser cuestiona a Keiko Fujimori por visita a Piura: “Fue para tomarse fotografías y hacer TikTok”",
@@ -1151,23 +1162,6 @@
    "date": "2026-11-29T04:55:48+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "21f223d1e7d7",
-   "title": "“EN UN DÍA LLOVIÓ LO DE DOS AÑOS”: Keiko IMPACTADA por las LLUVIAS en PIURA | Trome",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZTN0aUREVHd4R3NwT2xOQVJLTXdxeWFLclo0bmNYcmczeEE3RHkwNHJZTXJCNk1WYXNGRFZQQzdSTE02WnZJMmg3YVhPbWxBcGpGVVM5ZzgzS242SEp0cUdlQTVyUWNid3RuNEZITVJUcTc2NXBHeFFmVmVJREdCc1MzYmZVR2xhUzMwZG9rcVpzd1ZpMHBJaExiZGtxT1JDRWUxMnBvbzFGSmVQY19CTHFCeXp5Wm9K?oc=5",
-   "date": "2026-11-29T04:55:47+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
