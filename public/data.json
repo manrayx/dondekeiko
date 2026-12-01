@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:17:00.306703+00:00",
+ "generated_at": "2026-12-01T22:38:00.313143+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -116,12 +116,12 @@
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVHNkSldGaXdicnZyTGJ0Z0tDUEVNMUFJMXpDazltTVItTnVJYjVqRzV3VWliM1g2ZWk0N1QyMXp1VFQ5LXgyS054NGdpdk92YVNIdWxtOUpjT0NpN0Vta3dXMU1faVgz?oc=5"
  },
  "counts_7d": {
-  "transmitiendo": 3,
+  "transmitiendo": 2,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 56
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -634,6 +634,23 @@
    "date": "2026-11-30T20:29:38+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "89cf49a40610",
+   "title": "Presidenta Fujimori: Planta híbrida inaugurada en Ica beneficiará a más de 230,000 familias",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcW5lVFl3b1lLVGh0MUd5T0NvWGtZWmlnaVZPRFBWQWdRU21mbUFkbUVvYnRySjEyQjVFamxlaU5QMU4xUXpqdWhicHVqNHpUZVRKTVQ3amttR2tuTmh5Q09jZHZZOUZNVTNVbTQxRl94c3BVRTlNRmM4bTBBakk5cHBndVpYUTVVNVJxdUFCTEZhUFhMWWZvUi1GYUVDc2tzdEtUbVlrWTAyY2xNU19QQWFWUzlLMV9FUTAyQmZfUWxrSDQ?oc=5",
+   "date": "2026-11-30T19:08:13+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Ica",
+    "lat": -14.068,
+    "lng": -75.729,
+    "abroad": false,
+    "city": "Ica"
+   },
    "next": null
   },
   {
@@ -1155,23 +1172,6 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOThlaVhpQi1GQUpORnNSdEhkUzdmZE5Pc0drMWhXSFFBTjY3R0tSUnl3YmhOY2NHMEN3RFA4OEdhcV9zbVpBNXM5Z3prNVJKLU5fd0Q4U3RyN0NxSV9XdnZVd3kxc2N6OWJOUy1wWlNNb01pRTVSSHRDUG5Qc245QW40V0F1LXBJRm9yN0pOQTNDQTVCNUx0UFpUYjhuSFZEb1dabW1WOXByMmJLR3BOYkpBRnRKSG9fX0Z3OHJ3NjdJMTd2WmtyM0JIQzdLcFVKVmYzMTJhSEJ1SWPSAe8BQVVfeXFMT3g2bVRqU283M3NXN1l6RVJVX1ByMjdMUWN0elNDZWVQT1dWc3J6LWEyU3dHRWVLN3BWMTF5bXQzRzlxdEdEZXNhNGVyOGJaeHpBYzlHeGpvMVRNQ3pIdlE0SjVwWUhQQ3pLa25xRWoyQ20xVjlDUUxLSmpKaXJBOWFwQklpWnJ0anZ4YjJXcS1hcHJaNkwtN2g4RUxvcFNoRWVPbC1rbWhOTl92ZDhMakVsVExxX0dCZkFRTEN3VWVmQnNsY1NSdTRQb0k5dW9BbW9QVWZlQTJBaGs2engtdE5jQlFOZGhObG9NM2szT2c?oc=5",
    "date": "2026-11-29T12:23:00+00:00",
    "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "ce9b2e3b3fb0",
-   "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas por inundaciones que ya causaron un fallecido",
-   "excerpt": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
-   "date": "2026-11-29T09:12:45+00:00",
-   "state": "transmitiendo",
    "place": {
     "name": "Piura",
     "lat": -5.194,
