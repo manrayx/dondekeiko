@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:50:25.980602+00:00",
+ "generated_at": "2026-12-01T21:12:23.404542+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Ica"
   },
-  "source": "Infobae",
-  "date": "2026-11-30T21:30:00+00:00"
+  "source": "La Lupa",
+  "date": "2026-12-01T02:01:42+00:00"
  },
  "next": {
   "place": {
@@ -450,6 +450,23 @@
    "date": "2026-12-01T02:27:36+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "595889beabb9",
+   "title": "Keiko Fujimori en la región Ica: inaugura planta solar de S/220 millones en Marcona",
+   "excerpt": "",
+   "source": "La Lupa",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmgwWEhiN3RCWmhLeEZweWhCYlNQMGVXNk1tMGcyX0pLWVJDOFJJRVhEQ1hLcmRoSHJ3WjVnNHRlMVI2LW5teldIOVI1Mm1oT1ZYTkFhdGxZNE81ak1JeWViTzRvbjk1akJoSUtfd0ZBU21YdFFtWnNuVEZRdE1ySzV3T1gxZGFEWGpCakJLcVpkV1htZlpvYlZZWV9xRnZKM19SYk5RUmNQTTY5ai1Ubg?oc=5",
+   "date": "2026-12-01T02:01:42+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Ica",
+    "lat": -14.068,
+    "lng": -75.729,
+    "abroad": false,
+    "city": "Ica"
+   },
    "next": null
   },
   {
@@ -1145,23 +1162,6 @@
    "date": "2026-11-29T06:01:46+00:00",
    "state": "transmitiendo",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "55b5f7f47597",
-   "title": "¡BONOS para DAMNIFICADOS por LLUVIAS en PIURA! Keiko evalúa adelantar su entrega | Trome",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWkttcDVBdnZ4ODhBN3IwUWVPZnFvTkxXUk0tMjZKV2hXdkg0VUhnVUlRaVBWanlCdEIxZmdGU3pNeHc0bC03bWszM0hWTWpsWkZRbnVJREk3UzFtY2JCazJwUlVjMjVsSWIyV1pTN3NSQmpYLUl3UjBoR3k5eXdkZ1Z5RDNVZG9hTUlHSGxqUjdFSEdsZ2l1NFdWSUtVRnl0c1dZVnFpYjdCbGZIc21QWWRNMTdLSjdWUE9NeEFPOVk?oc=5",
-   "date": "2026-11-29T04:55:48+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
