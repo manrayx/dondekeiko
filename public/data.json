@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:21:05.908174+00:00",
+ "generated_at": "2026-12-01T03:03:27.398181+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -551,6 +551,23 @@
    "date": "2026-11-30T17:22:29+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "f3b2a9de54c5",
+   "title": "Keiko Fujimori: inversión de US$72 millones permitirá generar energía para 230.000 hogares en Ica",
+   "excerpt": "",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQlY0OVRmbUctSFp3SEItNjhXYWY1cDNIcGxRNTI5R1U2d0FEVVpOcTRBb0x5R2FJVHhVRlhGZUZlb1hCZmZWN2JwZmdvODNXMzMtTTA5dmVFUXVTMU5ITi1UZXluVWg2VVhhdWgtcG1iZ1d2cm9GdFhzSEYya19nbVVKTlo2czI5RTF6bko0WmtiY3Fwbm85VHFrWDUyZnluQmdONnIzd0tFNXR2MXBuV29tNXRmdGg0SjJuQjRqMzZmclowRGNPY2REY3c4RTl1NDRLRzVWVmpfRlg0ZmRMOVlORE5mNzTSAfsBQVVfeXFMTjNtX2VHRXI1WDVlWlQzTmlCREJsMGY5eElwTEpDYzcySWh3SU5YRUZSQmsyUXNHVVVSeXg5d1ZPdzRGeHdZaENyeWxwcGFKSU1ldGRYbWh6QmR6eS1rU0c0M2YwaUdIYkYxYThLTnVfRlZRMWNqVFVkSjI4ZUtHNEJWRExaQThWT0wxMmxYNl9BUVJJWUZ6S3FzVUVQNi05dEZrbVNTMEdaR056aENNWU1fSXlnYkQ2S3RaTTFTZ1UwSFJVOVhyclA3N0V3OUdDMl9WdTdaNGlvNVJ6WmMyakZ0bWZPcDdfcC15TU9CcjZQQTllMWdtZXlCbnM?oc=5",
+   "date": "2026-11-30T17:18:47+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Ica",
+    "lat": -14.068,
+    "lng": -75.729,
+    "abroad": false,
+    "city": "Ica"
+   },
    "next": null
   },
   {
@@ -1174,23 +1191,6 @@
    "date": "2026-11-29T00:51:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "155cf34ed6b9",
-   "title": "Lluvias en Piura: presidenta Fujimori llega a la región para supervisar atención de emergencias",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaXpIUUttNUpxejdLSVplQTdwbXVBNG85SFBLYzE3R0hzRm9jYWFxVFd2ZUY5RGs1NmVNVmVERThneW10T2VycFlJNlBtaWt1dUg1ZlZZRkpLLWRvQUJXVHA4SFQ0b2RrZVFLd2pfSktDZnN0akNsX21CNGs5UkJYdXkybDNiWXJua2RocHcwcHNwN0RZQVd3SmdFWEowc2FaYm15MURNQTBYZGtFYUcwV0RoNmtBQlRBN3dkVEJPY0VrQQ?oc=5",
-   "date": "2026-11-29T00:51:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
