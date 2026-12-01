@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:33:33.876369+00:00",
+ "generated_at": "2026-12-01T21:55:12.508655+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Ica",
-   "lat": -14.068,
-   "lng": -75.729,
+   "name": "Cusco",
+   "lat": -13.532,
+   "lng": -71.967,
    "abroad": false,
-   "city": "Ica"
+   "city": "Cusco"
   },
-  "source": "La Lupa",
-  "date": "2026-12-01T02:01:42+00:00"
+  "source": "La República",
+  "date": "2026-12-01T21:51:42+00:00"
  },
  "next": {
   "place": {
@@ -130,6 +130,23 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-01T14:50:00-05:00",
+   "end": "2026-12-01T15:15:00-05:00",
+   "minutes": 25,
+   "subject": "Supervisa el funcionamiento de talleres especializados de Educación para el Trabajo, instalados por el actual Gobierno.",
+   "lugar": "Institución Educativa Emblemática N° 6049 Ricardo Palma, Surquillo",
+   "state": "posando",
+   "place": {
+    "name": "Institución Educativa Emblemática N° 6049 Ricardo Palma",
+    "full": "Institución Educativa Emblemática N° 6049 Ricardo Palma, Surquillo",
+    "city": null,
+    "lat": -12.046,
+    "lng": -77.043,
+    "abroad": false,
+    "approx": true
+   }
+  },
   {
    "start": "2026-11-30T10:27:00-05:00",
    "end": "2026-11-30T11:15:00-05:00",
@@ -372,16 +389,33 @@
    }
   }
  ],
- "agenda_minutes_7d": 521,
+ "agenda_minutes_7d": 546,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "79b346df456b",
+   "title": "Verónika Mendoza al Gobierno de Fujimori: “Sería triste que bloqueen cosas en Cusco para perjudicarme”",
+   "excerpt": "Durante CADE Ejecutivos 2026, criticó las escasas conexiones previstas para Quillabamba y exigió garantías y presupuestos para asegurar la distribución adecuada de gas natural en la región.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/01/veronika-mendoza-al-gobierno-de-fujimori-seria-triste-que-bloqueen-cosas-en-cusco-para-perjudicarme-hnews-96323",
+   "date": "2026-12-01T21:51:42+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Cusco",
+    "lat": -13.532,
+    "lng": -71.967,
+    "abroad": false,
+    "city": "Cusco"
+   },
+   "next": null
+  },
   {
    "id": "946b3641f295",
    "title": "Carlos Espá sería el primer ministro de Keiko Fujimori censurado por el Congreso, advierte Juntos por el Perú",
    "excerpt": "El portavoz de bancada, Ernesto Zunini, cuestionó el desempeño del canciller y de otros integrantes del gabinete, y pidió cambios en el equipo ministerial",
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/01/carlos-espa-seria-el-primer-ministro-de-keiko-fujimori-censurado-por-el-congreso-advierte-juntos-por-el-peru/",
-   "date": "2026-12-01T21:23:22+00:00",
+   "date": "2026-12-01T21:34:15+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1152,17 +1186,6 @@
     "city": "Piura"
    },
    "next": null
-  },
-  {
-   "id": "6272b70b821e",
-   "title": "Presidentes Keiko Fujimori y Xi Jinping...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ0FSNmlmV0h4ZlozNE1FVEU3b3ByZ0dkWVB4UUQ5YXAzcDEwTHBXYjVlWnJvbDJNTnlhY29oUk9zS2hHNWVxclFrd2FXRk1BYWVDNVlEc1lycktwd3pwYXYxWkNHRUVFVnFscENpTWhtcDBmV0Y2QUhnNXVmS2tvVGZ2TnplYm9XbFRTRjhmT3IyUk1vTnNoZ09hUjZLemlnRXFCaGY0U3RvUE5KSGlwX2hrdVRNOHNjenJpZHhncnnSAcYBQVVfeXFMTTBLR0ZZbmtpWS1CdHIxLTFrUEJ0alhQN241RGtWYkZCMlNuNU9nXzhZcVo5SGlac2FKaGJlX1hUd0hvRHNTR0tUOUpZZFZVX0xRSkZDY3Y1RkF5aUs5SEY4RWFTWkdwb0JHZU9XdUpWbnZNN1lSN2VnMHM2OUJiajBrWGNsLXFzNEdYMVFOc1BCeEZhRElnMHlCbHZSV3J0ZjQyRE5fTEh4cVZYRklRcS13ZEpzaWU5V2N5Q2lOYzUxSm1tN2xn?oc=5",
-   "date": "2026-11-29T06:25:41+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1344,6 +1367,7 @@
   ],
   "distrito de castila, region piura, peru": null,
   "distrito de marcona, provincia de nasca, region ica, peru": null,
-  "distrito de marcona, region ica, peru": null
+  "distrito de marcona, region ica, peru": null,
+  "institucion educativa emblematica n° 6049 ricardo palma, surquillo, peru": null
  }
 }
