@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:24:04.499786+00:00",
+ "generated_at": "2026-12-02T22:28:06.363845+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Congreso",
-   "city": null,
-   "lat": -12.04814,
-   "lng": -77.02636,
-   "abroad": false
+   "name": "Piura",
+   "lat": -5.194,
+   "lng": -80.632,
+   "abroad": false,
+   "city": "Piura"
   },
   "source": "El Búho.pe",
-  "date": "2026-12-02T15:50:30+00:00"
+  "date": "2026-12-02T16:30:30+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -472,6 +472,23 @@
    "next": null
   },
   {
+   "id": "c6fc4d872e4f",
+   "title": "La sonrisa de Keiko Fujimori tras inundaciones en Piura: el contexto que omiten las publicaciones virales",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUzYzWFoyUGcxUXRwazRuNTdfVDNKakt3QVE0eDZpVnRhcWhHbUxKU2JVMW9RelFicWQtdGFXM002T3phc1B0SmlfM3BDYUx0OUNRMW9ySnBjWUcwaVlmNV80REdEQjZSU2F5ZDFNVXRIS3BnS3BoWWJER1dnc0dzVmlaZ1BFRTVCYTZaNmE1ZGhNNWlYZ2Y5b2xjVkZxbkNkYzc1YzNnWF84WDJlSnFnTG56Q19McnVKbURnbWJ6d3JpdnZFS0dKMDlIZw?oc=5",
+   "date": "2026-12-02T16:30:30+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "d1a188af4047",
    "title": "Piuranos cuestionan a Keiko Fujimori y autoridades regionales tras fuertes inundaciones (VIDEO)",
    "excerpt": "",
@@ -541,23 +558,6 @@
    "date": "2026-12-02T13:27:47+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "c6fc4d872e4f",
-   "title": "La sonrisa de Keiko Fujimori tras inundaciones en Piura: el contexto que omiten las publicaciones virales",
-   "excerpt": "",
-   "source": "perucheck",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQWFqMENXLWFLbWFTSm5BQndLbm5Dcnd3MTFTQU9yLXVuTDNFcW1ualAyQXoxSVlVUEhvcHYyUDQ4d1EzQXc4WG1GN2xiemJ4MW1qR3g5M201eVdKVTZzYjZzZDM0SmVTWGwxak1RemZxbHM4a2g0UVFZYkhiSGxCcHVJMlVhQklQMUV0YUYybDF2QkNFdnpnVllraEZIa1llbEJDQ2Fta2FlSTJEbllZbFJYQmxKa3BxVnkzTUhTbDZ2REJMdkVlYVZqS3VEUWFvbmJ1RTZ4dmk3eVhtc2cwNnlZUXVYZTlZeF9pUk1DMzE1cGRZMEE?oc=5",
-   "date": "2026-12-02T13:05:17+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   },
   {
