@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:02:42.872700+00:00",
+ "generated_at": "2026-12-02T16:45:14.827506+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -116,12 +116,12 @@
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVHNkSldGaXdicnZyTGJ0Z0tDUEVNMUFJMXpDazltTVItTnVJYjVqRzV3VWliM1g2ZWk0N1QyMXp1VFQ5LXgyS054NGdpdk92YVNIdWxtOUpjT0NpN0Vta3dXMU1faVgz?oc=5"
  },
  "counts_7d": {
-  "transmitiendo": 2,
+  "transmitiendo": 1,
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 56
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -383,6 +383,17 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONmM3ZWlJdlJQdFhaSENrcjhkakZXdzUycjRSeGJESnl3ZE0zZmszdnBWT0VqQzVkR0JSNUgtZG1DTDRJNGtDQmZQRlZmemstSlBxbFBtS0d3N1dGYnljMUhTdVI3UlhTZEFkTVo4eGNKRXBwdEd5VTlRNVFWM2s5QnB4WWRqNHRPaVZ4eGNaa1lWY1Voc0dvUS1oeTB1Z1dxOHdnWU5yVWM0WUhpS3JmSUxrcU40Y05od2traQ?oc=5",
    "date": "2026-12-02T16:00:19+00:00",
    "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "b5aa48b2bc38",
+   "title": "Pensión 65 Keiko Fujimori",
+   "excerpt": "",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IYmNNZkpSclRROVlrb0JqSThmSE92Qng0QVpOa1A5NWI2SkJwQm81VTlFWERpS21tSTd6VmpCcUZxSEJvVGhJY3BPR3JXVElMc0JNdi1nakk0blcwdjE3Z0tncEVUZzJOT1c5M2p2U2RjT0E?oc=5",
+   "date": "2026-12-02T15:53:46+00:00",
+   "state": "posando",
    "place": null,
    "next": null
   },
@@ -1113,23 +1124,6 @@
    "date": "2026-11-30T00:33:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "cc0a32686c9c",
-   "title": "Keiko Fujimori se dirige a pobladores en El Indio en transmisión de Pasos Perdidos en Piura",
-   "excerpt": "",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMjZTVnQwWEhOaXhQTkZZMnU2eXlnRVc1VnAySlZELThYRkxMWXRQVmpualBRNEtQS2U3d1puSTM2WkhqUFpIY2IyRkwzRUhyR2ltY3Y0MlpWdlQ4Z1pTazRRdzhMX0Jya0tIYnRsNDc5TGlLRGh3M1QtbDE1dUNnejQxTjhOS3NhSzFpU0RDRXU0NW41VmZZX1FndTFseEFxTjBLTWd0ZUJYREV4Y1Y5d3BHV1dmQVAxcFZwWnFuYTdrVmh0S1pUM1Q1X3R3dTFpSThnSnM5SlBCUQ?oc=5",
-   "date": "2026-11-30T00:29:41+00:00",
-   "state": "transmitiendo",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
