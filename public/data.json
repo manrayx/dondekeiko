@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:35:56.668208+00:00",
+ "generated_at": "2026-12-02T03:57:09.114962+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -393,6 +393,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "df2b028c71a0",
+   "title": "Presidenta Fujimori anuncia que usuarios de “Pensión 65” reciben desde hoy S/700",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX2FibGo5S3FjWkJsV2I1VHhpUW5tVUVQbXE3RHdTQk9icUkxUGVDTnBGRlY1N3VKWGltd1BPaEFnRWEydUVqdXpNWE5nV1lKRE0wVkljR2p5WXlkMUM4UXR3TjlOZDdLbzRzcUUyOVdwRVRnVjRWelMxVTJSUzluanpGbzl1SmFJR2tDNWQ4UHdkUXRxSW5NOGZlRHY1bjNqaWNLZzFnWlhpZzExaGtfTVpfMlJNRU1O?oc=5",
+   "date": "2026-12-02T03:33:56+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "538a9bb9fe02",
    "title": "Presidenta Keiko Fujimori anuncia que Pensión 65...",
    "excerpt": "",
@@ -460,17 +471,6 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/01/carlos-espa-seria-el-primer-ministro-de-keiko-fujimori-censurado-por-el-congreso-advierte-juntos-por-el-peru/",
    "date": "2026-12-01T21:34:15+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "df2b028c71a0",
-   "title": "Presidenta Fujimori anuncia que usuarios de “Pensión 65” reciben desde hoy S/700",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX2FibGo5S3FjWkJsV2I1VHhpUW5tVUVQbXE3RHdTQk9icUkxUGVDTnBGRlY1N3VKWGltd1BPaEFnRWEydUVqdXpNWE5nV1lKRE0wVkljR2p5WXlkMUM4UXR3TjlOZDdLbzRzcUUyOVdwRVRnVjRWelMxVTJSUzluanpGbzl1SmFJR2tDNWQ4UHdkUXRxSW5NOGZlRHY1bjNqaWNLZzFnWlhpZzExaGtfTVpfMlJNRU1O?oc=5",
-   "date": "2026-12-01T21:29:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
