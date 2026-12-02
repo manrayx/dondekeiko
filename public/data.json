@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T13:33:18.907539+00:00",
+ "generated_at": "2026-12-02T14:16:03.662845+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -116,12 +116,12 @@
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVHNkSldGaXdicnZyTGJ0Z0tDUEVNMUFJMXpDazltTVItTnVJYjVqRzV3VWliM1g2ZWk0N1QyMXp1VFQ5LXgyS054NGdpdk92YVNIdWxtOUpjT0NpN0Vta3dXMU1faVgz?oc=5"
  },
  "counts_7d": {
-  "transmitiendo": 1,
+  "transmitiendo": 2,
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
   "triste": 0,
-  "posando": 58
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -462,9 +462,9 @@
    "id": "14e35203f33a",
    "title": "Keiko Fujimori anuncia que este jueves se oficializará bono para damnificados por El Niño",
    "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdVBjX0xXTXp5UmExQlNZV3phMXFzc2JYdWJ6aEllYXVuRVlnbGRabHNmdmZNeGExd0x0eWtFZTJaMG5OM3I0eERxMGwxZ1Z1WDF1VW1jZ1RKbDFrQW8xMkVoNlczbnE2bXRVSU04QWVOOUpIOC1VY1VFRlBfdTVpZGxITFd0TVBjZ2VTZWpMOWZHQWk3VURJWlVSTU0yNmR1SkJXb2NJRHJOWjNsbV93OXAzaHd5ZTllaVlWZmYyYnpnejdocklJQmN0MFhpRHpY?oc=5",
-   "date": "2026-12-01T22:05:46+00:00",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbkdxX2xmNm15cXNBNndLLXFPMW0zclNWek5fdVo0NjJZRDBPbGhBN2RrdFVJSVJNSEkxaTc1VlA1a21hWWluaDFiMU1fT0VRYndCZ2s0YUhlTmlNVGF2ci03bDJLSGhOMHdFRGtvUTZwLV84Q3FLMXYyS3pjM3pndkJNRnEyaHpnWkxnUmFSNHZPVzBNWWJ3R0t5SmdzazZiWjNBSWUxaVJLMmpaQVp6QmRDMjlaYXVBRUZ4WnpKVDlxOFVXS2lMYQ?oc=5",
+   "date": "2026-12-01T22:30:45+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -742,6 +742,40 @@
    "next": null
   },
   {
+   "id": "703623755865",
+   "title": "Keiko Fujimori anuncia que este martes se definirán los bonos para familias afectadas en Piura",
+   "excerpt": "",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM015SEg2clRsb3lOYUVvdWY0WV9pQVhDcm1NbTlYZXpkbXNVTW4zZ3VVWEFkNnRHUjk3b3lZbEJZUHZLS1Etb0N0U1lrMVo2Tm82YmszUV9PU2hPYzZNYjlXR1MybzVRMl9iY3F6dnRrUkhabmNfamNXaU05eWdVUHRsaHZ0dlZDdlBldDA3REpsOEo3RlBWU3E0R2tkaVhLYk0zRDNjc2tYeUF3dWIzUWJBTUdET2JTdEpsSjB2QW9weWxKTlFiTm9zd0pLNWc?oc=5",
+   "date": "2026-11-30T19:04:46+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
+   "id": "58321302f206",
+   "title": "Keiko Fujimori afirma que mañana se anunciará quiénes recibirán los bonos y cuándo comenzarán los pagos por las lluvias en Piura",
+   "excerpt": "",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWG1ZSi1qN04xdXY0MGo5eGZkWTJRSXdhVUI1Vk12Mko1LU1meXlUeWxKT3FteXBDUlBUdk1hVUNzeEo2YVhtZDM0N2owY0pwYndEQ1ROWWRPbkpXLTVJV0M3REhCODBoWm1TdXB6UmhuLWd6bG1UMk8zVEZjeFl2Q3E5Zi1fNWJHWHJXWUZaVFpsRVd0Y2xWLXlfZGRNd0ZsbFNtLUktR0JWTktzQVBZT1JjcE9aaW1PamlCbXFKaWZ5ZF8yakdzaFNQMXR3TlBZUUxBR2JwOVF0ZTRVTmk2bUE1anRLVWZocG1wVVI5SEdsN04xMXN3bWd5OHg?oc=5",
+   "date": "2026-11-30T19:04:46+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "b0cb4d68ee76",
    "title": "Presidenta Keiko Fujimori inauguró primer complejo híbrido de energía eólica y solar del Perú",
    "excerpt": "",
@@ -753,23 +787,6 @@
    "next": null
   },
   {
-   "id": "703623755865",
-   "title": "Keiko Fujimori anuncia que este martes se definirán los bonos para familias afectadas en Piura",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUFFUTUZiUHBiX3A3S3BtRkNIb0dXM0c5WEFfVmlQUmQtNDhiejBWZVZTSm84QkNxSkFWZ2xJUWtJMWJVZ09kaEFZVnhRSk5NS3RXeVVaSjRtQmNPRGVEQW9PaU9PMWlydmJLeFNEc3NhQmU1S3lyMTNIcG1hTHRETXczSkRSczJsV1BKT09OWFI5Z2pPMTFWWmR0cjZ6WVk4SndsYTdHR1B1Umd6ckpzRjY1SmtPNzhFaVp3SGlONVhSVEE3Y3NBbzgwOFlGd2dpcWZyOW1tNnVJemtlSjRkVy1SMlU0WTgy?oc=5",
-   "date": "2026-11-30T18:45:19+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
    "id": "8736765d7829",
    "title": "Presidenta Fujimori tras inaugurar complejo híbrido de energía eólica y solar: “el país sigue avanzando”",
    "excerpt": "",
@@ -778,23 +795,6 @@
    "date": "2026-11-30T18:33:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "58321302f206",
-   "title": "Keiko Fujimori afirma que mañana se anunciará quiénes recibirán los bonos y cuándo comenzarán los pagos por las lluvias en Piura",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTGwyQUw3TlJacUNWT0pZYVNrY0lsR09Xd0M2cWxfcTVxMDhScGRvOUFnQ3MxRGt1aUFVS3NvclR5ZGkweklvSVhkQjZZR1p1UDdpTVNXVE9RV0FpSGE0bTlrdUVTejVQaHVZYm9QM3o4Z0RRR3pwOTd2N2Z6b0t1M0w4Yjg4RkswX3Q1Vlk5SUozZUEtUktqRkVNMDg4N0JxeE9yNWpfbTgzbWJ1MU0yUVhkdkJZdWNlVmRIUy1acFBka3pTYmNZaDd6NEFmVzN4aW1nQkRpWmk2eXRPak9DRlRRTnBRSVAxU041Szh6aWl3ZVpYNEQ4c3AxNXFZdEQ4ajRnTVZicmw?oc=5",
-   "date": "2026-11-30T18:15:10+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   },
   {
@@ -812,9 +812,9 @@
    "id": "a683c5823142",
    "title": "Keiko Fujimori inaugura complejo híbrido Wayra Solar tras inversión de 72 millones de dólares",
    "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSzlLYVAwWXNKZXpJRlM4Rm9TTlppS2Y5NXJHaUtGWFE1SlVqdEMzVWJmRW5naUY3c043REJaM1Voa2hwUTNlWThBaWpaN1l6VUFKLWxENF9JTl9QRTVyWktTdWkzRXJqUDFUc1ZSdWV1bjV4dTN5Y2lBTlJLbVliVVlGN01iS0VSYURGYXRLUXh0eGNiV2haemhFLWs0Mm8welVYTmxtQlZCZ3pzRHppdUlMbUZlRE15R1lmZXBOQXZYc3BRVFpWeHI0ZFNidno1REs4NnN0OUhPUQ?oc=5",
-   "date": "2026-11-30T17:22:29+00:00",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORlVwd0JzSDhLQXozRnJ3OVBfTnFjejZOaG9KbWZndmhZX3FGUzZfMm1tY1pISXpOdlh1YmxFWlFfQ18zS2lXblJHZG5wUHphelZHZlYyMnpPVEtWTW5Ib2NDZ3VaaDY4VTJUVFlGejdPWmFHV1hZN0pMcnc4M3JsUmVmaTBwblFmMjZtcEZTTHNrV1RuSDZoSXNIREV4WHNDTGJCSVJoaXZuOXpOYWg2T091ZGdWSkFGenNsZV9HdmdzN0ZzbTB4dGZzMHlaZw?oc=5",
+   "date": "2026-11-30T17:44:46+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -851,7 +851,7 @@
    "id": "075125c772e3",
    "title": "Keiko Fujimori apunta a que las energías renovables alcancen el 30% de la generación eléctrica en Perú al 2030",
    "excerpt": "",
-   "source": "RPP",
+   "source": "RPP Noticias",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVDhHeTZaTE9LaEY4eGVHeUt0QVVmc0xHOHZ4RzdLNnE4QXFRcFI2dm5GMGs5RkpjWnVQQ2ZPTjIzUHYzdmluallha2NfT0U2enRzaTU1LU4xcjhBVjlZOExQVW9FTXY5X0d3Z3M5ZzZIMUJUZGR2NGRfVE80Q2I0bXNvOFc4UDl4TGwxLVhSdlRNUnU0M0FYUXlJaF9ZUjJlVjFGUXRzYlFUNTRfajVNNmhqTk9pR1doX2g3dXJ5S0tIQVdBNzFxMHZmMUdNWnkwbHRNZ1hIVGQtV01nVk90Z1lLb3A4RHZONC02MXczRQ?oc=5",
    "date": "2026-11-30T16:31:38+00:00",
    "state": "posando",
@@ -1061,6 +1061,23 @@
    "next": null
   },
   {
+   "id": "cc0a32686c9c",
+   "title": "Keiko Fujimori se dirige a pobladores en El Indio en transmisión de Pasos Perdidos en Piura",
+   "excerpt": "",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMjZTVnQwWEhOaXhQTkZZMnU2eXlnRVc1VnAySlZELThYRkxMWXRQVmpualBRNEtQS2U3d1puSTM2WkhqUFpIY2IyRkwzRUhyR2ltY3Y0MlpWdlQ4Z1pTazRRdzhMX0Jya0tIYnRsNDc5TGlLRGh3M1QtbDE1dUNnejQxTjhOS3NhSzFpU0RDRXU0NW41VmZZX1FndTFseEFxTjBLTWd0ZUJYREV4Y1Y5d3BHV1dmQVAxcFZwWnFuYTdrVmh0S1pUM1Q1X3R3dTFpSThnSnM5SlBCUQ?oc=5",
+   "date": "2026-11-30T00:29:41+00:00",
+   "state": "transmitiendo",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "a483eda406b2",
    "title": "Presidenta Keiko Fujimori entrega ayuda humanitaria a damnificados de Piura por lluvias extremas",
    "excerpt": "",
@@ -1117,21 +1134,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTWh1ZVRmbko3eHd3YjZxc1JCZ3dUZ3praUxGOHFyN3VacDE3R2d0WlFPTVJRVTNrQ2FremY1RjFma0ZDX0JTZUszbTgzOXZoYm5samFSYkMwYm5FWERWeUI3eFB5aXg5RzNvdGt4ZTBfTkI5NDBMSm1UT1RsNDhJRHctWTZfM0VRNnh6Wll1ZGhWZ0xaZlpQc2F4bkdub1BPc1pEVkQ5RHV5N0tFNUEzc2xhQ0pmMk5QejNjT9IB0AFBVV95cUxOS2ZSeEl1ZHR1VHp0RWlXZENQOVlhS0xZdEtlOGZneXZ0dmZMMXFWY0NrSEFMOFdSWU96cm1xZGlsczhaVG5icWlrTDRnM3g0Q0dETTlfV19PcWZyY0Q4aERJSjRUckl4LXBDRUdMZDZOSnl5NVRkS3RncVlkRUZyN1p5VUIwNHY5VEItdUZpMU1PblNLVkNSZ3VCOGVoVUxhQlZhVjhaeHlBaDB4WWNqX0dzTHlWcHFqdU9wcEQ2Q2xkUTBNeFIxMUV5aHBhczgw?oc=5",
    "date": "2026-11-29T23:18:53+00:00",
-   "state": "posando",
-   "place": {
-    "name": "España",
-    "abroad": true,
-    "city": "España"
-   },
-   "next": null
-  },
-  {
-   "id": "26ceae88d28b",
-   "title": "Keiko Fujimori felicitó a Alberto Feijóo y Santiago Abascal tras el triunfo del PP y resultados de Vox en España",
-   "excerpt": "El pronunciamiento de la mandataria peruana se sumó a las reacciones internacionales después de los comicios y puso el foco en la relación bilateral con España",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbW5adlBYVV95LW9VMXFhVDNBcnp2S3BhUkN2YVprbkpseDVnRXIzYjhOT1hra3RmSXZ3cTZ6WWp2bmFBSXJZTHVORFhTdmp3a3FzVXFKVndNZllacG9RQkxkV2dWOEhlbE1wcEduOFBUX2NZdndKa0IxTmhnMlNSWUVVRDdySFVoRDh6STF2WFhnT0xfVFA4aFhOQTg5aloyUFVNOXpJcFR1a0lxVWR1Y0xGYnpxMjNlaVRRR1d4T00zMVlwN1NjSmtFbGtiSmJFek5SYUgyOW1abEJ1T1RrOFRPeWtyTkth0gGDAkFVX3lxTE15SFRjR1J6bExRVkV1LWoteG5vdFJXT0tkLWs4eVNuanUxN0YwY2ZKRktNUHhBb1U1bzRfazlTSDZhVDRvelgxa3d0c3BFX1RGdWdfQWJsOHFOemZ5ZWtCbG9NSG9hWUY5RGpGVFJOb2QtZkFmTFYzQkhBbHlqY09tNlRuWDFFS213TU1hUXdLZ3ZpVGdHcjFldkRNMXo4Zl9vdlRPc1RVdjhYLUc1Q0JKTjlJbVBYbDN4dFVwX1daVGtOMndCSGVwaFFsRXFkdmVaRnRLTjR3elpxMjdIM2FaWjVSaVhtcnNBSlFwcFRybHgzZW9CdEs5TDVfWXh2MkRzZ1U?oc=5",
-   "date": "2026-11-29T23:18:00+00:00",
    "state": "posando",
    "place": {
     "name": "España",
