@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T05:22:18.331002+00:00",
+ "generated_at": "2026-12-02T05:44:01.519334+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -120,8 +120,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 58
+  "triste": 0,
+  "posando": 59
  },
  "total_7d": 60,
  "silence": {
@@ -381,7 +381,7 @@
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX2FibGo5S3FjWkJsV2I1VHhpUW5tVUVQbXE3RHdTQk9icUkxUGVDTnBGRlY1N3VKWGltd1BPaEFnRWEydUVqdXpNWE5nV1lKRE0wVkljR2p5WXlkMUM4UXR3TjlOZDdLbzRzcUUyOVdwRVRnVjRWelMxVTJSUzluanpGbzl1SmFJR2tDNWQ4UHdkUXRxSW5NOGZlRHY1bjNqaWNLZzFnWlhpZzExaGtfTVpfMlJNRU1O?oc=5",
-   "date": "2026-12-02T03:33:56+00:00",
+   "date": "2026-12-02T05:34:11+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -720,6 +720,17 @@
    "next": null
   },
   {
+   "id": "8736765d7829",
+   "title": "Presidenta Fujimori tras inaugurar complejo híbrido de energía eólica y solar: “el país sigue avanzando”",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOGE4MWZjWXJPbENmdG40NE0wbjVSSDBsWGJCeGh3M3dtanpCOGJMN2hfd0owMzljcThUSzFNVjY1Y3RaMkU5dDVQeWhxSDBQSmxhdTM0MHdlUDE4NXJUM19jTEJEQXJpWUFxa3JPY1BIb3RrWmRHVm1uUHphcW5SWWdxWUQ1ZFhYTG9PS2pUS01LMmtOQkVvRkUtNm5DV3g3S2hiRFFNVS1MTWZLdFYxSmR6V1p3cjBoZjFNejdBamprdw?oc=5",
+   "date": "2026-11-30T18:33:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "58321302f206",
    "title": "Keiko Fujimori afirma que mañana se anunciará quiénes recibirán los bonos y cuándo comenzarán los pagos por las lluvias en Piura",
    "excerpt": "",
@@ -1000,6 +1011,17 @@
    "next": null
   },
   {
+   "id": "a483eda406b2",
+   "title": "Presidenta Keiko Fujimori entrega ayuda humanitaria a damnificados de Piura por lluvias extremas",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPekdLYUNRX0pvY0lQY3hGdExkWHh2cWhNT1kzSU8wR09SV1ZhWllWWjdLeVhld0lHOHprSnhUblFDZ1d0TFk4allGZXpURVhSZDVMWnBNcWVqTE5MVzJMZUJ3MlJNQkw0MGlqa2lZalBSbHJfbVI2X1JOMGVOU3JIVVRfTS1FWUdSaXhLX0tqZjFwSlZqWE5SQVlLYUh2SXJXb2ZnWHktNzNxYS0tNkhVeE5zaHZkcjIwbzA4Y3VWWC1kbU5GMzhHQk1GLWpKWGpn?oc=5",
+   "date": "2026-11-30T00:01:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "bc293871382e",
    "title": "Gobernador de Piura: “Keiko Fujimori y ministros debieron reunirse con las autoridades, pero optaron por la foto”",
    "excerpt": "Luis Neyra cuestionó la respuesta del Ejecutivo ante las inundaciones y reclamó mayor articulación, sin detallar las medidas de su gestión regional",
@@ -1120,34 +1142,6 @@
    "source": "Exitosa Noticias",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWkJqSzBLWUZEOWk3ZnJtbXhCdllzVVdWYlItTWFfaGxFZEF2Mm5hS2lQblBnSWVaV19IVWV2eUhIM1B1OTJ0QUdKVnRnczVfbkhYTkV3NklIUk5mc2gwbkhfQVpSWUk1MXZFZXBZc0RKRnpxY3ZDS0lWQU5VY2kxUk5kTTIzYkFGOWpxbTVwWGdKblYyN3JnOVNrR05sSmg3OWhkeFBfNlY5ME00VFBHQkxJM2NZc20yQlQ5YTRkc2lUWEpPMjRpaWNzb0R0QQ?oc=5",
    "date": "2026-11-29T22:19:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b43fb1c22cac",
-   "title": "Keiko Fujimori en Piura: visita presidencial bajo críticas por poses para la foto y falta de respuestas ante las inundaciones",
-   "excerpt": "",
-   "source": "Diario Altavoz",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRnNKYkx3dVY2LUpQdm1fdXdWTGV4NUctVV9HOVgwaUJVUlNVa1plQ2x0b1gzRFpBb2tWVUpoM1U3MjFheFNzN19YM0dfSm8tb0ZkbmNkUVlsR240THZHSHA4cXp0QlNFNHlXNkV3VDJBRW40YUc1c3hMVkF3enJJc3FoM2ZZLWNJXzBneUFSMi1IdTN0NUk3eUhzZWtObTRrdEwzaWdXUWZZMVRBUWZReTZUNHRweGhKNWVPWWNmMTFFc01xb2JUTUN1ZXRSQ3o0bEVkcmhZT1NzSGFyQWQzUS12cUU0dW1h?oc=5",
-   "date": "2026-11-29T22:02:04+00:00",
-   "state": "triste",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "f6eec9ff6dad",
-   "title": "Keiko Fujimori tras visitar Piura: “Hay muchas familias que han perdido todo”",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUJNSGoyM0ItZUZtN2NxMjBDMkdmZko4OFFjaWVBNlV4WjREOS1jc2JtNFRuVWpSWm10NUdLRHZmX3pteUl5M2o2UmZQWExudkh1VF9jRGJrdTI1dUxhUVY5VkFEUDl5bm1BS0ZwaC0yVlpicVRobUQyMlBBRC1YSDAzYl85MnVTX0h4b0VGZFF2WnlBVW1rWHA1QkpSTUhLdzhUVw?oc=5",
-   "date": "2026-11-29T20:46:45+00:00",
    "state": "posando",
    "place": null,
    "next": null
