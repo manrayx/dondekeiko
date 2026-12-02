@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T06:05:27.163131+00:00",
+ "generated_at": "2026-12-02T07:09:00.865114+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -375,6 +375,17 @@
  "agenda_minutes_7d": 516,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-02T07:00:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "df2b028c71a0",
    "title": "Presidenta Fujimori anuncia que usuarios de “Pensión 65” reciben desde hoy S/700",
@@ -1133,17 +1144,6 @@
     "abroad": true,
     "city": "España"
    },
-   "next": null
-  },
-  {
-   "id": "3c8066e14cce",
-   "title": "Presidenta Keiko Fujimori felicita a Feijóo y Abascal por el triunfo de la derecha en las elecciones de España",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWkJqSzBLWUZEOWk3ZnJtbXhCdllzVVdWYlItTWFfaGxFZEF2Mm5hS2lQblBnSWVaV19IVWV2eUhIM1B1OTJ0QUdKVnRnczVfbkhYTkV3NklIUk5mc2gwbkhfQVpSWUk1MXZFZXBZc0RKRnpxY3ZDS0lWQU5VY2kxUk5kTTIzYkFGOWpxbTVwWGdKblYyN3JnOVNrR05sSmg3OWhkeFBfNlY5ME00VFBHQkxJM2NZc20yQlQ5YTRkc2lUWEpPMjRpaWNzb0R0QQ?oc=5",
-   "date": "2026-11-29T22:19:00+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
