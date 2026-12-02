@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:28:24.247358+00:00",
+ "generated_at": "2026-12-02T17:49:40.120035+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -376,6 +376,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "c3391b8a3428",
+   "title": "Keiko Fujimori inaugura planta de drywall en Huarochirí: \"Fue construida netamente por manos peruanas. 1.800 peruanos la construyeron\"",
+   "excerpt": "La presidenta del Perú inauguró las instalaciones de Fábrica Peruana Eternit en San Antonio, donde subrayó el impacto social de la inversión de USD 42 millones del Grupo Etex, multinacional…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/02/keiko-fujimori-inaugura-planta-de-drywall-en-huarochiri-fue-construida-netamente-por-manos-peruanas-1800-peruanos-la-construyeron/",
+   "date": "2026-12-02T17:38:20+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "d629fb54cd03",
+   "title": "Presidenta Keiko Fujimori: inversiones mejoran la calidad de vida de las familias peruanas",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTNMdU9qZG9XVWFYVDVzU2VFZE9ySVhTMkF0WEE3WlV2aGExd2tHOGtsT3ZqQUxSTEJoNURVWFhVcms5ZGFGY2w2SjA2cU9JR3NqS0RvaS1lYzJ0ZWtBRFdMRjF6MVhiMXRVOVBKdDlfbGd6ZzVRekZsUGNkclhuZ3dqSnUtWGZVTkhMdTBYQmpjVHlmVTlXdXdZeEVOcnNQQjAxWFlmR3g1OGtTY050Y3ZkOUw0NVFzUEc1dkRpOWc4MjhSdmc?oc=5",
+   "date": "2026-12-02T17:32:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "d1a188af4047",
    "title": "Piuranos cuestionan a Keiko Fujimori y autoridades regionales tras fuertes inundaciones (VIDEO)",
    "excerpt": "",
@@ -482,6 +504,17 @@
    "source": "Panamericana TV",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMzIwSFBPUDI1Z0NWdHlwZlVSSl9VcTRLck5HZHN4QlhnWXN3Zk9NNW9aVEpCY3BVaDVQTnJqdVJoQUw5a29jakRGY3Q4Yi1zWm55bDNYVFhnci1QeHFtRUZEdU1EcEs1Y2lQaXhzcHpPRXhvbUVvc1FxdjNiTV8yQzhmQ0lsbnpQVEI3Z19QbWUwQ2xhb2tBYkdEOFJRcFFaYTBxc2dtNExMYnJxYjliamMtdlc2ekhSc1FyYTdjT295d9IBxwFBVV95cUxOQW1QdEhrcTZUSGVZRXNDd3VYSWFuLUxfZzlWZW5Rcm1jMmxGcWplb2xVMjBTcWRBVHkxVnpZVzAwRzFyXzhqTGk4UThFR3lmM053UThsOFNsSE9FelJiX0g5azNtSGR5QWRTZmc1UWJJUDZkTXhUUDg0YWh4cDJubHFGdEZqNFJNazBfT2JUT3hITE1zZHg2WGZwblpzdEc0QkFuSDdnUnZYWXNZM3dGaTAzYjlQNjY2MnJ1a1JZWUo4SHNyMDBj?oc=5",
    "date": "2026-12-02T01:17:33+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "e10285a7f1a5",
+   "title": "¡Atención, adultos mayores! Keiko anuncia inesperado cambio en Pensión 65: ¿cuánto cobrarán desde hoy?",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFR2VHhaZVl5QmotNkFKWlVqd1gxdjBZeENGMlB4M19lV1lCY1JFT3ZqT1Jad2ZUNng1bVlhVUNTSGtrY2hoMjlkZVpTTUNUVk01YW1uX1AzM05BRzNueE1mVXk4Q29ROFAwU0hLNHdLaS1ZNkVHUnVXLXJ1SXJOMHdYUmU4LUJ6bDZjczN6bjE0X0taVE5NYTFCQzZZbkNHdy1oa1hDYw?oc=5",
+   "date": "2026-12-02T00:05:24+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1095,39 +1128,6 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT0NzdFdmQy1NU2RrX0NUeVlnZEtObW9zZnBIOTlQVGtpSS1haVJYeXBjTzg3emJ5NU5hTF9wVEM4akxxQzFHWkUwdWlpX2t0QlhBUHVQTWNqckJwQWJPWmdzMngybUVMQm5abzBIVW9lNWp2c0NJbmM0VlNlZUZ6X1pyR0IwRkRvZnNWSmYyRkRZZVct?oc=5",
    "date": "2026-11-30T01:57:56+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b710e250adc3",
-   "title": "Keiko Fujimori supervisa atención a damnificados y entrega ayuda en Castilla",
-   "excerpt": "",
-   "source": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWktqZV9Zcml6bkZNbEM2WkdQNzhqUWk0U1lEeDBybTlkZXFhNDUzODdEZ3pTdDJzeGNwRm10TFNYc3RmUVdiaGlJaXViY2dZb0cyX2N2TERXbHRWZXFCU3c4YjNuczFrdU0zaE5ySTZ4MzNaSl94N19NQ2dncEZ2NmwyQmVWaGQtdkt5VDNpUE01VVl2TkNnZkh0YXE3RHRDTjlHdFJrRkFER2dObW5lc0U4eVF3TjNlQ0M4WVNIOWdBckRoUVc3Qm5naWNmaEJNcUNjSWRzMDFnMDZJaER4SHllbE1Eam1VRHkxUGJKNE5JZG80SXc?oc=5",
-   "date": "2026-11-30T01:38:27+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6e823e620423",
-   "title": "Keiko Fujimori recorre zonas inundadas de Piura y anuncia movilización de equipos para atender la emergencia",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUkdxOTdDZ0ZUN0lndWQxVkFJOUNxZW9DZTdZTG1rQUNkTkZuem5NdVNmbWhoR2tqRi0taHhhOWVLY0NGbGdESWZFMTB3b2M3UzQ4QnJvUDRPaTRBWVdiMzladGRXa0owbE9PQnVsSVY3OS11Tl9lRXp3SUJaTHNhVHozaS1lWlpMSkhoOFE0RVRJT3BWTVRpc3U5SVpkZEVvS1E5aVV3blFBMjlsRDFDdlFCMlNOcmIwc3hNY1RwVi1KY1BReVkyRlI2YlFIS2Jvd3c?oc=5",
-   "date": "2026-11-30T00:48:52+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ecbb5d13bb85",
-   "title": "Gabriel Calvo da insólita respuesta cuando le preguntan si Keiko Fujimori le parece guapa: “Es interesante”",
-   "excerpt": "",
-   "source": "La República",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRXJHeHRueWRIdDlmeHMzUHI3MTJ1enF3T3R2QW83dEVwSnZEaDVSa3ptemE0X011Y3lzSXpoSzhSTFIwbUlMUFVHZVZDNHdNM3hyMndXSVNiSlkxMHAxaENZakYyajZ0VUdMd1haLVVHUTFZbVFNaWljWWVsSk5Vb0NickVYQ0xhRU1tenZ1YlR1RFRBS01jLTc3QzFHbDNKeUVpUVllS0llVG9lVDZOYkFMMk1wRjR5X1piX3haRm92UFNpLUNzUGxzMU5pZE0xQU40Z0UtYXRRMVc0QW0wUWMzNS14TWh1cDJleFNsb9IB9AFBVV95cUxQTGVScmx5NWFvUGUtUDFHOUJoZXozVUF5VDg1amNLS3hNWGRMbkszclVlMlFYRmszX2ZhNlp2MXFwZVhrSG14MEhmY2NoREQ3enBpekY0TmpPREVhbTBBd2VIWE9lOFh5RC1rYk42SHlpcTZVUWh0RzV2S0FLR19nZjlvTVJJYkZ3bDZzTnF2N1VwRGZUUHBpMHNJZUFYOTc4WWVPSzc5MVN3QVJvMmdVa0p3LV9lT0xJcXBWMFRQTERSSE5oOUU3MVhZOWxBa3VXRkdmcjlHeTF4S2FkZEo0aDRzUFlTOTNUNmxZNERRbnF4dVJm?oc=5",
-   "date": "2026-11-30T00:33:04+00:00",
    "state": "posando",
    "place": null,
    "next": null
