@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T18:11:22.861377+00:00",
+ "generated_at": "2026-12-02T18:32:50.559445+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -392,6 +392,17 @@
  "agenda_minutes_7d": 561,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "aa991f692059",
+   "title": "Keiko Fujmori inaugura nueva planta industrial de placas de yeso en Huarochirí",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWkNidTJKWUozcUJMX3NXem5NdW9CREtQczR0Ny00TFhRWG1tT3dObUFPb1BsZVZRanFxNDN6ZmFtX0pyWlNLTEhwbnAyRkktVFRxNWo2b2lmX1pyVlJGOG1uV1FLQzBfRTExRkd3cTNueGh6V00zVUpod2lBMHlLNWMyV21wNG1uQk5XZTlXWHRNRUZ2VGY5d2ZITTV5d0lWbWRJYURHQlE0d0hpdFN0NUVlTUM0enUwR1J1MXBaa2Z3ck0?oc=5",
+   "date": "2026-12-02T18:11:25+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "c3391b8a3428",
    "title": "Keiko Fujimori inaugura planta de drywall en Huarochirí: \"Fue construida netamente por manos peruanas. 1.800 peruanos la construyeron\"",
@@ -1132,21 +1143,6 @@
    "date": "2026-11-30T02:01:41+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "8683de428f3b",
-   "title": "Presidenta Fujimori felicita a líderes del Partido Popular y Vox por victoria en elecciones en España",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHM4aFV1X0VxTzJzSmdxRzh6QURVQnRSRGNYa3dSNXk5OXFkOHZ0cnk0alI3VURtc0hBZXdOM21SdWwwY2hnNTFCS0JMZDQ0TU1SQzBaUm1Sb2psUkJUWGtHZ3ZFQW40ZEs5bHdUOW5sUGlRZHMwTWJsVEphR05sbUxuRkNMTmZsaGpCeEkzSk1wXzA1cHNWRW5sMmNiLUZBVmQ3OVBuWE13OWtxZHJRNV8yZk9OclpJbjBBMk5fMA?oc=5",
-   "date": "2026-11-30T02:00:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "España",
-    "abroad": true,
-    "city": "España"
-   },
    "next": null
   }
  ],
