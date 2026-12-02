@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:03:08.707875+00:00",
+ "generated_at": "2026-12-02T11:45:54.449969+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -117,11 +117,11 @@
  },
  "counts_7d": {
   "transmitiendo": 1,
-  "entrevista": 0,
+  "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
   "triste": 0,
-  "posando": 59
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -381,7 +381,7 @@
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX2FibGo5S3FjWkJsV2I1VHhpUW5tVUVQbXE3RHdTQk9icUkxUGVDTnBGRlY1N3VKWGltd1BPaEFnRWEydUVqdXpNWE5nV1lKRE0wVkljR2p5WXlkMUM4UXR3TjlOZDdLbzRzcUUyOVdwRVRnVjRWelMxVTJSUzluanpGbzl1SmFJR2tDNWQ4UHdkUXRxSW5NOGZlRHY1bjNqaWNLZzFnWlhpZzExaGtfTVpfMlJNRU1O?oc=5",
-   "date": "2026-12-02T09:33:56+00:00",
+   "date": "2026-12-02T11:34:11+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -466,6 +466,17 @@
    "url": "https://www.infobae.com/peru/2026/12/01/carlos-espa-seria-el-primer-ministro-de-keiko-fujimori-censurado-por-el-congreso-advierte-juntos-por-el-peru/",
    "date": "2026-12-01T21:34:15+00:00",
    "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "62f47e1e5281",
+   "title": "“Tu decisión 2026”: entrevista a Keiko Fujimori rumbo a la segunda vuelta electoral",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUM5YlBidGpqZ1Q3VDI0eEpXeGs2S1VsVVhYdHYwWURJdW1VRHZZN2l5Zjh6SkhrWTlPcmpRZzJPNHZFMG43YkRuYW0yNFVjbHN2bDZUbURiTjFlWi16WE5yX3I4eWxYV3VCaGZiTmc1MC15bkJWY0Y4T1pidUJPU0ZFRko3b2I1NGI5SGkxaVBFOXR4YVdvOVVuOU1nYWxBSmRRSmpuVXZpa3dobFNHQkYzeFh3bU41RV9HWA?oc=5",
+   "date": "2026-12-01T20:27:00+00:00",
+   "state": "entrevista",
    "place": null,
    "next": null
   },
@@ -1123,21 +1134,6 @@
    "source": "Diario Altavoz",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnRyWjRvaEx2WkZCc3g0WHFvTGRrVWRBa0c0cmZncDd3ZUJtZ3N5bnF3MTdsTkJfYjZYLXBKTFZsVjBhNXFMOVZBR2U0b1JaU2ppaUkySU9GT2R5U2JVa3ZiYUhGVVp5VU5ZWExaSTQycEF6SGN6TUxWdDRCTnJhYVhjeWxfUXpYbkJtdFVMTFMwOUpIbXlHbXM3QU8?oc=5",
    "date": "2026-11-29T22:58:46+00:00",
-   "state": "posando",
-   "place": {
-    "name": "España",
-    "abroad": true,
-    "city": "España"
-   },
-   "next": null
-  },
-  {
-   "id": "4259c2b3a2a5",
-   "title": "Keiko Fujimori felicita a Feijóo y Abascal tras la victoria de la derecha en España",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONkxlZ1M4UkZVeHZjSTB0S3lJVFc5cnRkakQ5WkpnbmdEckdEa3FOZkF4NkhPd3QzN3BtVGNtNXItX1FvNVQ4aFZ3dVVkTTYzWTZwUmhya0RuemxJazZmT1RBNEJYUnNhc2RndmNnLTdVN2VYV2x0X05Zc0NYdUtFeVk1d19NSUh2b282NDRqTjlMRGl2T1BYRXc3TTNhYmdzamYwWnE5c0Q3VXZWdEE?oc=5",
-   "date": "2026-11-29T22:47:03+00:00",
    "state": "posando",
    "place": {
     "name": "España",
