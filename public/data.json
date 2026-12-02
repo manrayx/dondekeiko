@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:37:08.740906+00:00",
+ "generated_at": "2026-12-02T19:58:53.328504+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -105,16 +105,7 @@
   "source": "El Búho.pe",
   "date": "2026-12-02T15:50:30+00:00"
  },
- "next": {
-  "place": {
-   "name": "Colombia",
-   "abroad": true
-  },
-  "source": "ATV.pe",
-  "date": "2026-11-30T03:13:05+00:00",
-  "title": "La presidenta Keiko Fujimori Higuchi llegó a Piura y suspendió su viaje a Colombia",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVHNkSldGaXdicnZyTGJ0Z0tDUEVNMUFJMXpDazltTVItTnVJYjVqRzV3VWliM1g2ZWk0N1QyMXp1VFQ5LXgyS054NGdpdk92YVNIdWxtOUpjT0NpN0Vta3dXMU1faVgz?oc=5"
- },
+ "next": null,
  "counts_7d": {
   "transmitiendo": 1,
   "entrevista": 1,
@@ -393,6 +384,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "d53342addad3",
+   "title": "Presidenta Keiko Fujimori inauguró nueva planta industrial de placas de yeso Gyplac de la Fábrica Peruana Eternit",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVXNMVmtXM3ZvQzF4Sk8zMzdnNG43eHZTcVg3YlU0VzhFMU5PdnNtR3FzTENEaVM3X1Z3dzFEVm0tQWhSQ1k4RFRaRlg2VE8yU29EM0laQm5TQ0xwdnlLQkxmZ1NxYXJiTm9CNTVQUTNEa1BwZlBKNW45VnJ5YUtFWEdTYkpZMklQTzIxZ2xGZXRnRXpTb1dCR3BESkdwYTNOclRUT3FiZ0VEVm8xR2NLMUJLX1NZNkNlVnJaWW9ENWo1RnJNbm5lS05CRlB0THltaHktNUR6ODk2UlJDemJvajFpNA?oc=5",
+   "date": "2026-12-02T19:40:17+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ce464602e80a",
    "title": "¿Eres usuario de Pensión 65? Beneficiarios ya pueden cobrar S/ 700: esto anunció Keiko Fujimori",
    "excerpt": "",
@@ -415,23 +417,23 @@
    "next": null
   },
   {
+   "id": "d629fb54cd03",
+   "title": "Presidenta Keiko Fujimori: inversiones mejoran la calidad de vida de las familias peruanas",
+   "excerpt": "",
+   "source": "notiperú",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYmRLR01kZDdVQ0E2SHdYeVJJa2M5UllvSmY1TXdZMGZzcmp3bndBQ1IxU1oweDcxZThMU2tnLXg5QWVkR2JlTm9LMXJYQzl0aTB3TXQtNW9kVWFhTVBjbmRkVEFDUUpnMFdOWENobHkzd0NkZDgta2pIYTYzRDAxR2QyZmpUUW96dDlLVWVXUkxwTlpwcjVvWm9lRjFjVk0wa0xXYlI3SV9oYWNZVEJ5UDdIMlRqaXNiTXg4dVF5ZmJGbm5fUDhIMHVtOFpqWHYxX0o5QzJVM2dpdw?oc=5",
+   "date": "2026-12-02T17:40:35+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "c3391b8a3428",
    "title": "Keiko Fujimori inaugura planta de drywall en Huarochirí: \"Fue construida netamente por manos peruanas. 1.800 peruanos la construyeron\"",
    "excerpt": "La presidenta del Perú inauguró las instalaciones de Fábrica Peruana Eternit en San Antonio, donde subrayó el impacto social de la inversión de USD 42 millones del Grupo Etex, multinacional…",
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/02/keiko-fujimori-inaugura-planta-de-drywall-en-huarochiri-fue-construida-netamente-por-manos-peruanas-1800-peruanos-la-construyeron/",
    "date": "2026-12-02T17:38:20+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d629fb54cd03",
-   "title": "Presidenta Keiko Fujimori: inversiones mejoran la calidad de vida de las familias peruanas",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTNMdU9qZG9XVWFYVDVzU2VFZE9ySVhTMkF0WEE3WlV2aGExd2tHOGtsT3ZqQUxSTEJoNURVWFhVcms5ZGFGY2w2SjA2cU9JR3NqS0RvaS1lYzJ0ZWtBRFdMRjF6MVhiMXRVOVBKdDlfbGd6ZzVRekZsUGNkclhuZ3dqSnUtWGZVTkhMdTBYQmpjVHlmVTlXdXdZeEVOcnNQQjAxWFlmR3g1OGtTY050Y3ZkOUw0NVFzUEc1dkRpOWc4MjhSdmc?oc=5",
-   "date": "2026-12-02T17:32:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1118,26 +1120,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "e2c6cc89274e",
-   "title": "La presidenta Keiko Fujimori Higuchi llegó a Piura y suspendió su viaje a Colombia",
-   "excerpt": "",
-   "source": "ATV.pe",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVHNkSldGaXdicnZyTGJ0Z0tDUEVNMUFJMXpDazltTVItTnVJYjVqRzV3VWliM1g2ZWk0N1QyMXp1VFQ5LXgyS054NGdpdk92YVNIdWxtOUpjT0NpN0Vta3dXMU1faVgz?oc=5",
-   "date": "2026-11-30T03:13:05+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": {
-    "name": "Colombia",
-    "abroad": true
-   }
   }
  ],
  "geocache": {
