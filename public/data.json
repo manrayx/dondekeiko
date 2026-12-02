@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:07:31.075242+00:00",
+ "generated_at": "2026-12-02T13:12:07.089891+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Cusco",
-   "lat": -13.532,
-   "lng": -71.967,
+   "name": "Piura",
+   "lat": -5.194,
+   "lng": -80.632,
    "abroad": false,
-   "city": "Cusco"
+   "city": "Piura"
   },
-  "source": "La República",
-  "date": "2026-12-01T21:51:42+00:00"
+  "source": "perucheck",
+  "date": "2026-12-02T13:00:00+00:00"
  },
  "next": {
   "place": {
@@ -375,6 +375,23 @@
  "agenda_minutes_7d": 516,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "c6fc4d872e4f",
+   "title": "La sonrisa de Keiko Fujimori tras inundaciones en Piura: el contexto que omiten las publicaciones virales",
+   "excerpt": "",
+   "source": "perucheck",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQWFqMENXLWFLbWFTSm5BQndLbm5Dcnd3MTFTQU9yLXVuTDNFcW1ualAyQXoxSVlVUEhvcHYyUDQ4d1EzQXc4WG1GN2xiemJ4MW1qR3g5M201eVdKVTZzYjZzZDM0SmVTWGwxak1RemZxbHM4a2g0UVFZYkhiSGxCcHVJMlVhQklQMUV0YUYybDF2QkNFdnpnVllraEZIa1llbEJDQ2Fta2FlSTJEbllZbFJYQmxKa3BxVnkzTUhTbDZ2REJMdkVlYVZqS3VEUWFvbmJ1RTZ4dmk3eVhtc2cwNnlZUXVYZTlZeF9pUk1DMzE1cGRZMEE?oc=5",
+   "date": "2026-12-02T13:00:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
   {
    "id": "df2b028c71a0",
    "title": "Presidenta Fujimori anuncia que usuarios de “Pensión 65” reciben desde hoy S/700",
@@ -1119,21 +1136,6 @@
    "source": "El Comercio Perú",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZFZKZ3lBeHFxdUsxdVNBb3k3S2JNMmtyMnNjbG5uMFQzLUN2ZlJqSWZHNHJtSGU5WVRvOXFiaklwNkl4ZVFiNTN0MENOdW1oclp6V2F1UnZWTXdoeEdnWEUwZWhoRTFWblRJeTF1aGIzSS16ZGhKV3ZyUEQzS25NTHBicW9sbFVKVE5pN2d3eUs2RU4tcWZPN3I5S1hfZkpYMmkxeFFIVVljS29PVjJHR1FFQkF2Vm9PUkN1RXFsU3dyRnAxRG1sTXlHVGJlcmo1WElXTzVIbEM4WmV3UmREUi1DRlNhbTNV0gH8AUFVX3lxTE5WQVlYYUxIeTNuQnZhN0R2eEZIOXFINUE5R2o2aktLWEJXMlBfN0hROTVlUnR1LWtiU09Sd3NDVlg5QV9PRk5FeE9Nc3d3aXFnUEVzX0tSOU02VklwemtqcHpwY3EweUhjU25qTHVOYkpMaXVJZndGa2lHX1RTbHFWb3pPTl9NVExnZXZqa2liOE82c3hQY1FLV2Zsd1ZBeWo1S3dWQ0Z1Qzdma24xRXVnRm9kbmpFTlZvRmhoeGpGUVliTlVPdWpSQUctTjJjaHY0LWpSZGpLclZmbUhMQzZNa20wTWxjNkZVdkRzenUzcWpBdUY1V0NKY3haLQ?oc=5",
    "date": "2026-11-29T23:09:53+00:00",
-   "state": "posando",
-   "place": {
-    "name": "España",
-    "abroad": true,
-    "city": "España"
-   },
-   "next": null
-  },
-  {
-   "id": "6e7439904986",
-   "title": "Keiko Fujimori felicita a Feijóo y Abascal por su triunfo en España",
-   "excerpt": "",
-   "source": "Diario Altavoz",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnRyWjRvaEx2WkZCc3g0WHFvTGRrVWRBa0c0cmZncDd3ZUJtZ3N5bnF3MTdsTkJfYjZYLXBKTFZsVjBhNXFMOVZBR2U0b1JaU2ppaUkySU9GT2R5U2JVa3ZiYUhGVVp5VU5ZWExaSTQycEF6SGN6TUxWdDRCTnJhYVhjeWxfUXpYbkJtdFVMTFMwOUpIbXlHbXM3QU8?oc=5",
-   "date": "2026-11-29T22:58:46+00:00",
    "state": "posando",
    "place": {
     "name": "España",
