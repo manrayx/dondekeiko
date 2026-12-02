@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T02:53:09.704507+00:00",
+ "generated_at": "2026-12-02T03:35:56.668208+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -116,12 +116,12 @@
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVHNkSldGaXdicnZyTGJ0Z0tDUEVNMUFJMXpDazltTVItTnVJYjVqRzV3VWliM1g2ZWk0N1QyMXp1VFQ5LXgyS054NGdpdk92YVNIdWxtOUpjT0NpN0Vta3dXMU1faVgz?oc=5"
  },
  "counts_7d": {
-  "transmitiendo": 2,
+  "transmitiendo": 1,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 57
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -410,6 +410,17 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdnRnR09TZ3BDRjM1Sng2Zk56dDZvMG80c1VLWWxOWGxlTlFDXzRKbUlwb194RHAxc0RxUzJPZmctVHhfMm5paTVBcWRzRHRsZDF3amRwbXJudG1tWFNWdnJOLTdYRW12eDhCWmNBQkdnNHBmWGFzNVJWRWhHbnJ0UlIyNHpwaWtGVDcxM3VUOGdUM05TeHVSS3RBcVpxSjRvMjliNnpKZnBGaEI4aG5JX25BVzV3U2ptLVFCTEp0T1BrUQ?oc=5",
    "date": "2026-12-01T23:34:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "3d1168c561c3",
+   "title": "Keiko Fujimori anuncia que usuarios de Pensión 65 recibirán S/ 700: “es una gran noticia”",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSnRGMVZPaTViWFdVM3ZpYmhCMmE3UnRyR1lfVGl0ZEVWTlByRDFjYVFLbFJXUnpEbWxBVjE3blZyUkdtQncwZUVmUzFlMFFxUVQ0YWNkWVN6T1piWExsc0VKVTlneHh3bGc0akhLLWRaVnBxMFVMd21iTm5maHNUM0VqdG1SaFdpQ0JfQVVIRks1WUJYZzlyNjQ5eDJUS3BqSG9yZjQyYnpmTkJlRWNSVG9xckhGWjF6UzRacGdPcXBxR2s4R2fSAdoBQVVfeXFMTldQdDE4cVhJLTFIelVFeUgyS0Z4VHFHYl9vQkJJUmJPSU9oSVhvYWhKcXBvQTRFeloyUnNOY0NSN29GOTA3SVEzSjFQRTlzTG1nU1JoM09NTEpvRVoyVWRMRFhMcm1oblFIYjBCXy01MTZzb0ZoLWlLNlVvNFlvblVYNHFmejJ0X192VFQyRGF1dkppVXk0R0VzQWpKNXJzN21qTHBpTVJLek1KdmFzVXBVdzQ1NnNiXy1ucWZnMnE5MWxoQ2FzNkdlRjFqcWs1Wng0ak51ZVFsUFE?oc=5",
+   "date": "2026-12-01T22:43:06+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1156,23 +1167,6 @@
    "date": "2026-11-29T20:46:45+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "3468946905ce",
-   "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori y ministros supervisan zonas afectadas por inundaciones",
-   "excerpt": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
-   "date": "2026-11-29T20:33:16+00:00",
-   "state": "transmitiendo",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
