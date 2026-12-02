@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:15:19.226373+00:00",
+ "generated_at": "2026-12-02T19:37:08.740906+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -393,6 +393,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ce464602e80a",
+   "title": "¿Eres usuario de Pensión 65? Beneficiarios ya pueden cobrar S/ 700: esto anunció Keiko Fujimori",
+   "excerpt": "",
+   "source": "Willax",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWGdKa0NZTGVZVENtY0hjQnVwREdPajNOdk1nVWE0WU5aVE5IRUdwakp5QlJscjUwYUdGSXdwXzZTOGJYbzJScE1OdGhxREpCYkltSWdZS2NsdGEydnJaRFJ2Q3ptcWJtVG9USkpscnlPOVFXRTFPaThFVi1HYVNOazY2blRTNUk?oc=5",
+   "date": "2026-12-02T19:06:14+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "aa991f692059",
    "title": "Keiko Fujmori inaugura nueva planta industrial de placas de yeso en Huarochirí",
    "excerpt": "",
@@ -542,7 +553,7 @@
    "excerpt": "",
    "source": "Panamericana TV",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMzIwSFBPUDI1Z0NWdHlwZlVSSl9VcTRLck5HZHN4QlhnWXN3Zk9NNW9aVEpCY3BVaDVQTnJqdVJoQUw5a29jakRGY3Q4Yi1zWm55bDNYVFhnci1QeHFtRUZEdU1EcEs1Y2lQaXhzcHpPRXhvbUVvc1FxdjNiTV8yQzhmQ0lsbnpQVEI3Z19QbWUwQ2xhb2tBYkdEOFJRcFFaYTBxc2dtNExMYnJxYjliamMtdlc2ekhSc1FyYTdjT295d9IBxwFBVV95cUxOQW1QdEhrcTZUSGVZRXNDd3VYSWFuLUxfZzlWZW5Rcm1jMmxGcWplb2xVMjBTcWRBVHkxVnpZVzAwRzFyXzhqTGk4UThFR3lmM053UThsOFNsSE9FelJiX0g5azNtSGR5QWRTZmc1UWJJUDZkTXhUUDg0YWh4cDJubHFGdEZqNFJNazBfT2JUT3hITE1zZHg2WGZwblpzdEc0QkFuSDdnUnZYWXNZM3dGaTAzYjlQNjY2MnJ1a1JZWUo4SHNyMDBj?oc=5",
-   "date": "2026-12-02T01:17:33+00:00",
+   "date": "2026-12-02T01:23:12+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1127,23 +1138,6 @@
     "name": "Colombia",
     "abroad": true
    }
-  },
-  {
-   "id": "4d53a9a03e33",
-   "title": "Presidenta Keiko Fujimori llega a El Indio en Piura para asistir a damnificados por inundaciones",
-   "excerpt": "",
-   "source": "Gaceta Perú TV",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHdodjVwUExhbjJCUTh2Q3NJTjl3blBKWmRQcU1PeFF3cU1Cdmg4ZEVhVWZ0VnZXS3V4dE5zNGEyaHBBQWluRFU1dDBYX1psT0VPcktaQnNFeDNnSVY2c1BmajVEWDkzbGhsYlVZa0p0UGtJUmFfVERlMDZQY09pSl9CMU1qdUFIcGo4Q094ek0tY1ZHdWNEdjZ4QVY4Vkl6V0xYUVREaWFkSHZBRF9SR1Y3U0lnOGpkb0VjbUlhMkJNYTBiRXVOV0ZlbWhrZw?oc=5",
-   "date": "2026-11-30T02:20:19+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
   }
  ],
  "geocache": {
