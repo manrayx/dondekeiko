@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T14:58:14.302143+00:00",
+ "generated_at": "2026-12-02T16:02:42.872700+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -120,8 +120,8 @@
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 0,
-  "posando": 57
+  "triste": 1,
+  "posando": 56
  },
  "total_7d": 60,
  "silence": {
@@ -375,6 +375,39 @@
  "agenda_minutes_7d": 516,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "d1a188af4047",
+   "title": "Piuranos cuestionan a Keiko Fujimori y autoridades regionales tras fuertes inundaciones (VIDEO)",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONmM3ZWlJdlJQdFhaSENrcjhkakZXdzUycjRSeGJESnl3ZE0zZmszdnBWT0VqQzVkR0JSNUgtZG1DTDRJNGtDQmZQRlZmemstSlBxbFBtS0d3N1dGYnljMUhTdVI3UlhTZEFkTVo4eGNKRXBwdEd5VTlRNVFWM2s5QnB4WWRqNHRPaVZ4eGNaa1lWY1Voc0dvUS1oeTB1Z1dxOHdnWU5yVWM0WUhpS3JmSUxrcU40Y05od2traQ?oc=5",
+   "date": "2026-12-02T16:00:19+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "29ddfba10653",
+   "title": "Congreso: publican ley que deroga la creación del Colegio Profesional de Artistas del Perú",
+   "excerpt": "La derogación lleva las firmas de Miguel Ángel Torres y Alejandro Muñante, además de Keiko Fujimori y Luis Galarreta. La creación del colegio fue criticada por gremios artísticos desde su…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/02/congreso-publican-ley-que-deroga-la-creacion-del-colegio-profesional-de-artistas-del-peru-hnews-82340",
+   "date": "2026-12-02T15:52:53+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "61ae9fe5fa95",
+   "title": "Mañana jueves se anuncia el bono para peruanos afectados por el fenómeno El Niño",
+   "excerpt": "La presidenta Keiko Fujimori confirmó la fecha en que se conocerá todo sobre la subvención anunciada en setiembre y que se entregará para apoyar a los peruanos frente al FEN",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/02/manana-jueves-se-anuncia-el-bono-para-peruanos-afectados-por-el-fenomeno-el-nino/",
+   "date": "2026-12-02T15:43:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "0bebea9ff81a",
    "title": "Gobierno de Keiko Fujimori autoriza suspensión perfecta y otras medidas laborales ante el Fenómeno El Niño",
@@ -1097,39 +1130,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "a483eda406b2",
-   "title": "Presidenta Keiko Fujimori entrega ayuda humanitaria a damnificados de Piura por lluvias extremas",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPekdLYUNRX0pvY0lQY3hGdExkWHh2cWhNT1kzSU8wR09SV1ZhWllWWjdLeVhld0lHOHprSnhUblFDZ1d0TFk4allGZXpURVhSZDVMWnBNcWVqTE5MVzJMZUJ3MlJNQkw0MGlqa2lZalBSbHJfbVI2X1JOMGVOU3JIVVRfTS1FWUdSaXhLX0tqZjFwSlZqWE5SQVlLYUh2SXJXb2ZnWHktNzNxYS0tNkhVeE5zaHZkcjIwbzA4Y3VWWC1kbU5GMzhHQk1GLWpKWGpn?oc=5",
-   "date": "2026-11-30T00:01:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "bc293871382e",
-   "title": "Gobernador de Piura: “Keiko Fujimori y ministros debieron reunirse con las autoridades, pero optaron por la foto”",
-   "excerpt": "Luis Neyra cuestionó la respuesta del Ejecutivo ante las inundaciones y reclamó mayor articulación, sin detallar las medidas de su gestión regional",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYjJ5cWlXNGRMVmZDQzQ2eE9EQ1JCOW5VUXBQV0FzbS1hbldCaEJJVkp2R3dnOGhramdvOUV0bjdtR2N4OW5mWnltRHh3aGFRRjMwLTJpUlhzSkxOUFpuZzNDUDRncXNQNXZEek8zV0tJdGlzbmxKRVNwTjZ3YjFDa2t6a0xjRklTQWtaQkQwNEJId1dlR3B3MUNsWmhrTDNtY2V3LUM4MTBfOTQwNFltUkc0ZXEwZjZoMXNONVVJZTl4dmp1eW11cURTdElyaWV1dXE3WmNNdHhfTDZrX1JVam9GZHLSAf8BQVVfeXFMT09WQ0lxdHZtWUxzY2oxdl9DbzlDTGtSWFBnVG90VC1qWjhJRE41RnQ5aUd0LUtSQk1QLUVaeDdNb3RlTHdCLWZ3eEp3blVkaG9iVWNZMDMyYVdfYUg0S1BhVG5DQnhVV01GdXkzWm5hSUNsdWNSTW5kb2JPRl9zazFhendfWlB3aW9iU3JuN2YtVHc3OFViWV9LMC11c1gyUnBRQTI1M2ZlLTk0NENnNmx0bFUzMUFKb3kyYnkyRlhCTjFHM1pTU3ItRmVnUG54UG9SOUZPb2hZS2hRVXgxSVF3NnQzV3VWdExqYndPZmpRZ1dOSndYRHBiMk81Sjdz?oc=5",
-   "date": "2026-11-29T23:24:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "065c5540dd4b",
-   "title": "Keiko Fujimori envía mensaje a Abelardo Núñez Feijóo y Santiago Abascal tras elecciones españolas",
-   "excerpt": "",
-   "source": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWnlqX3NPMWtEZGU5M2xkZ05XYmc0bmlHQWMxMV9kc2xkNnptaTlueWJ0UmpzcEtKVGVwelJlWVZCR0VlZDByMmcwN2dwQTRPaS1sR1ZKa3NQc005N3Fsdl93U3F1c0dUejB0UU5uRGdXSUxtX2ppMDI3TEZVZVdBOUlqcXpacVlvS1ZBYkNINXJ5MHRBenFMTmJ3b2pnOHhTY0VjY2xxRkZoYUNsTDBESzdMclNnZFFHbEpVMm1OR1BncFEzMXVZOXhuOFd0UVR0RUpJbHhBMkxjSUhqQ2FUS01yTXg?oc=5",
-   "date": "2026-11-29T23:23:38+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
