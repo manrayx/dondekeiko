@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T02:31:39.474256+00:00",
+ "generated_at": "2026-12-02T02:53:09.704507+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -482,6 +482,17 @@
    "source": "Catholic.net",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NDZJY1Zzd0RsRlBJRTRWUmZzTzJwbDNjWmRjaXFYcVdvR1FqaWRBLTlMRnpmNlNFYkdiSEFpYkFQclFVYnEwbUpWOHpPNjhXQUJJODhyemhodXgzT1pnbWJQVzZ3QmJRdTFhWGQ4LXFZc3NEcVE?oc=5",
    "date": "2026-12-01T17:42:32+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "de440f24657b",
+   "title": "Perú. Gobierno de Keiko Fujimori monta show mediático con damnificados como ovejas",
+   "excerpt": "",
+   "source": "Resumen Latinoamericano -",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ3JXMWx3cl92MzdoTHNmdzFoaDZoYlJnSW4tLVRad1BzcFQxN2g3eTVyTXVOVTRPQ0hvNmV3NXVoUzRXb0VuRndrVExrOXlkOTAtUG1UUFZsRXpDYjVJR1VXQ2IzX1F2dmZhTXozT1EyTnNKaGpMMXhSbHc0bjBPNl93V2ZwUFllUHpFelpSN2ZaZUVfUGdtUzUyMF8wTnhHalRDTjRHUGN2SHlCSWhzUlpXRmpPR1ViVGFJV0w1UlU5WUdoQUVoemY2TXU?oc=5",
+   "date": "2026-12-01T16:31:24+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1162,17 +1173,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "e0726d63c7da",
-   "title": "Motobombas sin combustible",
-   "excerpt": "Hizo bien la presidente Keiko Fujimori en cancelar su viaje a Colombia y trasladarse a Piura. La emergencia de las lluvias lo exigía",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/motobombas-sin-combustible-por-federico-salazar-noticia/",
-   "date": "2026-11-29T19:40:00+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
