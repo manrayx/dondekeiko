@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:20:15.889908+00:00",
+ "generated_at": "2026-12-02T00:03:00.182034+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -392,6 +392,17 @@
  "agenda_minutes_7d": 546,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "6f2f0a879e9c",
+   "title": "Presidenta Keiko Fujimori anuncia que Pensión 65 sube desde hoy a S/700, el doble de lo actual",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdnRnR09TZ3BDRjM1Sng2Zk56dDZvMG80c1VLWWxOWGxlTlFDXzRKbUlwb194RHAxc0RxUzJPZmctVHhfMm5paTVBcWRzRHRsZDF3amRwbXJudG1tWFNWdnJOLTdYRW12eDhCWmNBQkdnNHBmWGFzNVJWRWhHbnJ0UlIyNHpwaWtGVDcxM3VUOGdUM05TeHVSS3RBcVpxSjRvMjliNnpKZnBGaEI4aG5JX25BVzV3U2ptLVFCTEp0T1BrUQ?oc=5",
+   "date": "2026-12-01T23:34:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "14e35203f33a",
    "title": "Keiko Fujimori anuncia que este jueves se oficializará bono para damnificados por El Niño",
@@ -1162,23 +1173,6 @@
    "date": "2026-11-29T17:15:16+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "a0aa7b173c61",
-   "title": "Keiko Fujimori anuncia DU por emergencia en Piura, bonos, ollas comunes y nuevas máquinas de drenaje para los afectados",
-   "excerpt": "La mandataria informó que un decreto de urgencia transferirá al Ejecutivo la administración de los SARE, motobombas y otros equipos para enfrentar las inundaciones",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWDRxSTZISnNXMzFRS0RDWG12Tlo4VGZrR2dtMlZYTjdwdjRpY2NXNndJdld6T1RCV0VSek44T2RMaFVZY2lnbThDSEF5Sm11Y05jb29LUUZSUU5IOVFNRTlsa2h3NHJQTlVJNm5fVU52VDVleWZTU2RfNFVaSlpTaGNWcXU3c1FXb25UZUhHejFhMG5QaENkZktfeHk4akZ2cVJ4VU9RM1hfMWQzWUx5cWJGaHdnOERnRGE2N3pNTFZGTHNZMmk2VWVRYldyX0dqQ1dkaDJWa01UbjlzVmVyeENZSDFER08yRG1pM2FQZ9IBigJBVV95cUxOaDE3bV94YXJPTWtiNzhEdE9xNUlkWG1TSFVMeWdSeEl2eDRlRVpzYVZWaWk2cWZpcHhmZE4yOU1lMjFxY2owaXg5OHdsb0JmNE5zWEZPVml1YzBLR3N2UVBIYkttRmhVLTFMZndqbWs0TkFBVEJnNGNOdzVEdURpVHRPY1VFcjZLQVg4aWFnWERQNUU2RTZWekNXbXpzZEQ4V0pJaHVMa3dYVlVoNXJCX3NEZGdfaGxHMjJsbmwyUGFvZEVDQkNvY04xclZzQVZyQXFkbzhUVkZNam0ydGFTdUt1cVYwZFFVQmxBcElmRTFJTmVpTnZFLXhNY0ktcFlnRkczOTdkX0lpZw?oc=5",
-   "date": "2026-11-29T12:32:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
