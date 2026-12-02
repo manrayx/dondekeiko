@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:50:00.154132+00:00",
+ "generated_at": "2026-12-02T23:11:19.862938+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -384,12 +384,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "d5bbd9def28d",
+   "title": "Keiko Fujimori inaugura planta en Huarochirí: “Fue construida netamente por manos peruanas. 1.800 peruanos la construyeron”",
+   "excerpt": "La presidenta del Perú inauguró las instalaciones de Fábrica Peruana Eternit en San Antonio, donde subrayó el impacto social de la inversión de USD 42 millones del Grupo Etex, multinacional…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/02/keiko-fujimori-inaugura-planta-de-drywall-en-huarochiri-fue-construida-netamente-por-manos-peruanas-1800-peruanos-la-construyeron/",
+   "date": "2026-12-02T22:56:23+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "1911b36782d5",
    "title": "Presidenta Keiko Fujimori: nueva planta industrial “pone un sello de confianza” al Perú",
    "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUp2RUVsMlVFTWVRNE9aVVFLNkh3THdxSzBXN2g2T0lTVV9VWnRjaGxNdGJiUDdOSl83SzZDbXBZaGExWV9WUnBVZzBDU2NCekFnOHQtZzd3N1dEOEJraTZySlFmNHBDYnhHSERuWmxURnlGQUhHb1A3bEhSTkEwRXdCRHRrNDdBbHEwdlNLdmFjc1pBU1RkTENha0xWSFdDSl9xOWR0ODRFcUdCMDFqbUlkTzU2WUx0bENBSmtDWDQ?oc=5",
-   "date": "2026-12-02T21:01:00+00:00",
+   "source": "Radio Nacional",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYjVUUlowSkszXzFyYUc5WXIzMkxKS0pLNnJQZ2RKQnFhRUVnQTlyNVlnRmJzRjdrelNBc3lqYTFfaUV5LUdCZmJ5VkpqeE03MDRTenVNRjdDMEtjMDVsTmN0elFMTThDSXJZTVE5TEp6T3ZueGpUaG8xQzdkcGEzRTE1UTdGNzF3NHA2SHNaT0RaS2lEc3I2dHpaSHBqTmpWdWMtWGN5OW03YmMwcG9MM09yX2VycnlpUmhha3ZjTERDcWM2ak1yeHNhZEE0eWNR?oc=5",
+   "date": "2026-12-02T21:09:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -453,9 +464,9 @@
    "id": "c3391b8a3428",
    "title": "Keiko Fujimori inaugura planta de drywall en Huarochirí: \"Fue construida netamente por manos peruanas. 1.800 peruanos la construyeron\"",
    "excerpt": "La presidenta del Perú inauguró las instalaciones de Fábrica Peruana Eternit en San Antonio, donde subrayó el impacto social de la inversión de USD 42 millones del Grupo Etex, multinacional…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/02/keiko-fujimori-inaugura-planta-de-drywall-en-huarochiri-fue-construida-netamente-por-manos-peruanas-1800-peruanos-la-construyeron/",
-   "date": "2026-12-02T17:38:20+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVElpVWxnelFzdHJxeFFhOFExU0ZJNHJJYmpHSzh0QzEydWtZTEthYmtMMzJybmtLbk4zbTVoOFVIakRiTEVGZl9vRTMydEFSanIxSTk1blV4WlhUS0lSaXFVTjA5QlY5S2E4MWdSUkdnSzFHdUwtT2loTU1WNVo0S0x1b0RVWFFoV2gyMmpBUmk5dFdUN202dGVCN0VKaFY3TkpDZVR4bEo3djF2Q1libGdvUmVNaGc2a05NOWppRTlTaG9JbWktdUdSajdVbG94bXVnaXlsa0RQT1pCcXAxbVlfRW5qYTZEOC00ZUtHNkF6ZmxWUWtIakFQckhFWjTSAZoCQVVfeXFMUENQZzNrYjlRSk5VTkFHUG52NTZDUUN3X2xGSDI5SnJyRDRYendRaGN5aWtzVGg1QzE2d2p2SDFwcGVndjBUUGFaV2UxVVlpQWRDWU50OXhDOXQzTmhBeFM0QnNjLTdVejFqZl9qQV9tVmpiYmgyWVVhd2ppUXZoN1BmTnNZOTlZaUxuUEp0OU4tVFA2eEFZTFZxWENlYUdzVEkyRDBWYllrV3FJMnZGYkVHVnlwb1hWZXZINnQxVWtPbTlMSjJhLU9PeExrRlJ4Vnd1WHRYWTdPQnFlWjRGbExUcm4tWGh6TGw4V1BqT3dnUjl3SkwxaE9pT1BqSDVYOXJ1eEM4ZUpYNVZ5T3R5dU1lVGZQWlcwem9R?oc=5",
+   "date": "2026-12-02T17:38:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1102,23 +1113,6 @@
    "date": "2026-11-30T14:01:14+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "f74a03d9efc9",
-   "title": "Bonos para afectados por lluvias en Piura: \"Lo más pronto posible\", asegura Keiko Fujimori",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVFSQ3BGZVFxSXJUX20zdy1KUnJ0SEYxY0pIWVMxTWFJakFYLUc0em14LVFiLXY5U05SVHJSN0ZNTktoRXBFa1RWZzZ1SFBpQTVjS3MzdU5pME1LaU9iR1pHUGRJazR5eWUzQTNsVXlpdi1Gc2p1VGNKdF95bDRzRkRR?oc=5",
-   "date": "2026-11-30T12:02:53+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
