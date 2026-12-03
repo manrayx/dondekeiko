@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T20:57:26.885949+00:00",
+ "generated_at": "2026-12-03T21:40:01.012861+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-03T16:09:00-05:00",
+   "end": "2026-12-03T16:35:00-05:00",
+   "minutes": 26,
+   "subject": "Lidera anuncio de medidas económicas de protección a familias frente a los efectos del fenómeno El Niño.",
+   "lugar": "Palacio de Gobierno",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "full": "Palacio de Gobierno",
+    "city": "Lima",
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-03T09:50:00-05:00",
    "end": "2026-12-03T10:13:00-05:00",
@@ -397,7 +413,7 @@
    }
   }
  ],
- "agenda_minutes_7d": 584,
+ "agenda_minutes_7d": 610,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -459,9 +475,9 @@
    "id": "6d874ed7ab9d",
    "title": "Presidenta Keiko Fujimori: orden significa culminar las obras y hacerlas bien",
    "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRkkwXzA4dGR3VURmZ0I0VW5nMHdJVkd4WEFIZUpwWG9ZOTBzRUEyUDNvSl9SMWFsNUNLR3dvRGFrZUhza1pnSXVLaUp1YmVYUkpXQnhDTXJ1dTRzUWdiUUxlMHRZVjJvSGxPenhQaHpybEhwSTlySHNmU3MtZk01cDVZQm1DWlY3QmJiS2VZYkVxbVBXU3ZNdkk5TGJ1c3JzQjJMekhnbjVxWGMzeElfZmVmSGd4MXdhWEtKTXF0R0Y?oc=5",
-   "date": "2026-12-03T15:28:00+00:00",
+   "source": "notiperú",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWE9VdFNBdXJ4cTQ1SUlJSTcwZVFXUFNQcHRpcWVOTjA3X0xGQ1BBNE1lWHdUTGU2ZUNCdnZLMWZaWEFpck5YV1hEbE1BVzk3LVdlMDR5blZuZjhHN1c0Z2xEUkdpR3ZFRVFMd0VCZlRTVDRHZGhUcngzNDhseWlSV3FPcFI1N3B5Z0Z3UER6YjBsMkpwMGtqTDFUS2hadWRmY05XMWo4V0xhUXExS2U0QnF2eEh5N01palNVU25PV1BSM1BESGlDclNUWWN2TU03Z1E?oc=5",
+   "date": "2026-12-03T15:31:35+00:00",
    "state": "posando",
    "place": null,
    "next": null
