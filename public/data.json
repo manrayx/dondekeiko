@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:36:43.170478+00:00",
+ "generated_at": "2026-12-03T01:41:22.227115+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -383,6 +383,17 @@
  "agenda_minutes_7d": 561,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "0a48b8e0e6e9",
+   "title": "Keiko Fujimori anuncia que beneficiarios de Pensión 65 ya reciben el doble de la subvención habitual",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGp0bXRyWU92OTdsaHlEenEzM0NfYi1ESm90Smc5SWlMdi0wcV9zUUZmRng3bExkOGFMRjZucklGUXJjTk1lbDFRRTB2OW5HdnRKSTFEcUk0eGF1UUtQLWNUSzQxQUhhNHR1MjQwV29EQ1dTVFREUmxHbEFkMFVWc3M5YW5TaUlQdjJF?oc=5",
+   "date": "2026-12-03T01:11:11+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "b5bbcd9bfafe",
    "title": "Keiko Fujimori anuncia aumento de Pensión 65 a S/700",
@@ -1096,23 +1107,6 @@
    "date": "2026-11-30T15:21:16+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "1bb876be972e",
-   "title": "Presidenta Keiko Fujimori entrega ayuda humanitaria en el A.H El Indio tras intensas lluvias en Piura",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNEw2M2RZcmZIR3N4bFVTQldvZlphbmVTSW95TE9TajNTaDZIQlJQeTFKeVZKcUFvanh4U3lISnRJU0JkVUtPUXRYV1diTEVxZmpuNHRuVmNHTGlWUC1nOUJuMnYzekdnUndNVldncy15bUJOSVJMelBZbWtmUWR2NzJKRTZ4ZXBNMXVhdVBBcURlY3pkX1Fac3lEQlhnbmFCUTF2WG1MYnlwMEtveWx6VDhFcENOUWh5MVBoV2pUMEctbUdHTkktSHNxdlBkRmpCTWZoNnBNeHhqSXRLck4xOdIB9AFBVV95cUxNUmwxRUlSZUxQX3FfclR1bjVzLXd2U1ZQZXJyNlNNX3BKRVptcXR3amNlTEVUdnpqN2xzTGJJQW9oZTNqd2RrUHprUF9hZnRyUE02b1RicWdQbXBPT3ZCNXdLMERaUUNhZVJwb2JVYVJXZ2E4TE1IV2R6TEtlYVZaQUdGN2I0aUl2V3hNVVlMNEN1S0wwd0NwN2UyMDRLZWJPa0p2SkFFb1F0UjZlZC16VXlvWVlzRVZFc3J3dFc4bVppUEltb2FOUXNQUlFJWThTR2ZuX2tNTlZfVXh1cXhBdmd2Mllnem9JSERTaHFEQnU5eTlF?oc=5",
-   "date": "2026-11-30T14:17:56+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
