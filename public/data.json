@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:41:22.227115+00:00",
+ "generated_at": "2026-12-03T02:24:04.210837+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Piura",
-   "lat": -5.194,
-   "lng": -80.632,
+   "name": "La Libertad",
+   "lat": -8.112,
+   "lng": -79.029,
    "abroad": false,
-   "city": "Piura"
+   "city": "La Libertad"
   },
-  "source": "El Búho.pe",
-  "date": "2026-12-02T16:30:30+00:00"
+  "source": "La República",
+  "date": "2026-12-03T02:05:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -383,6 +383,23 @@
  "agenda_minutes_7d": 561,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "cfcb7a609e92",
+   "title": "Gobierno de Keiko Fujimori nombró a 26 afiliados a Fuerza Popular como subprefectos en el Perú",
+   "excerpt": "Las designaciones incluyen a subprefectos en La Libertad, Pasco, Cajamarca y Arequipa. Los nombramientos los realizó el Ministerio del Interior a través de una serie de resoluciones directoriales.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/11/26/gobierno-de-keiko-fujimori-nombro-a-26-afiliados-a-fuerza-popular-como-subprefectos-el-en-peru-hnews-2296528",
+   "date": "2026-12-03T02:05:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "La Libertad",
+    "lat": -8.112,
+    "lng": -79.029,
+    "abroad": false,
+    "city": "La Libertad"
+   },
+   "next": null
+  },
   {
    "id": "0a48b8e0e6e9",
    "title": "Keiko Fujimori anuncia que beneficiarios de Pensión 65 ya reciben el doble de la subvención habitual",
@@ -1096,17 +1113,6 @@
     "abroad": false,
     "city": "Ica"
    },
-   "next": null
-  },
-  {
-   "id": "6f06d8a95ee8",
-   "title": "«A Keiko Fujimori no le interesa la gente, a ella le interesa su imagen»",
-   "excerpt": "",
-   "source": "radio uno 93.7",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQelIycDNQdU9kTnFMQ0d0aGU1dU54QkFxSXhxeEhGemFJdHhHMVB1dEFoaEhpYWtXb3NRNl9oQ3RLeWd4bmtqQjZBX0ZiNEgxdUdRMzZjWDNpeTlPSHB0dVJ1VjN0MXFoQkktWUMtdE1XLUNTQnZYWXpja2MzNzZzWjZDbFNDSjhuUXZ2dlRxb1B5QnhZd3ZtM3p2SC1rSkhnLXNrMkRKb25wUQ?oc=5",
-   "date": "2026-11-30T15:21:16+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
