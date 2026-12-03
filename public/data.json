@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:44:04.828039+00:00",
+ "generated_at": "2026-12-03T18:05:07.829310+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -400,6 +400,28 @@
  "agenda_minutes_7d": 584,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "73b5f9de00f7",
+   "title": "Presidenta Keiko Fujimori inspecciona reinicio de obras en el colegio José Carlos Mariátegui de Huaycán",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSHliTzhNYUZ1aVUxVGlidVkzLUgtMHNDOEJ3OE5lQWdaeFZfT1lmb1IycU55N1RrT1RfdGxzekJhcWVpRGZubW5JMm5xQWdrUjA5R2VwcjNrU2M2UzRxOU1HZ0NvVTFrVlBDSDNSYXlWVzh5RkVOUUtWbVVYdGEtU3dWSUlMcXpCZ2YxMFpjamhnUE5vbzRrNVN1NHFWSkl0ZVJFcmhqY3dDemFUR1pBaE1uNnVqWkR4UkRPYllSMkt2VjJQWkRPa1lxZU1XM0hwMGUwSHd3?oc=5",
+   "date": "2026-12-03T17:45:02+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "2f255bd34c0d",
+   "title": "Presidenta Fujimori en reinicio de trabajos de colegio de Huaycán: “Orden significa culminar las obras y hacerlas bien”",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbXplbVRROE1QdjRKTkFOM2hEb1kyUU5OMVRHdkEyc1hzWGhMWGNXbDlOd25NbHZRRG5GYlNJWlhXQlRST3UzMVlPMmUxXzFQRFNHR0trNXZwQ3ZNcjBSZzdKaHFwbnVvb01XazVhb3ZCcTF3LUYxdWdVTDhvT1RsRUZJTVpBRGtJVmdBcFFuY0M3Wnc4alBseHVjOGc1TjB2T2prWWUzT1RnZmJPZlJ1bkxzWWNON1JULXkxZEptNFJNWmFyQVAwRFEzN19sb3RweG51T0RFZkYtclB4dlM2T1ZyRQ?oc=5",
+   "date": "2026-12-03T17:43:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "0bebea9ff81a",
    "title": "Gobierno de Keiko Fujimori autoriza suspensión perfecta y otras medidas laborales ante el Fenómeno El Niño",
@@ -1072,34 +1094,6 @@
    "date": "2026-11-30T22:59:47+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "665dd4c571da",
-   "title": "Más de 10 millones de peruanos en riesgo por metales tóxicos: plan estatal vence en diciembre sin garantía de ampliación",
-   "excerpt": "Organizaciones de afectados exigieron al Gobierno de Keiko Fujimori extender por cinco años el Plan Especial Multisectorial (PEM) y garantizar un presupuesto para atender a la población expuesta. Advirtieron que,…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/11/30/mas-de-10-millones-de-peruanos-en-riesgo-por-metales-toxicos-plan-estatal-vence-en-diciembre-sin-garantia-de-ampliacion-hnews-2030880",
-   "date": "2026-11-30T22:51:03+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "89cf49a40610",
-   "title": "Presidenta Fujimori: Planta híbrida inaugurada en Ica beneficiará a más de 230,000 familias",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcW5lVFl3b1lLVGh0MUd5T0NvWGtZWmlnaVZPRFBWQWdRU21mbUFkbUVvYnRySjEyQjVFamxlaU5QMU4xUXpqdWhicHVqNHpUZVRKTVQ3amttR2tuTmh5Q09jZHZZOUZNVTNVbTQxRl94c3BVRTlNRmM4bTBBakk5cHBndVpYUTVVNVJxdUFCTEZhUFhMWWZvUi1GYUVDc2tzdEtUbVlrWTAyY2xNU19QQWFWUzlLMV9FUTAyQmZfUWxrSDQ?oc=5",
-   "date": "2026-11-30T22:17:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Ica",
-    "lat": -14.068,
-    "lng": -75.729,
-    "abroad": false,
-    "city": "Ica"
-   },
    "next": null
   }
  ],
