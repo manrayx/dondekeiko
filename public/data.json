@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:05:42.038527+00:00",
+ "generated_at": "2026-12-03T13:48:14.865881+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 57
+  "triste": 2,
+  "posando": 56
  },
  "total_7d": 60,
  "silence": {
@@ -384,6 +384,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "72eb1c6d2a08",
+   "title": "Hoy jueves se anuncia el bono para peruanos afectados por el fenómeno El Niño",
+   "excerpt": "La presidenta Keiko Fujimori confirmó la fecha en que se conocerá todo sobre la subvención anunciada en setiembre y que se entregará para apoyar a los peruanos frente al FEN",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/02/manana-jueves-se-anuncia-el-bono-para-peruanos-afectados-por-el-fenomeno-el-nino/",
+   "date": "2026-12-03T13:36:58+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "584fd9d0a655",
+   "title": "Cámara de Comercio de Piura cuestiona a Keiko Fujimori",
+   "excerpt": "",
+   "source": "Norte Sostenible",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlVZc0VpdzVsbk1TemFPcGc0d2pUZ1UxeENweVZac0ZzaEdJRmFVeVVOeEx3aGMydWVpbUVuTDR1bW1jdzVvTkpnWG1qMDF6aFdSOHR1OWFCUDREWEdXMkV0TldmVGV6WVVtUkxPaW1uRkk1WEZKaDY4cTlBc0xfUk9vV2sxYlpJd2w5RmlfR3pvLUhyV3BWS0ZXbTVzdG1hRVRtUl93LWktN28zUDFsMEZqUlR0VVhLUTNuNA?oc=5",
+   "date": "2026-12-03T13:05:35+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ad6de6bb0dd4",
    "title": "El Tren Macho no estuvo paralizado diez años, como afirmó Keiko Fujimori",
    "excerpt": "",
@@ -462,6 +484,17 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/02/keiko-fujimori-inaugura-planta-de-drywall-en-huarochiri-fue-construida-netamente-por-manos-peruanas-1800-peruanos-la-construyeron/",
    "date": "2026-12-02T22:56:23+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "41748e76e860",
+   "title": "Keiko Fujimori inaugura nueva planta industrial en Huarochirí y destaca confianza de inversionistas en Perú",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZ2pRUDRobi1Ub0lrWXJGaHpXcE52eWNRVlI1djhYUHNXdnhBQlM5T0hwUWZLWnpYeDJrV0FjRzZrck85RGpFY2tMQlRkWnRiR2g4NVlHSGF6Rk1hbVktTmdrSThELU4wUGs2UzRKbVpxbERiTTNJemg3N0N3U2JzeDhQWmJOZWVYaXZoYVJIZ2E0LVhxM2xJaG5XUFdIcWh0cnB4djBKcG9Ma05NYmJGLWl4Ri0zTlRRVWdYc2R3dnZSNGxMeUs3bk9mcUYxSVZyTzdhVDZCejVpUm5mMXJxSWdDb3o1d1hySTZxNVdYbEhvOGJrb19tc2Y3RTVqVnB4SVE?oc=5",
+   "date": "2026-12-02T22:08:02+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -760,6 +793,17 @@
    "next": null
   },
   {
+   "id": "429b5b62988f",
+   "title": "Keiko Fujimori califica de “muy fructífera...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhcEx2MUFzaGJ2V05XSHJzTnBFZUhOZjJrZC1JSHFoYmV0MmgwUjUxbXNSUnFTaHBYME1BOUxFbTBnWjlLVG44QkJHNlNZM1NTODJCQzBqTVhzZUtndU41T1N5NENvSmdYbnZuSWFwb0p4bnZOd1Y1a1czN3dNT0ZlSEt6Q0tHUVhTeHhsR18wOWRrdkR6eF9Ec2ZQaDdXODBVOXlfb3Y5a21xOVHSAbMBQVVfeXFMTXVnTGVQajFGd2ZuVUdic19yNGVPM0daZ2dMRmtoM2EtWUNwMzhKYWc0N2dVNUNfQUhJdEItSDF0cUZHUFV3TnZSbk9nOURES1BLU1JqME9wT3NGbHBOZFZKZUR5Q1lUcjhkb1pKLUZNWW9BclNqT2h3RjBaSm9nYUFZbC1tbHdpYmlZZXYzQ2hIUC1EcGV1Zk9rNVdHdlpvSEMxZ1FBbzYyeW9vYXEtZjFkdmM?oc=5",
+   "date": "2026-12-01T22:42:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "14e35203f33a",
    "title": "Keiko Fujimori anuncia que este jueves se oficializará bono para damnificados por El Niño",
    "excerpt": "",
@@ -1049,56 +1093,6 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/11/30/yenifer-paredes-cunada-de-pedro-castillo-promueve-extender-el-reinfo-hasta-diciembre-de-2028/",
    "date": "2026-11-30T20:29:38+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e9ceb09e2715",
-   "title": "Presidenta Fujimori: “Esta inversión es un ejemplo de que el país sigue avanzando”",
-   "excerpt": "",
-   "source": "notiperú",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSlRabXA4MXBLcGxkN3d2Yk1VdGlrUWYyRjdHVlBNUS1ySDgzSmV1SXFJR2l1bXVBbENBNF9ZSEx2SmJXbFQwcUFyOUYybnN4enc1THhJWU9GRjRXQmJwUmhPMlYxUUFwNFY4cnI5bU92OE9TblExYlB0T1F5ZlJWUjlXWF81TGJycEI4ZmxCS0Zzc2VxanBhWUNlMEx0WmNpRmlrVWtMVWpmdHhlVDVvbU5YRWg1X016ODh4eXNQU0pEdw?oc=5",
-   "date": "2026-11-30T19:08:23+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b0cb4d68ee76",
-   "title": "Presidenta Keiko Fujimori inauguró primer complejo híbrido de energía eólica y solar del Perú",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSF9hRTBoZG10VXhVYnZqaWhLOUswbE93Nnk2enIxbWx4amVzc3lVTjJqeHFpVjRlWVJfSUMzRTVEblRSX0g2cEhBa0ZoWjJuckMyOEJTY19DSnZJVWFacHdXSFZJVzM1eURXN2pGN3RQTHBpekZYd0NkejVxOUhJR2loeWpoQkxuLUdlenA1MlJOTmJrUFdJU2ZhbmdvUXJ6UXQzQ3RRd0JPaHB1bFhXbkJqZHd1cXhhQUV0WTEtb3VzSmUyVmlHZUxGRWR4S1pM?oc=5",
-   "date": "2026-11-30T18:57:38+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "703623755865",
-   "title": "Keiko Fujimori anuncia que este martes se definirán los bonos para familias afectadas en Piura",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUFFUTUZiUHBiX3A3S3BtRkNIb0dXM0c5WEFfVmlQUmQtNDhiejBWZVZTSm84QkNxSkFWZ2xJUWtJMWJVZ09kaEFZVnhRSk5NS3RXeVVaSjRtQmNPRGVEQW9PaU9PMWlydmJLeFNEc3NhQmU1S3lyMTNIcG1hTHRETXczSkRSczJsV1BKT09OWFI5Z2pPMTFWWmR0cjZ6WVk4SndsYTdHR1B1Umd6ckpzRjY1SmtPNzhFaVp3SGlONVhSVEE3Y3NBbzgwOFlGd2dpcWZyOW1tNnVJemtlSjRkVy1SMlU0WTgy?oc=5",
-   "date": "2026-11-30T18:45:19+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "8736765d7829",
-   "title": "Presidenta Fujimori tras inaugurar complejo híbrido de energía eólica y solar: “el país sigue avanzando”",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOGE4MWZjWXJPbENmdG40NE0wbjVSSDBsWGJCeGh3M3dtanpCOGJMN2hfd0owMzljcThUSzFNVjY1Y3RaMkU5dDVQeWhxSDBQSmxhdTM0MHdlUDE4NXJUM19jTEJEQXJpWUFxa3JPY1BIb3RrWmRHVm1uUHphcW5SWWdxWUQ1ZFhYTG9PS2pUS01LMmtOQkVvRkUtNm5DV3g3S2hiRFFNVS1MTWZLdFYxSmR6V1p3cjBoZjFNejdBamprdw?oc=5",
-   "date": "2026-11-30T18:33:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
