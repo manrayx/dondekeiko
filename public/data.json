@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:22:29.192579+00:00",
+ "generated_at": "2026-12-03T22:43:49.058444+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -416,6 +416,28 @@
  "agenda_minutes_7d": 610,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "95f35d159bbb",
+   "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como nuevo presidente del Poder Judicial",
+   "excerpt": "La presidenta de la república, Keiko Fujimori, saludó la elección de Carlos Arias Lazarte como nuevo presidente del Poder Judicial para el periodo 2027-2028.",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-saluda-eleccion-de-carlos-arias-lazarte-como-nuevo-presidente-del-poder-judicial-ultimas-noticia/",
+   "date": "2026-12-03T22:35:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "5199ffd695e8",
+   "title": "Keiko Fujimori tras anunciar bonos por El Niño: \"Puede aliviar a enfrentar estos momentos de dificultad\"",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOEVQNnNDMlRjVS1yeGpmYnJTV3NLek9ENUI2RmM4M09idUotdzU3cGREVlVCU0RzcERIY21wZDRBa1I3WVN3YlYzWG9GV1I1Sk5VYUExV3F5dDQtRS1BWVQ0TTJ4QkhJOFJvaXFlbWpGX2NjYWYydFc2RllYSlMtd2tkb2pGb1NIRWpqZXc3bmFKNkt3R0RXT1gzT0FXVUtLcFJIR3dDandnSGdqT1VwRDUzZklmY2R1TV9meFdtQ3RXUmNBVW5JbWhmQ3Y5ZHdLLUIzMDlUb2d3cncyWHhpektaYjE?oc=5",
+   "date": "2026-12-03T22:11:33+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "b12be20914f9",
    "title": "IPD confirma la inclusión de tres deportes a los Juegos Panamericanos de Lima 2027 tras pedido formal de presidenta Keiko Fujimori",
@@ -1080,34 +1102,6 @@
    "source": "El Comercio Perú",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRkUwa2xjSXEtMk4wTHZNa3ZCOEp5RUprNjMzSzZTUlJGUFQ2bjQ4aE90OTBrdU9XZjZMVk1kVWhfM0FEb3lTeTBPODVWWUJTS2pYM0NVS2lDVkE5TFpOWW9sZUhhelBsakd4UFhJQ1ZGalNsQWUydFp5cDJNZzZOb29kaWlnQlQ1cVBqbnFMamxtSGFQMy1hV2U3TWRDdDc3VEVaR1NNWDRieUl3WXJqZG9POFEwaEpHZnZabGZCajhQMFJya0gxb2RtQ0Z2aW5OaHlydGtublVUeHFLdmtYOXI4QdIB9wFBVV95cUxOM2xCTEliQjFvcW81YVQwWUpkSzNpbG1MU21zWWhubEhvUXFzUThRanBtY1hLbF9qWFBoMGo5d2hEalREYWpsd2RraEdqZ0hEOGhJSjdiOFhuMEgxOC1fZ2hTcWhRU1luX2VDelNIV1RoR2N2ZENud3drWWt6bTNpQV9wTW1wOUwxa3prRmRqYjVtaEdMZ3Fmb2lScDg2OTBtUVl1eEhoRHpMVWtpVFM2bWc5aVdmVF9mX19rVHFOcnZjV1ZiNWtYQ2syX3NNdHo2TGU1VlZXNEFCZU5CMjMxT0hydEE4b1Z1M09jV05sc0MwZ3kxTXh3?oc=5",
    "date": "2026-12-01T02:27:36+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "595889beabb9",
-   "title": "Keiko Fujimori en la región Ica: inaugura planta solar de S/220 millones en Marcona",
-   "excerpt": "",
-   "source": "La Lupa",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmgwWEhiN3RCWmhLeEZweWhCYlNQMGVXNk1tMGcyX0pLWVJDOFJJRVhEQ1hLcmRoSHJ3WjVnNHRlMVI2LW5teldIOVI1Mm1oT1ZYTkFhdGxZNE81ak1JeWViTzRvbjk1akJoSUtfd0ZBU21YdFFtWnNuVEZRdE1ySzV3T1gxZGFEWGpCakJLcVpkV1htZlpvYlZZWV9xRnZKM19SYk5RUmNQTTY5ai1Ubg?oc=5",
-   "date": "2026-12-01T02:01:42+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Ica",
-    "lat": -14.068,
-    "lng": -75.729,
-    "abroad": false,
-    "city": "Ica"
-   },
-   "next": null
-  },
-  {
-   "id": "582ea291a540",
-   "title": "Empresarios de Iberoamérica se reúnen con Keiko Fujimori para impulsar inversiones en Perú",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWDJSXy1VVVkwUWZTaVpXcXdxRkRIdmw1N3h6d19TMVRzRTdMTWtibk43UGEtQTlDVXZ5eUN1WnNFV05sbGJqUmZUZjRFVmk0WGR3MmlFZXNzQ3pNbnFsMVNtM2p4VUFrYjRNWHFPNVdKN2xEX01HaW56SnJ1MzlqRmdBRVM1dko3R0c3UFE0WEJlMzVZdV9uZUF6My1jV0FyYWIwYVZHRU9fYTFNUW5UeU93aVhOY2RTb3oteVhHRl9uMnBwbmFLUVQyckJ5N05sMUJ0UHZjMS15a1ZaLXc?oc=5",
-   "date": "2026-12-01T01:53:10+00:00",
    "state": "posando",
    "place": null,
    "next": null
