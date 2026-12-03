@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:34:24.992198+00:00",
+ "generated_at": "2026-12-03T15:56:13.592910+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -401,6 +401,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "0bebea9ff81a",
+   "title": "Gobierno de Keiko Fujimori autoriza suspensión perfecta y otras medidas laborales ante el Fenómeno El Niño",
+   "excerpt": "El Ejecutivo dispuso que las empresas podrán suspender temporalmente la relación laboral y dejar de pagar las remuneraciones de sus trabajadores cuando no puedan aplicar otras alternativas para mantener las…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/02/gobierno-de-keiko-fujimori-autoriza-suspension-perfecta-y-otras-medidas-laborales-ante-el-fenomeno-el-nino-hnews-36500",
+   "date": "2026-12-03T15:49:14+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6d874ed7ab9d",
    "title": "Presidenta Keiko Fujimori: orden significa culminar las obras y hacerlas bien",
    "excerpt": "",
@@ -705,17 +716,6 @@
    "source": "Noticias Trujillo 60",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTHZPS0lLVlpYUXo5QnVqd0x5V3RuTmlGT1FYejV2WkduTk9YUnVrT1RYcXJtMWpuRXBxeTMtWm5XZGVfQVRoelJlbGJJM1k0aWQ2dWN1czMxTnVQLUJxSGU0V05GTWtJUDhOeER4aHR1VWM5YjEyejNCTjEyRjhCd0x2bXpoZ3Vzci1rZTg3MzM2ZzhqcFZ6ZEp0dGJHVUoyc2NXWmRILWF5R3c?oc=5",
    "date": "2026-12-02T15:33:56+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0bebea9ff81a",
-   "title": "Gobierno de Keiko Fujimori autoriza suspensión perfecta y otras medidas laborales ante el Fenómeno El Niño",
-   "excerpt": "El Ejecutivo dispuso que las empresas podrán suspender temporalmente la relación laboral y dejar de pagar las remuneraciones de sus trabajadores cuando no puedan aplicar otras alternativas para mantener las…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/02/gobierno-de-keiko-fujimori-autoriza-suspension-perfecta-y-otras-medidas-laborales-ante-el-fenomeno-el-nino-hnews-36500",
-   "date": "2026-12-02T13:27:47+00:00",
    "state": "posando",
    "place": null,
    "next": null
