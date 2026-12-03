@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:15:36.247203+00:00",
+ "generated_at": "2026-12-03T00:36:43.170478+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -384,6 +384,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "b5bbcd9bfafe",
+   "title": "Keiko Fujimori anuncia aumento de Pensión 65 a S/700",
+   "excerpt": "",
+   "source": "América TV",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaU9OSE9jRlNxQmRCVGtvVDVoMUFNNTVibzNMdkY0MkU3M3dYcXN0U0ZydzBhMU1LOUhjZzNHU1hYcktROElUM3RHRjhZRTVfN1ZSa2xzaEs3RlNjVUw0dV9Ba3VGX2lHT1hTV193WGhjVzlPS2loMVNadU50Qnh2SFpZelZEeVdWaWJaUG9zaWh5N2hYWDQyS3BjeXBMZ2FsdEVVVHZ30gGrAUFVX3lxTE1kN2Vmak5mTzdxcnZfcFV6X0NyUXJxQVNtSVk5elZMZEdDX1B1ZGlYRjVscjVHbUJybG4zVTExeER4ZWl3TXNHdXh1WHFtOVVnVmllWGEzRG9xb3h0OFNpcFB2bmxxNVB5N1p2SURQM2NzNmRRRDEzcEI5U0o0SFdKRy1zSDVsWC1pbjJDdUFsNEdEcEVhcmFjNmE5dWtHTGljOU1SbTNzTUFRUQ?oc=5",
+   "date": "2026-12-02T23:31:06+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "d5bbd9def28d",
    "title": "Keiko Fujimori inaugura planta en Huarochirí: “Fue construida netamente por manos peruanas. 1.800 peruanos la construyeron”",
    "excerpt": "La presidenta del Perú inauguró las instalaciones de Fábrica Peruana Eternit en San Antonio, donde subrayó el impacto social de la inversión de USD 42 millones del Grupo Etex, multinacional…",
@@ -641,7 +652,7 @@
    "id": "14e35203f33a",
    "title": "Keiko Fujimori anuncia que este jueves se oficializará bono para damnificados por El Niño",
    "excerpt": "",
-   "source": "RPP Noticias",
+   "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdVBjX0xXTXp5UmExQlNZV3phMXFzc2JYdWJ6aEllYXVuRVlnbGRabHNmdmZNeGExd0x0eWtFZTJaMG5OM3I0eERxMGwxZ1Z1WDF1VW1jZ1RKbDFrQW8xMkVoNlczbnE2bXRVSU04QWVOOUpIOC1VY1VFRlBfdTVpZGxITFd0TVBjZ2VTZWpMOWZHQWk3VURJWlVSTU0yNmR1SkJXb2NJRHJOWjNsbV93OXAzaHd5ZTllaVlWZmYyYnpnejdocklJQmN0MFhpRHpY?oc=5",
    "date": "2026-12-01T22:05:46+00:00",
    "state": "posando",
@@ -1002,7 +1013,7 @@
    "id": "a683c5823142",
    "title": "Keiko Fujimori inaugura complejo híbrido Wayra Solar tras inversión de 72 millones de dólares",
    "excerpt": "",
-   "source": "RPP Noticias",
+   "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSzlLYVAwWXNKZXpJRlM4Rm9TTlppS2Y5NXJHaUtGWFE1SlVqdEMzVWJmRW5naUY3c043REJaM1Voa2hwUTNlWThBaWpaN1l6VUFKLWxENF9JTl9QRTVyWktTdWkzRXJqUDFUc1ZSdWV1bjV4dTN5Y2lBTlJLbVliVVlGN01iS0VSYURGYXRLUXh0eGNiV2haemhFLWs0Mm8welVYTmxtQlZCZ3pzRHppdUlMbUZlRE15R1lmZXBOQXZYc3BRVFpWeHI0ZFNidno1REs4NnN0OUhPUQ?oc=5",
    "date": "2026-11-30T17:23:33+00:00",
    "state": "posando",
@@ -1041,7 +1052,7 @@
    "id": "075125c772e3",
    "title": "Keiko Fujimori apunta a que las energías renovables alcancen el 30% de la generación eléctrica en Perú al 2030",
    "excerpt": "",
-   "source": "RPP Noticias",
+   "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVDhHeTZaTE9LaEY4eGVHeUt0QVVmc0xHOHZ4RzdLNnE4QXFRcFI2dm5GMGs5RkpjWnVQQ2ZPTjIzUHYzdmluallha2NfT0U2enRzaTU1LU4xcjhBVjlZOExQVW9FTXY5X0d3Z3M5ZzZIMUJUZGR2NGRfVE80Q2I0bXNvOFc4UDl4TGwxLVhSdlRNUnU0M0FYUXlJaF9ZUjJlVjFGUXRzYlFUNTRfajVNNmhqTk9pR1doX2g3dXJ5S0tIQVdBNzFxMHZmMUdNWnkwbHRNZ1hIVGQtV01nVk90Z1lLb3A4RHZONC02MXczRQ?oc=5",
    "date": "2026-11-30T16:31:38+00:00",
    "state": "posando",
@@ -1102,17 +1113,6 @@
     "abroad": false,
     "city": "Piura"
    },
-   "next": null
-  },
-  {
-   "id": "d81ee7a90cc6",
-   "title": "Lluvia de promesas ahoga a Keiko Fujimori",
-   "excerpt": "",
-   "source": "Diario UNO",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5WTVnQWpYa2ZLcTVvbnluX1hMNGthMVp4ZjZCQWo2cmVjeXk0TDJwckVTQ3VSUC1nd0pYWU0ySWhGQ0VPYlVqYXZyRGpHOEtqbWpGd3htOGtJYUVZR2FPM3ZPclhWelZiMDQyY1hVVnNfVm8?oc=5",
-   "date": "2026-11-30T14:01:14+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
