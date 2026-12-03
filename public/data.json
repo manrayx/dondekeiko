@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:43:49.058444+00:00",
+ "generated_at": "2026-12-03T23:04:53.249728+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -417,12 +417,45 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "32e781503945",
+   "title": "Captan a senador de Juntos por el Perú junto a Keiko Fujimori en Huaycán: fue el único de su bancada que apoyó la Ley de Presupuesto",
+   "excerpt": "",
+   "source": "Revista Caretas",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPb1Z2Ynh2SDhfTjBCX3FxQXdqSnlIZ2ItLXdrUUJVblpzN05CbUY0aUlHTjdpM2F4U0t4ZDdNclRCSzg3Z19NZ1A1LTI2SEY3RjdyZ0pVQUhFWGlkYmNUNnVWQkVaTFFsbnFsTklVbmk2WUxva0p4dlFxalk0bEIzakkwa3FfVTg0dkg4X09lcU9BZFY5NEc1WTFIazdISmRYZHprOUVRZ2dWQkFIV1RoUlViRGNkTVQ1ZkFtSG1YOWxFWTh4SlAwcmRScm5OUUNOQTVxY0lvX1JaUVA0VWh3U1YyUGFzQmE4VlNuVEdKLUxOVDZIRFEteGxaZkxWM0g5WmFvMzJqSQ?oc=5",
+   "date": "2026-12-03T22:44:05+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "3bdc810c0e6b",
+   "title": "Keiko Fujimori anuncia más de S/ 530 millones en bonos para afectados por El Niño",
+   "excerpt": "",
+   "source": "Gestión",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMzhEUFFlNHp6Ti1xVV9SWmQwYTRYR0hPZU1VNVpldmx2NVhZZ1RUTVR3dW54TEQwQ0RoV0Q1endiMmZqQTF6SGxLbHJkUGlLbUkzYjdodm9PRHFxOUc1NFBRVE1ONmd5U3BhQzROdzBZSXJjN0RDbTc1SEJHS3NDUTBiWTJSMDZDYmczZE5SUml5YlRnSTNrdjMyTGZrRnFDLTlPaTlHNzEzU04wc0Y2UTRHX2JJbGQzcUE?oc=5",
+   "date": "2026-12-03T22:35:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "95f35d159bbb",
    "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como nuevo presidente del Poder Judicial",
    "excerpt": "La presidenta de la república, Keiko Fujimori, saludó la elección de Carlos Arias Lazarte como nuevo presidente del Poder Judicial para el periodo 2027-2028.",
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-saluda-eleccion-de-carlos-arias-lazarte-como-nuevo-presidente-del-poder-judicial-ultimas-noticia/",
    "date": "2026-12-03T22:35:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "40887945bd63",
+   "title": "Keiko Fujimori anuncia bonos de S/200 y S/500 para afectados por el fenómeno El Niño",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVGtBVkt3VlBRYUQzUlVHWDZ3TFBwV184bUhTc1hydUktUW1qbDBpc2JxaTRIYS02TWJBeXNMMW5FMmk4dmE3bTZPdThkWklYNmFpRXNNQzZ2cUFXbmpFUW5QZXFHYkxqM0w5RzZQOEJRSVhSRFJyZ0FpWWxvdjE1elE0TUJnSHdUYUM0OTRkeERIYnpudU0wbmxmYjdaWS1qaFVOOXlhQzlWblUzbVBOYlAxaXVyNXY4WkNFdVhOZFRFZ9IB1gFBVV95cUxPZy1XVkFfZjBtNE5Zazd1N0UxTDFncVg0c0NCVGlVSUlod0hFVVBtUG1PWTM1YXc4YzVlM3VsbnJFdGg0eHpDcjBhdWZwY3hNWnpXWG4xWGlTR0EtWUlOTHhhLUhGMWoxWHpyT184NTBJVUtwa3BMUmxQUlZaQ3RDRTJGYjRjbjgzZnlYcjl1UHdEeTZvbklTUjYxMUo2V2N4RTNRV2I2MW1UeUJERHpvazFReTdWblQ0amtWdEVFZTFwZU1jUmkyelFiSVNiRGVDV2JDUzFB?oc=5",
+   "date": "2026-12-03T22:28:23+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1069,39 +1102,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdmZVU3M0Yl9oVTNaQW1WdWpBNXN3SzRwQUlhYTJoTjc1c0FBR2VPS2xCaUVIRnJnUlkzeGhMSXVpMlZOUFM5SzRZa2NudVRiNW90ZjBVYzItWmdFNUtxQ2lSSFVDTjdGMEdxdmV1eUthakRtNkZkRjdNbDN0ZDBmeXRyenBDVy1KRVRwQ0VUSlQyMUxyXy0wZl9zSXJ1QWJzdUVfTUxtUF9zaFBCanl1RFZxOVJSUVNudEE?oc=5",
    "date": "2026-12-01T12:42:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d001dc755f33",
-   "title": "La brújula táctica de Keiko Fujimori",
-   "excerpt": "",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/la-brujula-tactica-de-keiko-fujimori-por-juan-paredes-castro-noticia/",
-   "date": "2026-12-01T11:00:01+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7eab11a65fea",
-   "title": "Marleny Arminta a Keiko Fujimori: “El sur también necesita su mirada y atención”",
-   "excerpt": "",
-   "source": "Congreso",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYUtTVVJfQTlsdGpXWkUwY2Mta1hNVTRFN3JRYnhRN3RlRE45ZmpxekFxNzhfbHcwckozdm0xa3Uzak1UeE5VeGJJT253NktNWlFpTTR4MzRVQmU0Wk14eFRvUmI1WTdYTzFfdGRmX29tVERnaUJTdFU4WjBCWTdaZktONEdLQ2sxY1pFV0VNcmJfUHFqcEVvMkZTNUw1TnBIT0MzQlJsR2Znd1FQRHY0QVdHRFlJa1RIdGRRT3p4SkVfYmRfNC1BN0w2NGZvMDQ?oc=5",
-   "date": "2026-12-01T06:27:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6aa1b1908000",
-   "title": "Keiko Fujimori se reunió con empresarios de Iberoamérica para impulsar inversiones en el país",
-   "excerpt": "",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRkUwa2xjSXEtMk4wTHZNa3ZCOEp5RUprNjMzSzZTUlJGUFQ2bjQ4aE90OTBrdU9XZjZMVk1kVWhfM0FEb3lTeTBPODVWWUJTS2pYM0NVS2lDVkE5TFpOWW9sZUhhelBsakd4UFhJQ1ZGalNsQWUydFp5cDJNZzZOb29kaWlnQlQ1cVBqbnFMamxtSGFQMy1hV2U3TWRDdDc3VEVaR1NNWDRieUl3WXJqZG9POFEwaEpHZnZabGZCajhQMFJya0gxb2RtQ0Z2aW5OaHlydGtublVUeHFLdmtYOXI4QdIB9wFBVV95cUxOM2xCTEliQjFvcW81YVQwWUpkSzNpbG1MU21zWWhubEhvUXFzUThRanBtY1hLbF9qWFBoMGo5d2hEalREYWpsd2RraEdqZ0hEOGhJSjdiOFhuMEgxOC1fZ2hTcWhRU1luX2VDelNIV1RoR2N2ZENud3drWWt6bTNpQV9wTW1wOUwxa3prRmRqYjVtaEdMZ3Fmb2lScDg2OTBtUVl1eEhoRHpMVWtpVFM2bWc5aVdmVF9mX19rVHFOcnZjV1ZiNWtYQ2syX3NNdHo2TGU1VlZXNEFCZU5CMjMxT0hydEE4b1Z1M09jV05sc0MwZ3kxTXh3?oc=5",
-   "date": "2026-12-01T02:27:36+00:00",
    "state": "posando",
    "place": null,
    "next": null
