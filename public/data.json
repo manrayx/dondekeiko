@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:26:32.924540+00:00",
+ "generated_at": "2026-12-03T23:47:57.956088+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,12 +107,12 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 2,
+  "transmitiendo": 1,
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
   "triste": 2,
-  "posando": 55
+  "posando": 56
  },
  "total_7d": 60,
  "silence": {
@@ -450,6 +450,28 @@
    "next": null
   },
   {
+   "id": "16aa0a171e41",
+   "title": "Presidenta Fujimori saluda a Carlos Arias por su elección como titular del Poder Judicial",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSjhSdDJPamR4elUzbTZpVTNQNmgxem83U3dkMTdzODhBRHBhMlNRQ251NGIwR19GOU5JUUtidjhDV1F2d0pJelFzOWtFdGowRGxPejBxQ2xla3R6a3VRaUlPN2s4UDBEZjdWUm1HbTZ5QWRKM29pQ00zN1hVcXJFRkhmUkpyb1NaTzRJUFd5aW5HOTg1UmZKc0dIUlYwRUk2ak1Fd3EzWGNBX0Z0WGJlMWhuTmZCMFRJOUZOUnMwS1U4ZWhOOEpqMjVzRkE?oc=5",
+   "date": "2026-12-03T22:35:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "08c77cfdf4aa",
+   "title": "Keiko Fujimori: ¿el colegio es para que nuestros niños desayunen?",
+   "excerpt": "",
+   "source": "Agenda País",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGY2ZHF5VExiSEVsMHhvemtlcVJNanZvRkdsSDZPUFBnSmR4TGNpWlYtYUNRblVVVmxPUklkWkdNQksySG00U0U3NUtCbUJ4RGQzdGdKdFYyemtid3hQUU1acFhWZVJ5R0Nvem5iQzVtLWNEWU5GTk9ZcDdvUXBaNDBuQ29EeWlpWFVtXzNsR20yaXlKeWV0YkU0blJfVWcxeS13UFhLVC1JTGc?oc=5",
+   "date": "2026-12-03T22:31:35+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "40887945bd63",
    "title": "Keiko Fujimori anuncia bonos de S/200 y S/500 para afectados por el fenómeno El Niño",
    "excerpt": "",
@@ -560,17 +582,6 @@
    "next": null
   },
   {
-   "id": "ad6de6bb0dd4",
-   "title": "El Tren Macho no estuvo paralizado diez años, como afirmó Keiko Fujimori",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVW1aRHlfRzlzRER0Y1dBa3cyV3I4S1hQUzB3a3dGTThwYjdLaFFWYjlTSHBidms1TGxkczZSYVFNdWs3QUVFeW1GQnB2QnJvVkJxaHlTd2tCTzMwcTRNeEMxRi1nci1Vb2hrVTVYVUZzeEJkelZoSGhaZXZXWDdnd2JsZ2hBVzdFTFRXSUhXTGFLb2NZMklhRzVicERTWEk?oc=5",
-   "date": "2026-12-03T14:56:14+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "72eb1c6d2a08",
    "title": "Hoy jueves se anuncia el bono para peruanos afectados por el fenómeno El Niño",
    "excerpt": "La presidenta Keiko Fujimori confirmó la fecha en que se conocerá todo sobre la subvención anunciada en setiembre y que se entregará para apoyar a los peruanos frente al FEN",
@@ -593,12 +604,34 @@
    "next": null
   },
   {
+   "id": "ad6de6bb0dd4",
+   "title": "El Tren Macho no estuvo paralizado diez años, como afirmó Keiko Fujimori",
+   "excerpt": "",
+   "source": "perucheck",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTF9JWEJ1aGxBbnYzUVItdnkzZ2tTVjF1b0VaTXdWZG54UTU1S0xFR3RNZ0JWb0djWEJQNmxxNldXR2o5YlJJMDg4ZWlpUVNWN1ZjN0ktdmxPTmZkTHQ2S0ItTXVseHNMam9jNjRNZ3h4Wm1HVFhzbVpJRVYwQjd3V01PWU5hTFFXWHIzcnFndkdIQzhDSlRaRlhOZHN1ZGhNa0ZRcWNhTkx2dl9yYk96V2hxVFNiallrdDUwWnJIWm9RM3NVZEZQcEVlaFI1ZUNCMEFqcWVPQi1PYko0X0Q0?oc=5",
+   "date": "2026-12-03T13:00:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ffcddc13372e",
    "title": "Presidenta Fujimori visita colegio Ricardo Palma para verificar funcionamiento de talleres tecnológicos",
    "excerpt": "",
    "source": "Radio Nacional",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSTBuVVdNMkZnTlFkRVYwTjVvNHc5TXRBWG11WEgwUnAyd3V2d3gtb3JjMHJWSnBkdDlQN000UUF6UjNXS0FzLXVQbmFncFRNMnBDZFBvdlJyd2lQbXp0V2s2a3BuOTdJNXRRYWVCZmNoQTNhNUN6SnZqY0h2WE5naGgxTmIta3gzOHhYTVRVSG5xNHF2cklHWXZnMFlTZVByak5xV3VxQjJfS1FCd2pFZWRfelBMMF9PNWlhQm9vemQ1Ymw3azJOOUVXWHVia09tcWZLTWRuQms3STZNNjFDc1FzX3REb3VFNFE?oc=5",
    "date": "2026-12-03T12:06:51+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "2904ec2b14a4",
+   "title": "Presidenta Fujimori inaugura planta de placas de yeso y resalta su importancia para reconstrucción ante El Niño",
+   "excerpt": "",
+   "source": "Perú Informa",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaXo1RmtHRUh5aWZkRVZkbXhqYXlvTHdDcE1fVnIwbVV4djNtbDJyUEo0TUVsLW5GSDk2SjBQNVdpWkEtS1ZTZl95Zy1YelJkUmh2SE5wUWtlLUNwTnROZnRUWXBWSGNfbW54em9zeXJNR2RGQnJsRXU5dzRPNDM5OG9oYWZsVjNFMzJRbVNsZDVXdnpkcGVGbTg1OEs5bUZMLWFid1RkQmZ6SXpITXBFYWJXYXI0UUh5NEJQcDhkSzZidGhqblgtZkQtSm1DcWVTc3JGTjJ6OA?oc=5",
+   "date": "2026-12-03T06:50:13+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -627,17 +660,6 @@
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGp0bXRyWU92OTdsaHlEenEzM0NfYi1ESm90Smc5SWlMdi0wcV9zUUZmRng3bExkOGFMRjZucklGUXJjTk1lbDFRRTB2OW5HdnRKSTFEcUk0eGF1UUtQLWNUSzQxQUhhNHR1MjQwV29EQ1dTVFREUmxHbEFkMFVWc3M5YW5TaUlQdjJF?oc=5",
    "date": "2026-12-03T01:11:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2904ec2b14a4",
-   "title": "Presidenta Fujimori inaugura planta de placas de yeso y resalta su importancia para reconstrucción ante El Niño",
-   "excerpt": "",
-   "source": "Perú Informa",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaXo1RmtHRUh5aWZkRVZkbXhqYXlvTHdDcE1fVnIwbVV4djNtbDJyUEo0TUVsLW5GSDk2SjBQNVdpWkEtS1ZTZl95Zy1YelJkUmh2SE5wUWtlLUNwTnROZnRUWXBWSGNfbW54em9zeXJNR2RGQnJsRXU5dzRPNDM5OG9oYWZsVjNFMzJRbVNsZDVXdnpkcGVGbTg1OEs5bUZMLWFid1RkQmZ6SXpITXBFYWJXYXI0UUh5NEJQcDhkSzZidGhqblgtZkQtSm1DcWVTc3JGTjJ6OA?oc=5",
-   "date": "2026-12-03T00:56:15+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1081,28 +1103,6 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ3JXMWx3cl92MzdoTHNmdzFoaDZoYlJnSW4tLVRad1BzcFQxN2g3eTVyTXVOVTRPQ0hvNmV3NXVoUzRXb0VuRndrVExrOXlkOTAtUG1UUFZsRXpDYjVJR1VXQ2IzX1F2dmZhTXozT1EyTnNKaGpMMXhSbHc0bjBPNl93V2ZwUFllUHpFelpSN2ZaZUVfUGdtUzUyMF8wTnhHalRDTjRHUGN2SHlCSWhzUlpXRmpPR1ViVGFJV0w1UlU5WUdoQUVoemY2TXU?oc=5",
    "date": "2026-12-01T16:36:36+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "30603e39786c",
-   "title": "Keiko Fujimori anunciará hoy quiénes recibirán...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdzNzb0M3SjVSREhEMkxxdXRESmFNWFJaTVdOYi1haTNPM3JfcWJRZHh6dFYtVE5ZdXkwSzEtYTFQOFh3VTFhWjVZOUF2ekZJVUxnby1fV05wcGt5T0lMMEEwRGJSSUZPY1hUb19XdDhRT3duQzNENlhVbThqU2h4MGViOWVPUTJydnhxSk1FQkI1Yk1iZjFoelR5a3BSSS1kNW9TR2Jn0gGrAUFVX3lxTFBBbHhPMGp2REtTREV5ZXVIYV9RM0VDa1R4WUsyNzZZaHhMRC1aeFlCRUgxVlFxc2lBemM4Yzd2Zk9maEUxdTlQRVJicy1nejc1VWI4VURhdzJBVE5kT1VPTVVBaTRZcnNpRENhcllfaDgzQUR1NmNCOXlMdW1kNl9tSzM0T3NVakM3UXJWT2ZHZWpnS1lrbVh0Y25FeVhUSm9TYl9VczlFZVBmTQ?oc=5",
-   "date": "2026-12-01T16:13:12+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2772a21b250a",
-   "title": "Jhon Káser cuestiona a Keiko Fujimori por visita a Piura: “Fue para tomarse fotografías y hacer TikTok”",
-   "excerpt": "",
-   "source": "Diario Altavoz",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2t6R3RCMVRabFc0b3dBUm5MV1NsTm4yczJXbXZJZ2dHNnliS1hvOUlDdkdVQUNHdG5iRmQwbjkzZUdkUTJxRTJyU3I4djRWZHQ4UEtQbE1Pcnl2VC00eWF4WGx1b3FDa1BudjkwUElNUXpSYlBJMXA2eDc2SlRVNE9HejBLbVpZUG5COHdfUmFubGVoYzljN1NvdWtjb213NmZCdFNMcXZzQ2pIVzVkZDBGekd5c3p3bEpfZXBRLUhMTkRSYWpHaXVyZ0g?oc=5",
-   "date": "2026-12-01T15:22:02+00:00",
-   "state": "transmitiendo",
    "place": null,
    "next": null
   }
