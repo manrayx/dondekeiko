@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:05:07.829310+00:00",
+ "generated_at": "2026-12-03T19:09:28.268548+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -445,6 +445,17 @@
    "next": null
   },
   {
+   "id": "ad6de6bb0dd4",
+   "title": "El Tren Macho no estuvo paralizado diez años, como afirmó Keiko Fujimori",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVW1aRHlfRzlzRER0Y1dBa3cyV3I4S1hQUzB3a3dGTThwYjdLaFFWYjlTSHBidms1TGxkczZSYVFNdWs3QUVFeW1GQnB2QnJvVkJxaHlTd2tCTzMwcTRNeEMxRi1nci1Vb2hrVTVYVUZzeEJkelZoSGhaZXZXWDdnd2JsZ2hBVzdFTFRXSUhXTGFLb2NZMklhRzVicERTWEk?oc=5",
+   "date": "2026-12-03T14:56:14+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "72eb1c6d2a08",
    "title": "Hoy jueves se anuncia el bono para peruanos afectados por el fenómeno El Niño",
    "excerpt": "La presidenta Keiko Fujimori confirmó la fecha en que se conocerá todo sobre la subvención anunciada en setiembre y que se entregará para apoyar a los peruanos frente al FEN",
@@ -463,17 +474,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlVZc0VpdzVsbk1TemFPcGc0d2pUZ1UxeENweVZac0ZzaEdJRmFVeVVOeEx3aGMydWVpbUVuTDR1bW1jdzVvTkpnWG1qMDF6aFdSOHR1OWFCUDREWEdXMkV0TldmVGV6WVVtUkxPaW1uRkk1WEZKaDY4cTlBc0xfUk9vV2sxYlpJd2w5RmlfR3pvLUhyV3BWS0ZXbTVzdG1hRVRtUl93LWktN28zUDFsMEZqUlR0VVhLUTNuNA?oc=5",
    "date": "2026-12-03T13:05:35+00:00",
    "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ad6de6bb0dd4",
-   "title": "El Tren Macho no estuvo paralizado diez años, como afirmó Keiko Fujimori",
-   "excerpt": "",
-   "source": "perucheck",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTF9JWEJ1aGxBbnYzUVItdnkzZ2tTVjF1b0VaTXdWZG54UTU1S0xFR3RNZ0JWb0djWEJQNmxxNldXR2o5YlJJMDg4ZWlpUVNWN1ZjN0ktdmxPTmZkTHQ2S0ItTXVseHNMam9jNjRNZ3h4Wm1HVFhzbVpJRVYwQjd3V01PWU5hTFFXWHIzcnFndkdIQzhDSlRaRlhOZHN1ZGhNa0ZRcWNhTkx2dl9yYk96V2hxVFNiallrdDUwWnJIWm9RM3NVZEZQcEVlaFI1ZUNCMEFqcWVPQi1PYko0X0Q0?oc=5",
-   "date": "2026-12-03T13:00:00+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   },
@@ -553,7 +553,7 @@
    "id": "41748e76e860",
    "title": "Keiko Fujimori inaugura nueva planta industrial en Huarochirí y destaca confianza de inversionistas en Perú",
    "excerpt": "",
-   "source": "Diario Expreso",
+   "source": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZ2pRUDRobi1Ub0lrWXJGaHpXcE52eWNRVlI1djhYUHNXdnhBQlM5T0hwUWZLWnpYeDJrV0FjRzZrck85RGpFY2tMQlRkWnRiR2g4NVlHSGF6Rk1hbVktTmdrSThELU4wUGs2UzRKbVpxbERiTTNJemg3N0N3U2JzeDhQWmJOZWVYaXZoYVJIZ2E0LVhxM2xJaG5XUFdIcWh0cnB4djBKcG9Ma05NYmJGLWl4Ri0zTlRRVWdYc2R3dnZSNGxMeUs3bk9mcUYxSVZyTzdhVDZCejVpUm5mMXJxSWdDb3o1d1hySTZxNVdYbEhvOGJrb19tc2Y3RTVqVnB4SVE?oc=5",
    "date": "2026-12-02T22:08:02+00:00",
    "state": "posando",
@@ -804,7 +804,7 @@
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMUV3N2NLaW5jMzRISW9MaTNwdS1PTjRrNi14S2RMejNITlZTMzFWV0ZKdVI3UVVxRDdjbzZVZ1B3bzZjMmxyTXA4RUpMMi1VV1pyTmxDdm9hdmpOMG5FeDZZLU9VNWtFMFk2TWF3LVVMYjJUT3Vfbmx1ZWF4UnBESnpxSU5CUVNubzNBWXlZRUZzR1Ixd3JKNkk3U3VfWlU2cm5HV3hQWXJlc2hsNm1kNURhSGlvMDNzRnBadkNsZEtyQmVCaFpDRkd4TFdEVi1iQVg1MndLWHhsczYweFlrOWI1S18?oc=5",
-   "date": "2026-12-02T00:58:26+00:00",
+   "date": "2026-12-02T00:58:50+00:00",
    "state": "posando",
    "place": null,
    "next": null
