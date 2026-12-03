@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T03:06:52.836120+00:00",
+ "generated_at": "2026-12-03T03:28:31.860286+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -412,6 +412,17 @@
    "next": null
   },
   {
+   "id": "2904ec2b14a4",
+   "title": "Presidenta Fujimori inaugura planta de placas de yeso y resalta su importancia para reconstrucción ante El Niño",
+   "excerpt": "",
+   "source": "Perú Informa",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaXo1RmtHRUh5aWZkRVZkbXhqYXlvTHdDcE1fVnIwbVV4djNtbDJyUEo0TUVsLW5GSDk2SjBQNVdpWkEtS1ZTZl95Zy1YelJkUmh2SE5wUWtlLUNwTnROZnRUWXBWSGNfbW54em9zeXJNR2RGQnJsRXU5dzRPNDM5OG9oYWZsVjNFMzJRbVNsZDVXdnpkcGVGbTg1OEs5bUZMLWFid1RkQmZ6SXpITXBFYWJXYXI0UUh5NEJQcDhkSzZidGhqblgtZkQtSm1DcWVTc3JGTjJ6OA?oc=5",
+   "date": "2026-12-03T00:56:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "b5bbcd9bfafe",
    "title": "Keiko Fujimori anuncia aumento de Pensión 65 a S/700",
    "excerpt": "",
@@ -437,9 +448,9 @@
    "id": "1911b36782d5",
    "title": "Presidenta Keiko Fujimori: nueva planta industrial “pone un sello de confianza” al Perú",
    "excerpt": "",
-   "source": "Radio Nacional",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYjVUUlowSkszXzFyYUc5WXIzMkxKS0pLNnJQZ2RKQnFhRUVnQTlyNVlnRmJzRjdrelNBc3lqYTFfaUV5LUdCZmJ5VkpqeE03MDRTenVNRjdDMEtjMDVsTmN0elFMTThDSXJZTVE5TEp6T3ZueGpUaG8xQzdkcGEzRTE1UTdGNzF3NHA2SHNaT0RaS2lEc3I2dHpaSHBqTmpWdWMtWGN5OW03YmMwcG9MM09yX2VycnlpUmhha3ZjTERDcWM2ak1yeHNhZEE0eWNR?oc=5",
-   "date": "2026-12-02T21:09:01+00:00",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUp2RUVsMlVFTWVRNE9aVVFLNkh3THdxSzBXN2g2T0lTVV9VWnRjaGxNdGJiUDdOSl83SzZDbXBZaGExWV9WUnBVZzBDU2NCekFnOHQtZzd3N1dEOEJraTZySlFmNHBDYnhHSERuWmxURnlGQUhHb1A3bEhSTkEwRXdCRHRrNDdBbHEwdlNLdmFjc1pBU1RkTENha0xWSFdDSl9xOWR0ODRFcUdCMDFqbUlkTzU2WUx0bENBSmtDWDQ?oc=5",
+   "date": "2026-12-02T21:08:56+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -965,6 +976,17 @@
    "next": null
   },
   {
+   "id": "e9ceb09e2715",
+   "title": "Presidenta Fujimori: “Esta inversión es un ejemplo de que el país sigue avanzando”",
+   "excerpt": "",
+   "source": "notiperú",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSlRabXA4MXBLcGxkN3d2Yk1VdGlrUWYyRjdHVlBNUS1ySDgzSmV1SXFJR2l1bXVBbENBNF9ZSEx2SmJXbFQwcUFyOUYybnN4enc1THhJWU9GRjRXQmJwUmhPMlYxUUFwNFY4cnI5bU92OE9TblExYlB0T1F5ZlJWUjlXWF81TGJycEI4ZmxCS0Zzc2VxanBhWUNlMEx0WmNpRmlrVWtMVWpmdHhlVDVvbU5YRWg1X016ODh4eXNQU0pEdw?oc=5",
+   "date": "2026-11-30T19:08:23+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "89cf49a40610",
    "title": "Presidenta Fujimori: Planta híbrida inaugurada en Ica beneficiará a más de 230,000 familias",
    "excerpt": "",
@@ -1083,28 +1105,6 @@
    "source": "El Comercio Perú",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOM21fZUdFcjVYNWVaVDNOaUJEQmwwZjl4SXBMSkNjNzJJaHdJTlhFRlJCazJRc0dVVVJ5eDl3Vk93NEZ4d1loQ3J5bHBwYUpJTWV0ZFhtaHpCZHp5LWtTRzQzZjBpR0hiRjFhOEtOdV9GVlExY2pUVWRKMjhlS0c0QlZETFpBOFZPTDEybFg2X0FRUklZRnpLcXNVRVA2LTl0RmttU1MwR1pHTnpoQ01ZTV9JeWdiRDZLdFpNMVNnVTBIUlU5WHJyUDc3RXc5R0MyX1Z1N1o0aW81UnpaYzJqRnRtZk9wN19wLXlNT0JyNlBBOWUxZ21leUJuc9IB-wFBVV95cUxOM21fZUdFcjVYNWVaVDNOaUJEQmwwZjl4SXBMSkNjNzJJaHdJTlhFRlJCazJRc0dVVVJ5eDl3Vk93NEZ4d1loQ3J5bHBwYUpJTWV0ZFhtaHpCZHp5LWtTRzQzZjBpR0hiRjFhOEtOdV9GVlExY2pUVWRKMjhlS0c0QlZETFpBOFZPTDEybFg2X0FRUklZRnpLcXNVRVA2LTl0RmttU1MwR1pHTnpoQ01ZTV9JeWdiRDZLdFpNMVNnVTBIUlU5WHJyUDc3RXc5R0MyX1Z1N1o0aW81UnpaYzJqRnRtZk9wN19wLXlNT0JyNlBBOWUxZ21leUJucw?oc=5",
    "date": "2026-11-30T17:08:16+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "075125c772e3",
-   "title": "Keiko Fujimori apunta a que las energías renovables alcancen el 30% de la generación eléctrica en Perú al 2030",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVDhHeTZaTE9LaEY4eGVHeUt0QVVmc0xHOHZ4RzdLNnE4QXFRcFI2dm5GMGs5RkpjWnVQQ2ZPTjIzUHYzdmluallha2NfT0U2enRzaTU1LU4xcjhBVjlZOExQVW9FTXY5X0d3Z3M5ZzZIMUJUZGR2NGRfVE80Q2I0bXNvOFc4UDl4TGwxLVhSdlRNUnU0M0FYUXlJaF9ZUjJlVjFGUXRzYlFUNTRfajVNNmhqTk9pR1doX2g3dXJ5S0tIQVdBNzFxMHZmMUdNWnkwbHRNZ1hIVGQtV01nVk90Z1lLb3A4RHZONC02MXczRQ?oc=5",
-   "date": "2026-11-30T16:31:38+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8eca7c9a3acd",
-   "title": "Presidenta Keiko Fujimori inaugura el primer complejo híbrido de energía solar y eólica del Perú",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORl9FYlhtSmc1V0NTY0FQMThOQ1RER1JuWkRlWkNMWTJqQVlCd19lTFhiSkZWYXNZTDVuNHgwWDl1RDY3bklxMWhncFN1SkYtMzFZZHdyeGVoVXdGaUVQQmV4WG9MbHl6cE5mUzZfbHNvaV9mRDJSSzZ3OG9xd3FPYXFtcTVURnVMdXRkbG0zbXB1MGg4U2laTmxERmMtOVVZXzBtMUNhNnJudkw4VTRkYkdZT3h6eFBGeE5hUVdJYnlYQQ?oc=5",
-   "date": "2026-11-30T16:28:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
