@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:36:13.022921+00:00",
+ "generated_at": "2026-12-03T12:22:41.286589+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -383,6 +383,17 @@
  "agenda_minutes_7d": 561,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "ffcddc13372e",
+   "title": "Presidenta Fujimori visita colegio Ricardo Palma para verificar funcionamiento de talleres tecnológicos",
+   "excerpt": "",
+   "source": "Radio Nacional",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSTBuVVdNMkZnTlFkRVYwTjVvNHc5TXRBWG11WEgwUnAyd3V2d3gtb3JjMHJWSnBkdDlQN000UUF6UjNXS0FzLXVQbmFncFRNMnBDZFBvdlJyd2lQbXp0V2s2a3BuOTdJNXRRYWVCZmNoQTNhNUN6SnZqY0h2WE5naGgxTmIta3gzOHhYTVRVSG5xNHF2cklHWXZnMFlTZVByak5xV3VxQjJfS1FCd2pFZWRfelBMMF9PNWlhQm9vemQ1Ymw3azJOOUVXWHVia09tcWZLTWRuQms3STZNNjFDc1FzX3REb3VFNFE?oc=5",
+   "date": "2026-12-03T12:06:51+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "cfcb7a609e92",
    "title": "Gobierno de Keiko Fujimori nombró a 26 afiliados a Fuerza Popular como subprefectos en el Perú",
@@ -795,17 +806,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUM5YlBidGpqZ1Q3VDI0eEpXeGs2S1VsVVhYdHYwWURJdW1VRHZZN2l5Zjh6SkhrWTlPcmpRZzJPNHZFMG43YkRuYW0yNFVjbHN2bDZUbURiTjFlWi16WE5yX3I4eWxYV3VCaGZiTmc1MC15bkJWY0Y4T1pidUJPU0ZFRko3b2I1NGI5SGkxaVBFOXR4YVdvOVVuOU1nYWxBSmRRSmpuVXZpa3dobFNHQkYzeFh3bU41RV9HWA?oc=5",
    "date": "2026-12-01T20:27:00+00:00",
    "state": "entrevista",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ffcddc13372e",
-   "title": "Presidenta Fujimori visita colegio Ricardo Palma para verificar funcionamiento de talleres tecnológicos",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUF0UkxlejQ3ZDlOck0wVmQ1MUMzdFhRZWc0Wkp0eG1PUTZ2VGhVajByZWF1WnU4cDZsSXpuR0ZyZ01fZ0hJZF8wVTZvTzg3OXJLYUpHYlcyeEJzTGltdlJDV29HYVA1NHRibzVEaG5Jek5SMng5TjI2dVQ4aEkyM1MwOTVISGNpVDdWNjBDRnc4WFNwOFM1RWRNbTFZVFJRcGd0MUlvM1llV0U0dC0zWEtZdUFXS1p6ektROXdGRGQxMjQ?oc=5",
-   "date": "2026-12-01T20:18:00+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   },
