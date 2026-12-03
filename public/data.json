@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:13:06.921422+00:00",
+ "generated_at": "2026-12-03T15:34:24.992198+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,23 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-03T09:50:00-05:00",
+   "end": "2026-12-03T10:13:00-05:00",
+   "minutes": 23,
+   "subject": "Inspecciona reinicio de obras en la Institución Educativa N° 1245 José Carlos Mariátegui.",
+   "lugar": "Huaycán, distrito de Ate",
+   "state": "posando",
+   "place": {
+    "name": "Huaycán",
+    "full": "Huaycán, distrito de Ate",
+    "city": null,
+    "lat": -12.046,
+    "lng": -77.043,
+    "abroad": false,
+    "approx": true
+   }
+  },
   {
    "start": "2026-12-02T11:35:00-05:00",
    "end": "2026-12-02T12:20:00-05:00",
@@ -380,9 +397,20 @@
    }
   }
  ],
- "agenda_minutes_7d": 561,
+ "agenda_minutes_7d": 584,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "6d874ed7ab9d",
+   "title": "Presidenta Keiko Fujimori: orden significa culminar las obras y hacerlas bien",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRkkwXzA4dGR3VURmZ0I0VW5nMHdJVkd4WEFIZUpwWG9ZOTBzRUEyUDNvSl9SMWFsNUNLR3dvRGFrZUhza1pnSXVLaUp1YmVYUkpXQnhDTXJ1dTRzUWdiUUxlMHRZVjJvSGxPenhQaHpybEhwSTlySHNmU3MtZk01cDVZQm1DWlY3QmJiS2VZYkVxbVBXU3ZNdkk5TGJ1c3JzQjJMekhnbjVxWGMzeElfZmVmSGd4MXdhWEtKTXF0R0Y?oc=5",
+   "date": "2026-12-03T15:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "ad6de6bb0dd4",
    "title": "El Tren Macho no estuvo paralizado diez años, como afirmó Keiko Fujimori",
@@ -481,9 +509,9 @@
    "id": "d5bbd9def28d",
    "title": "Keiko Fujimori inaugura planta en Huarochirí: “Fue construida netamente por manos peruanas. 1.800 peruanos la construyeron”",
    "excerpt": "La presidenta del Perú inauguró las instalaciones de Fábrica Peruana Eternit en San Antonio, donde subrayó el impacto social de la inversión de USD 42 millones del Grupo Etex, multinacional…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/02/keiko-fujimori-inaugura-planta-de-drywall-en-huarochiri-fue-construida-netamente-por-manos-peruanas-1800-peruanos-la-construyeron/",
-   "date": "2026-12-02T22:56:23+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVElpVWxnelFzdHJxeFFhOFExU0ZJNHJJYmpHSzh0QzEydWtZTEthYmtMMzJybmtLbk4zbTVoOFVIakRiTEVGZl9vRTMydEFSanIxSTk1blV4WlhUS0lSaXFVTjA5QlY5S2E4MWdSUkdnSzFHdUwtT2loTU1WNVo0S0x1b0RVWFFoV2gyMmpBUmk5dFdUN202dGVCN0VKaFY3TkpDZVR4bEo3djF2Q1libGdvUmVNaGc2a05NOWppRTlTaG9JbWktdUdSajdVbG94bXVnaXlsa0RQT1pCcXAxbVlfRW5qYTZEOC00ZUtHNkF6ZmxWUWtIakFQckhFWjTSAZoCQVVfeXFMUENQZzNrYjlRSk5VTkFHUG52NTZDUUN3X2xGSDI5SnJyRDRYendRaGN5aWtzVGg1QzE2d2p2SDFwcGVndjBUUGFaV2UxVVlpQWRDWU50OXhDOXQzTmhBeFM0QnNjLTdVejFqZl9qQV9tVmpiYmgyWVVhd2ppUXZoN1BmTnNZOTlZaUxuUEp0OU4tVFA2eEFZTFZxWENlYUdzVEkyRDBWYllrV3FJMnZGYkVHVnlwb1hWZXZINnQxVWtPbTlMSjJhLU9PeExrRlJ4Vnd1WHRYWTdPQnFlWjRGbExUcm4tWGh6TGw4V1BqT3dnUjl3SkwxaE9pT1BqSDVYOXJ1eEM4ZUpYNVZ5T3R5dU1lVGZQWlcwem9R?oc=5",
+   "date": "2026-12-02T22:56:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -793,6 +821,17 @@
    "next": null
   },
   {
+   "id": "429b5b62988f",
+   "title": "Keiko Fujimori califica de “muy fructífera...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhcEx2MUFzaGJ2V05XSHJzTnBFZUhOZjJrZC1JSHFoYmV0MmgwUjUxbXNSUnFTaHBYME1BOUxFbTBnWjlLVG44QkJHNlNZM1NTODJCQzBqTVhzZUtndU41T1N5NENvSmdYbnZuSWFwb0p4bnZOd1Y1a1czN3dNT0ZlSEt6Q0tHUVhTeHhsR18wOWRrdkR6eF9Ec2ZQaDdXODBVOXlfb3Y5a21xOVHSAbMBQVVfeXFMTXVnTGVQajFGd2ZuVUdic19yNGVPM0daZ2dMRmtoM2EtWUNwMzhKYWc0N2dVNUNfQUhJdEItSDF0cUZHUFV3TnZSbk9nOURES1BLU1JqME9wT3NGbHBOZFZKZUR5Q1lUcjhkb1pKLUZNWW9BclNqT2h3RjBaSm9nYUFZbC1tbHdpYmlZZXYzQ2hIUC1EcGV1Zk9rNVdHdlpvSEMxZ1FBbzYyeW9vYXEtZjFkdmM?oc=5",
+   "date": "2026-12-01T22:42:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "14e35203f33a",
    "title": "Keiko Fujimori anuncia que este jueves se oficializará bono para damnificados por El Niño",
    "excerpt": "",
@@ -850,17 +889,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUM5YlBidGpqZ1Q3VDI0eEpXeGs2S1VsVVhYdHYwWURJdW1VRHZZN2l5Zjh6SkhrWTlPcmpRZzJPNHZFMG43YkRuYW0yNFVjbHN2bDZUbURiTjFlWi16WE5yX3I4eWxYV3VCaGZiTmc1MC15bkJWY0Y4T1pidUJPU0ZFRko3b2I1NGI5SGkxaVBFOXR4YVdvOVVuOU1nYWxBSmRRSmpuVXZpa3dobFNHQkYzeFh3bU41RV9HWA?oc=5",
    "date": "2026-12-01T20:27:00+00:00",
    "state": "entrevista",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "429b5b62988f",
-   "title": "Keiko Fujimori califica de “muy fructífera...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhcEx2MUFzaGJ2V05XSHJzTnBFZUhOZjJrZC1JSHFoYmV0MmgwUjUxbXNSUnFTaHBYME1BOUxFbTBnWjlLVG44QkJHNlNZM1NTODJCQzBqTVhzZUtndU41T1N5NENvSmdYbnZuSWFwb0p4bnZOd1Y1a1czN3dNT0ZlSEt6Q0tHUVhTeHhsR18wOWRrdkR6eF9Ec2ZQaDdXODBVOXlfb3Y5a21xOVHSAbMBQVVfeXFMTXVnTGVQajFGd2ZuVUdic19yNGVPM0daZ2dMRmtoM2EtWUNwMzhKYWc0N2dVNUNfQUhJdEItSDF0cUZHUFV3TnZSbk9nOURES1BLU1JqME9wT3NGbHBOZFZKZUR5Q1lUcjhkb1pKLUZNWW9BclNqT2h3RjBaSm9nYUFZbC1tbHdpYmlZZXYzQ2hIUC1EcGV1Zk9rNVdHdlpvSEMxZ1FBbzYyeW9vYXEtZjFkdmM?oc=5",
-   "date": "2026-12-01T19:30:35+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   },
@@ -1079,23 +1107,6 @@
     "city": "Ica"
    },
    "next": null
-  },
-  {
-   "id": "e6fc17a1e851",
-   "title": "Keiko Fujimori anuncia que mañana se conocerá quiénes accederán a los bonos por lluvias en Piura",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU2QzYmlMNDI4N2Exa1pCM3Vac0RrMkhNSVY5cWtYWGU3MTJleFJyR25lZEUtRG1uRElRa1JzbFJ1RVFqckRVRHBXa2VrUk9PdHBuTTRSQnNjenU2S1lfT3R1ZnF6WDlROUk0bjJmVF9DZlZFaDVWZ25WRktUdXBhbEFMNVZuTmptQW5JTHE4d1hMVWxxcUtvc2k0VDZwYjh3bmpRcWUxeVI2ZlItUWpGZjRzQms0aHBxOWpZLWoxTkxPYm1xcGQ3dzZXa3pzbk9KaHk4S9IB6AFBVV95cUxPVjJqOUVXTGgxRU1XN3A5UGIwZXAyb05DRnY2ZE9xWS1oREkzV3YwVENkNXZHMlZPSGZjRWxQODVWWm1GYUZSQzYwdW9lQUtFemVoSEFIaWhwS2E5Z3VyTjBTbllIYTRvblFVanZ1NGpHbkVYSDRCdndwN0hFM2EwUk9PNk85TDNFMmk3V1Z1NFphTWVzOVBfbWlkTnhIY0pGYUtkUEtWVFF3bF9hVUFrQUhFSFhnbk5sNFRmNXNYSjVMMHFZWURNanJDUkpFbnk3UnFwNVFIeDZrUWs0UVBHb2Jfa1gxQlNo?oc=5",
-   "date": "2026-11-30T20:40:30+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
   }
  ],
  "geocache": {
@@ -1279,6 +1290,7 @@
   "distrito de marcona, provincia de nasca, region ica, peru": null,
   "distrito de marcona, region ica, peru": null,
   "institucion educativa emblematica n° 6049 ricardo palma, surquillo, peru": null,
-  "distrito de san antonio, provincia de huarochiri, peru": null
+  "distrito de san antonio, provincia de huarochiri, peru": null,
+  "huaycan, distrito de ate, peru": null
  }
 }
