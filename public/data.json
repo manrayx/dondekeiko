@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:40:01.012861+00:00",
+ "generated_at": "2026-12-03T22:01:04.442662+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,12 +107,12 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 1,
+  "transmitiendo": 2,
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
   "triste": 2,
-  "posando": 56
+  "posando": 55
  },
  "total_7d": 60,
  "silence": {
@@ -416,6 +416,17 @@
  "agenda_minutes_7d": 610,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "b12be20914f9",
+   "title": "IPD confirma la inclusión de tres deportes a los Juegos Panamericanos de Lima 2027 tras pedido formal de presidenta Keiko Fujimori",
+   "excerpt": "Por medio de sus redes sociales, el máximo organismo deportivo nacional indicó que paleta frontón, taekwondo poomsae y kata por equipos serán parte de la competencia en la cita continental",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/12/03/ipd-confirma-la-inclusion-de-tres-deportes-a-los-juegos-panamericanos-de-lima-2027-tras-pedido-formal-de-presidenta-keiko-fujimori/",
+   "date": "2026-12-03T21:57:33+00:00",
+   "state": "transmitiendo",
+   "place": null,
+   "next": null
+  },
   {
    "id": "16d18db4449a",
    "title": "Keiko Fujimori anuncia que colegio de Huaycán sería inaugurado entre julio y agosto de 2027",
@@ -895,7 +906,7 @@
    "id": "14e35203f33a",
    "title": "Keiko Fujimori anuncia que este jueves se oficializará bono para damnificados por El Niño",
    "excerpt": "",
-   "source": "RPP",
+   "source": "RPP Noticias",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdVBjX0xXTXp5UmExQlNZV3phMXFzc2JYdWJ6aEllYXVuRVlnbGRabHNmdmZNeGExd0x0eWtFZTJaMG5OM3I0eERxMGwxZ1Z1WDF1VW1jZ1RKbDFrQW8xMkVoNlczbnE2bXRVSU04QWVOOUpIOC1VY1VFRlBfdTVpZGxITFd0TVBjZ2VTZWpMOWZHQWk3VURJWlVSTU0yNmR1SkJXb2NJRHJOWjNsbV93OXAzaHd5ZTllaVlWZmYyYnpnejdocklJQmN0MFhpRHpY?oc=5",
    "date": "2026-12-01T22:12:11+00:00",
    "state": "posando",
@@ -1097,17 +1108,6 @@
    "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWDJSXy1VVVkwUWZTaVpXcXdxRkRIdmw1N3h6d19TMVRzRTdMTWtibk43UGEtQTlDVXZ5eUN1WnNFV05sbGJqUmZUZjRFVmk0WGR3MmlFZXNzQ3pNbnFsMVNtM2p4VUFrYjRNWHFPNVdKN2xEX01HaW56SnJ1MzlqRmdBRVM1dko3R0c3UFE0WEJlMzVZdV9uZUF6My1jV0FyYWIwYVZHRU9fYTFNUW5UeU93aVhOY2RTb3oteVhHRl9uMnBwbmFLUVQyckJ5N05sMUJ0UHZjMS15a1ZaLXc?oc=5",
    "date": "2026-12-01T01:53:10+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "40dd60dab9e1",
-   "title": "Presidenta Fujimori dialogó con empresarios de Iberoamérica sobre las oportunidades de inversión en Perú",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcUVKOUFVanhLbGlQT0ZwXzNwS1VpclVGbjZnQUNtQnd0dGR6SFdnOWwtcnVITUVoWURRZDM5bTVydkVPWHJfNzloX0I4bm1DSGYyWFRZNUlnX3d5Wk5VS3A2SzNqSG1RR0ZUNFVJZmhrMHFSV1NneDhsekJlZVlXNjI2UHEyUDEyNkVYclRENERzQXVjS04wOExHeU5GS3lsWVBOS0pFMFdVS3JZWm1jZ1dQUEg5cTZ1Ulk3U1JmYmMzTEZ5dDZVOVlxSTdkWFlUNE0tUTVONA?oc=5",
-   "date": "2026-12-01T01:45:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
