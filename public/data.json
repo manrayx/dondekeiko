@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T00:30:32.212403+00:00",
+ "generated_at": "2026-12-04T00:54:02.357652+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -422,7 +422,7 @@
    "excerpt": "Según el escalafón del instituto castrense, el general Carlos Rabanal Calderón, a quien la presidenta Keiko Fujimori designaría como Comandante General del Ejército, ocupa el octavo lugar. Nombrar a Rabanal…",
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/03/malestar-en-el-ejercito-peruano-por-eventual-designacion-del-general-rabanal-hnews-223644",
-   "date": "2026-12-04T00:18:44+00:00",
+   "date": "2026-12-04T00:49:53+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1002,6 +1002,17 @@
    "next": null
   },
   {
+   "id": "66cbc9cdc8cc",
+   "title": "Perú: Gobierno de Keiko Fujimori detiene y vigila artistas",
+   "excerpt": "",
+   "source": "Radio JGM",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14OE9wTlM1RFNJak9VQ2xHZXBLWUtCSmxPa1BJSG9rOTEta2h6c1h1SGtLeDkwNjJnT0lOdzd2cFBCWG5RTDB2eWJZQmp5Y2dzRDZJY1I5ajRpX0pXQXZzN1JIT3VkWkJKYUVUd0RoTDdOVk5kdkgwT1BRR2Q?oc=5",
+   "date": "2026-12-02T08:00:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ddb081b9a2fd",
    "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
    "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
@@ -1087,23 +1098,6 @@
    "date": "2026-12-01T22:12:11+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "79b346df456b",
-   "title": "Verónika Mendoza al Gobierno de Fujimori: “Sería triste que bloqueen cosas en Cusco para perjudicarme”",
-   "excerpt": "Durante CADE Ejecutivos 2026, criticó las escasas conexiones previstas para Quillabamba y exigió garantías y presupuestos para asegurar la distribución adecuada de gas natural en la región.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/01/veronika-mendoza-al-gobierno-de-fujimori-seria-triste-que-bloqueen-cosas-en-cusco-para-perjudicarme-hnews-96323",
-   "date": "2026-12-01T21:51:42+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Cusco",
-    "lat": -13.532,
-    "lng": -71.967,
-    "abroad": false,
-    "city": "Cusco"
-   },
    "next": null
   }
  ],
