@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:47:53.822660+00:00",
+ "generated_at": "2026-12-04T19:09:12.678102+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -386,12 +386,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "4281d553758c",
+   "title": "Presidenta Keiko Fujimori participó en ceremonia por el XXXVIII aniversario de creación de la Policía Nacional del Perú",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSkxwM2dvcjQ5bk9MSXdMTlRnUk00dTJFR0xHWm5PRk1kREtpMGtNSXRxTmVzQ2xXRFlmSVAzMzFCWVFZUjUtUC1ZX0VFYml1RzJPUTJOTzV0cko0VmxUUGgxdVROeUEtZ0lHUmdSalBFcTJnb0ZadFF3bGNTak5DdlRRcFhUdkM5V3hIbjhibW9MeFlXeVc4TDVwSXFBQmd1Q0RYSm9ES1JGV3ZBaU9jLV9NYXg4WkNmVk9YNGJsOThndEpDZ2tyQmpfSmVqMGw5ZTlxRFMxVjRlWlVMQUo1Z1JZcDZUMjA?oc=5",
+   "date": "2026-12-04T18:55:43+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "696eddf443db",
    "title": "Keiko Fujimori anunció cero tolerancia con quienes delinquen en la PNP",
    "excerpt": "",
    "source": "agendapais.com",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc19WQnB3QWJvN2huSTNvalgyMmdjQVFJQXJsNHVtQnUyQ0tRUGc3enBKZEZ4MjNraGx4VTk4X1pieWNzUnNiQmViZmEtOUVtb0NJNENXcHprWmVpODRwN3g5VkhtbHZFSm1DMnAzZDE0andXRkdfa2lLaTdUTVFfV0laTzVNLWdXdkFJcE5MVnhTYmJ0MzUzb3FxYmV2NVJKc0Vv?oc=5",
    "date": "2026-12-04T18:41:53+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "eae615e610dd",
+   "title": "Presidenta Fujimori reafirma respaldo a la PNP y exige sancionar a quienes deshonran el uniforme policial",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONWtPQ25tQ0w5TEV0aGdQSUVqemhrTlRNV0NHUHlGMGxTdGJPUGIwYlIyTnMzZEpKMUZPTnNHQTdRTUd6WDVRZWRXYjZWWWRGTG54TnZjRjhBYU5KejlKQnFQZHAxdG9vYUJkYzFVMDZfVnAwSGRmeWl2TDBkQml4bUtaY0JDTFdkRE52UkZjRDlOOEZEb0JzWU5MbjJxVGdiSG9jS3Q4VE5QMGo3c09YaFhoNmVNTEs4b2N0c3pVRWJIUQ?oc=5",
+   "date": "2026-12-04T18:28:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -436,6 +458,17 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/04/keiko-fujimori-advirtio-que-los-policias-que-traicionen-el-juramento-seran-separados-y-sancionados-con-todo-el-rigor-de-la-ley/",
    "date": "2026-12-04T16:43:27+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "78ce1554d587",
+   "title": "Keiko Fujimori pide identificar y sancionar a malos elementos de la Policía Nacional durante aniversario institucional",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM1hhaUJILXZpVVhvVXVIMHIzZlM3dDBjSDlra3dPcE9oU1FIOWtJX2lIcVhVNXBmNXBLVnhiMFpfWnNjR2hOb1ZlVVN2NmNEbk5SZ3VmaGFnTTEzQ0N5ZWI5dDhZX0VzVk9LR1kxb1AxTFpWdGI3dmoxalIyaXM5S2swOS1reVVqT0pqQU1TbmhJbkRZVW50RU5YZ1k5RWpWZERoY01YNWlNdGxKNmJid2UwUk51NnJrNU5NTWlDRkNwM0toMnFOWTFuZzJMcTl6cUNrSm9FNWZ3Z01fcXVEUQ?oc=5",
+   "date": "2026-12-04T16:30:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1014,39 +1047,6 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElzRmFFOHRsRFVtTlExTW1aYkRyUkdZcnNUT2FzWnZneDd3Z19yU19pbDgwNVJ3Uy1nN09BNDAwT0gwTzZhUDluVFp1aHhKNDJyNWpRc1RlV2tHU2NXUnVQS0RQUnExVHQ4czJzMlJ1VzYzLXNQaFExUENXamYzZHpRUGZ4NmMyalBsMjZpOXRSQUR6cVVYNWphYTlDODkwcGVaVHF3WklBbXdydTBRTm5IWlpzUU0?oc=5",
    "date": "2026-12-02T20:39:28+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8a78bd19925c",
-   "title": "Keiko Fujimori encabeza inauguración de nueva planta industrial de placas de yeso en Huarochirí",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTmNSTzNYc3lhRy1HcUlENTY1YzNETkJlT0JfYU5XSUVuOXFjeW9fNVdfLVE3T3JCamlBMTlTYVRiaWUyZjFaN0Yycm9GWmhpbEczdXhsUDlxZmxIWUdCOU9VclFrYm8xTFpUTVpiWjZTTUs3b2FCTzNxSzNlUHhGTFNOZGJzSVltRVhrUERPVFgxQXBYTkdVaVg1S0VlYnpQUi1LbWxGSmVwT0FEX1JCanRwYWhfXzNDT051Y2tJUGo3bzhIZ1h5SmN3eHlKbl9XOVBZ0gHnAUFVX3lxTFBaWXIzR0tva0tKUC01WjNPNVFsMGRYcWNjWjhYTTd0eTBnUGtVendXaGdWd2VvVm1nYzN3X2xRQmJOTTFoaVV5Y2ZKbWllcWk1dnJPYWVmWGF2b2xqV3JWOW9maG96bXhnbGNKc3RIS1Z4b2ZlV3lNQTg1WmJJNzNBSllBX2pRdGVRRTAtcEdvRDdaYm9GVXJ5YlNKaHo0YXFEbUxhaDduUERYMmZxU0lWZW8zX0R0V21INzZTQi12VTdWeEFDVlJDaU5rNC04aVdYV3Y1UmI5Qm92SmdwVlVZODZzRG5GMA?oc=5",
-   "date": "2026-12-02T19:52:03+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d53342addad3",
-   "title": "Presidenta Keiko Fujimori inauguró nueva planta industrial de placas de yeso Gyplac de la Fábrica Peruana Eternit",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVXNMVmtXM3ZvQzF4Sk8zMzdnNG43eHZTcVg3YlU0VzhFMU5PdnNtR3FzTENEaVM3X1Z3dzFEVm0tQWhSQ1k4RFRaRlg2VE8yU29EM0laQm5TQ0xwdnlLQkxmZ1NxYXJiTm9CNTVQUTNEa1BwZlBKNW45VnJ5YUtFWEdTYkpZMklQTzIxZ2xGZXRnRXpTb1dCR3BESkdwYTNOclRUT3FiZ0VEVm8xR2NLMUJLX1NZNkNlVnJaWW9ENWo1RnJNbm5lS05CRlB0THltaHktNUR6ODk2UlJDemJvajFpNA?oc=5",
-   "date": "2026-12-02T19:40:17+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "affd920d24a6",
-   "title": "“Mire al sur, presidenta”: diputada reclama a Keiko Fujimori que se acuerde de todo su país",
-   "excerpt": "",
-   "source": "Los Reporteros MX",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnNhb05CUThQeHRlSkxSNXBJbkxBYWlTX282VlpmM2JsdkJ0eGxEQ0RqMmtCbUhfaDFhdzFLaEc5c3RBN2x3MXFTdXhZTnZOWkdaaHVFQWpla3ZrOFY3NU1nNjZBdW9acnNSSE1QNDZNYzNGaENYV1NZWmdDSTVKUTUxdlZQZUZsYW1CRHQzYWJQeVA3aE40c1dyRTg4TXdPUTNEbXpPaW50MUJXX2VDTFJFazlOZVE?oc=5",
-   "date": "2026-12-02T19:34:13+00:00",
    "state": "posando",
    "place": null,
    "next": null
