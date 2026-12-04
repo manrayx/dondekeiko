@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T03:53:00.423433+00:00",
+ "generated_at": "2026-12-04T04:36:12.885734+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -417,6 +417,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "1a3079995453",
+   "title": "Presidenta Fujimori inspecciona reinicio de obras en colegio José Carlos Mariátegui",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaDlXeFdDUGVLbGJxSV9DOWxQTGhpYlJmc1M2dFR6RXhVRktrRmVFeHNkX2M5LXMwSmxmUHpqYlZPckY1cDhWQVkwR0VtazlMWTBncEowcnluZ19hMEVtOFFQRzlaaUZuYVBwdnZjaEtiRnpiaVVCVW9OQXVvSVpySXJ6TWVCSmp6Z2ZJS2tMVGNrendLTGVLWjBhR05fQUV4THYzdzE4dEU2cXl0YlNIY09sblZqcTZzWmF1bVhNeXJaQQ?oc=5",
+   "date": "2026-12-04T03:05:04+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "3bdc810c0e6b",
    "title": "Keiko Fujimori anuncia más de S/ 530 millones en bonos para afectados por El Niño",
    "excerpt": "",
@@ -445,17 +456,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYWZuX3BTamhlREhTYmhIX21QMGRSWlNYRGRSZTlMcnExQWVvSXcyTUlPRi1jSjBTMUlydE1oYWZTSUNLVFBnT1FneUt3QjE3bURacDBnSThKY3pFZngzY1lxYlRtTVEzLWl4X0tGUV9jRE5CRW5UaHh6RHZSV1hRNHNZNlJUQXg2Rm15RXVDUkVuUFlOYVRfbFF4UjhNamY0UVhUaktJMHVPQ2xDV0t1TTJDNko0OXM4UVN1QWJEQ3lRYVk?oc=5",
    "date": "2026-12-04T01:51:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "1a3079995453",
-   "title": "Presidenta Fujimori inspecciona reinicio de obras en colegio José Carlos Mariátegui",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaDlXeFdDUGVLbGJxSV9DOWxQTGhpYlJmc1M2dFR6RXhVRktrRmVFeHNkX2M5LXMwSmxmUHpqYlZPckY1cDhWQVkwR0VtazlMWTBncEowcnluZ19hMEVtOFFQRzlaaUZuYVBwdnZjaEtiRnpiaVVCVW9OQXVvSVpySXJ6TWVCSmp6Z2ZJS2tMVGNrendLTGVLWjBhR05fQUV4THYzdzE4dEU2cXl0YlNIY09sblZqcTZzWmF1bVhNeXJaQQ?oc=5",
-   "date": "2026-12-04T01:28:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -687,6 +687,17 @@
    "source": "Crónica Viva",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNXRTcDNPa2Rpb1lwWFFLQ3NMcDFORWJsbEN6aTBQMU1DRGNhbW1LUlZ2YkNRekFZSlBYR0pOMTJFOFNkck1hb1VibFZvQ0lUb3ZXdkpOZzQ2bHQtaDZjN3llUUxwWDl1cGpHcFlvOHRobWNHUnFKRFB1bWVmYmoySWoyMWhrcVBGWVB4dHNRTFRqU1JBS2RYWlNKOGdRMVBmLWJ4cEZqdTJiam14OTVHcEVERQ?oc=5",
    "date": "2026-12-03T17:19:52+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "56248bd55218",
+   "title": "Últimas noticias de Keiko Fujimori hoy Jueves 3 diciembre",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HTGxUU2dvZGZjdURrc1k3NndMWnliQVMtWTFENGVoLUVDeEh2UFluSzJjdWcwbFdscDJfUnZfRWlGOVR1TnZJY2NuOHJPWEE?oc=5",
+   "date": "2026-12-03T16:21:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1085,17 +1096,6 @@
    "source": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ2FtRVBvTUFkbVh6ODRhMHdSaVJTZm43R0QtcWhTOXdaUjJ2THhLbVk3LTNvZEpHRXJ1RjNmUHY2NzMxOUR0TUNWRUNhNE9LWjhYZV9tc2pZQnlmZi1sSWp6SWIyS3EtZURtMGs2YkQ2TXk2XzNlLW9leE9qQnM0bVlTbUZPQWFkdjVkd1llWUFfZGNBcHhSWGk4ZldmQS1wVjFUZUNTZXcyTGlEb2NXNTZRYWlzUDhOTk1vOUJ5QUZWMWZCVUNRUWM5WmwtbkFOaEJKSGYxdlFKbDNaZjBkNnpKMlMxclY3TEE?oc=5",
    "date": "2026-12-02T01:36:53+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "538a9bb9fe02",
-   "title": "Presidenta Keiko Fujimori anuncia que Pensión 65...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMzIwSFBPUDI1Z0NWdHlwZlVSSl9VcTRLck5HZHN4QlhnWXN3Zk9NNW9aVEpCY3BVaDVQTnJqdVJoQUw5a29jakRGY3Q4Yi1zWm55bDNYVFhnci1QeHFtRUZEdU1EcEs1Y2lQaXhzcHpPRXhvbUVvc1FxdjNiTV8yQzhmQ0lsbnpQVEI3Z19QbWUwQ2xhb2tBYkdEOFJRcFFaYTBxc2dtNExMYnJxYjliamMtdlc2ekhSc1FyYTdjT295d9IBxwFBVV95cUxOQW1QdEhrcTZUSGVZRXNDd3VYSWFuLUxfZzlWZW5Rcm1jMmxGcWplb2xVMjBTcWRBVHkxVnpZVzAwRzFyXzhqTGk4UThFR3lmM053UThsOFNsSE9FelJiX0g5azNtSGR5QWRTZmc1UWJJUDZkTXhUUDg0YWh4cDJubHFGdEZqNFJNazBfT2JUT3hITE1zZHg2WGZwblpzdEc0QkFuSDdnUnZYWXNZM3dGaTAzYjlQNjY2MnJ1a1JZWUo4SHNyMDBj?oc=5",
-   "date": "2026-12-02T01:23:12+00:00",
    "state": "posando",
    "place": null,
    "next": null
