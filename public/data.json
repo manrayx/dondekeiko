@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T00:09:04.988717+00:00",
+ "generated_at": "2026-12-04T00:30:32.212403+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -417,6 +417,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "337d6c349ca3",
+   "title": "Malestar en el Ejército por eventual designación del general Rabanal",
+   "excerpt": "Según el escalafón del instituto castrense, el general Carlos Rabanal Calderón, a quien la presidenta Keiko Fujimori designaría como Comandante General del Ejército, ocupa el octavo lugar. Nombrar a Rabanal…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/03/malestar-en-el-ejercito-peruano-por-eventual-designacion-del-general-rabanal-hnews-223644",
+   "date": "2026-12-04T00:18:44+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "921e800e80af",
+   "title": "Presidenta Fujimori se reúne con los líderes de los grupos empresariales Brescia y Romero",
+   "excerpt": "",
+   "source": "Gato Encerrado",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc18xTWhnWkU2V003ck44ODJnQUpHVGtpM2ZlbGo4RGNXUUVkQklpa3ZrUGM3TFFfdnB5MnJyNVA4OXJPQ2ItSmM1ODE5X0dqT0lDTlFVY28zVFdjZE1pZWQ3MDBfWGpjRFVnRGdEQ1RsRDkyT01OQVRRblk3WjJQUnlNT0xUT2wydXctY3UzZHZPd29ocjhwNTJOZ2ZaZVQyR1dmX2ppWVFqQUluakZtbF9ORVNZWTVsYjRCSQ?oc=5",
+   "date": "2026-12-03T23:48:31+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "186bfa1f419e",
    "title": "Keiko Fujimori resalta bonos del Gobierno ante el FEN: \"Para enfrentar estos momentos de dificultad\"",
    "excerpt": "",
@@ -737,6 +759,17 @@
    "source": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVElpVWxnelFzdHJxeFFhOFExU0ZJNHJJYmpHSzh0QzEydWtZTEthYmtMMzJybmtLbk4zbTVoOFVIakRiTEVGZl9vRTMydEFSanIxSTk1blV4WlhUS0lSaXFVTjA5QlY5S2E4MWdSUkdnSzFHdUwtT2loTU1WNVo0S0x1b0RVWFFoV2gyMmpBUmk5dFdUN202dGVCN0VKaFY3TkpDZVR4bEo3djF2Q1libGdvUmVNaGc2a05NOWppRTlTaG9JbWktdUdSajdVbG94bXVnaXlsa0RQT1pCcXAxbVlfRW5qYTZEOC00ZUtHNkF6ZmxWUWtIakFQckhFWjTSAZoCQVVfeXFMUENQZzNrYjlRSk5VTkFHUG52NTZDUUN3X2xGSDI5SnJyRDRYendRaGN5aWtzVGg1QzE2d2p2SDFwcGVndjBUUGFaV2UxVVlpQWRDWU50OXhDOXQzTmhBeFM0QnNjLTdVejFqZl9qQV9tVmpiYmgyWVVhd2ppUXZoN1BmTnNZOTlZaUxuUEp0OU4tVFA2eEFZTFZxWENlYUdzVEkyRDBWYllrV3FJMnZGYkVHVnlwb1hWZXZINnQxVWtPbTlMSjJhLU9PeExrRlJ4Vnd1WHRYWTdPQnFlWjRGbExUcm4tWGh6TGw4V1BqT3dnUjl3SkwxaE9pT1BqSDVYOXJ1eEM4ZUpYNVZ5T3R5dU1lVGZQWlcwem9R?oc=5",
    "date": "2026-12-02T22:56:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "71c06efcbdd9",
+   "title": "Tras reunión con presidenta Fujimori, BBVA anuncia más de S/ 556 000 millones en créditos",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM213Vk5TWGF2UFlCbHNFb0tSVGJIUzN6VmJjVktxMEE2R2VOUzVwNU8wbnV5blFVa2V1NnFnVFV6c2RJWWtZbWlNbVpUSHJkMkNmMjFORTg0MER3VlhHbU5wZGgzM2lwSnc3UXlCbnN0cm1wT3lrTDJ6VmlkckxVMnhnMUNQQXN6TVFsUGdZdXFqWkJ2emxVUTE0cXNwN3JyYmkxRFVBMy0tNHVOdzZOTHVPSldYZnkwNkNUYmg0LXV0Zw?oc=5",
+   "date": "2026-12-02T22:16:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1071,39 +1104,6 @@
     "abroad": false,
     "city": "Cusco"
    },
-   "next": null
-  },
-  {
-   "id": "946b3641f295",
-   "title": "Carlos Espá sería el primer ministro de Keiko Fujimori censurado por el Congreso, advierte Juntos por el Perú",
-   "excerpt": "El portavoz de bancada, Ernesto Zunini, cuestionó el desempeño del canciller y de otros integrantes del gabinete, y pidió cambios en el equipo ministerial",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcGM0TXRNUjM4Sjl4dDdMc01GTFE1OEphd0d0NWh3emppUmxKSWY4cWxHTVRQeXRza0RJSGhxR3ZzWHNMNTJvSXkxeGJQNVBSMWx1SnBXeHNaLUlYYVVFZzJDbnV6dHdyRXdBeTJnVnFkRE1ySnU2SmxfNWlNWmMzMDBKeHZpOXVTUl9sX0JTdkRCUjN2a3MzSjJVNlp2OU1SRWlMLWM0SGJIVmlMd2lhbjZ0blo4UEZkMjhXTXFtMGU2ZlU2RUM4TWVrclVqU1hlTldKNlhJdjdSM2NpMTUyX0Eyd9IB_gFBVV95cUxQNmhISUJMN0pVb3NidkxHTkw4SVFPLS1HX0sxVFFDREdNXy03bzFWTi1nVDZIUF9sNDdjSzkwV3J4aVZPNHE0S085cDdvQUVzOFRJZW04VlFrSDRlWjViYnpkNFBFcmpfQ3N5OG5Bay1jdzRnQUxOT1RURGctTGpXOXZmcDkxM1VjQWdoWmY3V3JtclJjZTNubWRqTEhqWENKeUpsQTZUN0xiT0RBY25uVHhNaW15aHVoY0hOdEJLb3o3TGgwanREaWVIX3hYbnlXcFpFLUFzY19OSVh2SVR1TkxNOFpfcWxydWxZQXdPN3dUQnhVUEwzYmJRLWtPUQ?oc=5",
-   "date": "2026-12-01T21:34:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "df2b028c71a0",
-   "title": "Presidenta Fujimori anuncia que usuarios de “Pensión 65” reciben desde hoy S/700",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX2FibGo5S3FjWkJsV2I1VHhpUW5tVUVQbXE3RHdTQk9icUkxUGVDTnBGRlY1N3VKWGltd1BPaEFnRWEydUVqdXpNWE5nV1lKRE0wVkljR2p5WXlkMUM4UXR3TjlOZDdLbzRzcUUyOVdwRVRnVjRWelMxVTJSUzluanpGbzl1SmFJR2tDNWQ4UHdkUXRxSW5NOGZlRHY1bjNqaWNLZzFnWlhpZzExaGtfTVpfMlJNRU1O?oc=5",
-   "date": "2026-12-01T21:29:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "62a1c995647a",
-   "title": "Keiko Fujimori llegó dos días después, pero a tiempo para la foto con damnificados por inundaciones",
-   "excerpt": "",
-   "source": "Los Reporteros MX",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNFFadFNLUGd0TWdtYVJKZFV4azdYZVB1SlpJNFZWdU90OVljM0F0SHRfUUNuMmw0UDZlMElJRmMzckVFZmV0TWQ1M1NwdkJvRFFJMm0zNkYwTGFwUzJWTGVVdEZXS0xSUVlQMXBWYU51blBYTmJRRzRheVBmU1ZIa01yUjljaDFLYVFjMGVJS1QzTnRudWtkOXVWanFWYVNjTVo3bkwzZnhiTk1mU1FMUVVzLVpldEVlWm9RS0VleW9EejJSdVE?oc=5",
-   "date": "2026-12-01T20:44:08+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
