@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:23:15.634498+00:00",
+ "generated_at": "2026-12-04T17:44:26.726960+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,12 +107,12 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 0,
+  "transmitiendo": 1,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 59
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -431,12 +431,12 @@
   },
   {
    "id": "ef7c6693b939",
-   "title": "Presidenta Keiko Fujimori participa en ceremonia por el 38.º aniversario de creación de la PNP",
+   "title": "Presidenta Keiko Fujimori participa en ceremonia por el 38.º aniversario de creación de la PNP [en vivo]",
    "excerpt": "",
    "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTVBFWTFqZW1WN2pqTm95QlJEdG00U2RUN1FNU053eFI2QklMeUlhTmZnYkNpMURodkYyekNadlNuQUN4YjloNkxjSXpzTVhUb00zVkZpNVU5cF9BZXVNNmw4VjFxRUlRWm1KTXlweDh6Skw4ZDR4NHJmMlROUnpiaGhqQjJtWnFDSHNRNXliRjVZY2xfU0VDcUJlemVoQ3dpRFJpMnBTNXNkYm5JcEZoTnlWM0JNMWZ2UjhVZW10OUg2YnZCTzRORw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaDRuZ0ZrQUt4RUxxc2tzX0JScnJLSi1BR2lzWVNLNEF6aWhWZENMS2k3Q2pVMUI2UlpsZFFsZ21KRFhwZkZuV3dnSm11M3lTY1U5M0pjaXk3UWlmMWVWQzdyYVlWc3EzRjI5WHpabDNYLUVDZjd1RWgxTTF3X1dySXZmcVdBakdCRWhxWC1fQUMwT0szMGctc08yWm1kZXVVR0ppaTJwa0JHUEpBcE41YkNYSENSWlp3UTA5cm85dlNoRkEwWkozdjBpMXc0V3NEWFlN?oc=5",
    "date": "2026-12-04T15:32:00+00:00",
-   "state": "posando",
+   "state": "transmitiendo",
    "place": null,
    "next": null
   },
