@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T12:03:30.092932+00:00",
+ "generated_at": "2026-12-04T12:24:57.138645+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -368,6 +368,17 @@
  "agenda_minutes_7d": 484,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "5da3d188b026",
+   "title": "Keiko no es suficiente | Iván Arenas",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pSGNlQVlxd1BZdVRsSklGOHBlYzY1YzFkTjM0RW01ZlRKNi1QVkhoYjMyaDl5Z3doUVdWSmVtUFJBNXZHcTVCSndSaTVzX0E1M2s2TV90RGZkcFVoeThOcHRYSHRRbmdYVUdpU3h30gFzQVVfeXFMUDhscTllQlhxREdEMEZURmwweUJDSnVGejBoMWxvYm5RV1JyRVYwS1lTLU42d0VmYU9sbHFuR3V4VERRRXNnQldOX1IzVlJId3VrMHpHLWRiUjkzRFJiVHpBOURJYXpWaktkeml1V3NwMGdRbw?oc=5",
+   "date": "2026-12-04T12:05:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "6153fd01219e",
    "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como presidente del Poder Judicial: \"Le deseo éxitos\"",
@@ -1027,23 +1038,6 @@
    "date": "2026-12-02T15:33:56+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "c6fc4d872e4f",
-   "title": "La sonrisa de Keiko Fujimori tras inundaciones en Piura: el contexto que omiten las publicaciones virales",
-   "excerpt": "",
-   "source": "perucheck",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQWFqMENXLWFLbWFTSm5BQndLbm5Dcnd3MTFTQU9yLXVuTDNFcW1ualAyQXoxSVlVUEhvcHYyUDQ4d1EzQXc4WG1GN2xiemJ4MW1qR3g5M201eVdKVTZzYjZzZDM0SmVTWGwxak1RemZxbHM4a2g0UVFZYkhiSGxCcHVJMlVhQklQMUV0YUYybDF2QkNFdnpnVllraEZIa1llbEJDQ2Fta2FlSTJEbllZbFJYQmxKa3BxVnkzTUhTbDZ2REJMdkVlYVZqS3VEUWFvbmJ1RTZ4dmk3eVhtc2cwNnlZUXVYZTlZeF9pUk1DMzE1cGRZMEE?oc=5",
-   "date": "2026-12-02T13:05:17+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
