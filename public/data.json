@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:18:00.833806+00:00",
+ "generated_at": "2026-12-04T01:44:13.855157+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -417,6 +417,39 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "1a3079995453",
+   "title": "Presidenta Fujimori inspecciona reinicio de obras en colegio José Carlos Mariátegui",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaDlXeFdDUGVLbGJxSV9DOWxQTGhpYlJmc1M2dFR6RXhVRktrRmVFeHNkX2M5LXMwSmxmUHpqYlZPckY1cDhWQVkwR0VtazlMWTBncEowcnluZ19hMEVtOFFQRzlaaUZuYVBwdnZjaEtiRnpiaVVCVW9OQXVvSVpySXJ6TWVCSmp6Z2ZJS2tMVGNrendLTGVLWjBhR05fQUV4THYzdzE4dEU2cXl0YlNIY09sblZqcTZzWmF1bVhNeXJaQQ?oc=5",
+   "date": "2026-12-04T01:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "16aa0a171e41",
+   "title": "Presidenta Fujimori saluda a Carlos Arias por su elección como titular del Poder Judicial",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSjhSdDJPamR4elUzbTZpVTNQNmgxem83U3dkMTdzODhBRHBhMlNRQ251NGIwR19GOU5JUUtidjhDV1F2d0pJelFzOWtFdGowRGxPejBxQ2xla3R6a3VRaUlPN2s4UDBEZjdWUm1HbTZ5QWRKM29pQ00zN1hVcXJFRkhmUkpyb1NaTzRJUFd5aW5HOTg1UmZKc0dIUlYwRUk2ak1Fd3EzWGNBX0Z0WGJlMWhuTmZCMFRJOUZOUnMwS1U4ZWhOOEpqMjVzRkE?oc=5",
+   "date": "2026-12-04T01:27:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "32a8634901c9",
+   "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como presidente del Poder Judicial",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNExPV1g3RS1WOXZKQmFSZ1VJcm9zWUl4VkkzcmxkUl9zRjJvWnhvc1k4SnhYOUFxQkh1dGFBYmJWZlp4eWNqS1VvZnZqeThET2VTWDZtbHBEOWg5WXZ1RE8zS0Q0XzV1aDFZR3JSV3E0YnNEU1NTS3Vzc21XUlBxLWRidzF4a0ZGOHZOVVN0cGlBVmxtLW9hWF95TWFEUS1TSTljX2o3c2toT2FudXVkUGdhYzdMM0FOM1hMTkdsSHVYbFRSd2Y5dGVMRdIB3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp3?oc=5",
+   "date": "2026-12-04T00:50:29+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "337d6c349ca3",
    "title": "Malestar en el Ejército por eventual designación del general Rabanal",
    "excerpt": "Según el escalafón del instituto castrense, el general Carlos Rabanal Calderón, a quien la presidenta Keiko Fujimori designaría como Comandante General del Ejército, ocupa el octavo lugar. Nombrar a Rabanal…",
@@ -488,17 +521,6 @@
    "excerpt": "La presidenta de la república, Keiko Fujimori, saludó la elección de Carlos Arias Lazarte como nuevo presidente del Poder Judicial para el periodo 2027-2028.",
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-saluda-eleccion-de-carlos-arias-lazarte-como-nuevo-presidente-del-poder-judicial-ultimas-noticia/",
-   "date": "2026-12-03T22:35:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "16aa0a171e41",
-   "title": "Presidenta Fujimori saluda a Carlos Arias por su elección como titular del Poder Judicial",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSjhSdDJPamR4elUzbTZpVTNQNmgxem83U3dkMTdzODhBRHBhMlNRQ251NGIwR19GOU5JUUtidjhDV1F2d0pJelFzOWtFdGowRGxPejBxQ2xla3R6a3VRaUlPN2s4UDBEZjdWUm1HbTZ5QWRKM29pQ00zN1hVcXJFRkhmUkpyb1NaTzRJUFd5aW5HOTg1UmZKc0dIUlYwRUk2ak1Fd3EzWGNBX0Z0WGJlMWhuTmZCMFRJOUZOUnMwS1U4ZWhOOEpqMjVzRkE?oc=5",
    "date": "2026-12-03T22:35:00+00:00",
    "state": "posando",
    "place": null,
@@ -1074,28 +1096,6 @@
    "source": "Panamericana TV",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhcEx2MUFzaGJ2V05XSHJzTnBFZUhOZjJrZC1JSHFoYmV0MmgwUjUxbXNSUnFTaHBYME1BOUxFbTBnWjlLVG44QkJHNlNZM1NTODJCQzBqTVhzZUtndU41T1N5NENvSmdYbnZuSWFwb0p4bnZOd1Y1a1czN3dNT0ZlSEt6Q0tHUVhTeHhsR18wOWRrdkR6eF9Ec2ZQaDdXODBVOXlfb3Y5a21xOVHSAbMBQVVfeXFMTXVnTGVQajFGd2ZuVUdic19yNGVPM0daZ2dMRmtoM2EtWUNwMzhKYWc0N2dVNUNfQUhJdEItSDF0cUZHUFV3TnZSbk9nOURES1BLU1JqME9wT3NGbHBOZFZKZUR5Q1lUcjhkb1pKLUZNWW9BclNqT2h3RjBaSm9nYUFZbC1tbHdpYmlZZXYzQ2hIUC1EcGV1Zk9rNVdHdlpvSEMxZ1FBbzYyeW9vYXEtZjFkdmM?oc=5",
    "date": "2026-12-01T22:42:45+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "14e35203f33a",
-   "title": "Keiko Fujimori anuncia que este jueves se oficializará bono para damnificados por El Niño",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdVBjX0xXTXp5UmExQlNZV3phMXFzc2JYdWJ6aEllYXVuRVlnbGRabHNmdmZNeGExd0x0eWtFZTJaMG5OM3I0eERxMGwxZ1Z1WDF1VW1jZ1RKbDFrQW8xMkVoNlczbnE2bXRVSU04QWVOOUpIOC1VY1VFRlBfdTVpZGxITFd0TVBjZ2VTZWpMOWZHQWk3VURJWlVSTU0yNmR1SkJXb2NJRHJOWjNsbV93OXAzaHd5ZTllaVlWZmYyYnpnejdocklJQmN0MFhpRHpY?oc=5",
-   "date": "2026-12-01T22:12:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "946b3641f295",
-   "title": "Carlos Espá sería el primer ministro de Keiko Fujimori censurado por el Congreso, advierte Juntos por el Perú",
-   "excerpt": "",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcGM0TXRNUjM4Sjl4dDdMc01GTFE1OEphd0d0NWh3emppUmxKSWY4cWxHTVRQeXRza0RJSGhxR3ZzWHNMNTJvSXkxeGJQNVBSMWx1SnBXeHNaLUlYYVVFZzJDbnV6dHdyRXdBeTJnVnFkRE1ySnU2SmxfNWlNWmMzMDBKeHZpOXVTUl9sX0JTdkRCUjN2a3MzSjJVNlp2OU1SRWlMLWM0SGJIVmlMd2lhbjZ0blo4UEZkMjhXTXFtMGU2ZlU2RUM4TWVrclVqU1hlTldKNlhJdjdSM2NpMTUyX0Eyd9IB_gFBVV95cUxQNmhISUJMN0pVb3NidkxHTkw4SVFPLS1HX0sxVFFDREdNXy03bzFWTi1nVDZIUF9sNDdjSzkwV3J4aVZPNHE0S085cDdvQUVzOFRJZW04VlFrSDRlWjViYnpkNFBFcmpfQ3N5OG5Bay1jdzRnQUxOT1RURGctTGpXOXZmcDkxM1VjQWdoWmY3V3JtclJjZTNubWRqTEhqWENKeUpsQTZUN0xiT0RBY25uVHhNaW15aHVoY0hOdEJLb3o3TGgwanREaWVIX3hYbnlXcFpFLUFzY19OSVh2SVR1TkxNOFpfcWxydWxZQXdPN3dUQnhVUEwzYmJRLWtPUQ?oc=5",
-   "date": "2026-12-01T21:34:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
