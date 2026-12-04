@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:32:55.821403+00:00",
+ "generated_at": "2026-12-04T15:36:23.694253+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -369,6 +369,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ef7c6693b939",
+   "title": "Presidenta Keiko Fujimori participa en ceremonia por el 38.º aniversario de creación de la PNP",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTVBFWTFqZW1WN2pqTm95QlJEdG00U2RUN1FNU053eFI2QklMeUlhTmZnYkNpMURodkYyekNadlNuQUN4YjloNkxjSXpzTVhUb00zVkZpNVU5cF9BZXVNNmw4VjFxRUlRWm1KTXlweDh6Skw4ZDR4NHJmMlROUnpiaGhqQjJtWnFDSHNRNXliRjVZY2xfU0VDcUJlemVoQ3dpRFJpMnBTNXNkYm5JcEZoTnlWM0JNMWZ2UjhVZW10OUg2YnZCTzRORw?oc=5",
+   "date": "2026-12-04T15:32:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "a16c6fba8d30",
    "title": "Flash electoral a boca de urna de Datum: Keiko Fujimori con 16,5% y Rafael López Aliaga con 12,8%",
    "excerpt": "",
@@ -472,7 +483,7 @@
    "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como presidente del Poder Judicial",
    "excerpt": "",
    "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNExPV1g3RS1WOXZKQmFSZ1VJcm9zWUl4VkkzcmxkUl9zRjJvWnhvc1k4SnhYOUFxQkh1dGFBYmJWZlp4eWNqS1VvZnZqeThET2VTWDZtbHBEOWg5WXZ1RE8zS0Q0XzV1aDFZR3JSV3E0YnNEU1NTS3Vzc21XUlBxLWRidzF4a0ZGOHZOVVN0cGlBVmxtLW9hWF95TWFEUS1TSTljX2o3c2toT2FudXVkUGdhYzdMM0FOM1hMTkdsSHVYbFRSd2Y5dGVMRdIB3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp30gHfAUFVX3lxTE9tb1lNcmdaeUNTV2d3Wk9nU1JhNl9VdU9jSWRpSmlPbmpaX2trcE5RbjV0eG1CZ3ZqbmdBZWdVby1MbElsd1BmS3JaLUsxaXVucXFuNUFLYjV2UXgzZ0FLeUhIX2YyOWIwbldBeVVNRzdfZEo4bDFWYW1YSjVUWmt2QTlXWm1KSVh2YmpxLWJJZEhyNGc2QnNyUEJYZHRRM2xxODd2QkdhbU1nM3pJR0daUjRsMWJndk55eDlIT3dKQXJzVlhNLXJvM01wOHdSMXNGYXdTVjFhYU9HV205enc?oc=5",
    "date": "2026-12-04T00:50:29+00:00",
    "state": "posando",
    "place": null,
@@ -1027,17 +1038,6 @@
     "lng": -77.02636,
     "abroad": false
    },
-   "next": null
-  },
-  {
-   "id": "61ae9fe5fa95",
-   "title": "Mañana jueves se anuncia el bono para peruanos afectados por el fenómeno El Niño",
-   "excerpt": "La presidenta Keiko Fujimori confirmó la fecha en que se conocerá todo sobre la subvención anunciada en setiembre y que se entregará para apoyar a los peruanos frente al FEN",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/02/manana-jueves-se-anuncia-el-bono-para-peruanos-afectados-por-el-fenomeno-el-nino/",
-   "date": "2026-12-02T15:43:01+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
