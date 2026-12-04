@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:47:57.956088+00:00",
+ "generated_at": "2026-12-04T00:09:04.988717+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -108,11 +108,11 @@
  "next": null,
  "counts_7d": {
   "transmitiendo": 1,
-  "entrevista": 1,
+  "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 2,
-  "posando": 56
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -417,6 +417,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "186bfa1f419e",
+   "title": "Keiko Fujimori resalta bonos del Gobierno ante el FEN: \"Para enfrentar estos momentos de dificultad\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR1ZyUlpQMmxxdkZoX2I5SG5PYU5UQ2k0RzdnTFZRZHQ3RWVrb2ItN3hQcE1aVUlVTFlJSDJvNUxKX0h2RS1DcDlEQklTQTVRYTQ2cGktWW9MRXFGMVBKcGtua1ZLMElsUDNuNVQ0djE2QVk0NjBmTXNXdnVTMWVJN2s2dUcwXzRDWnFubUJlclo5TUFxRG9VYWVqMDN3S2N4dWZ3RVJVVVVPSTk5OGtJSXpydUxFWjFhNEx3TmZ2ME9nUzVYaVdjZWg4WjQ?oc=5",
+   "date": "2026-12-03T23:46:43+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "01880f626498",
+   "title": "Presidenta Keiko Fujimori felicita a Carlos Arias tras asumir la titularidad del Poder Judicial",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcFlWWi1Sd2ZxYkpzRXhaRGlEWmNjejZRQnJabEZzaUE5TURiMXZKY1l3ZEdZaHdsb0Fzd2IzaTNyUl9aVWR1RHU2OWItbnpVanVGQ0hPRmZvQVZ3bjRqZjBVQjdxWjU2clFTOVJxWkhuZFg1eHpLemMtM1gwLVQxTzkzTDg2RHhkdFRkbEhkLXFwVm53bFZUZml0QXVMOHMwanRQajRoZUY5bUtvYmlLWTlWSkFvZzdBVUpkWVpyZGVrT1VCQ3Noa1prR2drWnlpTEE?oc=5",
+   "date": "2026-12-03T22:54:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "32e781503945",
    "title": "Captan a senador de Juntos por el Perú junto a Keiko Fujimori en Huaycán: fue el único de su bancada que apoyó la Ley de Presupuesto",
    "excerpt": "",
@@ -527,6 +549,17 @@
    "next": null
   },
   {
+   "id": "3e261a7afb4e",
+   "title": "Gobierno reactiva construcción de colegio José Carlos Mariátegui de Huaycán: Keiko Fujimori anunció su próxima inauguración",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOaTNEZW93U2IyT1VFdE1zQ1ZqY2tBYzFpbGJlbDJ1Mkh4M19CX0pFYnFGU1h3alVETzBOdjhOTUk0N3U3NEM4c0FXb3NrZ3VJSE5hczBOMnpHaXd3MFBRa1M3anBaM09Nd3NXM0JjcXJRaWFNcGVFMEJiYWN3dVhvVFZCQTNDeXh2cEtsLWhVM3NQd3EyaUpENURUcGNqckc1YUpFSmJGTTZDYkNGVzVDdFVTdlR5d2JsTkdDa2J2SGV1QUVOelRTM0hyR2thODdmZ1haQTNMVzlsLUkxUXF0R1A3MkZrTldiQkZIMUo3LXUwUXg3c3RjdVNYMWd1eHhrR29TUGJvb1dFTnA4TzhWOVJnekVyT01FeHRwcjNKclFzSHdGTFRLeXZvOWpQdUdLTzJOSVhtRllRR1NTdzk5X2ZqSVhMTDQ?oc=5",
+   "date": "2026-12-03T18:36:05+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "73b5f9de00f7",
    "title": "Presidenta Keiko Fujimori inspecciona reinicio de obras en el colegio José Carlos Mariátegui de Huaycán",
    "excerpt": "",
@@ -555,6 +588,28 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUmZEVDBQeElCQVBsdnpvSGpWOUpqeWh1M2tQMHFmYk00QzNlc3NMS2htOEU0a0hIU1g0WjhWNkJvLUEzVTR5b3VoTklsbDQ1S3BuNXlUYV9nclNBb1BILTdGQjRDUVV4T09DN3laRXZtc01TcFZrUG9WTTdvbGdwUmNDZ05RQ3JzTG9UenlXVUpGRXFOYnN1NERmN3MxWE5DdjItSGJfb3NMUUxHekxzZF9sMG9kMWQ1NU1lWg?oc=5",
    "date": "2026-12-03T17:25:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "0accb419c94a",
+   "title": "Indira desmiente a Keiko: «¿y quién gobernó Piura los últimos 20 años? El fujimorismo»",
+   "excerpt": "",
+   "source": "Crónica Viva",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNXRTcDNPa2Rpb1lwWFFLQ3NMcDFORWJsbEN6aTBQMU1DRGNhbW1LUlZ2YkNRekFZSlBYR0pOMTJFOFNkck1hb1VibFZvQ0lUb3ZXdkpOZzQ2bHQtaDZjN3llUUxwWDl1cGpHcFlvOHRobWNHUnFKRFB1bWVmYmoySWoyMWhrcVBGWVB4dHNRTFRqU1JBS2RYWlNKOGdRMVBmLWJ4cEZqdTJiam14OTVHcEVERQ?oc=5",
+   "date": "2026-12-03T17:19:52+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "e17968880f06",
+   "title": "Presidenta Fujimori inspecciona reinicio de obras en el colegio José Carlos Mariátegui de Huaycán",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYjVzeWNkR2Frb0p4RmF6QjZMMUtyel9fMHdJWENfOEZYMERBMWpCeGJGRnRTR3BoYzktZGpIWDZXYU9BNjQwRmpGUV9RX2p4MkZtcG5pSGRJTi0zWGpZSXdWMVVEUWpwUkZUd09wbjJ0UmJNdlRUR3ZmTVdiRW81enJjTkpPOGQxQXNEdk9vc1NhSURvSTBXMmRiOVJwbEZsMG0waWJHd0dQVER1YURlbUd0elJlcGphSG9IbUZmazBsMjVSZDN5UkViOVlVZw?oc=5",
+   "date": "2026-12-03T15:53:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1047,61 +1102,6 @@
    "source": "Los Reporteros MX",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNFFadFNLUGd0TWdtYVJKZFV4azdYZVB1SlpJNFZWdU90OVljM0F0SHRfUUNuMmw0UDZlMElJRmMzckVFZmV0TWQ1M1NwdkJvRFFJMm0zNkYwTGFwUzJWTGVVdEZXS0xSUVlQMXBWYU51blBYTmJRRzRheVBmU1ZIa01yUjljaDFLYVFjMGVJS1QzTnRudWtkOXVWanFWYVNjTVo3bkwzZnhiTk1mU1FMUVVzLVpldEVlWm9RS0VleW9EejJSdVE?oc=5",
    "date": "2026-12-01T20:44:08+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "62f47e1e5281",
-   "title": "“Tu decisión 2026”: entrevista a Keiko Fujimori rumbo a la segunda vuelta electoral",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUM5YlBidGpqZ1Q3VDI0eEpXeGs2S1VsVVhYdHYwWURJdW1VRHZZN2l5Zjh6SkhrWTlPcmpRZzJPNHZFMG43YkRuYW0yNFVjbHN2bDZUbURiTjFlWi16WE5yX3I4eWxYV3VCaGZiTmc1MC15bkJWY0Y4T1pidUJPU0ZFRko3b2I1NGI5SGkxaVBFOXR4YVdvOVVuOU1nYWxBSmRRSmpuVXZpa3dobFNHQkYzeFh3bU41RV9HWA?oc=5",
-   "date": "2026-12-01T20:27:00+00:00",
-   "state": "entrevista",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f370a02e75b2",
-   "title": "Tras dos años de paralización: Keiko Fujimori supervisa reinicio de obras en colegio de Huaycán",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR2ViTmN6SmF0MnI3Q2lTUUMxT05QSDNpSXRTdE9BemFrd2ZSUGltdGc1NWNYUENSVGNWbWxDUlYwZ1FmdkwwMTZ0cEE0cGw3OHpoRmctY0Uyd0dSN3pGZHlwX3NDOU5mVTdmeThKU3BSQ09uTWFiOFA3U2lwUXdSZklReUoxZXlac1VJMlRseGZGTkZtSWJheFl6VzJCSnlaSHJQLXNMRnh1QQ?oc=5",
-   "date": "2026-12-01T18:13:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "791e0da37320",
-   "title": "Keiko Fujimori al Papa: Que la reconciliación sea el regalo que su visita deje al Perú",
-   "excerpt": "",
-   "source": "Catholic.net",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NDZJY1Zzd0RsRlBJRTRWUmZzTzJwbDNjWmRjaXFYcVdvR1FqaWRBLTlMRnpmNlNFYkdiSEFpYkFQclFVYnEwbUpWOHpPNjhXQUJJODhyemhodXgzT1pnbWJQVzZ3QmJRdTFhWGQ4LXFZc3NEcVE?oc=5",
-   "date": "2026-12-01T17:42:32+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "eebc381826a9",
-   "title": "Empresarios iberoamericanos anuncian inversiones por US$ 1.500 millones tras reunión con Keiko Fujimori",
-   "excerpt": "",
-   "source": "CanalB.pe",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM1dtMjMyV3FXZFhnUU1paTVHRGxUZHdzaU9QSHZPeTFRZEJhNUZWLVlJVkNaYXJwMFVCb1BsZXdESi1rZ18yQmw0RFNycDQ4UUp3TWtNLVZraDVORk9WVkxaVTNXMURzOXJ1cFRDSlFsbTFCenRlNnYteF9LVGppUzNyd2cxbGdvNTdYUURWUTNlYTZtSXBMRHdiZzdPZ21RQTYxaF9IWlpJVFdsdmttOC03V1E4eEpqUkU3ZW8yWmpUc2pPdTdjMVhsdlVnS1VOQUFv?oc=5",
-   "date": "2026-12-01T17:00:37+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "de440f24657b",
-   "title": "Perú. Gobierno de Keiko Fujimori monta show mediático con damnificados como ovejas",
-   "excerpt": "",
-   "source": "Resumen Latinoamericano -",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ3JXMWx3cl92MzdoTHNmdzFoaDZoYlJnSW4tLVRad1BzcFQxN2g3eTVyTXVOVTRPQ0hvNmV3NXVoUzRXb0VuRndrVExrOXlkOTAtUG1UUFZsRXpDYjVJR1VXQ2IzX1F2dmZhTXozT1EyTnNKaGpMMXhSbHc0bjBPNl93V2ZwUFllUHpFelpSN2ZaZUVfUGdtUzUyMF8wTnhHalRDTjRHUGN2SHlCSWhzUlpXRmpPR1ViVGFJV0w1UlU5WUdoQUVoemY2TXU?oc=5",
-   "date": "2026-12-01T16:36:36+00:00",
    "state": "posando",
    "place": null,
    "next": null
