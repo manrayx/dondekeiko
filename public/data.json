@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:36:23.694253+00:00",
+ "generated_at": "2026-12-04T15:57:31.807630+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,12 +107,12 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 0,
+  "transmitiendo": 1,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 2,
-  "posando": 58
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -370,12 +370,12 @@
  "items": [
   {
    "id": "ef7c6693b939",
-   "title": "Presidenta Keiko Fujimori participa en ceremonia por el 38.º aniversario de creación de la PNP",
+   "title": "Presidenta Keiko Fujimori participa en ceremonia por el 38.º aniversario de creación de la PNP [en vivo]",
    "excerpt": "",
    "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTVBFWTFqZW1WN2pqTm95QlJEdG00U2RUN1FNU053eFI2QklMeUlhTmZnYkNpMURodkYyekNadlNuQUN4YjloNkxjSXpzTVhUb00zVkZpNVU5cF9BZXVNNmw4VjFxRUlRWm1KTXlweDh6Skw4ZDR4NHJmMlROUnpiaGhqQjJtWnFDSHNRNXliRjVZY2xfU0VDcUJlemVoQ3dpRFJpMnBTNXNkYm5JcEZoTnlWM0JNMWZ2UjhVZW10OUg2YnZCTzRORw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaDRuZ0ZrQUt4RUxxc2tzX0JScnJLSi1BR2lzWVNLNEF6aWhWZENMS2k3Q2pVMUI2UlpsZFFsZ21KRFhwZkZuV3dnSm11M3lTY1U5M0pjaXk3UWlmMWVWQzdyYVlWc3EzRjI5WHpabDNYLUVDZjd1RWgxTTF3X1dySXZmcVdBakdCRWhxWC1fQUMwT0szMGctc08yWm1kZXVVR0ppaTJwa0JHUEpBcE41YkNYSENSWlp3UTA5cm85dlNoRkEwWkozdjBpMXc0V3NEWFlN?oc=5",
    "date": "2026-12-04T15:32:00+00:00",
-   "state": "posando",
+   "state": "transmitiendo",
    "place": null,
    "next": null
   },
@@ -479,11 +479,22 @@
    "next": null
   },
   {
+   "id": "e17968880f06",
+   "title": "Presidenta Fujimori inspecciona reinicio de obras en el colegio José Carlos Mariátegui de Huaycán",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYjVzeWNkR2Frb0p4RmF6QjZMMUtyel9fMHdJWENfOEZYMERBMWpCeGJGRnRTR3BoYzktZGpIWDZXYU9BNjQwRmpGUV9RX2p4MkZtcG5pSGRJTi0zWGpZSXdWMVVEUWpwUkZUd09wbjJ0UmJNdlRUR3ZmTVdiRW81enJjTkpPOGQxQXNEdk9vc1NhSURvSTBXMmRiOVJwbEZsMG0waWJHd0dQVER1YURlbUd0elJlcGphSG9IbUZmazBsMjVSZDN5UkViOVlVZw?oc=5",
+   "date": "2026-12-04T01:05:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "32a8634901c9",
    "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como presidente del Poder Judicial",
    "excerpt": "",
    "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp30gHfAUFVX3lxTE9tb1lNcmdaeUNTV2d3Wk9nU1JhNl9VdU9jSWRpSmlPbmpaX2trcE5RbjV0eG1CZ3ZqbmdBZWdVby1MbElsd1BmS3JaLUsxaXVucXFuNUFLYjV2UXgzZ0FLeUhIX2YyOWIwbldBeVVNRzdfZEo4bDFWYW1YSjVUWmt2QTlXWm1KSVh2YmpxLWJJZEhyNGc2QnNyUEJYZHRRM2xxODd2QkdhbU1nM3pJR0daUjRsMWJndk55eDlIT3dKQXJzVlhNLXJvM01wOHdSMXNGYXdTVjFhYU9HV205enc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNExPV1g3RS1WOXZKQmFSZ1VJcm9zWUl4VkkzcmxkUl9zRjJvWnhvc1k4SnhYOUFxQkh1dGFBYmJWZlp4eWNqS1VvZnZqeThET2VTWDZtbHBEOWg5WXZ1RE8zS0Q0XzV1aDFZR3JSV3E0YnNEU1NTS3Vzc21XUlBxLWRidzF4a0ZGOHZOVVN0cGlBVmxtLW9hWF95TWFEUS1TSTljX2o3c2toT2FudXVkUGdhYzdMM0FOM1hMTkdsSHVYbFRSd2Y5dGVMRdIB3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp3?oc=5",
    "date": "2026-12-04T00:50:29+00:00",
    "state": "posando",
    "place": null,
@@ -716,17 +727,6 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HTGxUU2dvZGZjdURrc1k3NndMWnliQVMtWTFENGVoLUVDeEh2UFluSzJjdWcwbFdscDJfUnZfRWlGOVR1TnZJY2NuOHJPWEE?oc=5",
    "date": "2026-12-03T16:21:01+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e17968880f06",
-   "title": "Presidenta Fujimori inspecciona reinicio de obras en el colegio José Carlos Mariátegui de Huaycán",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYjVzeWNkR2Frb0p4RmF6QjZMMUtyel9fMHdJWENfOEZYMERBMWpCeGJGRnRTR3BoYzktZGpIWDZXYU9BNjQwRmpGUV9RX2p4MkZtcG5pSGRJTi0zWGpZSXdWMVVEUWpwUkZUd09wbjJ0UmJNdlRUR3ZmTVdiRW81enJjTkpPOGQxQXNEdk9vc1NhSURvSTBXMmRiOVJwbEZsMG0waWJHd0dQVER1YURlbUd0elJlcGphSG9IbUZmazBsMjVSZDN5UkViOVlVZw?oc=5",
-   "date": "2026-12-03T15:53:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
