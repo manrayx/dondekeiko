@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:01:28.010266+00:00",
+ "generated_at": "2026-12-04T17:23:15.634498+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,12 +107,12 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 1,
+  "transmitiendo": 0,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 58
+  "posando": 59
  },
  "total_7d": 60,
  "silence": {
@@ -431,12 +431,12 @@
   },
   {
    "id": "ef7c6693b939",
-   "title": "Presidenta Keiko Fujimori participa en ceremonia por el 38.º aniversario de creación de la PNP [en vivo]",
+   "title": "Presidenta Keiko Fujimori participa en ceremonia por el 38.º aniversario de creación de la PNP",
    "excerpt": "",
    "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaDRuZ0ZrQUt4RUxxc2tzX0JScnJLSi1BR2lzWVNLNEF6aWhWZENMS2k3Q2pVMUI2UlpsZFFsZ21KRFhwZkZuV3dnSm11M3lTY1U5M0pjaXk3UWlmMWVWQzdyYVlWc3EzRjI5WHpabDNYLUVDZjd1RWgxTTF3X1dySXZmcVdBakdCRWhxWC1fQUMwT0szMGctc08yWm1kZXVVR0ppaTJwa0JHUEpBcE41YkNYSENSWlp3UTA5cm85dlNoRkEwWkozdjBpMXc0V3NEWFlN?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTVBFWTFqZW1WN2pqTm95QlJEdG00U2RUN1FNU053eFI2QklMeUlhTmZnYkNpMURodkYyekNadlNuQUN4YjloNkxjSXpzTVhUb00zVkZpNVU5cF9BZXVNNmw4VjFxRUlRWm1KTXlweDh6Skw4ZDR4NHJmMlROUnpiaGhqQjJtWnFDSHNRNXliRjVZY2xfU0VDcUJlemVoQ3dpRFJpMnBTNXNkYm5JcEZoTnlWM0JNMWZ2UjhVZW10OUg2YnZCTzRORw?oc=5",
    "date": "2026-12-04T15:32:00+00:00",
-   "state": "transmitiendo",
+   "state": "posando",
    "place": null,
    "next": null
   },
@@ -588,8 +588,8 @@
    "title": "¡Gobierno soltará bonos de S/200 y S/500! Keiko anuncia millonario apoyo para afectados por El Niño",
    "excerpt": "",
    "source": "Trome.com",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOOHVIVk1aTzJjX3BIN2V6WkhnSGZrQ2FEXzc0WDRTUjFXRjhlTHc5TG8waWtKOGNkRTdnMGlIZGczRXVCYWJKSDFadWgzZDFTQTRvV01ZRmpnM25jWGJmQXNadkJwckNnejEwaUp3RDl5SVhwWjcxYVJuckdMYlJQTXhXQmZHNDd2VklsVGhoLVIwVVBVbUxCQjlkUjJPZ0JhbjNRQTRVV1Q5X1Z1WXdpRWJBUGFZNnROMGpyMnJ3U05xNThWWWlxV20zRnlyTkhyNng1cjhwOU8tN2NqV0stVXhNOG9tNkRoQ2xScFo0c1BqOVF4aGNYZm9HMGHSAZACQVVfeXFMTjNxX3hlRDZCQ0NwODZqN1Z5ZEF1SG1wMENVSUo4TVZyemFQRUFCNk5PR3AtMHI2UW5NTndId1otanpzelNjVm4yTXJKaXk3bHdNX1lxZ2hOaGd5VTdzMm43Tm40ZnpGeFp1ZzEzQk52YXBPMVBicUNUZlFVejRreHJjaWdmSzc3UUJLdkJiempJOHh5a3dwSHJCQURoY0hFMU1UUDdFbHNvWnhpRXM2dEdsc3llQXE0QkFFQ0E3VXZYXzdZVjdhSkY3RjIzYktaVTNvZTVhQ1R2WjdHREhCU3J5Ynl6elpFS0JlWHpXXzE5R0Zoc3Q1YXZCTXMxZVdVY2FrR2x0YUpKd1VjVUdrV2g?oc=5",
-   "date": "2026-12-03T23:45:08+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOM3FfeGVENkJDQ3A4Nmo3VnlkQXVIbXAwQ1VJSjhNVnJ6YVBFQUI2Tk9HcC0wcjZRbk1Od0h3Wi1qenN6U2NWbjJNckppeTdsd01fWXFnaE5oZ3lVN3MybjdObjRmekZ4WnVnMTNCTnZhcE8xUGJxQ1RmUVV6NGt4cmNpZ2ZLNzdRQkt2QmJ6akk4eHlrd3BIckJBRGhjSEUxTVRQN0Vsc29aeGlFczZ0R2xzeWVBcTRCQUVDQTdVdlhfN1lWN2FKRjdGMjNiS1pVM29lNWFDVHZaN0dESEJTcnlieXp6WkVLQmVYeldfMTlHRmhzdDVhdkJNczFlV1VjYWtHbHRhSkp3VWNVR2tXaNIBkAJBVV95cUxOM3FfeGVENkJDQ3A4Nmo3VnlkQXVIbXAwQ1VJSjhNVnJ6YVBFQUI2Tk9HcC0wcjZRbk1Od0h3Wi1qenN6U2NWbjJNckppeTdsd01fWXFnaE5oZ3lVN3MybjdObjRmekZ4WnVnMTNCTnZhcE8xUGJxQ1RmUVV6NGt4cmNpZ2ZLNzdRQkt2QmJ6akk4eHlrd3BIckJBRGhjSEUxTVRQN0Vsc29aeGlFczZ0R2xzeWVBcTRCQUVDQTdVdlhfN1lWN2FKRjdGMjNiS1pVM29lNWFDVHZaN0dESEJTcnlieXp6WkVLQmVYeldfMTlHRmhzdDVhdkJNczFlV1VjYWtHbHRhSkp3VWNVR2tXaA?oc=5",
+   "date": "2026-12-03T23:35:03+00:00",
    "state": "posando",
    "place": null,
    "next": null
