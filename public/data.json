@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:44:13.855157+00:00",
+ "generated_at": "2026-12-04T02:26:49.230827+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -461,23 +461,23 @@
    "next": null
   },
   {
+   "id": "186bfa1f419e",
+   "title": "Keiko Fujimori resalta bonos del Gobierno ante el FEN: \"Para enfrentar estos momentos de dificultad\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR1ZyUlpQMmxxdkZoX2I5SG5PYU5UQ2k0RzdnTFZRZHQ3RWVrb2ItN3hQcE1aVUlVTFlJSDJvNUxKX0h2RS1DcDlEQklTQTVRYTQ2cGktWW9MRXFGMVBKcGtua1ZLMElsUDNuNVQ0djE2QVk0NjBmTXNXdnVTMWVJN2s2dUcwXzRDWnFubUJlclo5TUFxRG9VYWVqMDN3S2N4dWZ3RVJVVVVPSTk5OGtJSXpydUxFWjFhNEx3TmZ2ME9nUzVYaVdjZWg4WjQ?oc=5",
+   "date": "2026-12-04T00:01:51+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "921e800e80af",
    "title": "Presidenta Fujimori se reúne con los líderes de los grupos empresariales Brescia y Romero",
    "excerpt": "",
    "source": "Gato Encerrado",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc18xTWhnWkU2V003ck44ODJnQUpHVGtpM2ZlbGo4RGNXUUVkQklpa3ZrUGM3TFFfdnB5MnJyNVA4OXJPQ2ItSmM1ODE5X0dqT0lDTlFVY28zVFdjZE1pZWQ3MDBfWGpjRFVnRGdEQ1RsRDkyT01OQVRRblk3WjJQUnlNT0xUT2wydXctY3UzZHZPd29ocjhwNTJOZ2ZaZVQyR1dmX2ppWVFqQUluakZtbF9ORVNZWTVsYjRCSQ?oc=5",
    "date": "2026-12-03T23:48:31+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "186bfa1f419e",
-   "title": "Keiko Fujimori resalta bonos del Gobierno ante el FEN: \"Para enfrentar estos momentos de dificultad\"",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR1ZyUlpQMmxxdkZoX2I5SG5PYU5UQ2k0RzdnTFZRZHQ3RWVrb2ItN3hQcE1aVUlVTFlJSDJvNUxKX0h2RS1DcDlEQklTQTVRYTQ2cGktWW9MRXFGMVBKcGtua1ZLMElsUDNuNVQ0djE2QVk0NjBmTXNXdnVTMWVJN2s2dUcwXzRDWnFubUJlclo5TUFxRG9VYWVqMDN3S2N4dWZ3RVJVVVVPSTk5OGtJSXpydUxFWjFhNEx3TmZ2ME9nUzVYaVdjZWg4WjQ?oc=5",
-   "date": "2026-12-03T23:46:43+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1035,6 +1035,17 @@
    "next": null
   },
   {
+   "id": "c5508cc5763a",
+   "title": "Keiko Fujimori anuncia aumento de Pensión 65 a S/ 700 y adelanta bonos para damnificados por lluvias",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ2FtRVBvTUFkbVh6ODRhMHdSaVJTZm43R0QtcWhTOXdaUjJ2THhLbVk3LTNvZEpHRXJ1RjNmUHY2NzMxOUR0TUNWRUNhNE9LWjhYZV9tc2pZQnlmZi1sSWp6SWIyS3EtZURtMGs2YkQ2TXk2XzNlLW9leE9qQnM0bVlTbUZPQWFkdjVkd1llWUFfZGNBcHhSWGk4ZldmQS1wVjFUZUNTZXcyTGlEb2NXNTZRYWlzUDhOTk1vOUJ5QUZWMWZCVUNRUWM5WmwtbkFOaEJKSGYxdlFKbDNaZjBkNnpKMlMxclY3TEE?oc=5",
+   "date": "2026-12-02T01:36:53+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "538a9bb9fe02",
    "title": "Presidenta Keiko Fujimori anuncia que Pensión 65...",
    "excerpt": "",
@@ -1085,17 +1096,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSnRGMVZPaTViWFdVM3ZpYmhCMmE3UnRyR1lfVGl0ZEVWTlByRDFjYVFLbFJXUnpEbWxBVjE3blZyUkdtQncwZUVmUzFlMFFxUVQ0YWNkWVN6T1piWExsc0VKVTlneHh3bGc0akhLLWRaVnBxMFVMd21iTm5maHNUM0VqdG1SaFdpQ0JfQVVIRks1WUJYZzlyNjQ5eDJUS3BqSG9yZjQyYnpmTkJlRWNSVG9xckhGWjF6UzRacGdPcXBxR2s4R2fSAdoBQVVfeXFMTldQdDE4cVhJLTFIelVFeUgyS0Z4VHFHYl9vQkJJUmJPSU9oSVhvYWhKcXBvQTRFeloyUnNOY0NSN29GOTA3SVEzSjFQRTlzTG1nU1JoM09NTEpvRVoyVWRMRFhMcm1oblFIYjBCXy01MTZzb0ZoLWlLNlVvNFlvblVYNHFmejJ0X192VFQyRGF1dkppVXk0R0VzQWpKNXJzN21qTHBpTVJLek1KdmFzVXBVdzQ1NnNiXy1ucWZnMnE5MWxoQ2FzNkdlRjFqcWs1Wng0ak51ZVFsUFE?oc=5",
    "date": "2026-12-01T22:43:06+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "429b5b62988f",
-   "title": "Keiko Fujimori califica de “muy fructífera...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhcEx2MUFzaGJ2V05XSHJzTnBFZUhOZjJrZC1JSHFoYmV0MmgwUjUxbXNSUnFTaHBYME1BOUxFbTBnWjlLVG44QkJHNlNZM1NTODJCQzBqTVhzZUtndU41T1N5NENvSmdYbnZuSWFwb0p4bnZOd1Y1a1czN3dNT0ZlSEt6Q0tHUVhTeHhsR18wOWRrdkR6eF9Ec2ZQaDdXODBVOXlfb3Y5a21xOVHSAbMBQVVfeXFMTXVnTGVQajFGd2ZuVUdic19yNGVPM0daZ2dMRmtoM2EtWUNwMzhKYWc0N2dVNUNfQUhJdEItSDF0cUZHUFV3TnZSbk9nOURES1BLU1JqME9wT3NGbHBOZFZKZUR5Q1lUcjhkb1pKLUZNWW9BclNqT2h3RjBaSm9nYUFZbC1tbHdpYmlZZXYzQ2hIUC1EcGV1Zk9rNVdHdlpvSEMxZ1FBbzYyeW9vYXEtZjFkdmM?oc=5",
-   "date": "2026-12-01T22:42:45+00:00",
    "state": "posando",
    "place": null,
    "next": null
