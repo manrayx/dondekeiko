@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:42:29.028573+00:00",
+ "generated_at": "2026-12-04T12:03:30.092932+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -368,6 +368,17 @@
  "agenda_minutes_7d": 484,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "6153fd01219e",
+   "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como presidente del Poder Judicial: \"Le deseo éxitos\"",
+   "excerpt": "",
+   "source": "Willax",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDZWcEN5a0hhcldVRzZGcUUtaUExOUFJSWc1VFNDTFdSRUhmR2VXdWFTTjV3d05jeHJoTU5nY2JzRUZPMGZ1ZTU4Wmk2OGM1NjBQUGIweHR4cUlBeUZaYUVsR1J6Wlh4dHY3TWxYUWRxWThRNHFSTl9GTUc0ZnM4bjF3VHcxLTV1?oc=5",
+   "date": "2026-12-04T11:36:17+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "16aa0a171e41",
    "title": "Presidenta Fujimori saluda a Carlos Arias por su elección como titular del Poder Judicial",
@@ -1032,23 +1043,6 @@
     "lng": -80.632,
     "abroad": false,
     "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "e8b6b38759fc",
-   "title": "Presidenta Fujimori anuncia traslado de 500 módulos de vivienda para damnificados por sismo en Junín",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3d6RmoydkFDQ1kwczh5MVhqSU16TVQtaGp4WDVyYTYtUmI3MFhsd29Rank1QlV5WlU3OWpHdHNwYU1OYV83MGtYMXNfVmdfRUkwOTlyX0VpbTlqZTRDbFMtR1U0N2NycGtoaWNaZG1JZXgwUGtCVXJkM283S0JDNGpMWk9icnVaMTdRRmdCbUpVNkRzVlBjWlZ4eTljN0l4TXk0YlRrMkVCU3dMRkNFblo0ZEpMT0ZPYldqWFdUQ19vaWc?oc=5",
-   "date": "2026-12-02T12:35:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Junín",
-    "lat": -12.065,
-    "lng": -75.205,
-    "abroad": false,
-    "city": "Junín"
    },
    "next": null
   }
