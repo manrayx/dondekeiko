@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:57:30.337166+00:00",
+ "generated_at": "2026-12-04T05:18:42.981315+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -363,57 +363,9 @@
     "lng": -77.0298,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-11-26T11:07:00-05:00",
-   "end": "2026-11-26T12:14:00-05:00",
-   "minutes": 67,
-   "subject": "Ceremonia de clausura de la 64.ª edición de CADE Ejecutivos 2026.",
-   "lugar": "Yanahuara, Urubamba (Valle Sagrado de los Incas), región Cusco",
-   "state": "posando",
-   "place": {
-    "name": "Yanahuara",
-    "full": "Yanahuara, Urubamba (Valle Sagrado de los Incas), región Cusco",
-    "city": "Cusco",
-    "lat": -13.532,
-    "lng": -71.967,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-11-26T09:22:00-05:00",
-   "end": "2026-11-26T09:56:00-05:00",
-   "minutes": 34,
-   "subject": "Inaugura el segundo nivel del Pabellón de Hospitalización Pediátrica Especializada de la Ciudadela de Salud Infantil \"Virgen de VIDAWASI\".",
-   "lugar": "Yanahuara, Urubamba (Valle Sagrado de los Incas), región Cusco",
-   "state": "posando",
-   "place": {
-    "name": "Yanahuara",
-    "full": "Yanahuara, Urubamba (Valle Sagrado de los Incas), región Cusco",
-    "city": "Cusco",
-    "lat": -13.532,
-    "lng": -71.967,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-11-26T08:50:00-05:00",
-   "end": "2026-11-26T09:15:00-05:00",
-   "minutes": 25,
-   "subject": "Lidera ceremonia de suscripción de la adenda al contrato de concesión de distribución de gas natural con la empresa Cálidda, para extender la masificación de gas natural a 7 regiones en la sierra y selva.",
-   "lugar": "Yanahuara, Urubamba (Valle Sagrado de los Incas), región Cusco",
-   "state": "posando",
-   "place": {
-    "name": "Yanahuara",
-    "full": "Yanahuara, Urubamba (Valle Sagrado de los Incas), región Cusco",
-    "city": "Cusco",
-    "lat": -13.532,
-    "lng": -71.967,
-    "abroad": false
-   }
   }
  ],
- "agenda_minutes_7d": 610,
+ "agenda_minutes_7d": 484,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
