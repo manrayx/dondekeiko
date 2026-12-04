@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:40:13.493094+00:00",
+ "generated_at": "2026-12-04T17:01:28.010266+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
-  "posando": 57
+  "triste": 1,
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -121,6 +121,23 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-04T10:00:00-05:00",
+   "end": "2026-12-04T11:57:00-05:00",
+   "minutes": 117,
+   "subject": "Participa en la ceremonia conmemorativa por el XXXVIII Aniversario de la Policía Nacional del Perú (PNP).",
+   "lugar": "Escuela de Suboficiales de la PNP \"Héroe Nacional Capitán PNP Alipio Ponce Vásquez\", Puente Piedra",
+   "state": "posando",
+   "place": {
+    "name": "Escuela de Suboficiales de la PNP \"Héroe Nacional Capitán PNP Alipio Ponce Vásquez\"",
+    "full": "Escuela de Suboficiales de la PNP \"Héroe Nacional Capitán PNP Alipio Ponce Vásquez\", Puente Piedra",
+    "city": null,
+    "lat": -12.046,
+    "lng": -77.043,
+    "abroad": false,
+    "approx": true
+   }
+  },
   {
    "start": "2026-12-03T16:09:00-05:00",
    "end": "2026-12-03T16:35:00-05:00",
@@ -365,9 +382,42 @@
    }
   }
  ],
- "agenda_minutes_7d": 484,
+ "agenda_minutes_7d": 601,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "76937436871a",
+   "title": "Presidenta Fujimori respalda a la PNP y exige sanción contra malos elementos -",
+   "excerpt": "",
+   "source": "Perú Informa",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWlQyMEppdGV0c00zUWtfeURyWEd1X2R6U3pLRkFzdnEyOWNvUzRMODdYZUZ0VnlhcFltWHFkTXV1T0NINlRvZmJOWUNFTjlsTUpHNFR1bHo5ZzlVeU5GNF9Ic012V0E4eEhxeE9PSkwyVkhDZ0hKa3RvVHl5b0VyaEpVaXZRZ0JPdFlZMVhjVFdwbDNkVlRlMnd6a2NxdFREamE5OTdmUGM?oc=5",
+   "date": "2026-12-04T16:48:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "3da44e0225aa",
+   "title": "Keiko Fujimori exige sancionar a policías que utilicen el uniforme para delinquir",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOW1EZzFlTU5BaGtDdENKUGFYemRSN28zcWhoLTRCSGhjWXh0X3ZTMjJvWlNBMEhGa1pabXhMaG4wejgzMWFWM3hKVmFoWkJ0NWV3VV9fcWROMktmYnAwTFVtWHVRT1pwZllhOW5tZ0U5QUxpXy1OcTFUdm9EWnhmbG5VbjVGY205cXhaYW9zVTNZSFZta05ZbVAtWFY3RFVlbGhMbnM4WHJneC1EWFE5S2pQZGtBTGVkUUxRT3NGMUM?oc=5",
+   "date": "2026-12-04T16:45:54+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "920985c74eec",
+   "title": "Keiko Fujimori advirtió que los policías que \"traicionen el juramento\" serán separados y sancionados con todo el rigor de la ley",
+   "excerpt": "La presidenta encabezó la ceremonia por el 38° aniversario de la PNP en Puente Piedra y prometió fortalecer la institución mientras exigió tolerancia cero con la corrupción interna",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/04/keiko-fujimori-advirtio-que-los-policias-que-traicionen-el-juramento-seran-separados-y-sancionados-con-todo-el-rigor-de-la-ley/",
+   "date": "2026-12-04T16:43:27+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "a9201cb4a8f2",
    "title": "Discurso de Keiko Fujimori en la ceremonia por el 38.° aniversario de la Policía Nacional del Perú",
@@ -1000,39 +1050,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "92f933199bc1",
-   "title": "Perú.- Presidenta Keiko Fujimori: inversiones mejoran la calidad de vida de las familias peruanas",
-   "excerpt": "",
-   "source": "notiperú",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYmRLR01kZDdVQ0E2SHdYeVJJa2M5UllvSmY1TXdZMGZzcmp3bndBQ1IxU1oweDcxZThMU2tnLXg5QWVkR2JlTm9LMXJYQzl0aTB3TXQtNW9kVWFhTVBjbmRkVEFDUUpnMFdOWENobHkzd0NkZDgta2pIYTYzRDAxR2QyZmpUUW96dDlLVWVXUkxwTlpwcjVvWm9lRjFjVk0wa0xXYlI3SV9oYWNZVEJ5UDdIMlRqaXNiTXg4dVF5ZmJGbm5fUDhIMHVtOFpqWHYxX0o5QzJVM2dpdw?oc=5",
-   "date": "2026-12-02T17:40:35+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c3391b8a3428",
-   "title": "Keiko Fujimori inaugura planta de drywall en Huarochirí: \"Fue construida netamente por manos peruanas. 1.800 peruanos la construyeron\"",
-   "excerpt": "La presidenta del Perú inauguró las instalaciones de Fábrica Peruana Eternit en San Antonio, donde subrayó el impacto social de la inversión de USD 42 millones del Grupo Etex, multinacional…",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVElpVWxnelFzdHJxeFFhOFExU0ZJNHJJYmpHSzh0QzEydWtZTEthYmtMMzJybmtLbk4zbTVoOFVIakRiTEVGZl9vRTMydEFSanIxSTk1blV4WlhUS0lSaXFVTjA5QlY5S2E4MWdSUkdnSzFHdUwtT2loTU1WNVo0S0x1b0RVWFFoV2gyMmpBUmk5dFdUN202dGVCN0VKaFY3TkpDZVR4bEo3djF2Q1libGdvUmVNaGc2a05NOWppRTlTaG9JbWktdUdSajdVbG94bXVnaXlsa0RQT1pCcXAxbVlfRW5qYTZEOC00ZUtHNkF6ZmxWUWtIakFQckhFWjTSAZoCQVVfeXFMUENQZzNrYjlRSk5VTkFHUG52NTZDUUN3X2xGSDI5SnJyRDRYendRaGN5aWtzVGg1QzE2d2p2SDFwcGVndjBUUGFaV2UxVVlpQWRDWU50OXhDOXQzTmhBeFM0QnNjLTdVejFqZl9qQV9tVmpiYmgyWVVhd2ppUXZoN1BmTnNZOTlZaUxuUEp0OU4tVFA2eEFZTFZxWENlYUdzVEkyRDBWYllrV3FJMnZGYkVHVnlwb1hWZXZINnQxVWtPbTlMSjJhLU9PeExrRlJ4Vnd1WHRYWTdPQnFlWjRGbExUcm4tWGh6TGw4V1BqT3dnUjl3SkwxaE9pT1BqSDVYOXJ1eEM4ZUpYNVZ5T3R5dU1lVGZQWlcwem9R?oc=5",
-   "date": "2026-12-02T17:38:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d1a188af4047",
-   "title": "Piuranos cuestionan a Keiko Fujimori y autoridades regionales tras fuertes inundaciones (VIDEO)",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONmM3ZWlJdlJQdFhaSENrcjhkakZXdzUycjRSeGJESnl3ZE0zZmszdnBWT0VqQzVkR0JSNUgtZG1DTDRJNGtDQmZQRlZmemstSlBxbFBtS0d3N1dGYnljMUhTdVI3UlhTZEFkTVo4eGNKRXBwdEd5VTlRNVFWM2s5QnB4WWRqNHRPaVZ4eGNaa1lWY1Voc0dvUS1oeTB1Z1dxOHdnWU5yVWM0WUhpS3JmSUxrcU40Y05od2traQ?oc=5",
-   "date": "2026-12-02T16:01:16+00:00",
-   "state": "triste",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1217,6 +1234,7 @@
   "distrito de marcona, region ica, peru": null,
   "institucion educativa emblematica n° 6049 ricardo palma, surquillo, peru": null,
   "distrito de san antonio, provincia de huarochiri, peru": null,
-  "huaycan, distrito de ate, peru": null
+  "huaycan, distrito de ate, peru": null,
+  "escuela de suboficiales de la pnp \"heroe nacional capitan pnp alipio ponce vasquez\", puente piedra, peru": null
  }
 }
