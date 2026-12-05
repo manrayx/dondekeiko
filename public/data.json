@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:33:12.550743+00:00",
+ "generated_at": "2026-12-05T18:54:41.843090+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -273,6 +273,17 @@
  "agenda_minutes_7d": 344,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "a3ce8b2c815b",
+   "title": "Keiko Fujimori plantea trabajo conjunto con las próximas autoridades de Cusco",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMURBc2xhb2FqYnpmSTBDdGlXUUxHSHhEVngtLWRNX3E2TGowazV5dzRmVi1mSE85YURBSXVGSWgwZWlmQU9peURZTV9fT291TEJMYmg0Vkk5OHVwckpWeGkxNjJGOVZTRFBGbUwzMncwbHJFMUtIV2pRNUpEb3prUGNOUEE3SkpWeTdYOGJsRV9VZk5ySzVteDdjQXQydVZpZEh0YTM1TkJacjRSczFQd2xMaTlCZnkwN2o1Vi1NSEJPUdIB1gFBVV95cUxQdjY4RklhVFZhODJVRlhCZFNtbHZrVGctTHF0TVB2SmpTYzRSaUJ5dnA0eXdYbDFha0pySkNmZTd6eWNoVVVMTk9aNnpkSDBVYVdrS1Jaa3JOX1NIOFR0T1EzZU5NMi1pQnFqdDd0d2VaMTJKNDJGbEtiUUVkU0REcU80OVFvVEVfbVpETHVWUWw0ZE1lT1pQQVIwTTBiXzJJa19NMDVMaGN1cHNOX1pFV0RQSWFUekFxZDFEN2VZUVd3dFVOMkFYUUo5akNCaFB6QTBYdWpn?oc=5",
+   "date": "2026-12-05T18:38:27+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "17c43551c0e8",
    "title": "Keiko Fujimori llama a trabajar con autoridades regionales y locales sin distinciones políticas",
@@ -924,17 +935,6 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVW1aRHlfRzlzRER0Y1dBa3cyV3I4S1hQUzB3a3dGTThwYjdLaFFWYjlTSHBidms1TGxkczZSYVFNdWs3QUVFeW1GQnB2QnJvVkJxaHlTd2tCTzMwcTRNeEMxRi1nci1Vb2hrVTVYVUZzeEJkelZoSGhaZXZXWDdnd2JsZ2hBVzdFTFRXSUhXTGFLb2NZMklhRzVicERTWEk?oc=5",
    "date": "2026-12-03T14:56:14+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "72eb1c6d2a08",
-   "title": "Hoy jueves se anuncia el bono para peruanos afectados por el fenómeno El Niño",
-   "excerpt": "La presidenta Keiko Fujimori confirmó la fecha en que se conocerá todo sobre la subvención anunciada en setiembre y que se entregará para apoyar a los peruanos frente al FEN",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/02/manana-jueves-se-anuncia-el-bono-para-peruanos-afectados-por-el-fenomeno-el-nino/",
-   "date": "2026-12-03T13:36:58+00:00",
    "state": "posando",
    "place": null,
    "next": null
