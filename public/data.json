@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:46:31.358812+00:00",
+ "generated_at": "2026-12-05T17:07:56.704121+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -273,6 +273,28 @@
  "agenda_minutes_7d": 344,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "2c40e77f99b3",
+   "title": "Keiko Fujimori afirma que las obras y los proyectos de desarrollo no deben tener tinte político",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcVhiMTJGaEo1MGY5VkVLdllfamJZQV9remEzUy1GQkNVVXVYaTNNRVNGUE9HMjNreW1XRVR6cHdqdE93OXNQY1loMkl5QWU0ZjhCMnUtNEdGUlFYTEFkMlRtQjM0cmg1RG93d3hTLXEzRDVGc3JWclhuUThOUm1TTklQdGtwcjdCVUQwU2tkdkpKeEpBVHQzNWh1WkpYVDZoRG1NVzlTNUdVdWg5cFFoZkxGYTZrbHVWczUzS1Jn?oc=5",
+   "date": "2026-12-05T16:56:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "6f7f059c48b9",
+   "title": "Keiko Fujimori propone trabajar con nuevas autoridades del Cusco pese a diferencias políticas",
+   "excerpt": "",
+   "source": "Gestión",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX1pxbW1waXQ4Vkd1UDNLUERhSkhoeHZpaEhiM2hQd1FIMzZULVNfWjllOU5RS3lPdnZzNWVNMzlEdDI2SnVJZ1doajdpY3dyc2hsLXJ3bkRXdXBUcks5TDFlcUFBSWtlaFRPVGktU2N3TkJldUVSWTBVZWJ6c2F4UU1NREx4QTFzWkpiM3cxWHJ5bl9URzc1RDhzUXNnQXJkQkNpYmN6dFpEdlJrSnJWZXBEUHJ4NUtNbFhGdkpzS2JIS1lKbVpMQTZqOV9rVC1V?oc=5",
+   "date": "2026-12-05T16:51:42+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "d526cbb8a3c4",
    "title": "Keiko Fujimori exige mano dura contra malos policías: no a la impunidad para efectivos que traicionan la esencia de la PNP",
@@ -614,7 +636,7 @@
    "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como presidente del Poder Judicial",
    "excerpt": "",
    "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNExPV1g3RS1WOXZKQmFSZ1VJcm9zWUl4VkkzcmxkUl9zRjJvWnhvc1k4SnhYOUFxQkh1dGFBYmJWZlp4eWNqS1VvZnZqeThET2VTWDZtbHBEOWg5WXZ1RE8zS0Q0XzV1aDFZR3JSV3E0YnNEU1NTS3Vzc21XUlBxLWRidzF4a0ZGOHZOVVN0cGlBVmxtLW9hWF95TWFEUS1TSTljX2o3c2toT2FudXVkUGdhYzdMM0FOM1hMTkdsSHVYbFRSd2Y5dGVMRdIB3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp30gHfAUFVX3lxTE9tb1lNcmdaeUNTV2d3Wk9nU1JhNl9VdU9jSWRpSmlPbmpaX2trcE5RbjV0eG1CZ3ZqbmdBZWdVby1MbElsd1BmS3JaLUsxaXVucXFuNUFLYjV2UXgzZ0FLeUhIX2YyOWIwbldBeVVNRzdfZEo4bDFWYW1YSjVUWmt2QTlXWm1KSVh2YmpxLWJJZEhyNGc2QnNyUEJYZHRRM2xxODd2QkdhbU1nM3pJR0daUjRsMWJndk55eDlIT3dKQXJzVlhNLXJvM01wOHdSMXNGYXdTVjFhYU9HV205enc?oc=5",
    "date": "2026-12-04T00:50:29+00:00",
    "state": "posando",
    "place": null,
@@ -913,34 +935,6 @@
    "source": "Perú Informa",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaXo1RmtHRUh5aWZkRVZkbXhqYXlvTHdDcE1fVnIwbVV4djNtbDJyUEo0TUVsLW5GSDk2SjBQNVdpWkEtS1ZTZl95Zy1YelJkUmh2SE5wUWtlLUNwTnROZnRUWXBWSGNfbW54em9zeXJNR2RGQnJsRXU5dzRPNDM5OG9oYWZsVjNFMzJRbVNsZDVXdnpkcGVGbTg1OEs5bUZMLWFid1RkQmZ6SXpITXBFYWJXYXI0UUh5NEJQcDhkSzZidGhqblgtZkQtSm1DcWVTc3JGTjJ6OA?oc=5",
    "date": "2026-12-03T06:50:13+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "cfcb7a609e92",
-   "title": "Gobierno de Keiko Fujimori nombró a 26 afiliados a Fuerza Popular como subprefectos en el Perú",
-   "excerpt": "Las designaciones incluyen a subprefectos en La Libertad, Pasco, Cajamarca y Arequipa. Los nombramientos los realizó el Ministerio del Interior a través de una serie de resoluciones directoriales.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/11/26/gobierno-de-keiko-fujimori-nombro-a-26-afiliados-a-fuerza-popular-como-subprefectos-el-en-peru-hnews-2296528",
-   "date": "2026-12-03T02:05:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "La Libertad",
-    "lat": -8.112,
-    "lng": -79.029,
-    "abroad": false,
-    "city": "La Libertad"
-   },
-   "next": null
-  },
-  {
-   "id": "0a48b8e0e6e9",
-   "title": "Keiko Fujimori anuncia que beneficiarios de Pensión 65 ya reciben el doble de la subvención habitual",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGp0bXRyWU92OTdsaHlEenEzM0NfYi1ESm90Smc5SWlMdi0wcV9zUUZmRng3bExkOGFMRjZucklGUXJjTk1lbDFRRTB2OW5HdnRKSTFEcUk0eGF1UUtQLWNUSzQxQUhhNHR1MjQwV29EQ1dTVFREUmxHbEFkMFVWc3M5YW5TaUlQdjJF?oc=5",
-   "date": "2026-12-03T01:11:11+00:00",
    "state": "posando",
    "place": null,
    "next": null
