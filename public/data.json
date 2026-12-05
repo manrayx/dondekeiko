@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:54:41.843090+00:00",
+ "generated_at": "2026-12-05T19:15:41.704056+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Palacio de Gobierno",
-   "city": null,
-   "lat": -12.04491,
-   "lng": -77.0298,
-   "abroad": false
+   "name": "Cusco",
+   "lat": -13.532,
+   "lng": -71.967,
+   "abroad": false,
+   "city": "Cusco"
   },
-  "source": "notiperú",
-  "date": "2026-12-04T23:03:31+00:00"
+  "source": "Exitosa Noticias",
+  "date": "2026-12-05T17:08:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -307,6 +307,23 @@
    "next": null
   },
   {
+   "id": "630da6d3c140",
+   "title": "Keiko Fujimori manda mensaje a nuevas autoridades desde Cusco: \"Este Gobierno tiene las puertas abiertas\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd0o5ZUpJcHJvT2Z3V3d5ZzJYZzY0V01JWkZEU0tneDctalYyd2ZETEZJVFQwQjlRMFJ3b1BCTFlnMGlEQ19IcGthM3UzWDluMkNzVlJZdnFyYTM1empHbXUyckp3NFk1ZzJzd3ZPcEhvWldYb0NhUkxrVWFDUHF3RExqWjY5YVVCWHFVNWhnVG9aREtrUDY2OG5TZnJPZ21WQktmTWtiUlZqMG9qbTZ5ZmpKZ1J4NWxWaUZ5QVB2NGVCWl83ZkJpQlZnekxtbVBYYTBNNzJzYw?oc=5",
+   "date": "2026-12-05T17:08:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Cusco",
+    "lat": -13.532,
+    "lng": -71.967,
+    "abroad": false,
+    "city": "Cusco"
+   },
+   "next": null
+  },
+  {
    "id": "2c40e77f99b3",
    "title": "Keiko Fujimori afirma que las obras y los proyectos de desarrollo no deben tener tinte político",
    "excerpt": "",
@@ -324,6 +341,17 @@
    "source": "Gestión",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX1pxbW1waXQ4Vkd1UDNLUERhSkhoeHZpaEhiM2hQd1FIMzZULVNfWjllOU5RS3lPdnZzNWVNMzlEdDI2SnVJZ1doajdpY3dyc2hsLXJ3bkRXdXBUcks5TDFlcUFBSWtlaFRPVGktU2N3TkJldUVSWTBVZWJ6c2F4UU1NREx4QTFzWkpiM3cxWHJ5bl9URzc1RDhzUXNnQXJkQkNpYmN6dFpEdlJrSnJWZXBEUHJ4NUtNbFhGdkpzS2JIS1lKbVpMQTZqOV9rVC1V?oc=5",
    "date": "2026-12-05T16:51:42+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "4bceba7978ed",
+   "title": "Keiko Fujimori: “No toleraremos la impunidad” frente a policías que delinquen o abusan de su autoridad",
+   "excerpt": "",
+   "source": "América TV",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRDF6dW1aeGJMSkxCOXpXa0tjeHo1Y0gtWmFGeWtURzNNbUF1SV83X1dVbW4zMEYyU0tZS3pRdnU2WjZUMGd2UFVVbF80ajVCMl9YLXBoWkxKdTVpWEJSTU5Ubm1wWWpaWHNGaF85WHM3RE5TeXQyQlFfOW9xYzRpbVFEUUxKVklfZ1lkMXFMV1VPdElwZnppekpuNVBGYk1kVXFHZXljUWlpZTVzZm9sQmZRb282eHFEXy1ldWw1cEVpSHdNVjl6SXl3Tmg5M2tzSS1LaEpHcUxvYTBFQW9WampCekIwMjFsbFQxNE5IVy1Femp5NV9vVjRqZ9IBgAJBVV95cUxNdmdsVWhMdG1oMmQzZHB3a0hTQ29Hb1lwa2lfbHJrQjNFbGRLZkhJdnJyWEJaRFVaOWZpUzRhb1dLdmtuT1pUU2ZHSF96cHJLaTZCYm90ZE1sTnpYU3JlVEJmd0phbFFyb1UyME1WelVDVkQwc25wdl9heGNNbmh3aE56YmhjeV9PYmV0SHhSbl9oWTZjaVBHY1g4WmNyRHNmRGJKU0pNSXZkclE4X3RUS0tad2RKSDh1WElOVXc3ZzYtYWNXSjVMc3RNSWJveWFRbk03eHNfT1h6em43RjNURVhqbkRiVlZoLUVEOW1oeXlhcnpJWG15SC1RWWx1c3I3?oc=5",
+   "date": "2026-12-05T12:46:15+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -669,7 +697,7 @@
    "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como presidente del Poder Judicial",
    "excerpt": "",
    "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp30gHfAUFVX3lxTE9tb1lNcmdaeUNTV2d3Wk9nU1JhNl9VdU9jSWRpSmlPbmpaX2trcE5RbjV0eG1CZ3ZqbmdBZWdVby1MbElsd1BmS3JaLUsxaXVucXFuNUFLYjV2UXgzZ0FLeUhIX2YyOWIwbldBeVVNRzdfZEo4bDFWYW1YSjVUWmt2QTlXWm1KSVh2YmpxLWJJZEhyNGc2QnNyUEJYZHRRM2xxODd2QkdhbU1nM3pJR0daUjRsMWJndk55eDlIT3dKQXJzVlhNLXJvM01wOHdSMXNGYXdTVjFhYU9HV205enc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNExPV1g3RS1WOXZKQmFSZ1VJcm9zWUl4VkkzcmxkUl9zRjJvWnhvc1k4SnhYOUFxQkh1dGFBYmJWZlp4eWNqS1VvZnZqeThET2VTWDZtbHBEOWg5WXZ1RE8zS0Q0XzV1aDFZR3JSV3E0YnNEU1NTS3Vzc21XUlBxLWRidzF4a0ZGOHZOVVN0cGlBVmxtLW9hWF95TWFEUS1TSTljX2o3c2toT2FudXVkUGdhYzdMM0FOM1hMTkdsSHVYbFRSd2Y5dGVMRdIB3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp3?oc=5",
    "date": "2026-12-04T00:50:29+00:00",
    "state": "posando",
    "place": null,
@@ -913,28 +941,6 @@
    "source": "notiperú",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWE9VdFNBdXJ4cTQ1SUlJSTcwZVFXUFNQcHRpcWVOTjA3X0xGQ1BBNE1lWHdUTGU2ZUNCdnZLMWZaWEFpck5YV1hEbE1BVzk3LVdlMDR5blZuZjhHN1c0Z2xEUkdpR3ZFRVFMd0VCZlRTVDRHZGhUcngzNDhseWlSV3FPcFI1N3B5Z0Z3UER6YjBsMkpwMGtqTDFUS2hadWRmY05XMWo4V0xhUXExS2U0QnF2eEh5N01palNVU25PV1BSM1BESGlDclNUWWN2TU03Z1E?oc=5",
    "date": "2026-12-03T15:31:35+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e78d0ad539bc",
-   "title": "Keiko Fujimori supervisa reinicio de colegio en Huaycán: señala que encontró más de 120 obras educativas paralizadas",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWC1qazdIcHZWdWlJTzZibmFDNzZDOU00S1FDSWZuMGNQRVkya1E4cHd6RUdCSHlNb2tCc1hnbVRzc3ZLcnZXVm04WUxubDc3OGZIN3J3MzRjNXB4YU5Ib0VjY1JjLWtLMVFVdDg3WkYtbFdYZ2JlS0F1VG1oMEZlOU9wTTlkX1c0LTlfYUlxQWlKZGNscDFnMGRHVktaYmtOZVB0V1BIdXRFTGJnYmI4WjJ6Z3UzUVY0Sk0zTXgybXJLMGpFZzJuZDJQMmlrYmNHM1lveUtqQW51Z3BsT0c3NTA5WWw1M2s?oc=5",
-   "date": "2026-12-03T15:29:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ad6de6bb0dd4",
-   "title": "El Tren Macho no estuvo paralizado diez años, como afirmó Keiko Fujimori",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVW1aRHlfRzlzRER0Y1dBa3cyV3I4S1hQUzB3a3dGTThwYjdLaFFWYjlTSHBidms1TGxkczZSYVFNdWs3QUVFeW1GQnB2QnJvVkJxaHlTd2tCTzMwcTRNeEMxRi1nci1Vb2hrVTVYVUZzeEJkelZoSGhaZXZXWDdnd2JsZ2hBVzdFTFRXSUhXTGFLb2NZMklhRzVicERTWEk?oc=5",
-   "date": "2026-12-03T14:56:14+00:00",
    "state": "posando",
    "place": null,
    "next": null
