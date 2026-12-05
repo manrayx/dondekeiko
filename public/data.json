@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T05:05:49.020789+00:00",
+ "generated_at": "2026-12-05T05:26:40.137223+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -357,17 +357,6 @@
    "next": null
   },
   {
-   "id": "791e0da37320",
-   "title": "Keiko Fujimori al Papa: Que la reconciliación sea el regalo que su visita deje al Perú",
-   "excerpt": "",
-   "source": "Catholic.net",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdmpvcllvUmF4TXN6cXB0bUxzdXpVSnoxVi1td18xWkV2Y3JfME91VWFnR25mRVg0d0NVSXEyNWhfNGoySzMxY3BibzdVeFN3cFExNTEycy1jc212TERoa0lBOXI3M2lBbUJKSmIzSW9BNnlTLXNtanFlVDNxekNGMV83X0pZREc0b2tFYTVrMEZyZlN1MDNnbF9IWFJNSmF6S2piNjQyeFVlNjhPY2FGeGZhSXRiazE3VU1aWVV6VUlwTFBEekpLaGlBSHpidw?oc=5",
-   "date": "2026-12-04T17:18:42+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "76937436871a",
    "title": "Presidenta Fujimori respalda a la PNP y exige sanción contra malos elementos -",
    "excerpt": "",
@@ -570,7 +559,7 @@
    "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como presidente del Poder Judicial",
    "excerpt": "",
    "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNExPV1g3RS1WOXZKQmFSZ1VJcm9zWUl4VkkzcmxkUl9zRjJvWnhvc1k4SnhYOUFxQkh1dGFBYmJWZlp4eWNqS1VvZnZqeThET2VTWDZtbHBEOWg5WXZ1RE8zS0Q0XzV1aDFZR3JSV3E0YnNEU1NTS3Vzc21XUlBxLWRidzF4a0ZGOHZOVVN0cGlBVmxtLW9hWF95TWFEUS1TSTljX2o3c2toT2FudXVkUGdhYzdMM0FOM1hMTkdsSHVYbFRSd2Y5dGVMRdIB3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp30gHfAUFVX3lxTE9tb1lNcmdaeUNTV2d3Wk9nU1JhNl9VdU9jSWRpSmlPbmpaX2trcE5RbjV0eG1CZ3ZqbmdBZWdVby1MbElsd1BmS3JaLUsxaXVucXFuNUFLYjV2UXgzZ0FLeUhIX2YyOWIwbldBeVVNRzdfZEo4bDFWYW1YSjVUWmt2QTlXWm1KSVh2YmpxLWJJZEhyNGc2QnNyUEJYZHRRM2xxODd2QkdhbU1nM3pJR0daUjRsMWJndk55eDlIT3dKQXJzVlhNLXJvM01wOHdSMXNGYXdTVjFhYU9HV205enc?oc=5",
    "date": "2026-12-04T00:50:29+00:00",
    "state": "posando",
    "place": null,
@@ -941,6 +930,17 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM213Vk5TWGF2UFlCbHNFb0tSVGJIUzN6VmJjVktxMEE2R2VOUzVwNU8wbnV5blFVa2V1NnFnVFV6c2RJWWtZbWlNbVpUSHJkMkNmMjFORTg0MER3VlhHbU5wZGgzM2lwSnc3UXlCbnN0cm1wT3lrTDJ6VmlkckxVMnhnMUNQQXN6TVFsUGdZdXFqWkJ2emxVUTE0cXNwN3JyYmkxRFVBMy0tNHVOdzZOTHVPSldYZnkwNkNUYmg0LXV0Zw?oc=5",
    "date": "2026-12-02T22:16:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "1911b36782d5",
+   "title": "Presidenta Keiko Fujimori: nueva planta industrial “pone un sello de confianza” al Perú",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUp2RUVsMlVFTWVRNE9aVVFLNkh3THdxSzBXN2g2T0lTVV9VWnRjaGxNdGJiUDdOSl83SzZDbXBZaGExWV9WUnBVZzBDU2NCekFnOHQtZzd3N1dEOEJraTZySlFmNHBDYnhHSERuWmxURnlGQUhHb1A3bEhSTkEwRXdCRHRrNDdBbHEwdlNLdmFjc1pBU1RkTENha0xWSFdDSl9xOWR0ODRFcUdCMDFqbUlkTzU2WUx0bENBSmtDWDQ?oc=5",
+   "date": "2026-12-02T21:01:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
