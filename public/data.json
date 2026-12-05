@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:13:59.511248+00:00",
+ "generated_at": "2026-12-05T14:38:09.366363+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -280,6 +280,17 @@
    "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOYllpZkZuOTROVC1fSXU1TThxNk5KbUtGOVNueVlmaFB6c0wtRVNyZl95WExLVDNLXzJTNEZ5NWNTMjBqem9mamUxLVBUWkpyZ29ldWg0TVRfZGY5N2I3dkhyMXlnc0xMTHhjVVlRVVp3OHh5WmNocm16ZmwwajcxLVM3MTNSOURIYWVoVkhubHpTejA5VHlpSmdfc3ptd0dySC10WWZ3c1l2b195cFhfSmpMNGU4d28tNERmN2FyWDhyLUhRWC1uN3hvbXFOOHhDTXM5RV9TWWNfc205UG5rQW1yaDJtSU9hY210S3NQTXJuOGRTZlZ0MDhjWXJKd18xang0MA?oc=5",
    "date": "2026-12-05T12:36:27+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "905c979d051a",
+   "title": "Presidenta Fujimori asiste a ceremonia por el aniversario de la Policía Nacional",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUWpiQVlraEVjMno4bDZSWURWbk84bHg0YlNjclliSjZZems0TW9GOER2OEQ3MUIxZm81Zm9iLTRkNFM4Z2hVX2JXY2Rza0JrSGVCbHR0LVdielN3bUFrMGxuYXJnYTVhbzM2YkdCdXVEMW1vNHlpR0tqY0VteXpWQzFUcEFrZGVUWlZHTjlkSERKbFgydnhYQzh3SExmemNTUzQyQjVhbElNVGwyS21ZeFJuUDVMeVhpRjcw?oc=5",
+   "date": "2026-12-05T03:36:22+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -930,17 +941,6 @@
    "source": "América TV",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaU9OSE9jRlNxQmRCVGtvVDVoMUFNNTVibzNMdkY0MkU3M3dYcXN0U0ZydzBhMU1LOUhjZzNHU1hYcktROElUM3RHRjhZRTVfN1ZSa2xzaEs3RlNjVUw0dV9Ba3VGX2lHT1hTV193WGhjVzlPS2loMVNadU50Qnh2SFpZelZEeVdWaWJaUG9zaWh5N2hYWDQyS3BjeXBMZ2FsdEVVVHZ30gGrAUFVX3lxTE1kN2Vmak5mTzdxcnZfcFV6X0NyUXJxQVNtSVk5elZMZEdDX1B1ZGlYRjVscjVHbUJybG4zVTExeER4ZWl3TXNHdXh1WHFtOVVnVmllWGEzRG9xb3h0OFNpcFB2bmxxNVB5N1p2SURQM2NzNmRRRDEzcEI5U0o0SFdKRy1zSDVsWC1pbjJDdUFsNEdEcEVhcmFjNmE5dWtHTGljOU1SbTNzTUFRUQ?oc=5",
    "date": "2026-12-02T23:31:06+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d5bbd9def28d",
-   "title": "Keiko Fujimori inaugura planta en Huarochirí: “Fue construida netamente por manos peruanas. 1.800 peruanos la construyeron”",
-   "excerpt": "La presidenta del Perú inauguró las instalaciones de Fábrica Peruana Eternit en San Antonio, donde subrayó el impacto social de la inversión de USD 42 millones del Grupo Etex, multinacional…",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVElpVWxnelFzdHJxeFFhOFExU0ZJNHJJYmpHSzh0QzEydWtZTEthYmtMMzJybmtLbk4zbTVoOFVIakRiTEVGZl9vRTMydEFSanIxSTk1blV4WlhUS0lSaXFVTjA5QlY5S2E4MWdSUkdnSzFHdUwtT2loTU1WNVo0S0x1b0RVWFFoV2gyMmpBUmk5dFdUN202dGVCN0VKaFY3TkpDZVR4bEo3djF2Q1libGdvUmVNaGc2a05NOWppRTlTaG9JbWktdUdSajdVbG94bXVnaXlsa0RQT1pCcXAxbVlfRW5qYTZEOC00ZUtHNkF6ZmxWUWtIakFQckhFWjTSAZoCQVVfeXFMUENQZzNrYjlRSk5VTkFHUG52NTZDUUN3X2xGSDI5SnJyRDRYendRaGN5aWtzVGg1QzE2d2p2SDFwcGVndjBUUGFaV2UxVVlpQWRDWU50OXhDOXQzTmhBeFM0QnNjLTdVejFqZl9qQV9tVmpiYmgyWVVhd2ppUXZoN1BmTnNZOTlZaUxuUEp0OU4tVFA2eEFZTFZxWENlYUdzVEkyRDBWYllrV3FJMnZGYkVHVnlwb1hWZXZINnQxVWtPbTlMSjJhLU9PeExrRlJ4Vnd1WHRYWTdPQnFlWjRGbExUcm4tWGh6TGw4V1BqT3dnUjl3SkwxaE9pT1BqSDVYOXJ1eEM4ZUpYNVZ5T3R5dU1lVGZQWlcwem9R?oc=5",
-   "date": "2026-12-02T22:56:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
