@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:36:41.175602+00:00",
+ "generated_at": "2026-12-05T19:58:12.124746+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Cusco",
-   "lat": -13.532,
-   "lng": -71.967,
+   "name": "Piura",
+   "lat": -5.194,
+   "lng": -80.632,
    "abroad": false,
-   "city": "Cusco"
+   "city": "Piura"
   },
-  "source": "El Comercio",
-  "date": "2026-12-05T19:17:13+00:00"
+  "source": "La República",
+  "date": "2026-12-05T19:48:41+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 0,
-  "posando": 59
+  "triste": 1,
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -274,12 +274,29 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "5b00f3fb88fb",
+   "title": "Ernesto Zunini cuestiona al Gobierno de Fujimori por blindar al ministro de Vivienda ante nuevas inundaciones en Piura",
+   "excerpt": "El diputado advirtió que las emergencias ya afectan a otros asentamientos humanos, además de Ignacio Merino y El Chilcal. También cuestionó los resultados de los recursos destinados a atender las…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/05/ernesto-zunini-cuestiona-al-gobierno-de-fujimori-por-blindar-al-ministro-de-vivienda-ante-nuevas-inundaciones-en-piura-hnews-202585",
+   "date": "2026-12-05T19:48:41+00:00",
+   "state": "triste",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "c2f3d93afa44",
    "title": "Presidenta Keiko Fujimori visita nuevo Hospital Antonio Lorena de Cusco",
    "excerpt": "",
-   "source": "notiperú",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRGdaNnJWNF9VbHgyenJMMXBqd0RLUUMyY2V6enJURjJTY2ROblM2dkpNbGlxck9rYUF3WERndkZMbGVkYjhQWGlOdXpVZ2U3UWVubkRYZlM2d1NQTTB1a0NXMHd4Sm1zYmhTVTgzREZxZVBtSWdLNDNpeXNFWkpqYXcxdUhWdGY4SDNpc1Q2MTdQMEVKbXZiNW03bllhc1AxVElRZFdzX3NRc2ozT3RVNDRxYWlocjNLcXZXSTRmckZPaGVCRmhZMGR0dDNiUzA?oc=5",
-   "date": "2026-12-05T19:25:02+00:00",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2FRek5YSGN5d3dJcDdLZjZlWTZMTUlzVHFxdHJmR3p5b1Q2X3pGSDNPN1V2emVKZDRocW1DNlpVUEdxR3RucmNmZVhucnh0S3JwMW51bUVORFdLNFFDX1RFSHJlZGZaR2hKa0R0OXlDRngyRHBTOFN0blMtamRTeTJEYThYOG1xbVUtaWlSU1UwM1ViTGxnQVZWbHkyRF9PS0ZzQnlWOFp6RlU?oc=5",
+   "date": "2026-12-05T19:34:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -764,7 +781,7 @@
    "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como presidente del Poder Judicial",
    "excerpt": "",
    "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp30gHfAUFVX3lxTE9tb1lNcmdaeUNTV2d3Wk9nU1JhNl9VdU9jSWRpSmlPbmpaX2trcE5RbjV0eG1CZ3ZqbmdBZWdVby1MbElsd1BmS3JaLUsxaXVucXFuNUFLYjV2UXgzZ0FLeUhIX2YyOWIwbldBeVVNRzdfZEo4bDFWYW1YSjVUWmt2QTlXWm1KSVh2YmpxLWJJZEhyNGc2QnNyUEJYZHRRM2xxODd2QkdhbU1nM3pJR0daUjRsMWJndk55eDlIT3dKQXJzVlhNLXJvM01wOHdSMXNGYXdTVjFhYU9HV205enc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNExPV1g3RS1WOXZKQmFSZ1VJcm9zWUl4VkkzcmxkUl9zRjJvWnhvc1k4SnhYOUFxQkh1dGFBYmJWZlp4eWNqS1VvZnZqeThET2VTWDZtbHBEOWg5WXZ1RE8zS0Q0XzV1aDFZR3JSV3E0YnNEU1NTS3Vzc21XUlBxLWRidzF4a0ZGOHZOVVN0cGlBVmxtLW9hWF95TWFEUS1TSTljX2o3c2toT2FudXVkUGdhYzdMM0FOM1hMTkdsSHVYbFRSd2Y5dGVMRdIB3wFBVV95cUxPbW9ZTXJnWnlDU1dnd1pPZ1NSYTZfVXVPY0lkaUppT25qWl9ra3BOUW41dHhtQmd2am5nQWVnVW8tTGxJbHdQZktyWi1LMWl1bnFxbjVBS2I1dlF4M2dBS3lISF9mMjliMG5XQXlVTUc3X2RKOGwxVmFtWEo1VFprdkE5V1ptSklYdmJqcS1iSWRIcjRnNkJzclBCWGR0UTNscTg3dkJHYW1NZzN6SUdHWlI0bDFiZ3ZOeXg5SE93SkFyc1ZYTS1ybzNNcDh3UjFzRmF3U1YxYWFPR1dtOXp3?oc=5",
    "date": "2026-12-04T00:50:29+00:00",
    "state": "posando",
    "place": null,
@@ -942,17 +959,6 @@
    "source": "El Peruano",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbXplbVRROE1QdjRKTkFOM2hEb1kyUU5OMVRHdkEyc1hzWGhMWGNXbDlOd25NbHZRRG5GYlNJWlhXQlRST3UzMVlPMmUxXzFQRFNHR0trNXZwQ3ZNcjBSZzdKaHFwbnVvb01XazVhb3ZCcTF3LUYxdWdVTDhvT1RsRUZJTVpBRGtJVmdBcFFuY0M3Wnc4alBseHVjOGc1TjB2T2prWWUzT1RnZmJPZlJ1bkxzWWNON1JULXkxZEptNFJNWmFyQVAwRFEzN19sb3RweG51T0RFZkYtclB4dlM2T1ZyRQ?oc=5",
    "date": "2026-12-03T17:43:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "069853e3ba7a",
-   "title": "Ate: Keiko Fujimori inspecciona construcción escolar tras dos años de paralización",
-   "excerpt": "",
-   "source": "Gaceta Perú TV",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEdJNW9lY2NTRlpydWlEeWlSZlRzMnpEU2x6alRneTNpN0RRMEt6Q25hTjdUaThIMmZQanJRTFQ5dC0tUlhZdGN3NnhVVVpueUhTeWNISDVUNVJVb21zVklCU0QtVFZ6SjFtQXVleTVJM2FwZ3NHcFk2bEd2S1FCdzdwU01WQjlSVFBPYUdCVXgyT1ZVTU9KazROS1F6RGd1cU9iTDljVUx1Q2VNb1dkOW5Xa3V6WHZsOUE?oc=5",
-   "date": "2026-12-03T17:33:21+00:00",
    "state": "posando",
    "place": null,
    "next": null
