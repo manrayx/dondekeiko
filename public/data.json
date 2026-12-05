@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:12:06.746883+00:00",
+ "generated_at": "2026-12-05T18:33:12.550743+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 58
+  "triste": 0,
+  "posando": 59
  },
  "total_7d": 60,
  "silence": {
@@ -273,6 +273,17 @@
  "agenda_minutes_7d": 344,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "17c43551c0e8",
+   "title": "Keiko Fujimori llama a trabajar con autoridades regionales y locales sin distinciones políticas",
+   "excerpt": "",
+   "source": "América TV",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNnBTamFUTU5SczBwc2pfSl93Z1poS3FYaFlZLVI5UUppLTJLdE5hdWhqYS00SEE0M3RGTkRSSUxKN3poZUlmUW5PNW9hckFsaGlOZ1A3VTc1V3dHbFVSUGpZNlE4RkNGeVpzY3dCcDlXWllMXzFfUk5TOFdUNHJ1WThTbXhWSGRHb0h5bU1lYkxBeG1aMUtPTTZOSU1oNUc0WWV6bkVRUjlyWlFRbWxDS2JrMzY0aVNSQ3hpbDNlcnB2WHNXazNNVHFBMG1OVXAybzhnTzJGZ1XSAd4BQVVfeXFMTmhicHpNZXh0MzZ3akJYZzhtRFB4YWNmRlc3bFNkVWxweDRMMHktOXVucU54Z2FmNlMtc1JWcjAyRlh2Yk1yNEdOZ3FhZC1fYUI3N3lBczA1Sk9aQ05OUm00cnpocHJ5dTdOTXBXQzRjWGRoRVEydFV3Zy05U25GMlowUWxwdXZRUDhkS0xGTDhYQXZ0LXNlRFVxanNJNXd5UUFpNUU3ZHVUOVF1VHg2cFlVSDBQekZFaGJqLS1RN3NOQkpOUV85T2oyUzJKcGR4WUg5dVZkZ1cxeDRrelJR?oc=5",
+   "date": "2026-12-05T18:15:49+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "b1219e48ebb1",
    "title": "Keiko Fujimori invitó a nuevas autoridades electas de Cusco a trabajar en beneficio de su región",
@@ -925,17 +936,6 @@
    "url": "https://www.infobae.com/peru/2026/12/02/manana-jueves-se-anuncia-el-bono-para-peruanos-afectados-por-el-fenomeno-el-nino/",
    "date": "2026-12-03T13:36:58+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "584fd9d0a655",
-   "title": "Cámara de Comercio de Piura cuestiona a Keiko Fujimori",
-   "excerpt": "",
-   "source": "Norte Sostenible",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlVZc0VpdzVsbk1TemFPcGc0d2pUZ1UxeENweVZac0ZzaEdJRmFVeVVOeEx3aGMydWVpbUVuTDR1bW1jdzVvTkpnWG1qMDF6aFdSOHR1OWFCUDREWEdXMkV0TldmVGV6WVVtUkxPaW1uRkk1WEZKaDY4cTlBc0xfUk9vV2sxYlpJd2w5RmlfR3pvLUhyV3BWS0ZXbTVzdG1hRVRtUl93LWktN28zUDFsMEZqUlR0VVhLUTNuNA?oc=5",
-   "date": "2026-12-03T13:05:35+00:00",
-   "state": "triste",
    "place": null,
    "next": null
   }
