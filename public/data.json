@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T03:02:53.792549+00:00",
+ "generated_at": "2026-12-06T03:24:16.766668+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -108,11 +108,11 @@
  "next": null,
  "counts_7d": {
   "transmitiendo": 1,
-  "entrevista": 0,
+  "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 58
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -273,6 +273,17 @@
  "agenda_minutes_7d": 344,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "9cf3f7273bbe",
+   "title": "Fernando García señala que Carlos Espá ya no cuenta con el respaldo del fujimorismo",
+   "excerpt": "El diputado afirmó que conversó con un representante de Fuerza Popular para pedirle que sugiriera a Keiko Fujimori la salida del canciller. También cuestionó su desempeño por los problemas en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/05/fernando-garcia-senala-que-carlos-espa-ya-no-cuenta-con-el-respaldo-del-fujimorismo-hnews-220510",
+   "date": "2026-12-06T03:24:37+00:00",
+   "state": "entrevista",
+   "place": null,
+   "next": null
+  },
   {
    "id": "37100313308f",
    "title": "Presidenta Keiko Fujimori supervisa nuevo Hospital Antonio Lorena de Cusco que beneficiará a más de dos millones de personas",
@@ -948,17 +959,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVGtBVkt3VlBRYUQzUlVHWDZ3TFBwV184bUhTc1hydUktUW1qbDBpc2JxaTRIYS02TWJBeXNMMW5FMmk4dmE3bTZPdThkWklYNmFpRXNNQzZ2cUFXbmpFUW5QZXFHYkxqM0w5RzZQOEJRSVhSRFJyZ0FpWWxvdjE1elE0TUJnSHdUYUM0OTRkeERIYnpudU0wbmxmYjdaWS1qaFVOOXlhQzlWblUzbVBOYlAxaXVyNXY4WkNFdVhOZFRFZ9IB1gFBVV95cUxPZy1XVkFfZjBtNE5Zazd1N0UxTDFncVg0c0NCVGlVSUlod0hFVVBtUG1PWTM1YXc4YzVlM3VsbnJFdGg0eHpDcjBhdWZwY3hNWnpXWG4xWGlTR0EtWUlOTHhhLUhGMWoxWHpyT184NTBJVUtwa3BMUmxQUlZaQ3RDRTJGYjRjbjgzZnlYcjl1UHdEeTZvbklTUjYxMUo2V2N4RTNRV2I2MW1UeUJERHpvazFReTdWblQ0amtWdEVFZTFwZU1jUmkyelFiSVNiRGVDV2JDUzFB?oc=5",
    "date": "2026-12-03T22:28:23+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a8667e8e7252",
-   "title": "Keiko Fujimori: ¿Es el colegio el lugar para que nuestros niños tomen desayuno?",
-   "excerpt": "",
-   "source": "agendapais.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGY2ZHF5VExiSEVsMHhvemtlcVJNanZvRkdsSDZPUFBnSmR4TGNpWlYtYUNRblVVVmxPUklkWkdNQksySG00U0U3NUtCbUJ4RGQzdGdKdFYyemtid3hQUU1acFhWZVJ5R0Nvem5iQzVtLWNEWU5GTk9ZcDdvUXBaNDBuQ29EeWlpWFVtXzNsR20yaXlKeWV0YkU0blJfVWcxeS13UFhLVC1JTGc?oc=5",
-   "date": "2026-12-03T22:26:41+00:00",
    "state": "posando",
    "place": null,
    "next": null
