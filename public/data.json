@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T15:28:22.391698+00:00",
+ "generated_at": "2026-12-06T15:49:58.544332+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -242,6 +242,39 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "46d2756c6eb7",
+   "title": "Keiko Fujimori reconoce que no pudieron con la emergencia: Dice que lo peor está por venir (VIDEO)",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWUVHZW1UT29Hek0yLTdCS3B6RDR3bUJINHlfRVpMeE5CR0xLRlhCUUFPYTdFVDJwYmd3T2Z1TmtmYnhJOWI3M0pfX3VURUkzNVpZWlZYaFUxU1QzWXdtRC14Zl9Bbm1WeG5UelB1ZXF0SEtoampESmdEOUJEQV9ucGFxVGFWcGJlVkdiUHZrT2dHQzlWNS1STzc3ZWk3cUtaWUFXbjVzSkQ5eDl5T0ZDOE50M2RFX2c5UVFvUkswUQ?oc=5",
+   "date": "2026-12-06T15:31:46+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "a2fcb7fdc166",
+   "title": "Terrible bronca entre diputados por ministros de Keiko Fujimori: casi se pelean (VIDEO)",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUhWZS1scldhNVZkTUU0amV5VGhxVnlUWW50Ni1McTFJZFQ0NlVuNFJjaEVmTWxqbWF3VHJJOGNXNVdRYlZzbXh0SThUam5JcDhHY0d1TUp2VTg2RUVGdUVUdUFHRXI1cDllMHZocl9VNkV6QzBEck5OblBHZVZWVi1iMHRTbHRLcWFvOUxSZW11Yy1RNnlKNGFmSTdOcHUwTlhleFBwSS1pMDFlRDJCSQ?oc=5",
+   "date": "2026-12-06T15:30:48+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "2bc2af01aed9",
+   "title": "Premier Galarreta contradice a Keiko Fujimori por lluvias y El Niño (VIDEO)",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzJtc1lOM1lmVDMtVWRNV3l5Ul9INExqS19tUkhyNTVJd0t0NmVtZWJOZTEtWHB2LUU4YWFNSUJqU2R6VkhHYlpJb2hzY281V2Zab3ptcjFQQnlBdHNqR1plbzFxb1J4d0ZId29KNUN3WUc3dHJNMEl6UzRjYUE2cW1uNnd5RzRkUkpqUTZGdXJJc1dfMmNLZDhWUm55bWVYR0E?oc=5",
+   "date": "2026-12-06T15:26:38+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "bace75a054c8",
    "title": "Presidenta Fujimori destaca capacidad de exportación de productos agropecuarios peruanos",
    "excerpt": "",
@@ -378,6 +411,17 @@
     "abroad": false,
     "city": "Cusco"
    },
+   "next": null
+  },
+  {
+   "id": "ca712fcf09f6",
+   "title": "Keiko Fujimori llama a trabajar con autoridades regionales sin distinciones políticas",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1Rnb2NVUVdIeERvcUpJa0tqZW9iXy11UFRwckdpV2dzT01oeEhLY3FDeS1LOFFIN2tYZEozMDRpaUgwbEVQVmJHMmV1QlBNYzMxSVBaVUdKTXExZ1VsQlZfZnA3YXhBbzJkTHBpZEppMElJUnYxRnhJdWFmdUc2dkZFZGJ0bXVvc0ljbG8tX2prby1NWGZzWmJBLXQwN1NwMzFJVVg4V3UtTHNGc251VzI4Zk1hS19vOU50VVljWno4Y3lLUVHSAdoBQVVfeXFMUEZvQldnMGJ4SjVlckRHMC1weE1Va0kwdDFkY1RRdlh4SmJBblZoNTktWklENHEwU3lHOUJXTnU0SUY4OW9yUm9pNk5iUUo4MnIyWUUwRVI1SWZnbEdITWtuQjhqZWxmYWxxbTlBV0xISjF5VHQydHNveEJMekpHZXVrdXd0ZVNJNWxiV3Rjam1PaWphWDlfTEVJZDRQQ0ZVbkJveXBUY2JPWTZxWDhCQnU1RGlIRWc4cFRUNXdvY0g1eURDRzlReldEMjBZcDg3VnZHMXA3cmx5aHc?oc=5",
+   "date": "2026-12-05T17:49:40+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -723,17 +767,6 @@
    "next": null
   },
   {
-   "id": "16aa0a171e41",
-   "title": "Presidenta Fujimori saluda a Carlos Arias por su elección como titular del Poder Judicial",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSjhSdDJPamR4elUzbTZpVTNQNmgxem83U3dkMTdzODhBRHBhMlNRQ251NGIwR19GOU5JUUtidjhDV1F2d0pJelFzOWtFdGowRGxPejBxQ2xla3R6a3VRaUlPN2s4UDBEZjdWUm1HbTZ5QWRKM29pQ00zN1hVcXJFRkhmUkpyb1NaTzRJUFd5aW5HOTg1UmZKc0dIUlYwRUk2ak1Fd3EzWGNBX0Z0WGJlMWhuTmZCMFRJOUZOUnMwS1U4ZWhOOEpqMjVzRkE?oc=5",
-   "date": "2026-12-04T10:40:33+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "92d664e0383e",
    "title": "Keiko Fujimori registra menos de dos horas de actividad oficial mientras Piura enfrenta inundaciones",
    "excerpt": "",
@@ -894,39 +927,6 @@
    "source": "Revista Caretas",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPb1Z2Ynh2SDhfTjBCX3FxQXdqSnlIZ2ItLXdrUUJVblpzN05CbUY0aUlHTjdpM2F4U0t4ZDdNclRCSzg3Z19NZ1A1LTI2SEY3RjdyZ0pVQUhFWGlkYmNUNnVWQkVaTFFsbnFsTklVbmk2WUxva0p4dlFxalk0bEIzakkwa3FfVTg0dkg4X09lcU9BZFY5NEc1WTFIazdISmRYZHprOUVRZ2dWQkFIV1RoUlViRGNkTVQ1ZkFtSG1YOWxFWTh4SlAwcmRScm5OUUNOQTVxY0lvX1JaUVA0VWh3U1YyUGFzQmE4VlNuVEdKLUxOVDZIRFEteGxaZkxWM0g5WmFvMzJqSQ?oc=5",
    "date": "2026-12-03T22:44:05+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "95f35d159bbb",
-   "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como nuevo presidente del Poder Judicial",
-   "excerpt": "La presidenta de la república, Keiko Fujimori, saludó la elección de Carlos Arias Lazarte como nuevo presidente del Poder Judicial para el periodo 2027-2028.",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcVNXaUhucFUyTzJqbDNxMEhxVW15MUQzOEFKdWl2UnRZS0VxdjFKZXJOMTV1cWZxMlYzVmZ5Tkl0ZXNVZW5VLXRCSExwajlhbzZRYk5mRC01WUZLRmlBekN4MkpMalRYVnRXTV9OUVhUQnh0Zm5mTkJLN2NQVkdGa2lib01xQnhycFk2eHNycmlYNFAtdXozZENRbFRyLUN4cHlxTWJ2cllHS2ZBSUdjTGJKbHNwZFRjVlVUV1NhRU5fSEs5Q2xOU1RWSFVSMHRmUnJ0R2JRaWY1QmYySDdYajBIRkdyMW_SAfsBQVVfeXFMTXdTMGNlYzJBLUh5SUlHNTNWelNDQnZBOXc0VnE4bUtQS0ZieTFtdFl5N1VJQmJmU1JwRl9Zclk5QzllYUF1WjVja1M4Qk1fVWJvY3U1THhFRklGTzRQdy03RnU3Y2M0VHNqQ2NDTzJjRGY5WmFTQ1ZtVnV6YmFVZUZxaE1kM2pLRUVaOVktNUlpNWMzbkxEWFprNzYwUmxxVGxGWEF3YjF6RE5QdzZkR2RnZU5TVmF4V1NBOWpmeG83TnlrV0FDTXI2ZHFScXI5U0FMRERwN2JmbjM5aGJtT3dYcDNKTGhUUm1lSU4yV09BQVlpVU9ESDMyNzQ?oc=5",
-   "date": "2026-12-03T22:35:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "08c77cfdf4aa",
-   "title": "Keiko Fujimori: ¿el colegio es para que nuestros niños desayunen?",
-   "excerpt": "",
-   "source": "Agenda País",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGY2ZHF5VExiSEVsMHhvemtlcVJNanZvRkdsSDZPUFBnSmR4TGNpWlYtYUNRblVVVmxPUklkWkdNQksySG00U0U3NUtCbUJ4RGQzdGdKdFYyemtid3hQUU1acFhWZVJ5R0Nvem5iQzVtLWNEWU5GTk9ZcDdvUXBaNDBuQ29EeWlpWFVtXzNsR20yaXlKeWV0YkU0blJfVWcxeS13UFhLVC1JTGc?oc=5",
-   "date": "2026-12-03T22:31:35+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "40887945bd63",
-   "title": "Keiko Fujimori anuncia bonos de S/200 y S/500 para afectados por el fenómeno El Niño",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVGtBVkt3VlBRYUQzUlVHWDZ3TFBwV184bUhTc1hydUktUW1qbDBpc2JxaTRIYS02TWJBeXNMMW5FMmk4dmE3bTZPdThkWklYNmFpRXNNQzZ2cUFXbmpFUW5QZXFHYkxqM0w5RzZQOEJRSVhSRFJyZ0FpWWxvdjE1elE0TUJnSHdUYUM0OTRkeERIYnpudU0wbmxmYjdaWS1qaFVOOXlhQzlWblUzbVBOYlAxaXVyNXY4WkNFdVhOZFRFZ9IB1gFBVV95cUxPZy1XVkFfZjBtNE5Zazd1N0UxTDFncVg0c0NCVGlVSUlod0hFVVBtUG1PWTM1YXc4YzVlM3VsbnJFdGg0eHpDcjBhdWZwY3hNWnpXWG4xWGlTR0EtWUlOTHhhLUhGMWoxWHpyT184NTBJVUtwa3BMUmxQUlZaQ3RDRTJGYjRjbjgzZnlYcjl1UHdEeTZvbklTUjYxMUo2V2N4RTNRV2I2MW1UeUJERHpvazFReTdWblQ0amtWdEVFZTFwZU1jUmkyelFiSVNiRGVDV2JDUzFB?oc=5",
-   "date": "2026-12-03T22:28:23+00:00",
    "state": "posando",
    "place": null,
    "next": null
