@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:11:07.653309+00:00",
+ "generated_at": "2026-12-06T16:53:01.746072+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -242,6 +242,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "a2fcb7fdc166",
+   "title": "Terrible bronca entre diputados por ministros de Keiko Fujimori: casi se pelean (VIDEO)",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUhWZS1scldhNVZkTUU0amV5VGhxVnlUWW50Ni1McTFJZFQ0NlVuNFJjaEVmTWxqbWF3VHJJOGNXNVdRYlZzbXh0SThUam5JcDhHY0d1TUp2VTg2RUVGdUVUdUFHRXI1cDllMHZocl9VNkV6QzBEck5OblBHZVZWVi1iMHRTbHRLcWFvOUxSZW11Yy1RNnlKNGFmSTdOcHUwTlhleFBwSS1pMDFlRDJCSQ?oc=5",
+   "date": "2026-12-06T15:32:08+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "46d2756c6eb7",
    "title": "Keiko Fujimori reconoce que no pudieron con la emergencia: Dice que lo peor está por venir (VIDEO)",
    "excerpt": "",
@@ -253,23 +264,12 @@
    "next": null
   },
   {
-   "id": "a2fcb7fdc166",
-   "title": "Terrible bronca entre diputados por ministros de Keiko Fujimori: casi se pelean (VIDEO)",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUhWZS1scldhNVZkTUU0amV5VGhxVnlUWW50Ni1McTFJZFQ0NlVuNFJjaEVmTWxqbWF3VHJJOGNXNVdRYlZzbXh0SThUam5JcDhHY0d1TUp2VTg2RUVGdUVUdUFHRXI1cDllMHZocl9VNkV6QzBEck5OblBHZVZWVi1iMHRTbHRLcWFvOUxSZW11Yy1RNnlKNGFmSTdOcHUwTlhleFBwSS1pMDFlRDJCSQ?oc=5",
-   "date": "2026-12-06T15:30:48+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "2bc2af01aed9",
    "title": "Premier Galarreta contradice a Keiko Fujimori por lluvias y El Niño (VIDEO)",
    "excerpt": "",
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzJtc1lOM1lmVDMtVWRNV3l5Ul9INExqS19tUkhyNTVJd0t0NmVtZWJOZTEtWHB2LUU4YWFNSUJqU2R6VkhHYlpJb2hzY281V2Zab3ptcjFQQnlBdHNqR1plbzFxb1J4d0ZId29KNUN3WUc3dHJNMEl6UzRjYUE2cW1uNnd5RzRkUkpqUTZGdXJJc1dfMmNLZDhWUm55bWVYR0E?oc=5",
-   "date": "2026-12-06T15:26:38+00:00",
+   "date": "2026-12-06T15:27:45+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -756,6 +756,17 @@
    "next": null
   },
   {
+   "id": "25765ca8e4d0",
+   "title": "Flash Electoral: Keiko en el primer lugar y triple empate técnico en el segundo lugar",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUUI1MmxfYXlJSFhOcVRGQUJXc2dpVjhJX1Rwejk3OHJUYlh6SmN0QzdhT3ZUQmx4TjA1cVNlNGZYR2g5MVExWmc2TmRrbTBKbC1ZMjF6YWh5bnVhSHA5MEw2WEhlQWxxY3hWUl9BcEJhbzZDZmx6YUpZbG9CaUJldkRZeXB4TkFsWUxfN1ZOVXlhLVVPX2hLYWIyUQ?oc=5",
+   "date": "2026-12-04T15:12:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6153fd01219e",
    "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como presidente del Poder Judicial: \"Le deseo éxitos\"",
    "excerpt": "",
@@ -916,17 +927,6 @@
    "source": "Exitosa Noticias",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcFlWWi1Sd2ZxYkpzRXhaRGlEWmNjejZRQnJabEZzaUE5TURiMXZKY1l3ZEdZaHdsb0Fzd2IzaTNyUl9aVWR1RHU2OWItbnpVanVGQ0hPRmZvQVZ3bjRqZjBVQjdxWjU2clFTOVJxWkhuZFg1eHpLemMtM1gwLVQxTzkzTDg2RHhkdFRkbEhkLXFwVm53bFZUZml0QXVMOHMwanRQajRoZUY5bUtvYmlLWTlWSkFvZzdBVUpkWVpyZGVrT1VCQ3Noa1prR2drWnlpTEE?oc=5",
    "date": "2026-12-03T22:54:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "186bfa1f419e",
-   "title": "Keiko Fujimori resalta bonos del Gobierno ante el FEN: \"Para enfrentar estos momentos de dificultad\"",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR1ZyUlpQMmxxdkZoX2I5SG5PYU5UQ2k0RzdnTFZRZHQ3RWVrb2ItN3hQcE1aVUlVTFlJSDJvNUxKX0h2RS1DcDlEQklTQTVRYTQ2cGktWW9MRXFGMVBKcGtua1ZLMElsUDNuNVQ0djE2QVk0NjBmTXNXdnVTMWVJN2s2dUcwXzRDWnFubUJlclo5TUFxRG9VYWVqMDN3S2N4dWZ3RVJVVVVPSTk5OGtJSXpydUxFWjFhNEx3TmZ2ME9nUzVYaVdjZWg4WjQ?oc=5",
-   "date": "2026-12-03T22:46:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
