@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:56:49.495967+00:00",
+ "generated_at": "2026-12-07T05:18:01.545228+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -220,25 +220,9 @@
     "lng": -75.729,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-11-29T18:00:00-05:00",
-   "end": "2026-11-29T18:30:00-05:00",
-   "minutes": 30,
-   "subject": "Tras supervisar diversas zonas afectadas, lidera entrega de ayuda humanitaria para familias damnificadas por lluvias en el asentamiento humano El Indio.",
-   "lugar": "Distrito de Castila, región Piura",
-   "state": "posando",
-   "place": {
-    "name": "Distrito de Castila",
-    "full": "Distrito de Castila, región Piura",
-    "city": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false
-   }
   }
  ],
- "agenda_minutes_7d": 314,
+ "agenda_minutes_7d": 284,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
