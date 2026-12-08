@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:06:04.385032+00:00",
+ "generated_at": "2026-12-08T14:49:14.006124+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "lng": -77.0298,
    "abroad": false
   },
-  "source": "tvperu.gob.pe",
-  "date": "2026-12-08T02:18:00+00:00"
+  "source": "El Comercio",
+  "date": "2026-12-08T01:18:23+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -332,23 +332,6 @@
    "date": "2026-12-08T02:35:45+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "1d530d853f23",
-   "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXV1QzV2bF9qOUthYk9PUGw5eFBGSEoyWlFwWHhHWUpRcUJkdnZDalZDRF9jTzUteWlOa2xDNjhvbEh6MWFvSkFqVHBFcnBXMkticnBRbEN2bks4SWtNSjRDLXFHLTFGYTFuY3JQTkxLWl9nLWtvdzNGVUVHV1JFeE5ncFhRc3NfY0ZuYy1SRGlRbHktQkx0WHV3S1Zjc3dSbkY4cnJzQXp2MUtWcmMxTG16OTZlZG0wazdsS0trWQ?oc=5",
-   "date": "2026-12-08T02:18:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
    "next": null
   },
   {
@@ -935,6 +918,23 @@
    "date": "2026-12-04T23:24:05+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "1d530d853f23",
+   "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
+   "excerpt": "",
+   "source": "notiperú",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOUlIaVFZZUptRVRWYVluX2RfX3RhT1pUcjZfd2ZCdldyNzY5VzlQNXdmYUpwbzRmZzFrRkRnbDV4QWdmQ0dkNnVJTWFQTHJWR2RTM2tYcHBfNWc5M2k2eDdzV1IwUkxRZ0toajdUb1lfeGlrY2xDc1d4VnlRaGczZEVNRGtTSzZVREQyQldEREM5X09oS2hpTUQzdEpzc180NE9VWGFuSWVKMmROWGk0azF4NkFVT1gyM3VOTk5tcEVkVU9pODAtOGhWNFQ5MUo3SVhCcnc5dw?oc=5",
+   "date": "2026-12-04T23:03:31+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
    "next": null
   },
   {
