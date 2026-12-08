@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:55:03.849421+00:00",
+ "generated_at": "2026-12-08T01:37:32.630912+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,23 +96,23 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Cusco",
-   "lat": -13.532,
-   "lng": -71.967,
-   "abroad": false,
-   "city": "Cusco"
+   "name": "Palacio de Gobierno",
+   "city": null,
+   "lat": -12.04491,
+   "lng": -77.0298,
+   "abroad": false
   },
-  "source": "Diario Altavoz",
-  "date": "2026-12-05T20:22:22+00:00"
+  "source": "El Comercio",
+  "date": "2026-12-08T01:18:23+00:00"
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 1,
+  "transmitiendo": 0,
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 57
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -241,6 +241,23 @@
  "agenda_minutes_7d": 359,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "dd8c7ca6f709",
+   "title": "Keiko Fujimori aborda con canciller Carlos Espá prioridades del Perú en la presidencia pro témpore de la Alianza del Pacífico",
+   "excerpt": "La presidenta de la república, Keiko Fujimori, se reunió en Palacio de Gobierno con el ministro de Relaciones Exteriores, Carlos Espá, con quien abordó las prioridades que impulsará el Perú…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-aborda-con-canciller-carlos-espa-prioridades-del-peru-en-la-presidencia-pro-tempore-de-la-alianza-del-pacifico-ultimas-noticia/",
+   "date": "2026-12-08T01:18:23+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
   {
    "id": "f5761e120b5a",
    "title": "Fujimorismo no obtiene ninguna gobernación regional en las elecciones de Perú",
@@ -770,9 +787,9 @@
    "id": "1d530d853f23",
    "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
    "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXV1QzV2bF9qOUthYk9PUGw5eFBGSEoyWlFwWHhHWUpRcUJkdnZDalZDRF9jTzUteWlOa2xDNjhvbEh6MWFvSkFqVHBFcnBXMkticnBRbEN2bks4SWtNSjRDLXFHLTFGYTFuY3JQTkxLWl9nLWtvdzNGVUVHV1JFeE5ncFhRc3NfY0ZuYy1SRGlRbHktQkx0WHV3S1Zjc3dSbkY4cnJzQXp2MUtWcmMxTG16OTZlZG0wazdsS0trWQ?oc=5",
-   "date": "2026-12-04T23:04:00+00:00",
+   "source": "notiperú",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOUlIaVFZZUptRVRWYVluX2RfX3RhT1pUcjZfd2ZCdldyNzY5VzlQNXdmYUpwbzRmZzFrRkRnbDV4QWdmQ0dkNnVJTWFQTHJWR2RTM2tYcHBfNWc5M2k2eDdzV1IwUkxRZ0toajdUb1lfeGlrY2xDc1d4VnlRaGczZEVNRGtTSzZVREQyQldEREM5X09oS2hpTUQzdEpzc180NE9VWGFuSWVKMmROWGk0azF4NkFVT1gyM3VOTk5tcEVkVU9pODAtOGhWNFQ5MUo3SVhCcnc5dw?oc=5",
+   "date": "2026-12-04T23:03:31+00:00",
    "state": "posando",
    "place": {
     "name": "Palacio de Gobierno",
@@ -923,17 +940,6 @@
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWUE4b3ZtZWpRa0lkWVpCUzZlaVA0M3hhWU1INVI1cXd1MEIwRnQ3VXN4MlZTTElydUk1eElybzVyREpVZjkxdVRRd2I3ZzZablB4M3JaYWRUNGV3Mk9nVVEzOXpQdVlHZGxiV3BXZHNEbmRSMEEtcllLQ0xDeGV0bVdvQVNHZFphaHQwZ0xKdUJhdDZEdlFqWGhpTVBYWUlRemtPd3l6V0hfaUxUYVVxQkZUcVRBMjlvY3lmLU1RajA2MkhpZkVkSEp3Zjd1UWMyYjFEaTBPR0I?oc=5",
    "date": "2026-12-04T16:11:31+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ef7c6693b939",
-   "title": "Presidenta Keiko Fujimori participa en ceremonia por el 38.º aniversario de creación de la PNP [en vivo]",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaDRuZ0ZrQUt4RUxxc2tzX0JScnJLSi1BR2lzWVNLNEF6aWhWZENMS2k3Q2pVMUI2UlpsZFFsZ21KRFhwZkZuV3dnSm11M3lTY1U5M0pjaXk3UWlmMWVWQzdyYVlWc3EzRjI5WHpabDNYLUVDZjd1RWgxTTF3X1dySXZmcVdBakdCRWhxWC1fQUMwT0szMGctc08yWm1kZXVVR0ppaTJwa0JHUEpBcE41YkNYSENSWlp3UTA5cm85dlNoRkEwWkozdjBpMXc0V3NEWFlN?oc=5",
-   "date": "2026-12-04T15:32:00+00:00",
-   "state": "transmitiendo",
    "place": null,
    "next": null
   }
