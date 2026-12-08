@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:38:59.364644+00:00",
+ "generated_at": "2026-12-08T23:00:03.901179+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -258,6 +258,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "e45e974f9fdb",
+   "title": "Exjefe del INEI denuncia que Gobierno de Fujimori lo presionó para modificar cifras de homicidio: “Me siento vulnerado por la PCM”",
+   "excerpt": "Gaspar Morán reveló que, tras el 28 de julio, el excomandante general de la PNP Óscar Arriola planteó bajar la tasa de homicidios de 10,7 a 7 pese a las…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/08/exjefe-del-inei-denuncia-que-gobierno-de-fujimori-lo-presiono-para-modificar-cifras-de-homicidio-me-siento-vulnerado-por-la-pcm-hnews-324952",
+   "date": "2026-12-08T22:51:39+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "5a3ec42304d8",
    "title": "Francis Allison no descarta ser ministro de Keiko Fujimori: “Aceptaría, pero con condiciones”",
    "excerpt": "El alcalde de Magdalena y excandidato a la alcaldía de Lima señaló que cambió de opinión sobre integrar el gabinete ministerial tras ver los estragos del Fenómeno El Niño en…",
@@ -297,17 +308,6 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ1VmY2d5eVNMRXdZLVE4N3hZRmJNbXFtNmJjRUw4Q2d6STdWalQ1SDM4UjhHTkJ5Tk9YVE54RnFTcGVLMkhSQU9keE5GVVhuYUpKRHlJdE1peXQ2Rno5R3hFUndQTEV4d2xuVG5taXlXS3FaWDRVNEJySjd3VE9FUG41N2JHVmV1LU9rS1lDRjJNemptd1h5MFIySGFKa0c4X2RJdXJJUjRtdTA?oc=5",
    "date": "2026-12-08T21:47:18+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e45e974f9fdb",
-   "title": "Exjefe del INEI denuncia que Gobierno de Fujimori lo presionó para modificar cifras de homicidio: “Me siento vulnerado por la PCM”",
-   "excerpt": "Gaspar Morán reveló que, tras el 28 de julio, el excomandante general de la PNP Óscar Arriola planteó bajar la tasa de homicidios de 10,7 a 7 pese a las…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/08/exjefe-del-inei-denuncia-que-gobierno-de-fujimori-lo-presiono-para-modificar-cifras-de-homicidio-me-siento-vulnerado-por-la-pcm-hnews-324952",
-   "date": "2026-12-08T19:09:53+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -780,7 +780,7 @@
    "id": "488f8ea19972",
    "title": "Keiko Fujimori inaugura proyecto de irrigación Marcahuasi-Mollepata en Cusco",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRDBNZVhWalJhZkk4NFhoYzlHd0w5c3JjbDZibWl6TDQ0QU42VXJyOVlXVWVJTWplZFRnWWlBclFnTTdPcFhlcGJYRnh5R0xma0l4LVZRMEhDWFFjUlBRQ3JOdU0yM3NGQzd3d2pNRDU4UGlVeWwyZ2xLTF9fLVFuelFZNEU5VnVFTWNpSXpnU2tDdXgzbnd0UmVJN1owbWROcy0xRU95QQ?oc=5",
    "date": "2026-12-05T17:55:00+00:00",
    "state": "posando",
@@ -830,6 +830,17 @@
     "abroad": false,
     "city": "Cusco"
    },
+   "next": null
+  },
+  {
+   "id": "2a486a8ea060",
+   "title": "Keiko Fujimori participa en reunión del Escudo de las Américas tras ingreso de Perú",
+   "excerpt": "",
+   "source": "Diario Ahora",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ3JLNnpBVl9WMGNqSFFCTVltNmU2ZEtJT2MtS1dGVzJ3MWJiWklUazQxaGM4eVJHVTVMU25meHMyZmNxQm5EUWVYZVRlaVEtNmljeXJmMEMtUGNzaFlwVUZPNW9oR3R4S29INUNxR0dJTW9uVGFuVmhBdzRtdmRxUWtTbTg0N0k?oc=5",
+   "date": "2026-12-05T16:57:39+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -932,25 +943,20 @@
    "next": null
   },
   {
-   "id": "7745319247be",
-   "title": "Keiko Fujimori lidera todos los resultados a boca...",
+   "id": "1d530d853f23",
+   "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
    "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNUJ2NWw3dHNiaW1PMmVYNU9wM2NwY2ZZVGVaLThBOWdFLWFBQkI1aVhFc1AxeEZHWTdPWEd0WDR4cHdzS1Z2aVc4NmRWSWNESXFWRGVwS1pGNWF3T0U2MXRhSmVrWXk2bS1tNm9iYUotWl81MGxlNGJBa0pBQzBhTmZwN3JIQnVmVUFxUWFmT19YYXNjYjR4dXcwMWxCZGpWcDFqLU82M2ZCdk3SAbABQVVfeXFMT3JEbUY3Rnd6NUJHM0F0QzJNaVdoUFpvc2o3bHd0WG4tbmdzVEk3UTQ1a0gyZ05yVE41cXFTUjdEdDlWdVdBMl9xTnZyVEx6TElwaklGRFpaWndEU3ppOU9zbUhJcTkwNS01bEVCc3VCN2tTa3RpbFcwUExReXJCTFNyRTA2SkhlZXdDSG0wcGV0TmJSZV9kY0FUU25leVVSZnZRbHRnODYtT3JEdjYyN20?oc=5",
-   "date": "2026-12-05T10:00:37+00:00",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTHFxNVFmN1AzUmxSRTFfNlpYbjY5dThkT1RPalNuTDkyMl9aWGkxOTkwLXBzZnZUdFhJT0huZENmUUFLTS1WSkJBOXROOWhyUWh5bUpkS3V3V2Y4SDRPOEJGRmRScUM3MWs5X0JVNkNwNHNaV0trcExlOHVOZTl5MGlKZmVsVDN0V3NyWVlHVzFZOEVrTGpOM1F4cVNFU0paYVhva1MzZVdJcmZGVWQ4V25sRkE2elpBR1pZcnpiS0MzT0k?oc=5",
+   "date": "2026-12-05T10:56:18+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "19b572f19fbf",
-   "title": "🔴🔵 Keiko Fujimori a la PNP: \"Cuentan con mi respaldo y con el respaldo de mi Gobierno\"",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMmdnTkxpQjlBa19TYnNseXZYM2lCOWdOS3FmSGtCTmM5aFlYenk5bGxpNFptRXJoS0hkREJMUl9zSU8xT2d1ZW9GbTRZLU1uX1BDX09VZmRRQjFkRnJkbWxvamQ2NC1DU1hNemdYcl9YMGdaUGVKTDRkYXNHODJhdmVkUk5FbGMzbW5pbFhEb291MzJZNWt4S2Y1RUZfcmxfQi1UOXlQYS1Ya0lHME5yYl9NZzQ3UjhreWc0?oc=5",
-   "date": "2026-12-05T04:02:29+00:00",
-   "state": "posando",
-   "place": null,
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
    "next": null
   }
  ],
