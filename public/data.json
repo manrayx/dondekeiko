@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:10:27.092310+00:00",
+ "generated_at": "2026-12-08T15:31:59.375478+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "lng": -77.0298,
    "abroad": false
   },
-  "source": "tvperu.gob.pe",
-  "date": "2026-12-08T02:18:00+00:00"
+  "source": "El Comercio",
+  "date": "2026-12-08T01:18:23+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -111,8 +111,8 @@
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
-  "posando": 57
+  "triste": 3,
+  "posando": 56
  },
  "total_7d": 60,
  "silence": {
@@ -332,23 +332,6 @@
    "date": "2026-12-08T02:35:45+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "1d530d853f23",
-   "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXV1QzV2bF9qOUthYk9PUGw5eFBGSEoyWlFwWHhHWUpRcUJkdnZDalZDRF9jTzUteWlOa2xDNjhvbEh6MWFvSkFqVHBFcnBXMkticnBRbEN2bks4SWtNSjRDLXFHLTFGYTFuY3JQTkxLWl9nLWtvdzNGVUVHV1JFeE5ncFhRc3NfY0ZuYy1SRGlRbHktQkx0WHV3S1Zjc3dSbkY4cnJzQXp2MUtWcmMxTG16OTZlZG0wazdsS0trWQ?oc=5",
-   "date": "2026-12-08T02:18:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
    "next": null
   },
   {
@@ -806,6 +789,17 @@
    "next": null
   },
   {
+   "id": "b100973d7298",
+   "title": "Protestas contra el gobierno de Keiko Fujimori: trabajadores toman las calles por el alza de precios y las medidas laborales",
+   "excerpt": "",
+   "source": "Lima Gris",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT3RjTWFFMlhoRTROQklCNC0wT2VFUkZwaUZ6VnRPYjhjWER1Vk1mOGotVXVGSjE0UGsyaDRTSmtQY1Vzbk1xd1NpT2F4ODRGMF8yRkZCMnUtRmNUaUdIQUpXNE9WWml1ZUZKc3FGVkhkdGg0cEJYRFVaVU4wUmhoX3JTZ2RvTVJQaVgzVEI3dG1hbFdqT0NubU1xdE1iRGlIRWRXUFFwOGZzc0xnSEhkQVgzcFVzcnZZQ1BOc1BMSkt1Zmx4ZEhFaXRqR044cXBNcVpvRmtERVA0emZCVlHSAeMBQVVfeXFMUG9FTGdOSzFLZVFuS1VoUldwTkFPbGNlRGg3WE1TZ1h0c0Mza2RiQ2lZMUtQTDN0R0Q3bkphb3k0WUxsQjFxamxZVFhwZFNYVGR2MmNveW5YcHNPRFJSSzBZbnNKck1URWJvRnRLdWVsU3RTZzZHekFaV25sbUU2UUtIZC1ZOUhJZkxEQ2xPbTF2ZXE4QlJBWnRoaTBBNTN4Ti1EQ3ViTTA0X3l0ODMtTzc5VEJvaWJGUl82ZkI5WlE0aUwtQ0xfSVhqQ2FRODd4a3pCeUV3T1pSTGlkcGhNZGNDdms?oc=5",
+   "date": "2026-12-05T13:00:56+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "4bceba7978ed",
    "title": "Keiko Fujimori: “No toleraremos la impunidad” frente a policías que delinquen o abusan de su autoridad",
    "excerpt": "",
@@ -938,23 +932,29 @@
    "next": null
   },
   {
+   "id": "1d530d853f23",
+   "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
+   "excerpt": "",
+   "source": "notiperú",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOUlIaVFZZUptRVRWYVluX2RfX3RhT1pUcjZfd2ZCdldyNzY5VzlQNXdmYUpwbzRmZzFrRkRnbDV4QWdmQ0dkNnVJTWFQTHJWR2RTM2tYcHBfNWc5M2k2eDdzV1IwUkxRZ0toajdUb1lfeGlrY2xDc1d4VnlRaGczZEVNRGtTSzZVREQyQldEREM5X09oS2hpTUQzdEpzc180NE9VWGFuSWVKMmROWGk0azF4NkFVT1gyM3VOTk5tcEVkVU9pODAtOGhWNFQ5MUo3SVhCcnc5dw?oc=5",
+   "date": "2026-12-04T23:03:31+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
    "id": "fd3b5e133f33",
    "title": "Keiko Fujimori exige sancionar con todo el rigor de la ley a policías que cometan delitos",
    "excerpt": "",
    "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT241MFdEc1FhSkdEOWlhVHFJTnR4M0JmRl9kaVRicGM5b3N4ZXpuaGFNa2NxRzR0NGROa3Q2LUJkT2xuTGxlUHUybmw3TzdDT1VXejlDMXlMOTl4Z2k2Q2VySmlWMUhlb0lxMkxmTWkyUGNtbjQ4ajlPSGhXTE1pWDZ6X0J3QUJqNkkyNkVPa3JxcGcwRWtneENyMjE2eFVBb3lVMXhZNFlNZ0lMWnhTelZGN0hTUQ?oc=5",
    "date": "2026-12-04T19:32:48+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "696eddf443db",
-   "title": "Keiko Fujimori anunció cero tolerancia con quienes delinquen en la PNP",
-   "excerpt": "",
-   "source": "Agenda País",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc19WQnB3QWJvN2huSTNvalgyMmdjQVFJQXJsNHVtQnUyQ0tRUGc3enBKZEZ4MjNraGx4VTk4X1pieWNzUnNiQmViZmEtOUVtb0NJNENXcHprWmVpODRwN3g5VkhtbHZFSm1DMnAzZDE0andXRkdfa2lLaTdUTVFfV0laTzVNLWdXdkFJcE5MVnhTYmJ0MzUzb3FxYmV2NVJKc0Vv?oc=5",
-   "date": "2026-12-04T19:00:34+00:00",
    "state": "posando",
    "place": null,
    "next": null
