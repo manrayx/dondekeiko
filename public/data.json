@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:18:51.535748+00:00",
+ "generated_at": "2026-12-08T17:40:01.440106+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -258,6 +258,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "e45e974f9fdb",
+   "title": "Exjefe del INEI denuncia que Gobierno de Fujimori lo presionó para modificar cifras de homicidio: “Me siento vulnerado por la PCM”",
+   "excerpt": "Gaspar Morán reveló que, tras el 28 de julio, el excomandante general de la PNP Óscar Arriola planteó bajar la tasa de homicidios de 10,7 a 7 pese a las…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/08/exjefe-del-inei-denuncia-que-gobierno-de-fujimori-lo-presiono-para-modificar-cifras-de-homicidio-me-siento-vulnerado-por-la-pcm-hnews-324952",
+   "date": "2026-12-08T17:33:14+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "7eb9bbf022d2",
    "title": "Adiós a la dama del pantano",
    "excerpt": "Conocida la derrota de Roberto Sánchez frente a Keiko Fujimori, y acostumbrado a moverse en la política como si fuera una jungla, el expresidente Pedro Castillo urdió desde la cárcel…",
@@ -327,7 +338,7 @@
    "id": "b35cb16c656b",
    "title": "Presidenta Fujimori convoca a Carlos Espá a Palacio (VIDEO)",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmtXUHRDS3FaVXdGNHc3ZEt2djluaUxIcTl2SWpyeWpFWHpWRW1wT1lnQ0M1cTJ6eFVOeW00RmVxR1JPMFFxUlhlY0hBNS02UjFzenRsZkxmQlJVa2hhY1pLZ3MtNUc5c25EdDJnZWg2NTR0dnNfeFpJQzNzV3dLUjUwbDlNTjZ3cnkzQmhhR000UGxja2lPX1QzVloxWlFjRHVlLVlVTEQ?oc=5",
    "date": "2026-12-08T02:35:45+00:00",
    "state": "posando",
@@ -940,23 +951,6 @@
    "date": "2026-12-04T23:24:05+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "1d530d853f23",
-   "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
-   "excerpt": "",
-   "source": "notiperú",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOUlIaVFZZUptRVRWYVluX2RfX3RhT1pUcjZfd2ZCdldyNzY5VzlQNXdmYUpwbzRmZzFrRkRnbDV4QWdmQ0dkNnVJTWFQTHJWR2RTM2tYcHBfNWc5M2k2eDdzV1IwUkxRZ0toajdUb1lfeGlrY2xDc1d4VnlRaGczZEVNRGtTSzZVREQyQldEREM5X09oS2hpTUQzdEpzc180NE9VWGFuSWVKMmROWGk0azF4NkFVT1gyM3VOTk5tcEVkVU9pODAtOGhWNFQ5MUo3SVhCcnc5dw?oc=5",
-   "date": "2026-12-04T23:03:31+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
    "next": null
   }
  ],
