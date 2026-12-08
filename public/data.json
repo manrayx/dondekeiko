@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T05:32:10.127528+00:00",
+ "generated_at": "2026-12-08T05:53:11.884918+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -261,7 +261,7 @@
    "id": "b35cb16c656b",
    "title": "Presidenta Fujimori convoca a Carlos Espá a Palacio (VIDEO)",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3ptc3V4MHFiTm0xLXFEQko1dUpTVk5KVlBnUk9CcDB1SEpBMjN0MmtJeWlpNG9Sbll6R1Z4TDhDUDZ5ZkNqTVBreXlVdWVicU9UNVhhN0lpMmszRW9oV3ZzTmhmQXI1anFTcXJrVUNjcVo1V3h6SkwxczJhLVBwYWw2ZURfOGxXMXJnMU1KVFlfcVdrWWVpREhDRkVvbWtYVmxIaHVwaEJIVnhkTkE?oc=5",
    "date": "2026-12-08T02:35:45+00:00",
    "state": "posando",
@@ -883,6 +883,17 @@
    "next": null
   },
   {
+   "id": "12173b46d81a",
+   "title": "Keiko Fujimori anuncia bonos para afectados por lluvias",
+   "excerpt": "",
+   "source": "Gestión",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1M0UkIzM3ItU2Y1MjFpZzF0MUNvTXBsV3Q5a3BjZ3haUkRJdXFBcE1BNmpaWDFwM2lsNTV1R3hZWTZ2djE1ME9uWFF4ZmZ4MlFfQVk3YmlWWXZXXzF2emNSWWotbUp0Vm9UVUZLRF9DeFNxZEdxbUZaVUxvcE93X2c0cWRLc2NIZS1tV2lIZnp1VUVxMVNDZXdxUHNpWUhicVdsSUdveVFSN1VrbnVz?oc=5",
+   "date": "2026-12-04T18:57:12+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "4281d553758c",
    "title": "Presidenta Keiko Fujimori participó en ceremonia por el XXXVIII aniversario de creación de la Policía Nacional del Perú",
    "excerpt": "",
@@ -944,17 +955,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOW1EZzFlTU5BaGtDdENKUGFYemRSN28zcWhoLTRCSGhjWXh0X3ZTMjJvWlNBMEhGa1pabXhMaG4wejgzMWFWM3hKVmFoWkJ0NWV3VV9fcWROMktmYnAwTFVtWHVRT1pwZllhOW5tZ0U5QUxpXy1OcTFUdm9EWnhmbG5VbjVGY205cXhaYW9zVTNZSFZta05ZbVAtWFY3RFVlbGhMbnM4WHJneC1EWFE5S2pQZGtBTGVkUUxRT3NGMUPSAdQBQVVfeXFMTnJNeGxtUDlQVk9TVXgtbzducUxXS3ZQbExTV0pSaDR6eTVtcjY0dlZsM2ltVFJOMmstVXhQNDR3akVZcG52WkNEa1dTWm0xUzd6ZjBrU2pSSVN2LWE4b204YXVkWUJRNkkweVRLOE41WGRUdkNidlNVVHNZWDZpQXJoa0R5aF9sdWQyb0tMbm4weUJLaHV1Q2c3OUt6eHJDVEFMNGtQQ1E2a0Y3NDZXUFhkLUIta0ZBVHpfOWg1QmZKSXRkYmVsMkQwbTF5MEVoaDhlLWI?oc=5",
    "date": "2026-12-04T16:45:54+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "920985c74eec",
-   "title": "Keiko Fujimori advirtió que los policías que \"traicionen el juramento\" serán separados y sancionados con todo el rigor de la ley",
-   "excerpt": "La presidenta encabezó la ceremonia por el 38° aniversario de la PNP en Puente Piedra y prometió fortalecer la institución mientras exigió tolerancia cero con la corrupción interna",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWE9May1wU21BWXhUNnU5ckpJSE51WUd4UVJkRFVWYXZ6LVFYaGhjTml1MkRBSlAyTkdrZE5rNnIwbnNkU0E0eGFabW5IeFJsZkVoUHNVSzgydld1eDFOQ3pnQzVVOHJsRENmVUx6bGh0Z3NQMVdIU0YxMnBmeVk4LUx5OVBveEkzUTdKTGhjQlJSLVo1eHpGcjhoTlFSVjZJSlBONHZVTzFDYjF4YUJIcGs5dWk0Yzc1WDVTeWFidEJsRExoWFB3WGlPakNvdnplcFJCQWdDX01DZGcwY2xFVjdNWDU5RlZYdFZLN3A1cVZLZEJCa2hOUWRiY9IBlgJBVV95cUxOUnhhWUtzVC1LRTVZeldtM0MyZlM1V3JGX1JHb09IUDZCYlJTY0RLb285NHlwdF9WRG02czRGa1NfUEpHLVloLUpWUVh3MTJGR182dzVtY2UzYmZ2bW9KZFhEQTlDVTJ6ZjF3UUhPWlB2bDVaUXR4VGNjQ2Q2aTF6Q3JLaDNIckVhdXNuY20xV284N25ya1dSN3NZOTV4dkp4QXdRV2F5WVB4MlRnYjdEY2JIRTcwcHhRS2F0Zk1uSHF4WGszQ0tTYTc2d2YtU3NxTXRhZENJaktJRHhsbnJBMmRhVXIzMUFIN1F5bEwyalpzRXlJbE5pTnYxdWlab1g2UVZXdGNnelp4OHd5a2xOYk9WTE1PZw?oc=5",
-   "date": "2026-12-04T16:43:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
