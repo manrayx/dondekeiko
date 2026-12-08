@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:18:25.936559+00:00",
+ "generated_at": "2026-12-08T12:40:06.159949+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "lng": -77.0298,
    "abroad": false
   },
-  "source": "El Comercio",
-  "date": "2026-12-08T01:18:23+00:00"
+  "source": "tvperu.gob.pe",
+  "date": "2026-12-08T02:18:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -280,6 +280,17 @@
    "next": null
   },
   {
+   "id": "456f571aa82f",
+   "title": "Keiko Fujimori: “No podemos dar resultados en 15 días, por favor, les pido paciencia, pero, sobre todo, que confíen en este gobierno”",
+   "excerpt": "",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQU3lldThmRU1vbU50VHBkV2hZS1VRbThvZUNKR3JNeGFsY21QOTBhRFczOEwtM3RDTTRFLUxocG1NUDYtRXpxMTBoOVFBU3VtNGJWa0cwLUVnWmo0SjVfZl9XTE43ekJ2MkJXWGp3SHV2dnB2dGJxU3JhNWdRWURWNmItSmtNbEZ6Y2tmV3dfVG1XaVZVV0JZUzZZR2lNMnVDbzJJa2w2MHJ5TjZtdEpSV0pzbk9oMjJadFViLVk4Tl8tRTU4SkU2SUpZaGxKX1ZtZ0NIN29ENkMxZFJVRE5TVi11UHBuSVVIYjBSanFMM214SmZPS2NtQUlYUUVqdE12cU9TU04zV3E2aFJQcWRVbG81VF8xQdIBqgJBVV95cUxNTmwwWWlXZlVMNzRaV0wycWVpRVlhMjhtcWVZR1g3MmMtTmVfMmJLR2RWZXVTeXBBWjZod1VwMFRLbDVPZkVBU1ZuSmxFaTM3Y3VVMVd1NmRXWngwS2dGRkpHekRvVDk5ZkpvMWd3MWREOXNEemVkYU5IVVdMVDVYOEhZTFhXTnNEWkxmYURBTW9vb2FzeVBtRUVYbXNjTlk3bHM0VzU5Mks0SXhUQjhhd0FZMmRnZkF4Y1J0bDhIUlc0SWlBbGZ6MWNkQkcxTDlIcG5CcVZjVlNfa2lUTDlQS1Axc3FvWm1QVHhkZkxhMzRRRnBGUV95SndvVk1IMHJ6Vi1MdmNEMUdEd0p2bkJYUUZyRl9HU2p1ZkYwOWlWYmN1dElNdUdSUkJ3?oc=5",
+   "date": "2026-12-08T10:59:27+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "7db1211de5b3",
    "title": "Keiko Fujimori a bodegueros: \"Confíen en este gobierno, les devolveremos la tranquilidad\"",
    "excerpt": "",
@@ -294,8 +305,8 @@
    "id": "b35cb16c656b",
    "title": "Presidenta Fujimori convoca a Carlos Espá a Palacio (VIDEO)",
    "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3ptc3V4MHFiTm0xLXFEQko1dUpTVk5KVlBnUk9CcDB1SEpBMjN0MmtJeWlpNG9Sbll6R1Z4TDhDUDZ5ZkNqTVBreXlVdWVicU9UNVhhN0lpMmszRW9oV3ZzTmhmQXI1anFTcXJrVUNjcVo1V3h6SkwxczJhLVBwYWw2ZURfOGxXMXJnMU1KVFlfcVdrWWVpREhDRkVvbWtYVmxIaHVwaEJIVnhkTkE?oc=5",
+   "source": "Perú 21",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmtXUHRDS3FaVXdGNHc3ZEt2djluaUxIcTl2SWpyeWpFWHpWRW1wT1lnQ0M1cTJ6eFVOeW00RmVxR1JPMFFxUlhlY0hBNS02UjFzenRsZkxmQlJVa2hhY1pLZ3MtNUc5c25EdDJnZWg2NTR0dnNfeFpJQzNzV3dLUjUwbDlNTjZ3cnkzQmhhR000UGxja2lPX1QzVloxWlFjRHVlLVlVTEQ?oc=5",
    "date": "2026-12-08T02:35:45+00:00",
    "state": "posando",
    "place": null,
@@ -310,6 +321,23 @@
    "date": "2026-12-08T02:18:00+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "1d530d853f23",
+   "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXV1QzV2bF9qOUthYk9PUGw5eFBGSEoyWlFwWHhHWUpRcUJkdnZDalZDRF9jTzUteWlOa2xDNjhvbEh6MWFvSkFqVHBFcnBXMkticnBRbEN2bks4SWtNSjRDLXFHLTFGYTFuY3JQTkxLWl9nLWtvdzNGVUVHV1JFeE5ncFhRc3NfY0ZuYy1SRGlRbHktQkx0WHV3S1Zjc3dSbkY4cnJzQXp2MUtWcmMxTG16OTZlZG0wazdsS0trWQ?oc=5",
+   "date": "2026-12-08T02:18:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
    "next": null
   },
   {
@@ -413,17 +441,6 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXZtYVhRS3R1Z0NINE5RR1NDbDhiUUg1UjAxNmVtU3hSS1UtTmRleFJWbThNRFROaUtORFlzazNGRkh0bnpSc1BDYTMxXzlPTjdxNHFITFNCNWlYZ25lRnFqRzU4SFVLeUdBZ2QzVE9hNmdFcEliVkg2TTlyQjIwZFV3SEdhRVdfcVNVaEhNZjcwOGlGazBlYU5yRkNWQjhDQmxTWDRR?oc=5",
    "date": "2026-12-07T15:39:06+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "456f571aa82f",
-   "title": "Keiko Fujimori: “No podemos dar resultados en 15 días, por favor, les pido paciencia, pero, sobre todo, que confíen en este gobierno”",
-   "excerpt": "",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQU3lldThmRU1vbU50VHBkV2hZS1VRbThvZUNKR3JNeGFsY21QOTBhRFczOEwtM3RDTTRFLUxocG1NUDYtRXpxMTBoOVFBU3VtNGJWa0cwLUVnWmo0SjVfZl9XTE43ekJ2MkJXWGp3SHV2dnB2dGJxU3JhNWdRWURWNmItSmtNbEZ6Y2tmV3dfVG1XaVZVV0JZUzZZR2lNMnVDbzJJa2w2MHJ5TjZtdEpSV0pzbk9oMjJadFViLVk4Tl8tRTU4SkU2SUpZaGxKX1ZtZ0NIN29ENkMxZFJVRE5TVi11UHBuSVVIYjBSanFMM214SmZPS2NtQUlYUUVqdE12cU9TU04zV3E2aFJQcWRVbG81VF8xQdIBqgJBVV95cUxNTmwwWWlXZlVMNzRaV0wycWVpRVlhMjhtcWVZR1g3MmMtTmVfMmJLR2RWZXVTeXBBWjZod1VwMFRLbDVPZkVBU1ZuSmxFaTM3Y3VVMVd1NmRXWngwS2dGRkpHekRvVDk5ZkpvMWd3MWREOXNEemVkYU5IVVdMVDVYOEhZTFhXTnNEWkxmYURBTW9vb2FzeVBtRUVYbXNjTlk3bHM0VzU5Mks0SXhUQjhhd0FZMmRnZkF4Y1J0bDhIUlc0SWlBbGZ6MWNkQkcxTDlIcG5CcVZjVlNfa2lUTDlQS1Axc3FvWm1QVHhkZkxhMzRRRnBGUV95SndvVk1IMHJ6Vi1MdmNEMUdEd0p2bkJYUUZyRl9HU2p1ZkYwOWlWYmN1dElNdUdSUkJ3?oc=5",
-   "date": "2026-12-07T08:08:59+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -587,9 +604,9 @@
    "id": "c2f3d93afa44",
    "title": "Presidenta Keiko Fujimori visita nuevo Hospital Antonio Lorena de Cusco",
    "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2FRek5YSGN5d3dJcDdLZjZlWTZMTUlzVHFxdHJmR3p5b1Q2X3pGSDNPN1V2emVKZDRocW1DNlpVUEdxR3RucmNmZVhucnh0S3JwMW51bUVORFdLNFFDX1RFSHJlZGZaR2hKa0R0OXlDRngyRHBTOFN0blMtamRTeTJEYThYOG1xbVUtaWlSU1UwM1ViTGxnQVZWbHkyRF9PS0ZzQnlWOFp6RlU?oc=5",
-   "date": "2026-12-05T19:34:00+00:00",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVJNNEJWMXhxRm02QmstR3F3X3dzYXZDaDB0a3lEQjhsTnJ4ZS1wVVR4UUViTFRsOTRvX29XdHRWdngyS1BZRjUydXQ2dkFJVXZYOVNCY3A3RVI2elpCOTd4WFBUdWswNHd2S1oybzZzaElYUExrdDMyenRkY0xvSzJ1NVhVUzZITGNjNFRGMEROcy1YT21CTzFFeVJrckZ0dXVfS2JOUUY4YVNtNUZRS3ctU1ZqUQ?oc=5",
+   "date": "2026-12-05T19:21:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -907,23 +924,6 @@
    "date": "2026-12-04T23:24:05+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "1d530d853f23",
-   "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXV1QzV2bF9qOUthYk9PUGw5eFBGSEoyWlFwWHhHWUpRcUJkdnZDalZDRF9jTzUteWlOa2xDNjhvbEh6MWFvSkFqVHBFcnBXMkticnBRbEN2bks4SWtNSjRDLXFHLTFGYTFuY3JQTkxLWl9nLWtvdzNGVUVHV1JFeE5ncFhRc3NfY0ZuYy1SRGlRbHktQkx0WHV3S1Zjc3dSbkY4cnJzQXp2MUtWcmMxTG16OTZlZG0wazdsS0trWQ?oc=5",
-   "date": "2026-12-04T23:04:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
    "next": null
   },
   {
