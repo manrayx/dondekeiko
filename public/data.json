@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:29:18.745606+00:00",
+ "generated_at": "2026-12-08T00:11:59.097930+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Piura",
-   "lat": -5.194,
-   "lng": -80.632,
+   "name": "Cusco",
+   "lat": -13.532,
+   "lng": -71.967,
    "abroad": false,
-   "city": "Piura"
+   "city": "Cusco"
   },
-  "source": "La República",
-  "date": "2026-12-05T19:48:39+00:00"
+  "source": "Diario Altavoz",
+  "date": "2026-12-05T20:22:22+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -275,6 +275,17 @@
    "next": null
   },
   {
+   "id": "5fcc0fc12843",
+   "title": "Omar Neyra pide a Keiko Fujimori evitar errores de Vizcarra ante el avance del dengue",
+   "excerpt": "",
+   "source": "CanalB.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY1l2LXROREhTRnpwUUJlb2J1czRPdFRBN05hWTJoVTg4WEp4eDdBYXQxV1RSa0ppVV9FLUk1RUNKemR0eXdzcFJ2M21rQ0lCTlRNZndicnVDN2ZBalBlYkdhN3ZIOGJ1RlNvU1lGTEJlcEo0VjFxcS1YQ1VucmVyM3k1T3NOUk1IblhnMmlRM18tM3FBNG5wNmU0czNTUnpDVnNGYnpyc2lGTWV3VlU4eENnVTcxeTZpVXRpRG1tUDc?oc=5",
+   "date": "2026-12-07T17:36:10+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "b8a7d2a4cc38",
    "title": "Omar Neyra hace importante pedido a Keiko Fujimori: \"Que no cometa el mismo error que Martín Vizcarra\"",
    "excerpt": "",
@@ -404,6 +415,23 @@
    "date": "2026-12-05T23:07:35+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "be42fb91fdb5",
+   "title": "Keiko Fujimori en Cusco: \"Cuando se habla de masificación del gas, eso no tiene tinte político\"",
+   "excerpt": "",
+   "source": "Diario Altavoz",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZkVXRC1VYlBhbHg0bVhkT1hmRGlvQ3J6bTdEOVhEdGthQTJSa2hhaFVVclhLUHY5eWR1bkVLYUc2Z2dRVWdJcGtRT2F1YVc0NUNDdlRYTGgwNGlpTzRYdkFIU0JIYUpfM0ZGM1lBblVlVlJmWTllOHBXOVFLYWdtZWs0Q3Q2NTh6REJWbXhweTA2b1hrWXlKdEFOOVhIb0M3ak1oMUdGWUo1U2xiaHVwYi1UOF9JZ29XbjZZVA?oc=5",
+   "date": "2026-12-05T20:22:22+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Cusco",
+    "lat": -13.532,
+    "lng": -71.967,
+    "abroad": false,
+    "city": "Cusco"
+   },
    "next": null
   },
   {
@@ -717,6 +745,17 @@
    "next": null
   },
   {
+   "id": "c32e702e6538",
+   "title": "Presidenta Fujimori reafirma respaldo a la PNP y señala que buscará recuperar su prestigio",
+   "excerpt": "",
+   "source": "https://hbanoticias.pe/",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYXNCUFpLTlVRbzViRFNYS0dtNmFPYUFsaGlBazVJaV92U04wSUkxUVpMWjRrU3VETnJ0NUp1R1VHSjdGT2xITWJYVkNVNEhQS2RNVUhxMTN3N1ZCUmtNOUtFQXE3OUhxcUZDZ3h0azFXWG1pbENPSXpRTUZNckcyRUNVTS03aE9PUEtIVVpaWTQ5OF9sWnNsM3NtUUlNd2ZhVi10QVNOa21xZ2pGbEZXQllIX2w?oc=5",
+   "date": "2026-12-04T23:24:05+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "1d530d853f23",
    "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
    "excerpt": "",
@@ -894,39 +933,6 @@
    "source": "Exitosa Noticias",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSXRqVjk0TmtQbWpqdXNYZ0RvdXZ1dmRCdXhHaHg5STN2eWRtd3hPMnI1OUZDTGVNTm5PZzI1MjQwblMtbDFsVE84R3RCaUJwRF9ULVdLM1NBOXJBOGMzRWNod1dwVkdKRWxocTRLZjV1UDFBc21YdlFXd0tDWnQyY0t1bEloSDQwSlNuTjN6WW8tUjRPVjZLbUxvUkdsNnNTc0dtaFRJSE9NWWljUEs3OE5KMTVHSDBsdDcyRnhBaWpLa093T2JWMlRpdnEyZw?oc=5",
    "date": "2026-12-04T15:21:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "25765ca8e4d0",
-   "title": "Flash Electoral: Keiko en el primer lugar y triple empate técnico en el segundo lugar",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUUI1MmxfYXlJSFhOcVRGQUJXc2dpVjhJX1Rwejk3OHJUYlh6SmN0QzdhT3ZUQmx4TjA1cVNlNGZYR2g5MVExWmc2TmRrbTBKbC1ZMjF6YWh5bnVhSHA5MEw2WEhlQWxxY3hWUl9BcEJhbzZDZmx6YUpZbG9CaUJldkRZeXB4TkFsWUxfN1ZOVXlhLVVPX2hLYWIyUQ?oc=5",
-   "date": "2026-12-04T15:12:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6153fd01219e",
-   "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como presidente del Poder Judicial: \"Le deseo éxitos\"",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDZWcEN5a0hhcldVRzZGcUUtaUExOUFJSWc1VFNDTFdSRUhmR2VXdWFTTjV3d05jeHJoTU5nY2JzRUZPMGZ1ZTU4Wmk2OGM1NjBQUGIweHR4cUlBeUZaYUVsR1J6Wlh4dHY3TWxYUWRxWThRNHFSTl9GTUc0ZnM4bjF3VHcxLTV1?oc=5",
-   "date": "2026-12-04T11:39:12+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "1eb8ac256c13",
-   "title": "Keiko Fujimori visita la tumba de Alberto Fujimori antes de votar y sorprende al pronunciarse sobre la ausencia de Kenji: ¿Qué dijo?",
-   "excerpt": "",
-   "source": "Trome.com",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNZXVaUEVnbmpLVF9CYzkyclR4NndRMjhKc1BDS3c4dEFsUlhOQkhVWFRvNHBPMEF0NHFKN0dzOWNpZW44Q19WWmZaUkpQYVBHNGRmVWsyZ21UaXpwaDYwYXl3QVNvbEtsU0cxcU1WU3VXcWFwUnVoMGNkVGtnX3lDR290S2RhXzFmaDMtcGxubE5wSHNJbjVydlF2R0RaZnhLdUktbzZsR1RQbnhHS084am5CemFyQzltVWFNQkN2eVFscGdQMlZXYzZXemdDYVNSS2w4SkNFaHNINmVhYUxlbklHZnFxX1NZLWc1aUFvVnY1WmVyWFhRM0dCTDJoWWU5M045SWxmLWgxem9zMzVWZkltRXV3dnZlY0I3QURsd3J2Q05ZdmZJWF9JNHBaZDZuV2xrdjlyVzJXWXBkanpfV1ZIMmFpWEHSAdsCQVVfeXFMTVhOTXRLeGpMSEJzcjBzWmVmYURkdm1FS2NyMnFqckUtbXE4MXJXWE85U0Z3a05PVmR0TjYtQzZYS3NJakJ2WlV2a0ZTb2dKTFd1bk1BRDYtX2RZTjRTdDFsX2VaSkhKeG04aHoxbHFhZktpam1vUTVhS3QtUlJiM2hnNjQyenFoMnRoZXRTcHBMRzAycnNEMXh3cUdYZU9pNmxOenIzaER5U3JoaEduUllhdFVSdi0wbHhDZmtUbmNsWjBSMDZGdVNKOGhMbEFranlUVmhxQWphVU9oclp6X21DMXpxdFR6eHE4d2h0WUNQa3NoSGh0SDRTdVRBQVZWOWJIbVdkc0gteXJSYklJQmVzZEhjXzJpQ0pOeERZS2pOUkRabHBQT2s2NDU1M2tRSFY5b3lMeUtBVURlVjZJMjhXczV1djNKSkEyeVI2OUNPOEJVaF95WV9KSmc?oc=5",
-   "date": "2026-12-04T08:41:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
