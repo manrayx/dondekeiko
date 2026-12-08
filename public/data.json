@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:09:06.302947+00:00",
+ "generated_at": "2026-12-08T20:51:45.108195+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -269,6 +269,17 @@
    "next": null
   },
   {
+   "id": "4dd6b836c9f2",
+   "title": "Presidenta Keiko Fujimori anuncia restablecimiento de vuelos cívicos a Purús",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS080ZnB3a3ZySnBweEFRQ0pudXFBVExyV3I5S1NQTVBocjA1ajVWYmNwUV9qc0d2UFJJWmxzX1ZIbTlGYjlFQVZEc1Y3TjFGbkV6SmxCZDh5UGh2M3hZRnNsb05nVzktemJ0ekFYSnRqRXJtNURTMi11R3RyUEcyeTNWSlgtWUYyOUVjME1jTFo1bkx0cFNUVGhxdTQ0aGZPbUh2TzRQU09oVm5QakZPQ1cyQXBzU0Y2UnQzSQ?oc=5",
+   "date": "2026-12-08T19:05:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "4bd264fb7972",
    "title": "Francis Allison afirma que aceptaría ser ministro de Keiko Fujimori: Vivienda o Interior serían sus opciones",
    "excerpt": "Pese a su disponibilidad, el excandidato a la alcaldía de Lima indicó que aceptaría hacerse cargo de alguna de estas carteras, “pero con condiciones” que aún no ha revelado",
@@ -349,8 +360,8 @@
    "id": "b35cb16c656b",
    "title": "Presidenta Fujimori convoca a Carlos Espá a Palacio (VIDEO)",
    "excerpt": "",
-   "source": "Perú 21",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmtXUHRDS3FaVXdGNHc3ZEt2djluaUxIcTl2SWpyeWpFWHpWRW1wT1lnQ0M1cTJ6eFVOeW00RmVxR1JPMFFxUlhlY0hBNS02UjFzenRsZkxmQlJVa2hhY1pLZ3MtNUc5c25EdDJnZWg2NTR0dnNfeFpJQzNzV3dLUjUwbDlNTjZ3cnkzQmhhR000UGxja2lPX1QzVloxWlFjRHVlLVlVTEQ?oc=5",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3ptc3V4MHFiTm0xLXFEQko1dUpTVk5KVlBnUk9CcDB1SEpBMjN0MmtJeWlpNG9Sbll6R1Z4TDhDUDZ5ZkNqTVBreXlVdWVicU9UNVhhN0lpMmszRW9oV3ZzTmhmQXI1anFTcXJrVUNjcVo1V3h6SkwxczJhLVBwYWw2ZURfOGxXMXJnMU1KVFlfcVdrWWVpREhDRkVvbWtYVmxIaHVwaEJIVnhkTkE?oc=5",
    "date": "2026-12-08T02:35:45+00:00",
    "state": "posando",
    "place": null,
@@ -938,17 +949,6 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOGpadnV6TXVqVUtIN29ZeUlPcE5PcU9QYVJXWDZERUtlUEl6VHpDMlVPMi1oZ1Fkdy1fTWZqS3l0WFo0OVRzUnRFRC1GRXFEY3NjdnYwZ1hnV1hUcWVzM19mZGduSjJCUUxXSFAxWXJWRklQM1hXNkxVSGVjaWF6dnFVem5hQ3ZOZW9qS3VBQzZPUk9fcGtpMEQ4ZU1iODN3U016MEo3MGs1NG94QVVB?oc=5",
    "date": "2026-12-05T02:28:29+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "eeae9ca2fe87",
-   "title": "Keiko Fujimori invita a nuevas autoridades a trabajar con el Gobierno Central – Diario Sin Fronteras",
-   "excerpt": "",
-   "source": "Diario Sin Fronteras",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeDZkOVBnOHhRbHdpdU56TW5oUDdKNzItRDNZdGEtR2tLSmg0cUduVFpUOHR1NkVvV1BXWm90c2ZUcWpiRk83Ym5seUkwT1ZFQ01FNXM5eTd4Tm1Tb2czeTIwb2RmSUFiRjBobWJTcXNIU2FuQktERVNJczFRMFprWUNJeXoyOERuYlJUWi00U3N5UGc5SjcwYURMNHJKbnpmTUxFWGZ1dG9BUHZiTzJIR3dxTmNiTm1xLW43RVkwOWnSAcYBQVVfeXFMTTdLQ0NFRDdCUVVrOGQwWEdPQXYtWkRZaThkcGhiTnc1NnJXOUk4NS0tazJWaUo4d3lkU1RfMlQzVXNGOXFNcTc0eUhwU01xczdBeHRBLTBOWDNQRVA0S3ZxU3ByaWQ1R2ZYWFNBUkJqbmo4UUJuNlVHZ0djUnNnMThJR00xQW5xZFh1Z3FtVFdQM0lJaWIwVEJFaHNWOV9ZdG9SbkNrdUNmWXZwUFVoRFpyV0ltWEZ0eUdUZTdzZHQ1WmNtSndB?oc=5",
-   "date": "2026-12-05T00:50:05+00:00",
    "state": "posando",
    "place": null,
    "next": null
