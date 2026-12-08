@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:44:44.146424+00:00",
+ "generated_at": "2026-12-08T14:06:04.385032+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 58
+  "triste": 2,
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -258,6 +258,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "efaad4319d7c",
+   "title": "Keiko Fujimori se defiende tras críticas de Verónika Mendoza: \"Aquí lo importante es dar soluciones e inaugurar obras\"",
+   "excerpt": "",
+   "source": "Willax",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXVsSlA4MlBreWRwNDFmVkQ2Q2tkRmRKMXM2OFRRR3RyOHhFQ3VVVGxmdXlaVmlrRDJONlkzeWtUMFhLMlBjbGRrcmRWcG1MUU1QUjVnV0QzZVhEakU2NE5FQnBJWXE3RjJqNzZIQk9QYkozTkIzR2w4d0xHbjJXXzBQSDZBWFFpQVhWbkpLYm4?oc=5",
+   "date": "2026-12-08T13:57:20+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "fb10e7129500",
    "title": "Presidenta Fujimori aborda prioridades del Perú en la Presidencia Pro Témpore de la Alianza del Pacífico",
    "excerpt": "",
@@ -394,9 +405,9 @@
    "id": "563bd008d55d",
    "title": "“Keiko Fujimori tiene que durar sus cinco años”: López Aliaga respalda a la presidenta y revela que le escribe por WhatsApp",
    "excerpt": "El líder de Renovación Popular cerró filas con la gobernante y defendió al canciller Carlos Espá ante la moción de censura por las fallas técnicas durante la misa del papa…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/07/keiko-fujimori-tiene-que-durar-sus-cinco-anos-rafael-lopez-aliaga-respalda-a-la-presidenta-y-revela-que-le-escribe-por-whatsapp/",
-   "date": "2026-12-07T20:33:36+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSlJhZVdTUGFwY0ZLcVNtejNkd1IwM3liUHlGSUx2YWZXLV9wT0g2eU1lZWN3Y2lXTDZGY0xkR2t6Y3Ftd1ZFc2pMa0RIbHpRcHlnQTFnVDVkUWhneGlIQ2JuTFctVG5jOTJXdnRHNWQ0emp1cGZFcmgzal8wMklxb0RoX1U2aFFiQmpHVXRUUXVyRENVcnlqMVBEYUdRaFRKN2E4Ynp4dmpoTFFMMWJBUU5tS3dheEVidFJQdTdZcXNjVDFycXhXRTRLR1Fld21aTXl5d3BiTjFZQ1ZGckNGUXFPQUZSM2tJYUdkQi1BLV90emhWN2xpR0pPbV_SAZcCQVVfeXFMUDgtUXROZW9Ddy1fWjRwS0VtcnhUajJydVN5TnI1VEFjT21xV2RHY2k0Ynp0X0tXTnBJUWw1UFJReWYyYXFtS1pXWTdnVFVJbnlxZWtNNmhMS1pWVWhBdkVtSnF3SDN0dThLR2pjdHVIRkRkaEtiRThtS3pLZkVEWlhpOGtoN1JkVmpFOHZuSEkwQXpWYnA4R1R6LWxVZlQzR21MNU5tUi0tWGpsX1VrbnREdVdPQklWN3g2d2NQSlVyRlB4aTRLN3BYM2taU0hfQXlCWlA0bDQwY0xQSU9jSy10ckc3c1lMVmhodXFZMmM5OUxoNW5KSDZEZ1RYV3JBekFFT0JMbVZwTnZiLVExMVJ3WnFrN09v?oc=5",
+   "date": "2026-12-07T20:33:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -604,9 +615,9 @@
    "id": "c2f3d93afa44",
    "title": "Presidenta Keiko Fujimori visita nuevo Hospital Antonio Lorena de Cusco",
    "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2FRek5YSGN5d3dJcDdLZjZlWTZMTUlzVHFxdHJmR3p5b1Q2X3pGSDNPN1V2emVKZDRocW1DNlpVUEdxR3RucmNmZVhucnh0S3JwMW51bUVORFdLNFFDX1RFSHJlZGZaR2hKa0R0OXlDRngyRHBTOFN0blMtamRTeTJEYThYOG1xbVUtaWlSU1UwM1ViTGxnQVZWbHkyRF9PS0ZzQnlWOFp6RlU?oc=5",
-   "date": "2026-12-05T19:34:00+00:00",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVJNNEJWMXhxRm02QmstR3F3X3dzYXZDaDB0a3lEQjhsTnJ4ZS1wVVR4UUViTFRsOTRvX29XdHRWdngyS1BZRjUydXQ2dkFJVXZYOVNCY3A3RVI2elpCOTd4WFBUdWswNHd2S1oybzZzaElYUExrdDMyenRkY0xvSzJ1NVhVUzZITGNjNFRGMEROcy1YT21CTzFFeVJrckZ0dXVfS2JOUUY4YVNtNUZRS3ctU1ZqUQ?oc=5",
+   "date": "2026-12-05T19:21:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -944,17 +955,6 @@
    "source": "Agenda País",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc19WQnB3QWJvN2huSTNvalgyMmdjQVFJQXJsNHVtQnUyQ0tRUGc3enBKZEZ4MjNraGx4VTk4X1pieWNzUnNiQmViZmEtOUVtb0NJNENXcHprWmVpODRwN3g5VkhtbHZFSm1DMnAzZDE0andXRkdfa2lLaTdUTVFfV0laTzVNLWdXdkFJcE5MVnhTYmJ0MzUzb3FxYmV2NVJKc0Vv?oc=5",
    "date": "2026-12-04T19:00:34+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "12173b46d81a",
-   "title": "Keiko Fujimori anuncia bonos para afectados por lluvias",
-   "excerpt": "",
-   "source": "Gestión",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1M0UkIzM3ItU2Y1MjFpZzF0MUNvTXBsV3Q5a3BjZ3haUkRJdXFBcE1BNmpaWDFwM2lsNTV1R3hZWTZ2djE1ME9uWFF4ZmZ4MlFfQVk3YmlWWXZXXzF2emNSWWotbUp0Vm9UVUZLRF9DeFNxZEdxbUZaVUxvcE93X2c0cWRLc2NIZS1tV2lIZnp1VUVxMVNDZXdxUHNpWUhicVdsSUdveVFSN1VrbnVz?oc=5",
-   "date": "2026-12-04T18:57:12+00:00",
    "state": "posando",
    "place": null,
    "next": null
