@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:37:32.630912+00:00",
+ "generated_at": "2026-12-08T01:58:28.472951+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -122,6 +122,38 @@
  },
  "agenda": [
   {
+   "start": "2026-12-07T17:10:00-05:00",
+   "end": "2026-12-07T18:00:00-05:00",
+   "minutes": 50,
+   "subject": "Reunión de trabajo con el ministro de Relaciones Exteriores, Carlos Espá y Garcés-Alvear, con quien abordó las prioridades que impulsará el Perú tras asumir la Presidencia Pro Témpore de la Alianza del Pacífico para el periodo 2027.",
+   "lugar": "Palacio de Gobierno",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "full": "Palacio de Gobierno",
+    "city": "Lima",
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   }
+  },
+  {
+   "start": "2026-12-05T14:10:00-05:00",
+   "end": "2026-12-05T14:35:00-05:00",
+   "minutes": 25,
+   "subject": "Supervisa puesta en funcionamiento del nuevo hospital Antonio Lorena y entrega un decreto supremo que garantiza recursos para su operación.",
+   "lugar": "Distrito de Santiago, región Cusco",
+   "state": "posando",
+   "place": {
+    "name": "Distrito de Santiago",
+    "full": "Distrito de Santiago, región Cusco",
+    "city": "Cusco",
+    "lat": -13.532,
+    "lng": -71.967,
+    "abroad": false
+   }
+  },
+  {
    "start": "2026-12-05T09:40:00-05:00",
    "end": "2026-12-05T10:55:00-05:00",
    "minutes": 75,
@@ -238,7 +270,7 @@
    }
   }
  ],
- "agenda_minutes_7d": 359,
+ "agenda_minutes_7d": 434,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -265,6 +297,17 @@
    "source": "Gestión",
    "url": "https://gestion.pe/peru/fujimorismo-no-obtiene-ninguna-gobernacion-regional-en-las-elecciones-de-peru-noticia/",
    "date": "2026-12-08T00:30:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "fb10e7129500",
+   "title": "Presidenta Fujimori aborda prioridades del Perú en la Presidencia Pro Témpore de la Alianza del Pacífico",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjRmSjZuQzFyNTZVNkpFNHNiOG9fMUI2LXdySkVkTl9JU0tUWHZkR2d5SnRKY3p5dDdKUTZBNXc5cDhrN3ZPTW01V0d3bmlSVnUySFRZTjV4WlpwWENSZkh0TW9QZTVSeEJCRnNEY19WazY4eUpHajdDZUNJOE5VLTFoRTNUMDFZa2JMbS1zRTMtQlRqLXhrUHZFYlRNdjF3UWEwZHZvQ3ZoZklZNlZvSW1oRDhFSVo4OTVYZjBaZXNvdw?oc=5",
+   "date": "2026-12-08T00:10:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -685,6 +728,17 @@
    "next": null
   },
   {
+   "id": "cc4218ecf728",
+   "title": "Keiko Fujimori reconoce que las facultades legislativas son insuficientes",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUx2VkRpci03c3MtYTVyU0Q4a2F5eTdwSU10bkNXZGpjVnNCYnhmeWFGWjhjdUU5QlV1Rnh2aVktZ1ZaalhnbjFWUlJGN1hKVW10VE9rMV90STVfRmhGOGhQYldkWlBxeVBOYzhWUTZwb3ZVWHBVaFBzWmpqZE1XZklYVVVIcWdfMDRvbVlwNXlXbGpxaTVBSUJ6Q1RrN1BjVzJpUHVzaFF0Z0NPaHB5SHNTQlVwQQ?oc=5",
+   "date": "2026-12-05T11:46:40+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "7745319247be",
    "title": "Keiko Fujimori lidera todos los resultados a boca...",
    "excerpt": "",
@@ -787,9 +841,9 @@
    "id": "1d530d853f23",
    "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
    "excerpt": "",
-   "source": "notiperú",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOUlIaVFZZUptRVRWYVluX2RfX3RhT1pUcjZfd2ZCdldyNzY5VzlQNXdmYUpwbzRmZzFrRkRnbDV4QWdmQ0dkNnVJTWFQTHJWR2RTM2tYcHBfNWc5M2k2eDdzV1IwUkxRZ0toajdUb1lfeGlrY2xDc1d4VnlRaGczZEVNRGtTSzZVREQyQldEREM5X09oS2hpTUQzdEpzc180NE9VWGFuSWVKMmROWGk0azF4NkFVT1gyM3VOTk5tcEVkVU9pODAtOGhWNFQ5MUo3SVhCcnc5dw?oc=5",
-   "date": "2026-12-04T23:03:31+00:00",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXV1QzV2bF9qOUthYk9PUGw5eFBGSEoyWlFwWHhHWUpRcUJkdnZDalZDRF9jTzUteWlOa2xDNjhvbEh6MWFvSkFqVHBFcnBXMkticnBRbEN2bks4SWtNSjRDLXFHLTFGYTFuY3JQTkxLWl9nLWtvdzNGVUVHV1JFeE5ncFhRc3NfY0ZuYy1SRGlRbHktQkx0WHV3S1Zjc3dSbkY4cnJzQXp2MUtWcmMxTG16OTZlZG0wazdsS0trWQ?oc=5",
+   "date": "2026-12-04T23:04:00+00:00",
    "state": "posando",
    "place": {
     "name": "Palacio de Gobierno",
@@ -917,28 +971,6 @@
    "source": "Exitosa Noticias",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMVdNTjJFamRJUnNGUXljdDZFTk1rUDRsSHBrR1hzV0NFYkdFQUVIeUpGOXVPUDVPSG5fNDRuN3VJOEQ4VndvNkdtTk5WMDR3cTZVUWd2QWNmOWFhbWY2ZHoxUGlMajAzZU5qNVJ6MEtvNjdFOUQ1MGI1aERfcFY3X0gtZGlZcFhMdmVqaEVOcDF6T1YwLTVsU1NsV1BMcUZfbzI1SkhJTTBsNWlYcnMzYTE5TGhHNE5vOFB1N0tNSEdDY3VaZjFqVC03cFcwMHY1MDBnR3ctVkc?oc=5",
    "date": "2026-12-04T16:22:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e00e8178e317",
-   "title": "Presidenta Fujimori a la PNP: \"Cuentan con mi respaldo y con el respaldo de mi Gobierno\"",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRE80NWhzM05DR00ybjhIaFZBZE1nQTF6SGl5UEQwM0t0S2FtbGd0S1hJeUtCanZrZ0YyN0FYRExwZUJteGJPbk9hNTVhVGl6S3Bac3JkZTI1b1F5d1V2X1p1R09YQUpMSGcxekZNTlVubzcwaGxsNTNMN0Q5V0l6M1dZN0VvNFpjSjhvZ2tPaC01aGhEdlk1ZU5TNWpNczJUUTJqcThDNEpHQUVhcGladnRvdmZrYWs?oc=5",
-   "date": "2026-12-04T16:22:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a9201cb4a8f2",
-   "title": "Discurso de Keiko Fujimori en la ceremonia por el 38.° aniversario de la Policía Nacional del Perú",
-   "excerpt": "",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWUE4b3ZtZWpRa0lkWVpCUzZlaVA0M3hhWU1INVI1cXd1MEIwRnQ3VXN4MlZTTElydUk1eElybzVyREpVZjkxdVRRd2I3ZzZablB4M3JaYWRUNGV3Mk9nVVEzOXpQdVlHZGxiV3BXZHNEbmRSMEEtcllLQ0xDeGV0bVdvQVNHZFphaHQwZ0xKdUJhdDZEdlFqWGhpTVBYWUlRemtPd3l6V0hfaUxUYVVxQkZUcVRBMjlvY3lmLU1RajA2MkhpZkVkSEp3Zjd1UWMyYjFEaTBPR0I?oc=5",
-   "date": "2026-12-04T16:11:31+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1129,6 +1161,7 @@
   "huaycan, distrito de ate, peru": null,
   "escuela de suboficiales de la pnp \"heroe nacional capitan pnp alipio ponce vasquez\", puente piedra, peru": null,
   "distrito de mollepata, provincia de anta, region cusco, peru": null,
-  "distrito de mollepata, region cusco, peru": null
+  "distrito de mollepata, region cusco, peru": null,
+  "distrito de santiago, region cusco, peru": null
  }
 }
