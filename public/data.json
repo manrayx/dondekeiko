@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:38:26.087431+00:00",
+ "generated_at": "2026-12-09T19:00:12.615971+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -108,11 +108,11 @@
  "next": null,
  "counts_7d": {
   "transmitiendo": 1,
-  "entrevista": 1,
+  "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 3,
-  "posando": 55
+  "triste": 2,
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -241,6 +241,50 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "7dcc78abe00d",
+   "title": "Keiko Fujimori: el Estado no puede responder de forma fragmentada ante minería ilegal",
+   "excerpt": "",
+   "source": "Diario Ahora",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT1V3U2I5ekZkX2xlcDJPY0Z4dmRpSE1KM3F5OTEwcnRvQU14OFZ2MGRacnNJOEs5N2hVcHJtRmV2dDlqZjlQRm5lUk5zTWYzX2tLV2YzZ3l1T2xKTVA5R0p0S08xWFdsRko0UTdFZC00WWpQWEJNLTJCRWJJVERVMlpna1VpZmc2WGc?oc=5",
+   "date": "2026-12-09T18:52:20+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "6528d879420c",
+   "title": "Keiko Fujimori diferenció al minero que busca la formalización del que delinque y prometió “vamos a enfrentar esas amenazas y derrotarlas”",
+   "excerpt": "La mandataria peruana pronunció estas palabras durante la ceremonia por el 202.º aniversario de la batalla de Ayacucho, donde también llamó a distinguir entre mineros que buscan formalizarse y quienes…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/09/keiko-fujimori-en-el-dia-del-ejercito-el-enemigo-interno-que-enfrentamos-no-usa-uniforme-pero-esta-organizado-tiene-armas/",
+   "date": "2026-12-09T18:46:22+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "729bb41cc817",
+   "title": "Presidenta Fujimori: “Valoramos tener a un Ejército presente cuando los peruanos más lo necesitan”",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYUw0eWlhZG5FUlZGeDVoamJCUW5famtLNEV4V2FyT1h2Q3p4cE9wVTFVQjY1UUhhZEZFUXNwdjMtZXl5WGN3R1J2Ykk0a0JtM1NUb3g1UEtqelBrWlVVUWlHYmNpMnY2SEM4YlhuREpQR3ItWFNlTGxoMVFtU0MwNmdHcEdaWWZONFFkTU9CblAwSE1aQ2V4RnBGSWJwYkdocngtSmV1T2MwWWZXTjd3STd6d0h1LW81ejQtbGVHZXJZSEpaSW5ZRUZhQQ?oc=5",
+   "date": "2026-12-09T18:45:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "2b7e77f7c79f",
+   "title": "Presidenta Fujimori afirma que el Estado protegerá a mineros que buscan formalizarse",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkFRblpIRjNabGQta2piSzVrNE0xdGlhOXV4a2czRklYcWJuVk0wUGN6NzNkVlJpM2FXRXRLc1IzNjBURm9XeXFhQ0k0YWxJdE1sV3FZYTVPMjM2SHg0NEVGbFd6ajN1VUgyUWdXaElONmFuRDRUaDNJM3lrV3FEUUc3ams4M1VaR1FiNnEtVlFNLXl5OVF0ckYtR0U3Z1JPTlNSOFBXM2NIX3BCeFphQ1NvTlpnRzFYOGpjNVRuTGpYQQ?oc=5",
+   "date": "2026-12-09T18:45:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6504f68825d1",
    "title": "Presidenta Keiko Fujimori participa en ceremonia por aniversario de la batalla de Ayacucho y Día del Ejército del Perú",
    "excerpt": "",
@@ -307,6 +351,17 @@
    "next": null
   },
   {
+   "id": "8535f27e8884",
+   "title": "Keiko Fujimori pide diferenciar a mineros que buscan formalizarse de quienes delinquen: los detalles",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOQy1zMkVTSE5PbmhVamo4WjhTUm9aRlJkd0JzSTlvV3pScmxobG1tSkZIRTlzZElhZ0ZZVU45Yzk1YkxJbHhyM0pOME85dWxWZkRVTFF4cTR0c183bk5JQWZIWkpmZE9UdFNRQXAxZmFjOTFvYUU4dlM3cnR2T2hoX2FVdU5udG9YS3hwZGFXYmh6Y3AtNkYxT3hoMnJUN2gxdEpwcHVtRGRnenZURFlmWWxtWExlYnAzdFRLdTNQZnBaX0RHaDUwU0ZhQ2dHemltU2hzbEhULTdiZC1McThtSmdDRFhBY1hzVEpUVEtYaFRZejFvcGtpTUxiOVhiWXl1bWVRZDZMVENQd1pUOVNuR2s0dw?oc=5",
+   "date": "2026-12-09T17:10:35+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "d096f27dbe8f",
    "title": "Keiko Fujimori lanza advertencia contra la minería ilegal: “El enemigo no tiene bandera ni usa uniforme”",
    "excerpt": "",
@@ -321,9 +376,9 @@
    "id": "b88a13d47a49",
    "title": "Keiko Fujimori en el Día del Ejército: \"El enemigo interno que enfrentamos no usa uniforme, pero está organizado, tiene armas\"",
    "excerpt": "La mandataria peruana pronunció estas palabras durante la ceremonia por el 202.º aniversario de la batalla de Ayacucho, donde también llamó a distinguir entre mineros que buscan formalizarse y quienes…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/09/keiko-fujimori-en-el-dia-del-ejercito-el-enemigo-interno-que-enfrentamos-no-usa-uniforme-pero-esta-organizado-tiene-armas/",
-   "date": "2026-12-09T17:03:38+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVGR1Vi1INVBsdlhRaEdSZTctWU0xeDY2b0JLNzdldm5mZmNYLVhUUHZ2dmE3MXFHc1JzdE95NEMtQWRnRk9pUWVCeXJnYlhoZm9FMWJkaVNsWVBDNDVXQmtwT0F5WllTREFDRW5ySmlUakpWVXNORUdCNGVfVlI4a2tyNWsxcUk3cHRBb2RHOFprY0ptT2JvX3MxWERKcFJPWkMtdXA1VFFIZXRYNjh2SG9TNGs4NUs3QzhtMTZfYmM5b2wwMWo0RkdaV2xUUEtuREJQdXB6RmcwaHl0VEowcGNlbUF4eWxnNHJVaXNwU1hqdUpm0gGPAkFVX3lxTE9NSC1iSmlmZjlNTTdFYzdYUnBsUDFOWVJlcHpPbENxOHhqczBQZ1Rla1NYTTlQbEc0bTdWRVZsZUYtcWJURWFCRFIwdElPTWhid3ZtRDZncGF0Sld2NjdoMzlERlpYbVNDSjlVaGZNeFEzNTB2YXZQbjJRakM5LVFRYVhHN3dRaDFUWVhpelNpN3VPaFgzTWVIM3oyOEZiOWFuRXhkdTZYeEtGUTJsYVNNTExxeGNNX3RrTWRYbUpkdmJ0Zmo3eVFzMnRFUXBWdDc0OE9tXy1LTUMyd2tJQU5fcUFrSFphcTQydWhzRVR6ZDdxb0xOa2xLTE8xTndKM0Jsdlk4eGVENzctQndzSnc?oc=5",
+   "date": "2026-12-09T17:03:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -640,8 +695,8 @@
    "id": "b35cb16c656b",
    "title": "Presidenta Fujimori convoca a Carlos Espá a Palacio (VIDEO)",
    "excerpt": "",
-   "source": "Perú 21",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmtXUHRDS3FaVXdGNHc3ZEt2djluaUxIcTl2SWpyeWpFWHpWRW1wT1lnQ0M1cTJ6eFVOeW00RmVxR1JPMFFxUlhlY0hBNS02UjFzenRsZkxmQlJVa2hhY1pLZ3MtNUc5c25EdDJnZWg2NTR0dnNfeFpJQzNzV3dLUjUwbDlNTjZ3cnkzQmhhR000UGxja2lPX1QzVloxWlFjRHVlLVlVTEQ?oc=5",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3ptc3V4MHFiTm0xLXFEQko1dUpTVk5KVlBnUk9CcDB1SEpBMjN0MmtJeWlpNG9Sbll6R1Z4TDhDUDZ5ZkNqTVBreXlVdWVicU9UNVhhN0lpMmszRW9oV3ZzTmhmQXI1anFTcXJrVUNjcVo1V3h6SkwxczJhLVBwYWw2ZURfOGxXMXJnMU1KVFlfcVdrWWVpREhDRkVvbWtYVmxIaHVwaEJIVnhkTkE?oc=5",
    "date": "2026-12-08T02:35:45+00:00",
    "state": "posando",
    "place": null,
@@ -849,73 +904,6 @@
    "date": "2026-12-06T04:12:03+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "9cf3f7273bbe",
-   "title": "Fernando García señala que Carlos Espá ya no cuenta con el respaldo del fujimorismo",
-   "excerpt": "El diputado afirmó que conversó con un representante de Fuerza Popular para pedirle que sugiriera a Keiko Fujimori la salida del canciller. También cuestionó su desempeño por los problemas en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/05/fernando-garcia-senala-que-carlos-espa-ya-no-cuenta-con-el-respaldo-del-fujimorismo-hnews-220510",
-   "date": "2026-12-06T03:24:37+00:00",
-   "state": "entrevista",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "37100313308f",
-   "title": "Presidenta Keiko Fujimori supervisa nuevo Hospital Antonio Lorena de Cusco que beneficiará a más de dos millones de personas",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZzlwM0kxOEE4TDhFWWpjZGNUUWFBbGVvcjI3Z003U1lXbXFJX29ySGJ4LUxScnVIWHl6UkRQVFNsWVFfSklJNzBUMHE0Vlh6QVRsYnVXM0NHYjVQdHVsRXducFdWSTR2OFJVRkxZanUtVDNTalBHdnpyTnV0SGpkemk2TXBfLUI2dm1YQkFrLTNVVlVNcnFrX1RWbC1PRXNDVmZfaDBTUUhKaFBqamRtZnJoTmQ0SktVakxEckM4LW9TMWhkVG5pb2U5bXB3LWdRVUJTX3ZjbDZrSC1yQzdqeUJsWVF4bXAyRzA4eA?oc=5",
-   "date": "2026-12-06T01:52:12+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "18ec7dd8c38d",
-   "title": "Keiko Fujimori invita a nuevas autoridades a...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXhnSHNIVml6eDM0QkhZWVdQT3BLT3RwTDd1cUtVYVJOSnFkZlA5ZFpfM3A3c2JsSWxxM0RSTUlzRVVhNXdHT3pJUmNXRnNWYVZYZkhRWm10bUdOaHJWM3NobHJlYnlSZ3dDdXp5dWV3MF9YQ1JyRnFWSHZVZDB0UFplcDZadnpQZEN4OV9QYVUyb2FrcGgtUW5kOTM1OTJO0gGmAUFVX3lxTE1CcjZac1l3Z0FRUHJ3WHBJTFFFNE81WDI3VGpRX1lNdVd2a2xQbGw0dVl3WGR5QXBuTXZ3QjZnTVZLZHZ4cGNldXo5NjRRb0pTWWNDTmRhQ1Jnc2tKaVJ0cDMwaVRYNlJvZTNkalRDTlhmRUJHT0xWWW9ILXhCUzFHWkNyVXlaWDRsbUVsY3JmaUY4dmpQaTdDTUZlX1BONGxzUGxWd1E?oc=5",
-   "date": "2026-12-05T23:07:35+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "be42fb91fdb5",
-   "title": "Keiko Fujimori en Cusco: \"Cuando se habla de masificación del gas, eso no tiene tinte político\"",
-   "excerpt": "",
-   "source": "Diario Altavoz",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZkVXRC1VYlBhbHg0bVhkT1hmRGlvQ3J6bTdEOVhEdGthQTJSa2hhaFVVclhLUHY5eWR1bkVLYUc2Z2dRVWdJcGtRT2F1YVc0NUNDdlRYTGgwNGlpTzRYdkFIU0JIYUpfM0ZGM1lBblVlVlJmWTllOHBXOVFLYWdtZWs0Q3Q2NTh6REJWbXhweTA2b1hrWXlKdEFOOVhIb0M3ak1oMUdGWUo1U2xiaHVwYi1UOF9JZ29XbjZZVA?oc=5",
-   "date": "2026-12-05T20:22:22+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Cusco",
-    "lat": -13.532,
-    "lng": -71.967,
-    "abroad": false,
-    "city": "Cusco"
-   },
-   "next": null
-  },
-  {
-   "id": "5b00f3fb88fb",
-   "title": "Ernesto Zunini cuestiona al Gobierno de Fujimori por blindar al ministro de Vivienda ante nuevas inundaciones en Piura",
-   "excerpt": "El diputado advirtió que las emergencias ya afectan a otros asentamientos humanos, además de Ignacio Merino y El Chilcal. También cuestionó los resultados de los recursos destinados a atender las…",
-   "source": "La República",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTkk0VUIzdG85ZllLS1JHUU5SeEpuajUzNFU3X3FvcktXdDV4eWFkZU90TW1uaGxEd05fSHZ0UVpYUGN0NFhVemdVS3VSZjNIZUE2d2hfbE51ckU2LXdQc2FtR0ZuSHZrT0JPM2Q1R0xvaE9EZE5DVDFwTkc2TjZjVUFhTThlV2ZMTHVYOC1nSE02TzlPdXhCSExvY0ZkUXhLMWZuTHUtRnMxLWJDa19LdTlTRGVDSFRhaHF4X0oxTjdHVWd3Yk83S25sT09XcWp4YzkwNGFXWm5GOXIwMWRaNE1pbVFCMEt6akdvY05ndWI1OVBWamZfTkpwYVU4c0xqakFmUtIBigJBVV95cUxNR2o1ODJiWE04Um5MVzJnNXMxcjJYeU1UOE52RV9sUHlMMWtKU1pwQm9wZ2ROZUFxUVYwS0REakZmQkRDTmZ5d1l6R3BZZmtwd0NoWV81Tkc2T1dkOWoxdFMwRk1BN3ZwZXFwZXBGVlNSZncyTXdoZEVQdDFUbk56MFRNZkhwUHJ1bzNYOVJrWkQxQVRRSm53eWl2bmx0V3ota1NTcmpXQURiYjVvZTQtZS04cGtxcHBWci1oeTFPSEc5UmN0NDJTOEhyMDloOEoyUFFvOUY4YW1kNFU4OUd4T25kUGhHaXVNYXBld1hKeWFSRmZEVXg1bzQyUkYzX1hvQlhGRWd6TENldw?oc=5",
-   "date": "2026-12-05T19:48:39+00:00",
-   "state": "triste",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
