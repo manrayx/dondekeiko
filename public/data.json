@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:42:52.733693+00:00",
+ "generated_at": "2026-12-09T01:07:50.808816+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -258,6 +258,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "7f403bee1e53",
+   "title": "Francis Allison aceptaría ser ministro de Keiko Fujimori y revela que sus opciones son Vivienda o Interior",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVk9mRnNXOUFsQi0zUUVsZU14R2k4dm5yRWltRGN1Y0Zua0tmWTRobnlNSXpXQlVfUkNqVjVKLThBeXh3OG1CUEF3UFlCWklzRVk4SXlIZTJScnJ0WGk5U2JLN3pkVkQ4T0ZiUWhLQV9EUDJWTFdGSjBSem1IWW5BQXVEZ09jRTNWTHdMUjFZVi1DcWpCc2ZGa19ZY3c4NmJIeURIRHNLbEJmUm9DYzd5YkdFaXc4WHdLZTd3UDIwUTNROUlXMHFabG9pdGZzMGZTZUtVNFc0NkdhTnUtdGdRY29SeGJ4UThqajlNeHZ2QUNEZnFqTlNBaw?oc=5",
+   "date": "2026-12-08T23:38:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e45e974f9fdb",
    "title": "Exjefe del INEI denuncia que Gobierno de Fujimori lo presionó para modificar cifras de homicidio: “Me siento vulnerado por la PCM”",
    "excerpt": "Gaspar Morán reveló que, tras el 28 de julio, el excomandante general de la PNP Óscar Arriola planteó bajar la tasa de homicidios de 10,7 a 7 pese a las…",
@@ -415,8 +426,8 @@
    "id": "b35cb16c656b",
    "title": "Presidenta Fujimori convoca a Carlos Espá a Palacio (VIDEO)",
    "excerpt": "",
-   "source": "Perú 21",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmtXUHRDS3FaVXdGNHc3ZEt2djluaUxIcTl2SWpyeWpFWHpWRW1wT1lnQ0M1cTJ6eFVOeW00RmVxR1JPMFFxUlhlY0hBNS02UjFzenRsZkxmQlJVa2hhY1pLZ3MtNUc5c25EdDJnZWg2NTR0dnNfeFpJQzNzV3dLUjUwbDlNTjZ3cnkzQmhhR000UGxja2lPX1QzVloxWlFjRHVlLVlVTEQ?oc=5",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3ptc3V4MHFiTm0xLXFEQko1dUpTVk5KVlBnUk9CcDB1SEpBMjN0MmtJeWlpNG9Sbll6R1Z4TDhDUDZ5ZkNqTVBreXlVdWVicU9UNVhhN0lpMmszRW9oV3ZzTmhmQXI1anFTcXJrVUNjcVo1V3h6SkwxczJhLVBwYWw2ZURfOGxXMXJnMU1KVFlfcVdrWWVpREhDRkVvbWtYVmxIaHVwaEJIVnhkTkE?oc=5",
    "date": "2026-12-08T02:35:45+00:00",
    "state": "posando",
    "place": null,
@@ -938,17 +949,6 @@
    "source": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOYllpZkZuOTROVC1fSXU1TThxNk5KbUtGOVNueVlmaFB6c0wtRVNyZl95WExLVDNLXzJTNEZ5NWNTMjBqem9mamUxLVBUWkpyZ29ldWg0TVRfZGY5N2I3dkhyMXlnc0xMTHhjVVlRVVp3OHh5WmNocm16ZmwwajcxLVM3MTNSOURIYWVoVkhubHpTejA5VHlpSmdfc3ptd0dySC10WWZ3c1l2b195cFhfSmpMNGU4d28tNERmN2FyWDhyLUhRWC1uN3hvbXFOOHhDTXM5RV9TWWNfc205UG5rQW1yaDJtSU9hY210S3NQTXJuOGRTZlZ0MDhjWXJKd18xang0MA?oc=5",
    "date": "2026-12-05T12:36:58+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "cc4218ecf728",
-   "title": "Keiko Fujimori reconoce que las facultades legislativas son insuficientes",
-   "excerpt": "",
-   "source": "DIARIO VIRAL",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUx2VkRpci03c3MtYTVyU0Q4a2F5eTdwSU10bkNXZGpjVnNCYnhmeWFGWjhjdUU5QlV1Rnh2aVktZ1ZaalhnbjFWUlJGN1hKVW10VE9rMV90STVfRmhGOGhQYldkWlBxeVBOYzhWUTZwb3ZVWHBVaFBzWmpqZE1XZklYVVVIcWdfMDRvbVlwNXlXbGpxaTVBSUJ6Q1RrN1BjVzJpUHVzaFF0Z0NPaHB5SHNTQlVwQQ?oc=5",
-   "date": "2026-12-05T11:46:40+00:00",
    "state": "posando",
    "place": null,
    "next": null
