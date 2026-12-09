@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:07:36.991902+00:00",
+ "generated_at": "2026-12-09T16:50:43.117261+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -240,6 +240,28 @@
  "agenda_minutes_7d": 361,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "ecd95323a6c7",
+   "title": "Keiko Fujimori: “Al que utiliza la actividad minera para delinquir, el Estado debe enfrentarlo con toda la fuerza de la ley”",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU3doWE81UmNmMDlVTDRZN1VVMTdfeXMyMFZxU3U2X29iQnNET3MzNHE4N3ZfN1lMUXJsTlBHV2NMR1ZBSjZNNlFwSHVKNUd6RXRtakVVcVhwVFpiVUVublVxNmRMWTBLaU5tbVJfT0pobkdqcWoyd3BmVlNEb2hVV0JQRUd6cWt0MndsY3dCRW53UUhWTjJZbFFoWEZ2d2dGMkJjZ3BoaHdSVGdBRHlmb05sallGc0FnRVBGTzhWalBfaXk0T3dv?oc=5",
+   "date": "2026-12-09T16:33:13+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f875ee03b473",
+   "title": "Keiko Fujimori en aniversario por batalla de Ayacucho: \"Enfrentamos nuevas y complejas amenazas\"",
+   "excerpt": "",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHdtQ3N1RS1SX19uZnBaaS0yMGd5ZV8ydmRZN1lyQTJsZFNoLXZ0RUgtN1k0UjNjZWw2LXBlRW1iaEx5bWJSaUh1eGk5SDhWcTFMc2dKd2VkZkdnYVlBZFdrcHVjYWFQX01IZFBtWGVSdmJZM1hvQ2ZGLUhGU0dzTGowVEFoeUZadm1FSVBEY3dzZ1NFME1XS1hhdi1PRlBodVdvRnNzUGhzSmwzM3ZOZVg1YVZtc19EWm5XM2ZKWHF6ckI2U2c?oc=5",
+   "date": "2026-12-09T16:08:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "e6b28cf1c179",
    "title": "Presidenta Fujimori participa en ceremonia por 202.º aniversario de batalla de Ayacucho [en vivo]",
@@ -801,9 +823,9 @@
    "id": "c2f3d93afa44",
    "title": "Presidenta Keiko Fujimori visita nuevo Hospital Antonio Lorena de Cusco",
    "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2FRek5YSGN5d3dJcDdLZjZlWTZMTUlzVHFxdHJmR3p5b1Q2X3pGSDNPN1V2emVKZDRocW1DNlpVUEdxR3RucmNmZVhucnh0S3JwMW51bUVORFdLNFFDX1RFSHJlZGZaR2hKa0R0OXlDRngyRHBTOFN0blMtamRTeTJEYThYOG1xbVUtaWlSU1UwM1ViTGxnQVZWbHkyRF9PS0ZzQnlWOFp6RlU?oc=5",
-   "date": "2026-12-05T19:34:00+00:00",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVJNNEJWMXhxRm02QmstR3F3X3dzYXZDaDB0a3lEQjhsTnJ4ZS1wVVR4UUViTFRsOTRvX29XdHRWdngyS1BZRjUydXQ2dkFJVXZYOVNCY3A3RVI2elpCOTd4WFBUdWswNHd2S1oybzZzaElYUExrdDMyenRkY0xvSzJ1NVhVUzZITGNjNFRGMEROcy1YT21CTzFFeVJrckZ0dXVfS2JOUUY4YVNtNUZRS3ctU1ZqUQ?oc=5",
+   "date": "2026-12-05T19:21:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -906,28 +928,6 @@
     "abroad": false,
     "city": "Cusco"
    },
-   "next": null
-  },
-  {
-   "id": "ca712fcf09f6",
-   "title": "Keiko Fujimori llama a trabajar con autoridades regionales sin distinciones políticas",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1Rnb2NVUVdIeERvcUpJa0tqZW9iXy11UFRwckdpV2dzT01oeEhLY3FDeS1LOFFIN2tYZEozMDRpaUgwbEVQVmJHMmV1QlBNYzMxSVBaVUdKTXExZ1VsQlZfZnA3YXhBbzJkTHBpZEppMElJUnYxRnhJdWFmdUc2dkZFZGJ0bXVvc0ljbG8tX2prby1NWGZzWmJBLXQwN1NwMzFJVVg4V3UtTHNGc251VzI4Zk1hS19vOU50VVljWno4Y3lLUVHSAdoBQVVfeXFMUEZvQldnMGJ4SjVlckRHMC1weE1Va0kwdDFkY1RRdlh4SmJBblZoNTktWklENHEwU3lHOUJXTnU0SUY4OW9yUm9pNk5iUUo4MnIyWUUwRVI1SWZnbEdITWtuQjhqZWxmYWxxbTlBV0xISjF5VHQydHNveEJMekpHZXVrdXd0ZVNJNWxiV3Rjam1PaWphWDlfTEVJZDRQQ0ZVbkJveXBUY2JPWTZxWDhCQnU1RGlIRWc4cFRUNXdvY0g1eURDRzlReldEMjBZcDg3VnZHMXA3cmx5aHc?oc=5",
-   "date": "2026-12-05T17:49:40+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b1219e48ebb1",
-   "title": "Keiko Fujimori invitó a nuevas autoridades electas de Cusco a trabajar en beneficio de su región",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ3FLdnFTMkVXYWlFRXl5b2JkbXpiNnYxNjVkSExIVXFsMk9SaFVRa054T1BUd2YtM1pjbWY3N2Z0SmtkQkw5NzRkeHNSSDNNNC1haTRoTy03UDJRNTlmdXozUk1LNk5xN0NVdUtLaUo2eDF4YldaX2l2eEE1T1JabTZFampRSWMzTU53Unp3S19hMnkzRXZhTTc4dzhsZzI5aDg5Wk5SbHFzdHFNTF95Rjd0ams2QUpsZWtENExUeTV2S2dzTlMwYXFEc18ya19odXFHR1NsVzlYTTFCTEE?oc=5",
-   "date": "2026-12-05T17:45:30+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
