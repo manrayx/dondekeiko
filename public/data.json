@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T04:42:35.027763+00:00",
+ "generated_at": "2026-12-09T05:04:06.397389+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -235,26 +235,9 @@
     "abroad": false,
     "approx": true
    }
-  },
-  {
-   "start": "2026-12-01T14:50:00-05:00",
-   "end": "2026-12-01T15:15:00-05:00",
-   "minutes": 25,
-   "subject": "Supervisa el funcionamiento de talleres especializados de Educación para el Trabajo, instalados por el actual Gobierno.",
-   "lugar": "Institución Educativa Emblemática N° 6049 Ricardo Palma, Surquillo",
-   "state": "posando",
-   "place": {
-    "name": "Institución Educativa Emblemática N° 6049 Ricardo Palma",
-    "full": "Institución Educativa Emblemática N° 6049 Ricardo Palma, Surquillo",
-    "city": null,
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "approx": true
-   }
   }
  ],
- "agenda_minutes_7d": 386,
+ "agenda_minutes_7d": 361,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
