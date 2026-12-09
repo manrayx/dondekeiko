@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:25:36.673649+00:00",
+ "generated_at": "2026-12-09T20:46:55.780011+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -241,6 +241,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "b3ffe085d503",
+   "title": "Encuesta IPSOS: 60% rechaza la gestión de Keiko Fujimori para enfrentar el fenómeno El Niño",
+   "excerpt": "El rechazo es mayor en el interior del país, alcanzando el 61%, y se distribuye en diversas regiones: 56% en el norte, 70% en el centro y 60% en el…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/09/encuesta-ipsos-60-rechaza-la-gestion-de-keiko-fujimori-para-enfrentar-el-fenomeno-el-nino-hnews-374094",
+   "date": "2026-12-09T20:42:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "a96a54c17a3e",
+   "title": "Keiko Fujimori: “El Estado no puede responder de manera fragmentada” ante la minería ilegal",
+   "excerpt": "Las organizaciones criminales vinculadas a la minería ilegal representan una de las amenazas más preocupantes para la seguridad del país, advirtió la presidenta Keiko Fujimori durante su discurso por el…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/keiko-fujimori-el-estado-no-puede-responder-de-manera-fragmentada-ante-la-mineria-ilegal-reinfo-noticia/",
+   "date": "2026-12-09T20:30:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "729bb41cc817",
    "title": "Presidenta Fujimori: “Valoramos tener a un Ejército presente cuando los peruanos más lo necesitan”",
    "excerpt": "",
@@ -269,17 +291,6 @@
    "source": "DIARIO VIRAL",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVmo5NFVVenBsN1NxZGRaaFpOZ2FKLUU0YllNS3F5SXU1clVWc0xzdEZ2WnFOSlBPVV8weVNOUUVsRVl6ZWpzYThkSHF2YzJEdEE3MG43WTA1a250UnBGdFZKUGhPOHBVWDc3Vzk4bHlZN05sUndfdHdoeUhVVEZfNnZQeWpwckE5dFQxYXpCT1MyU3hkUUVOMTg5elhKYk9zdUJ6eEVmdmNFMjdreHZ0N3dteDgxTnZEYVVSN25NUmQ?oc=5",
    "date": "2026-12-09T19:05:50+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8e44b6a65b28",
-   "title": "Presidenta Keiko Fujimori se dirige a la actividad minera que busca formalizarse: \"El Estado debe protegerlo\"",
-   "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkFsYUN4T3dsQzI3WEdERjRCUXdqMzZfV2E4aEFOdnRJTFNXMnpNS3hnWGNRSGtZMVpaVElYZWhDSC1EOUowTmI2TWVMNlNSZVB2OEtlNmFrS09DSElKeHNSZVdka0FZTnpURlRjSHZCNUJBNzdReV9ZMUY1dnc4dFNIWXMwMVZFTzQ2NFIxeWVjcEFlSnB1RXZUUVBHYVRjelVYdlItZ21jd2pwMlZ5YkVwc2UwdzhjVUJ5X0FEUVNtLXk0QjhpNWRiVGxhODZIemFDRUFpSQ?oc=5",
-   "date": "2026-12-09T18:58:11+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -329,6 +340,17 @@
    "next": null
   },
   {
+   "id": "8e44b6a65b28",
+   "title": "Presidenta Keiko Fujimori se dirige a la actividad minera que busca formalizarse: \"El Estado debe protegerlo\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUWN0dWRnU1JYYndWM21HcDFndUhCNmRHR3VfVDA1ckNmY2xUX292MDU2ZE9pYTNYVlg5VjJvVDdlQldvQVp0UlBzRE9VZElXMlhzd3A4bF9vOVFaOFo3VGJXcjNxRkZmMFdHMGpxeWZFZGp1dEVPWUU3TmJTMTJCbXVpWnJhT1BRU1pUM2V1TzU3MmhtRjZwZTRCWWdfd1pjOGN6VF82U1l1U2k1dExUbGpOWVJtSXRxbXlfTV8zRmJoZXZ6eDQ1aEh0LXNSMlNFOERzSUx0SXI1QQ?oc=5",
+   "date": "2026-12-09T18:35:53+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6504f68825d1",
    "title": "Presidenta Keiko Fujimori participa en ceremonia por aniversario de la batalla de Ayacucho y Día del Ejército del Perú",
    "excerpt": "",
@@ -340,12 +362,12 @@
    "next": null
   },
   {
-   "id": "a96a54c17a3e",
-   "title": "Keiko Fujimori: “El Estado no puede responder de manera fragmentada” ante la minería ilegal",
-   "excerpt": "Las organizaciones criminales vinculadas a la minería ilegal representan una de las amenazas más preocupantes para la seguridad del país, advirtió la presidenta Keiko Fujimori durante su discurso por el…",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/keiko-fujimori-el-estado-no-puede-responder-de-manera-fragmentada-ante-la-mineria-ilegal-reinfo-noticia/",
-   "date": "2026-12-09T18:12:27+00:00",
+   "id": "d0b8cb3e78f1",
+   "title": "Mundial, Keiko Fujimori y Bad Bunny destacan entre lo más buscado en Google Perú durante 2026",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNM1ZQV0x3aklyanVfU1FIanpBZFVPUml6dnlCRUJXY1FSajhod0xTMU5zaEtVeF92OC1CTVA0blhNZDRGei1MZTA5SXhSd05OenlsaG1DdGZ1Q1JrU3VNTXlyU1NCRDFzLUZXQURKRWRZU2lmM3Z0Wm5tRkFBLVA2M2R6Q3pLRE5CTW1ZTjNwcTVtVUFLLVFmQ2RELUE3cF9QVWVmQmw0SThPWHQ3bnNITnNkOVlSVHc2NGJYMFp5YkFRQWFmT0JnZ0E5UzlzRjFuczg5YTUycTdCWEJOd3RxOUJJVXhWdVBFZDl4SGRra3FBYnZxeV9qeENVc2t5T1U?oc=5",
+   "date": "2026-12-09T18:13:09+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -761,8 +783,8 @@
    "id": "b35cb16c656b",
    "title": "Presidenta Fujimori convoca a Carlos Espá a Palacio (VIDEO)",
    "excerpt": "",
-   "source": "Perú 21",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmtXUHRDS3FaVXdGNHc3ZEt2djluaUxIcTl2SWpyeWpFWHpWRW1wT1lnQ0M1cTJ6eFVOeW00RmVxR1JPMFFxUlhlY0hBNS02UjFzenRsZkxmQlJVa2hhY1pLZ3MtNUc5c25EdDJnZWg2NTR0dnNfeFpJQzNzV3dLUjUwbDlNTjZ3cnkzQmhhR000UGxja2lPX1QzVloxWlFjRHVlLVlVTEQ?oc=5",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3ptc3V4MHFiTm0xLXFEQko1dUpTVk5KVlBnUk9CcDB1SEpBMjN0MmtJeWlpNG9Sbll6R1Z4TDhDUDZ5ZkNqTVBreXlVdWVicU9UNVhhN0lpMmszRW9oV3ZzTmhmQXI1anFTcXJrVUNjcVo1V3h6SkwxczJhLVBwYWw2ZURfOGxXMXJnMU1KVFlfcVdrWWVpREhDRkVvbWtYVmxIaHVwaEJIVnhkTkE?oc=5",
    "date": "2026-12-08T02:35:45+00:00",
    "state": "posando",
    "place": null,
@@ -880,28 +902,6 @@
    "source": "El Comercio Perú",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVZMUi1YN0NKc09ya1pTbTAwUDZ1eEdIZExfTFgyMlQyZmdGQmUyRGtYWFV2YTFNSjVyOXJZTWVPOTdYeXhzbEtuTkZBV3FtdjJFSHlqRXI0bXFlZTUtSFo4Sm9UaTZ0ZlBoVTRfRldZUFBLOGRvbk54UjhwZEtBa2RERkk3QUNVX2VxVE0zNFVGSWoxaEljRF9pamNtOHNDOGxxT3NEZWV2WDFvZDl3bEoxUTNKOG1aN3pxZHBoVWtKTVNBRE1XWDZsUdIB3wFBVV95cUxOWnlQc2ItenVUMUlQbFVHbFB0RGtfR280b3JrOFNfSEtzRDFES0VoRkwyS0s0U2o1Rmx6QllQRE5lQVVfN0xqMWJra0U3d0w0Q3VrTnNMM2lhRnRtazRzVVY3UzJyMlh3SEpLNXp6RmdZd2FyLUpvcGpLVXZuSXlXYXBRRk9lWTJlUl9pR3VoUHk0dGV6bF94dkJLSmNlazZVVnNWY2NMWXVEeFdCWHZBNmJLcDNyREhZRjdaRC1FZUxGMlZ1Z2F6UjFxeU4wNE5VeFhIeUVaRWY4UUFNMmE0?oc=5",
    "date": "2026-12-07T14:00:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "12adb28c8338",
-   "title": "Presidenta Keiko Fujimori fue recibida en audiencia por su majestad el emperador Naruhito",
-   "excerpt": "",
-   "source": "Radio Nacional",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc05PMzU4V2JzdlRrWC1IbWhzVE85NmJ6Z1d1cU5RVlp3QnUyUnhKOEVjT203a0dkc0YtTC1sVGZpek5qTFJpQ0M5cjdpQURNYmhXSWkyNEthNmpsNHloLV93MUV3bXZZUl9UcEJzSWVYMlBocDcxeGZUWEpOTE9DSFJhUVhmOHZXS0ZTOEU0NEhNX3RaU1JLWHJMeGNpbmFvTTFNc3o1UldTUTNRVVhIQWdOaEVwQlVuZHFUS1lVSDF3Um9QS0Jtbi1qLW9LTkdlSFE?oc=5",
-   "date": "2026-12-06T19:37:46+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "46f19a887a57",
-   "title": "Keiko Fujimori pide impulsar obras sin distinciones políticas",
-   "excerpt": "",
-   "source": "Diario EP",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT3hFZ3AxZHR3QV83ZS1hUmo1S2hwWFktNzNBcmJJRi1va0swakdHN2tCUF91SFE1RnVNaFJISTJ5ZG8zVVZCSXZuZXRUWmlVbXFlUzlhTzdraVJkN3NYR1BTTTljMEgxY1dwalZXcUNYWjVnU2szQVJrcE5qd0g5d2JQbjk5dXlRNXRFWlVkS2VfU1k?oc=5",
-   "date": "2026-12-06T17:22:02+00:00",
    "state": "posando",
    "place": null,
    "next": null
