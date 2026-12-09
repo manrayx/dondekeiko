@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:55:07.485130+00:00",
+ "generated_at": "2026-12-09T18:16:30.778146+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
-  "posando": 56
+  "triste": 3,
+  "posando": 55
  },
  "total_7d": 60,
  "silence": {
@@ -240,6 +240,28 @@
  "agenda_minutes_7d": 361,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "a96a54c17a3e",
+   "title": "Keiko Fujimori: “El Estado no puede responder de manera fragmentada” ante la minería ilegal",
+   "excerpt": "Las organizaciones criminales vinculadas a la minería ilegal representan una de las amenazas más preocupantes para la seguridad del país, advirtió la presidenta Keiko Fujimori durante su discurso por el…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/keiko-fujimori-el-estado-no-puede-responder-de-manera-fragmentada-ante-la-mineria-ilegal-reinfo-noticia/",
+   "date": "2026-12-09T18:12:27+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "449ef364c5a0",
+   "title": "Keiko Fujimori cuestiona minería ilegal, pese a que su proyecto mantenía a beneficiarios por Reinfo hasta 2028",
+   "excerpt": "Palabras de Fujimori llegaron durante celebración de aniversario por la Batalla de Ayacucho. Por su parte, la Cámara de Diputados redujo el plazo en el proyecto para los inscritos del…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/09/keiko-fujimori-cuestiona-mineria-ilegal-pese-a-que-su-proyecto-mantenia-a-beneficiarios-por-reinfo-hasta-2028-hnews-808992",
+   "date": "2026-12-09T18:03:39+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
   {
    "id": "5a3ec42304d8",
    "title": "Francis Allison no descarta ser ministro de Keiko Fujimori: “Aceptaría, pero con condiciones”",
@@ -500,6 +522,17 @@
    "source": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOU5PYS03alE1OXEzV21kSldJd0pFM1dydVRJRS1aRnJiY3Z0RDNzYXd4b2psdGdhMWp0RW1oaFVoWmpVY3NSOTRLWjhvVzJSOWc3bzNiR3E5cEZobHRSdTIzTDdjc0NXTjk3QXNnWnFDczBlZk1lb0J6bDBJWHMtQTZJMWExd2JlM1lvOTBSNkh3S29wZ290VTFqSjNQTUc1dVEyNjBPaXZsZzdZWnZoMzBQOTNKSmdCN1RJNUt4WGZ0c0lQUURCUW5EMkdjT2R1T2d3YlJ4VkdyWTNpcmhQeUFB0gH8AUFVX3lxTE5vaktsSXJuMlhQOWlBUmF2Z3dNUHRTdmo2RG15R3ZCVlExbDJKRFhIQTJkYVRPUmR1VTlLN3p5UjJzRFFxcWFTV2JjQXVPc3RqYWZOZldZWVk5d2NMYzFaMGlzLXowaHYyYllnckZqbGY0V1c4b2Jkd09MZlE3N1phdzh6ajNlNnlvb1lrUktfRWhJb2JLZ0EwVjE4SlJtX1NwcVpWdzdCcGZTeWRpS2Fkbm5mbFNLOV9NQUMwRUZFYWdqakpXNkZGU3VsODR6TVdXX3BsY1dsRFM5SC1lSGMyZFFNMUhTN3dfR2t0Ym9qTkx5WUM3NUExX1Byag?oc=5",
    "date": "2026-12-08T18:50:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "58c251cf6624",
+   "title": "Keiko Fujimori solicita permiso al Senado para...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOajBmdmNGVDZvVnJVazhjZnJsQVFScjNfN1VUaWNuOFVMVHppNGhVc01jVWthNFRxR3NyS2VnMVJMeGZsZmxuYzhVSnFCWldHWl9MX2xqUmt0MTEyNGxFTlhVU1NuanA0OXFNazJjT1dvVDFUNEloWGw0eEJHZkg5REpHekE0NlpYVVlPTWR1MmRmTHBUSUIzeE1HdmQ5M0lEVXVQVm1jWUZvQdIBrwFBVV95cUxPdmFjZjBCbWNWZ2dQd3lSMnotNmVoSmI3cG9yeUxaTlNRelBlRGxKeEoxQWV4SlVkVUphSUZHYUNOYllhZ0xNOGlJeWI3RHpSaWstVnFpRGtwbFdFNnR2ZVZyd1ZBa01UZDJXMVp6RkRCZmY0WGU3bkt0dkxLOGc1QkI1QlJvYkxyVWxuSVh0Wmw2MXBYZ28waTFybG1pTUJ1ZDhsRnpWUjdTUkhSOHJB?oc=5",
+   "date": "2026-12-08T16:52:19+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -878,48 +911,9 @@
    "id": "c2f3d93afa44",
    "title": "Presidenta Keiko Fujimori visita nuevo Hospital Antonio Lorena de Cusco",
    "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2FRek5YSGN5d3dJcDdLZjZlWTZMTUlzVHFxdHJmR3p5b1Q2X3pGSDNPN1V2emVKZDRocW1DNlpVUEdxR3RucmNmZVhucnh0S3JwMW51bUVORFdLNFFDX1RFSHJlZGZaR2hKa0R0OXlDRngyRHBTOFN0blMtamRTeTJEYThYOG1xbVUtaWlSU1UwM1ViTGxnQVZWbHkyRF9PS0ZzQnlWOFp6RlU?oc=5",
-   "date": "2026-12-05T19:34:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e7f2d0e269c4",
-   "title": "Keiko Fujimori en Cusco: “Cuando se habla de masificación del gas (...) eso no tiene tinte político”",
-   "excerpt": "La presidenta de la República, Keiko Fujimori, participó este sábado 5 de diciembre en la inauguración del proyecto de irrigación Marcahuasi-Mollepata, ubicado en la provincia de Anta. En el evento,…",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0c0S3psRjkzdnZGY3hXS2N6bXdXTGZJS20xMnFQdTB1Y0lUTnJlbDY2ZTRYU2JxelRLRy1hdW91NE85OWFuYWN5TDVDZ25XRHFlOVlkMDc1Q05paVNZdnJlLVhQal8tN2xCLWl4WHVKZVlrdzFQd2RrSEJwRllJRkxMV1hEVGZOZEZWLVg3TDFzS0U1UmhDNEN6V3E1OFZlZld6MHc4cXhMZFZLUXFRU1RLNW5aWklOVm8tUHE3YngwVVprU0NyNEtKS2drUUxRZW9KZ2M1bkF2UlJKTkZseEJBZ07SAfgBQVVfeXFMTlFjMVRYbjV1SVRMem1iakstbl90cVFzQ1RwMG42TjNEeFRkVVFJNnpPSjRGZHFvWHN4aWZqczJTdjFVeVptSE5BMXVOOVI0WUtDbDl0bVFwZVl4OGNhdnhnRE1LUHZjZUhiaXlZN2I3YVhQejJqa0VlbVRjcGtkSkg5VFowNC1FUnJISWwyOElqb0pCdFh0YXVfSTJoU2ZUUF8xZF9nSmpHci1NclMtQ1l3Yk50bThuV2JCZWZzZzhBcFhxeS15anFORzlRdWZPM00tODduRzdSZWlib3JOUlc3Tzd2TVkyMnF4UlktbWt0a0MyMWZwYVc?oc=5",
-   "date": "2026-12-05T19:17:13+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Cusco",
-    "lat": -13.532,
-    "lng": -71.967,
-    "abroad": false,
-    "city": "Cusco"
-   },
-   "next": null
-  },
-  {
-   "id": "538a9bb9fe02",
-   "title": "Presidenta Keiko Fujimori anuncia que Pensión 65...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMzIwSFBPUDI1Z0NWdHlwZlVSSl9VcTRLck5HZHN4QlhnWXN3Zk9NNW9aVEpCY3BVaDVQTnJqdVJoQUw5a29jakRGY3Q4Yi1zWm55bDNYVFhnci1QeHFtRUZEdU1EcEs1Y2lQaXhzcHpPRXhvbUVvc1FxdjNiTV8yQzhmQ0lsbnpQVEI3Z19QbWUwQ2xhb2tBYkdEOFJRcFFaYTBxc2dtNExMYnJxYjliamMtdlc2ekhSc1FyYTdjT295d9IBxwFBVV95cUxOQW1QdEhrcTZUSGVZRXNDd3VYSWFuLUxfZzlWZW5Rcm1jMmxGcWplb2xVMjBTcWRBVHkxVnpZVzAwRzFyXzhqTGk4UThFR3lmM053UThsOFNsSE9FelJiX0g5azNtSGR5QWRTZmc1UWJJUDZkTXhUUDg0YWh4cDJubHFGdEZqNFJNazBfT2JUT3hITE1zZHg2WGZwblpzdEc0QkFuSDdnUnZYWXNZM3dGaTAzYjlQNjY2MnJ1a1JZWUo4SHNyMDBj?oc=5",
-   "date": "2026-12-05T19:12:46+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "72c6306adb7c",
-   "title": "Keiko Fujimori pide que caso judicial contra Roberto Sánchez “sea transparente y con respeto al debido proceso”",
-   "excerpt": "",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNc003RTc0eDFLdDlwWDA2RE51dU5TUjkwdWIwUTFpQmFaTzFuUkVKUDU5WFVrNW1uVE5nR1psOTBWM0UyM3g1VHdXT2lqakNhOEcyYVpLT2NsUmxnNmVTcDVMVktTYlBJQUx6b09HekdkcVVPeS16aU5heVVLUUZPNHhVY2RwRl9vZnRUVFRvN1RIUFYtVTgwQ3FhYWxPRHE4dFd3azl5UVpXV0JSTV9xNDB4cWRyS1B6aHVzOFp5bl8xNzl1Zll6b0hBU1Q2M0w0S3dtWk51Y3pjdE16c0RYVFRxSWw4TmM2Qjl6N2RJMktRdm91VVdOcEE4N29jelNjV3dwM1ZFMVpkNGI1ZXBkQWtlWXBndF95ZVRsbE5USUpxRU9oaTctNlcxVkJmTjBRMTJNeWRHdFBBWGw2MTFJ0gHTAkFVX3lxTFBsLWNSU3hVdG5yaUM4MEw2MmYtVzhWNVQ2b3g1N0J0bUJPck1Fak5waEJIX0h3OEYyd2pKYTYyOTM0TDctZ05hMGRTLVZOSVNuOFlfY3ZPZm8zRDFNQkFwLVhEQUNWZTU4U1MxaUNfSng1YTJ2SU1IY05DSi1JZXNOeGJSVjVpa3VRM01sSzZwQVpTWWFTTW90d2VOWC16eGdadXlneFdGQklaeVdYbF9GZ2E2c2hZVkl3djBJZklLalZZVUZCRTlid0FvUmRfZ0tzQ0wwUk1XUWN0ZXJUd19sSXFIZk41OFJJTGQ1U09UV2MxQ3phYjVMYlBxV3pLbkxCYXZ1dnpQMkJOd01VR1JEVF9haTBYa0pVVFJScUtvVmlDREZnM0FkUi0xMC10ak1IMGtZMXgxcHF1WllMQWJ0YUpHeEtabFFLbFNEeHQzSjBpcw?oc=5",
-   "date": "2026-12-05T19:06:00+00:00",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVJNNEJWMXhxRm02QmstR3F3X3dzYXZDaDB0a3lEQjhsTnJ4ZS1wVVR4UUViTFRsOTRvX29XdHRWdngyS1BZRjUydXQ2dkFJVXZYOVNCY3A3RVI2elpCOTd4WFBUdWswNHd2S1oybzZzaElYUExrdDMyenRkY0xvSzJ1NVhVUzZITGNjNFRGMEROcy1YT21CTzFFeVJrckZ0dXVfS2JOUUY4YVNtNUZRS3ctU1ZqUQ?oc=5",
+   "date": "2026-12-05T19:21:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
