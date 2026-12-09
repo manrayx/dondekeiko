@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:24:44.280811+00:00",
+ "generated_at": "2026-12-09T16:07:36.991902+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,12 +107,12 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 0,
+  "transmitiendo": 1,
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
   "triste": 2,
-  "posando": 57
+  "posando": 56
  },
  "total_7d": 60,
  "silence": {
@@ -241,6 +241,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "e6b28cf1c179",
+   "title": "Presidenta Fujimori participa en ceremonia por 202.º aniversario de batalla de Ayacucho [en vivo]",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOczFUTTFlRHlRaWNvbkloRmtvU3E0bGhFeUdHQUtZMmVuaUZTdVVQQlR2WW5QMU9tc1A4TzkyVkhIOEtOTUxXWjZzWVhfVW40LWtBMnlHakVzdndYeFkzb3hOcVRuSEd0cnkzeC1CSy14TnM2Smg3cFNFTVByX21Bd3EwOHhpc0pUbnF0b0FFek54elBJemNndFBjTmZ4MDRWTmtEamd6dWhLMF9seGVMM1FKSU1PU09xWHJlREpGUVhjR1FMYkxnS1pB?oc=5",
+   "date": "2026-12-09T15:34:00+00:00",
+   "state": "transmitiendo",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "56a35675b1d5",
    "title": "Google confirmó que el Mundial, Keiko Fujimori y Bad Bunny fueron lo más buscado por los peruanos en 2026",
    "excerpt": "El informe anual \"Year in Search\" del buscador registró más de 1.000 millones de consultas en el país y trazó un mapa de las pasiones colectivas del año que termina",
@@ -269,6 +280,17 @@
    "source": "Gestión",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE5VLTVhREhaa1huTm5aOFNuVF9HZFhaWE14MlZEQ3VCY0VteHcwc2lSQ2xONzVJd2lhTFV5NjJva0M2V0tNakliR0Z2MmNsTi1NWFBibG1NdWo0cGJLWUJlMjJzZGl4LVh5dmduVThxVGlXNXRORDh5WV96b1ZKay1HOVpsbTFfclNwN1JyNVYtbUtyNGYtR1IyLVFFYkpYNVFZa045dFU1QQ?oc=5",
    "date": "2026-12-09T12:46:17+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "0e11c5bd8ae5",
+   "title": "Keiko Fujimori llega a Purús para entregar 3.83 toneladas de ayuda humanitaria a población de Ucayali",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVEVwU0NaeGdnUjRPb1VPMDdpOHJrVTlpSDVRanBlVFpKVjlGaWl6dFZuX21LTWM1U2NYRG5MTTBPdmRzelZaYlo5Z2VLZHpIV1Z5TFhBN1FhYThYS0pzZ3dicGVhOGNsZGdvSmotQmR0MkJMNnBjcGVtY3lmUDFYdEM3SkZ6VG1tbWNvZC00dExRWXdhbUhTMWlfODF4bFl3OS1PVGNPOWtJUnVJWklnbXlCN3liUFpqNlpmNWpuZ1c2MTJHUWZ6RmJpYXBmOXRIRmpTNUtLd1g1QdIB7gFBVV95cUxOTFBOUEdUYktXSGw2REh2a2wyS2xaR3Q0MTRBLUpaUGFGSVkyRHlWR25VRXowcTVFRnFVVWt4X2owOEczVDNHRVNGRGlyajVGeUdBRW9rNW9ZRFhHZXVYMTQ4ZnA0eFY5ZEdWOTU3THFncE4wV0FwWkQ5UUtjbnVwOXF0VXlmMFY3MWFBWVNtRDhFT09wTHkyamxndzZ3N212ZWx0em5yNHRuS0VMVjVhUDFjN1FHRkUwdUZPSllyYzNMa3pORlluMHRURVlwYzlwcGZCNHFXSGFxWWJTV3dPZlpCM1IxNHY4MGFURFBn?oc=5",
+   "date": "2026-12-09T09:15:32+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -357,6 +379,17 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ1VmY2d5eVNMRXdZLVE4N3hZRmJNbXFtNmJjRUw4Q2d6STdWalQ1SDM4UjhHTkJ5Tk9YVE54RnFTcGVLMkhSQU9keE5GVVhuYUpKRHlJdE1peXQ2Rno5R3hFUndQTEV4d2xuVG5taXlXS3FaWDRVNEJySjd3VE9FUG41N2JHVmV1LU9rS1lDRjJNemptd1h5MFIySGFKa0c4X2RJdXJJUjRtdTA?oc=5",
    "date": "2026-12-08T21:47:41+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "95a834aa91e4",
+   "title": "Alcalde de Trujillo priorizó cuatro temas para reunión con Keiko Fujimori",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZnFCeWtvWlBZMUJfbDNSNmFqdl8wdk5HdUpoR00xSlpsQXhkRE05YWFhVVh0eG10WFRCSUk1ZGR5ZzVIVVVDRklqR2p4YUZhbEx5QTZJQk55eUJraktEQk9qTHJzOEZVVElRSjBzdnRFMmFodmd2SXZiWkN6TG5pQ2o5MG5HM0FMRGdhRGRrT2I2ZWt4R0xmV01RSjhnbnpQZDV6R0NVZzhmRjZ2T1Z6d1FZdG1Na0c1TGdzRnBQU1loYWdjaFgxaHJPV2ttNFZSLXJIStIB6AFBVV95cUxQQTc0LW94ZkNEbG5FYzludm9WNFM0Vl91d0dYRHk3N1NyVFhodUV6dXJGRkRuWnI1bmtNQmcwRkNSQ0lDSnlqRHVIalZiYkkxSGZ0U1BNa2VnNFc2dTFXNUYxYmFPUnFtWDNTU1RZNDBsNGNUdU1ZSUl2TENQYTZ2LVpmYjZFYUp0WDYwdURjNHVCbk9sODZYSFhyLWpBRWgtV0x2TzdWenJKZnVpdXRDZTJIZHViTzNtZGgxMF9Fak5TSU9OelJnaXhVNnJCV20xeW5menAtT05wYXNOcHg2V2VMNG5XWnEx?oc=5",
+   "date": "2026-12-08T21:09:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -893,45 +926,6 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ3FLdnFTMkVXYWlFRXl5b2JkbXpiNnYxNjVkSExIVXFsMk9SaFVRa054T1BUd2YtM1pjbWY3N2Z0SmtkQkw5NzRkeHNSSDNNNC1haTRoTy03UDJRNTlmdXozUk1LNk5xN0NVdUtLaUo2eDF4YldaX2l2eEE1T1JabTZFampRSWMzTU53Unp3S19hMnkzRXZhTTc4dzhsZzI5aDg5Wk5SbHFzdHFNTF95Rjd0ams2QUpsZWtENExUeTV2S2dzTlMwYXFEc18ya19odXFHR1NsVzlYTTFCTEE?oc=5",
    "date": "2026-12-05T17:45:30+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "630da6d3c140",
-   "title": "Keiko Fujimori manda mensaje a nuevas autoridades desde Cusco: \"Este Gobierno tiene las puertas abiertas\"",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd0o5ZUpJcHJvT2Z3V3d5ZzJYZzY0V01JWkZEU0tneDctalYyd2ZETEZJVFQwQjlRMFJ3b1BCTFlnMGlEQ19IcGthM3UzWDluMkNzVlJZdnFyYTM1empHbXUyckp3NFk1ZzJzd3ZPcEhvWldYb0NhUkxrVWFDUHF3RExqWjY5YVVCWHFVNWhnVG9aREtrUDY2OG5TZnJPZ21WQktmTWtiUlZqMG9qbTZ5ZmpKZ1J4NWxWaUZ5QVB2NGVCWl83ZkJpQlZnekxtbVBYYTBNNzJzYw?oc=5",
-   "date": "2026-12-05T17:08:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Cusco",
-    "lat": -13.532,
-    "lng": -71.967,
-    "abroad": false,
-    "city": "Cusco"
-   },
-   "next": null
-  },
-  {
-   "id": "2a486a8ea060",
-   "title": "Keiko Fujimori participa en reunión del Escudo de las Américas tras ingreso de Perú",
-   "excerpt": "",
-   "source": "Diario Ahora",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ3JLNnpBVl9WMGNqSFFCTVltNmU2ZEtJT2MtS1dGVzJ3MWJiWklUazQxaGM4eVJHVTVMU25meHMyZmNxQm5EUWVYZVRlaVEtNmljeXJmMEMtUGNzaFlwVUZPNW9oR3R4S29INUNxR0dJTW9uVGFuVmhBdzRtdmRxUWtTbTg0N0k?oc=5",
-   "date": "2026-12-05T16:57:39+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2c40e77f99b3",
-   "title": "Keiko Fujimori afirma que las obras y los proyectos de desarrollo no deben tener tinte político",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcVhiMTJGaEo1MGY5VkVLdllfamJZQV9remEzUy1GQkNVVXVYaTNNRVNGUE9HMjNreW1XRVR6cHdqdE93OXNQY1loMkl5QWU0ZjhCMnUtNEdGUlFYTEFkMlRtQjM0cmg1RG93d3hTLXEzRDVGc3JWclhuUThOUm1TTklQdGtwcjdCVUQwU2tkdkpKeEpBVHQzNWh1WkpYVDZoRG1NVzlTNUdVdWg5cFFoZkxGYTZrbHVWczUzS1Jn?oc=5",
-   "date": "2026-12-05T16:56:45+00:00",
    "state": "posando",
    "place": null,
    "next": null
