@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T05:04:06.397389+00:00",
+ "generated_at": "2026-12-09T05:25:43.309933+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 3,
-  "posando": 56
+  "triste": 2,
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -240,6 +240,17 @@
  "agenda_minutes_7d": 361,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "4b6e9d173aed",
+   "title": "Presidenta Fujimori pide al Congreso dar celeridad a las facultades: “Es muy fácil quedarnos atrapados en las diferencias”",
+   "excerpt": "",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNXd2TUNINVhBck9yMlV0d2NuSkp4VUc4UXFEdDVIdElWUHpwTGFpWl9YdW9ZenBWazZreUxSUXJzd1JQb0NpODIzczBuSmZld1R0ZlRfZUF3dHRsTlp0YjVtYy05cTI5dGhSbHp1bUgteHlPMTJqQ1hrSlR5T2RMVFBRS21QZGNGVTgxSGJtX3BHNF93ek5IOEgzZ1BMdS1Qblg5UEhHYXNkZW5lcHJESFJpOU1WbGF5eE5zSk1hMEVna0JOUEVYSUJUOWhzRXJVRjVJV08zeUtCM3BPSkVvYmdyTUk0VVV4cGdqWHRnUDXSAYQCQVVfeXFMT3JaQmhHSW4zekJtbmtOVTFXXy1FVlY1UDB3dC1LbUZMNHJUQlF0OEhvYzl5Nm5FaEFrNzVQQ0Y4NlMzQm1CNEdUWjVYVVNsT3dPRTFlTFBRcWJIX2lCeWRDMlY5Vk14ZGI0dlJMeGt4RU56QUEyX0JmczBPbUZ0Q3NMWkJvWlQ1NEx5X2g1TDYxWDN4N3QxWTBUejBSMmkxSDViLVhBZ2Z2Q3VzOU05SUtpa1dfTGMwNXd1dFFPMGU2R0NZNURWbFB2QVdxWVJuVmw5bVBMY3NLeWN3UGFDc1ZfQ3J1T1psdDNSMEZxNEpvaTExZzZ4aklzRUhkYmR1UUo2YUM?oc=5",
+   "date": "2026-12-09T03:25:04+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "dc37113e2f40",
    "title": "Exjefe del INEI denuncia despido inesperado del gobierno de Keiko Fujimori: recibió presiones políticas para alterar cifras de inseguridad",
@@ -713,9 +724,9 @@
    "id": "c2f3d93afa44",
    "title": "Presidenta Keiko Fujimori visita nuevo Hospital Antonio Lorena de Cusco",
    "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2FRek5YSGN5d3dJcDdLZjZlWTZMTUlzVHFxdHJmR3p5b1Q2X3pGSDNPN1V2emVKZDRocW1DNlpVUEdxR3RucmNmZVhucnh0S3JwMW51bUVORFdLNFFDX1RFSHJlZGZaR2hKa0R0OXlDRngyRHBTOFN0blMtamRTeTJEYThYOG1xbVUtaWlSU1UwM1ViTGxnQVZWbHkyRF9PS0ZzQnlWOFp6RlU?oc=5",
-   "date": "2026-12-05T19:34:00+00:00",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVJNNEJWMXhxRm02QmstR3F3X3dzYXZDaDB0a3lEQjhsTnJ4ZS1wVVR4UUViTFRsOTRvX29XdHRWdngyS1BZRjUydXQ2dkFJVXZYOVNCY3A3RVI2elpCOTd4WFBUdWswNHd2S1oybzZzaElYUExrdDMyenRkY0xvSzJ1NVhVUzZITGNjNFRGMEROcy1YT21CTzFFeVJrckZ0dXVfS2JOUUY4YVNtNUZRS3ctU1ZqUQ?oc=5",
+   "date": "2026-12-05T19:21:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -922,17 +933,6 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONjlZUlhkZVVXRmhmZkhTOVBVRnNDNUh6T3ZVdzJjcjlyVFRpNnFyT1FvbnNZdVZZZGVJb3MzZVpRcERnYVRIQ0s1ZWh2OTFJNlNsQm8zSW5McmNKV3MtVU1wWktqcEpiVElwWkh3R3JEb291QnZzX2NabUwxSzNEaDVsM3FXTTRreGhXbWVLU0dRVFRwdURvTw?oc=5",
    "date": "2026-12-05T14:58:43+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b100973d7298",
-   "title": "Protestas contra el gobierno de Keiko Fujimori: trabajadores toman las calles por el alza de precios y las medidas laborales",
-   "excerpt": "",
-   "source": "Lima Gris",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT3RjTWFFMlhoRTROQklCNC0wT2VFUkZwaUZ6VnRPYjhjWER1Vk1mOGotVXVGSjE0UGsyaDRTSmtQY1Vzbk1xd1NpT2F4ODRGMF8yRkZCMnUtRmNUaUdIQUpXNE9WWml1ZUZKc3FGVkhkdGg0cEJYRFVaVU4wUmhoX3JTZ2RvTVJQaVgzVEI3dG1hbFdqT0NubU1xdE1iRGlIRWRXUFFwOGZzc0xnSEhkQVgzcFVzcnZZQ1BOc1BMSkt1Zmx4ZEhFaXRqR044cXBNcVpvRmtERVA0emZCVlHSAeMBQVVfeXFMUG9FTGdOSzFLZVFuS1VoUldwTkFPbGNlRGg3WE1TZ1h0c0Mza2RiQ2lZMUtQTDN0R0Q3bkphb3k0WUxsQjFxamxZVFhwZFNYVGR2MmNveW5YcHNPRFJSSzBZbnNKck1URWJvRnRLdWVsU3RTZzZHekFaV25sbUU2UUtIZC1ZOUhJZkxEQ2xPbTF2ZXE4QlJBWnRoaTBBNTN4Ti1EQ3ViTTA0X3l0ODMtTzc5VEJvaWJGUl82ZkI5WlE0aUwtQ0xfSVhqQ2FRODd4a3pCeUV3T1pSTGlkcGhNZGNDdms?oc=5",
-   "date": "2026-12-05T13:00:56+00:00",
-   "state": "triste",
    "place": null,
    "next": null
   }
