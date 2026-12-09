@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:51:41.087369+00:00",
+ "generated_at": "2026-12-09T22:12:57.999848+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -122,6 +122,22 @@
  },
  "agenda": [
   {
+   "start": "2026-12-09T10:04:00-05:00",
+   "end": "2026-12-09T12:31:00-05:00",
+   "minutes": 147,
+   "subject": "Participa en la ceremonia conmemorativa por el 202.º aniversario de la batalla de Ayacucho y el Día del Ejército del Perú.",
+   "lugar": "Cuartel General del Ejército, San Borja",
+   "state": "posando",
+   "place": {
+    "name": "Cuartel General del Ejército",
+    "full": "Cuartel General del Ejército, San Borja",
+    "city": null,
+    "lat": -12.10176,
+    "lng": -76.98461,
+    "abroad": false
+   }
+  },
+  {
    "start": "2026-12-07T17:10:00-05:00",
    "end": "2026-12-07T18:00:00-05:00",
    "minutes": 50,
@@ -237,9 +253,20 @@
    }
   }
  ],
- "agenda_minutes_7d": 361,
+ "agenda_minutes_7d": 508,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "2ec8248c533e",
+   "title": "Carlos Espá sería el primer ministro censurado del Gobierno de Keiko Fujimori",
+   "excerpt": "Con el voto de los congresistas de oposición, la suerte del titular de la Cancillería estaría echada. Diputados como García Huby (Partido del Buen Gobierno) y Roxana Rocha (Renovación Popular)…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/09/carlos-espa-seria-el-primer-ministro-censurado-del-gobierno-de-keiko-fujimori-hnews-291330",
+   "date": "2026-12-09T21:54:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "fea765cc821a",
    "title": "Keiko Fujimori advierte a quienes delinquen mediante actividad minera: \"Hay que enfrentarlos con toda la fuerza de la ley\"",
@@ -442,7 +469,7 @@
    "id": "fecca4c3bbda",
    "title": "Keiko Fujimori: \"Debemos distinguir entre el peruano que quiere avanzar hacia la formalidad y aquel que utiliza la actividad minera para delinquir\"",
    "excerpt": "",
-   "source": "RPP Noticias",
+   "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNWRQUHFBTU5HTTlEeHpGTmtiVXRnRkE1T21XOGFHYkVyV0kxeTVzRGVMWXRQNDBuVWRHc2pGeVUxV2UyNEVfam50SzQ2R3RYZnFzY2RicVBJQzkySFpIdW83eHJlM2hRejY2VjdRWGVWejdnWlFJZVRFcjhzMFo2d1lxR3J2VkJ1eWU4ZDNnanBlR0tkR3ZyQ2x0S3RhRHR5NmFURTNmOXhqZlEwRHNjakk0ME1ySzhYS09qUmZmZWhvVWRsSGtfbmdoT3lTemIyMHdFc2JrLTlVbWRCRFVPWHFXNmJ6eTJ5em1Yam03TlAtb09MVUJZbFpLLWFZOXNrNXpZdmQtMVk?oc=5",
    "date": "2026-12-09T17:37:30+00:00",
    "state": "posando",
@@ -609,7 +636,7 @@
    "excerpt": "",
    "source": "El Comercio Perú",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNXd2TUNINVhBck9yMlV0d2NuSkp4VUc4UXFEdDVIdElWUHpwTGFpWl9YdW9ZenBWazZreUxSUXJzd1JQb0NpODIzczBuSmZld1R0ZlRfZUF3dHRsTlp0YjVtYy05cTI5dGhSbHp1bUgteHlPMTJqQ1hrSlR5T2RMVFBRS21QZGNGVTgxSGJtX3BHNF93ek5IOEgzZ1BMdS1Qblg5UEhHYXNkZW5lcHJESFJpOU1WbGF5eE5zSk1hMEVna0JOUEVYSUJUOWhzRXJVRjVJV08zeUtCM3BPSkVvYmdyTUk0VVV4cGdqWHRnUDXSAYQCQVVfeXFMT3JaQmhHSW4zekJtbmtOVTFXXy1FVlY1UDB3dC1LbUZMNHJUQlF0OEhvYzl5Nm5FaEFrNzVQQ0Y4NlMzQm1CNEdUWjVYVVNsT3dPRTFlTFBRcWJIX2lCeWRDMlY5Vk14ZGI0dlJMeGt4RU56QUEyX0JmczBPbUZ0Q3NMWkJvWlQ1NEx5X2g1TDYxWDN4N3QxWTBUejBSMmkxSDViLVhBZ2Z2Q3VzOU05SUtpa1dfTGMwNXd1dFFPMGU2R0NZNURWbFB2QVdxWVJuVmw5bVBMY3NLeWN3UGFDc1ZfQ3J1T1psdDNSMEZxNEpvaTExZzZ4aklzRUhkYmR1UUo2YUM?oc=5",
-   "date": "2026-12-09T03:25:04+00:00",
+   "date": "2026-12-09T03:54:04+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -894,17 +921,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "cc85c965735b",
-   "title": "Los consultores de Fernando Cerimedo participaron en la campaña de Keiko Fujimori",
-   "excerpt": "",
-   "source": "Crónica Viva",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb3NhZ0QwTlBpVkI0eTZJSUtNR0l5UlJMTEd6cFVmSTJ5OW52U1NTaTBuUXNFbjVJRWE3ZGt4Ykd3SjEzMHQyOEplYnNRN0dibGFySDJSSVNpcnY2aWVSR0N4Q1BZeUJmTTVDX0JYaVBHUjMxUjVlbXpZUnNWX2VCVnFQcDlHeUhMOUtnM2ZKbkxWUGIzNXMwYUJNbw?oc=5",
-   "date": "2026-12-07T18:23:55+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1093,6 +1109,10 @@
   "escuela de suboficiales de la pnp \"heroe nacional capitan pnp alipio ponce vasquez\", puente piedra, peru": null,
   "distrito de mollepata, provincia de anta, region cusco, peru": null,
   "distrito de mollepata, region cusco, peru": null,
-  "distrito de santiago, region cusco, peru": null
+  "distrito de santiago, region cusco, peru": null,
+  "cuartel general del ejercito, san borja, peru": [
+   -12.10176,
+   -76.98461
+  ]
  }
 }
