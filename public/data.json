@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T14:19:53.163702+00:00",
+ "generated_at": "2026-12-10T14:41:07.535872+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -240,6 +240,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "12ed5b4a29e3",
+   "title": "Keiko Fujimori rechaza minería ilegal y pide distinguirla del minero informal",
+   "excerpt": "",
+   "source": "Diario Ahora",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1bnNvX2pqaVM2RVpfbGtRbFdxSkV1eUNUWXNwdkcxMlE4M29qdEdFOGNjMENPVGpqMjBMc2R3SnFSMzl4TS1faW1XN19OREJtSHRKaURrYXNUcFVEQXloSmZ4OWJBTzRyYzU2bmRKam4wZ1Z5OHJWS1FhRm5pZw?oc=5",
+   "date": "2026-12-10T14:21:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e6321b2c63b1",
    "title": "Keiko Fujimori anuncia entrega de hospital en Cusco y usuarios reaccionan: \"En la cara de Verónika Mendoza\"",
    "excerpt": "",
@@ -327,7 +338,7 @@
    "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
    "excerpt": "",
    "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaWYzMzE1ZGV4bTI5Vl9tS2tKMFdIamtKLXhoRFg5dnRrcWtCTFNibXJXbWp6dW5LemZCVjY2dXZWUWtjel9ZbXFJSGFiWGhmTWRPNjYtZFd5VFRVcV9MeWdsN2wwMmtELUJyTnI5aDBVbEJPaDRCY2dXMzNhMTd4Wk5fOWJXczdfS0dRUFhSLVlDcVdyLXU3S2x4dTAtbGRPSDFfLUVDOEpPZ29SWUZVeHpGSU9kM05jd2QxSkRxRDFGbFRfYjFZcng3VkRsVllOVGtycXBMUjktMDhmQXJlZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHlNSnFPUjRmSWx0VWMydzJaZ1g5a016TUdrelBrOGpvNnF3UWxjaTZaX2t0Qm43SkZnb1BBcXdRSG9wMmEwMUExaFF6elhraDRENDJld0llaHRfZWpDSDY5WEQtWVhyUmNBWWE0NFkzOE1CNUN4aU4yN3AwZGx2Q0NIekRjZ3RTblNDSldRRjFwc1RRamU4ckdjdEkxaEoyU2p0bEZrUlBUbHRGTlFYS2NXOTJBQUdmLXdacGJXaVFITC1MWG9tS3Q2dGppSndZWWRmTHNCNUd0aTA?oc=5",
    "date": "2026-12-10T11:09:00+00:00",
    "state": "posando",
    "place": {
@@ -767,17 +778,6 @@
    "next": null
   },
   {
-   "id": "ee570e52a2bf",
-   "title": "Keiko Fujimori destaca inversión millonaria de PepsiCo y pide más empresas que apuesten por Perú",
-   "excerpt": "",
-   "source": "Gestión",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE5VLTVhREhaa1huTm5aOFNuVF9HZFhaWE14MlZEQ3VCY0VteHcwc2lSQ2xONzVJd2lhTFV5NjJva0M2V0tNakliR0Z2MmNsTi1NWFBibG1NdWo0cGJLWUJlMjJzZGl4LVh5dmduVThxVGlXNXRORDh5WV96b1ZKay1HOVpsbTFfclNwN1JyNVYtbUtyNGYtR1IyLVFFYkpYNVFZa045dFU1QQ?oc=5",
-   "date": "2026-12-09T15:01:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "05a92e69cf43",
    "title": "Keiko Fujimori participó en ceremonia por aniversario de la batalla de Ayacucho",
    "excerpt": "",
@@ -825,6 +825,17 @@
     "abroad": false,
     "city": "Ucayali"
    },
+   "next": null
+  },
+  {
+   "id": "ee570e52a2bf",
+   "title": "Keiko Fujimori destaca inversión millonaria de PepsiCo y pide más empresas que apuesten por Perú",
+   "excerpt": "",
+   "source": "Gestión",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE5VLTVhREhaa1huTm5aOFNuVF9HZFhaWE14MlZEQ3VCY0VteHcwc2lSQ2xONzVJd2lhTFV5NjJva0M2V0tNakliR0Z2MmNsTi1NWFBibG1NdWo0cGJLWUJlMjJzZGl4LVh5dmduVThxVGlXNXRORDh5WV96b1ZKay1HOVpsbTFfclNwN1JyNVYtbUtyNGYtR1IyLVFFYkpYNVFZa045dFU1QQ?oc=5",
+   "date": "2026-12-09T12:46:17+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -900,17 +911,6 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGR5T1FmNlBieXJOcGVPOEpEQnoxbUt5a3BJMEhNZHNuQ1lJRlZJRURfQUwwQ0o1ZHZjdUlXVlFZVV9ZaEVnQkIxLUpuaFdCc1F0dXNuWlVvRDFlbWZYSVd5Sk4zaWlFcWdFeGdkTFlubEthOTRCV3FxTVBnekV6WlBBY2VkTDZxLTJsMXFqYTNvNTNJX0MwZkVjc1pBakVkb1lWbV95N09VT0s3WTVMUw?oc=5",
    "date": "2026-12-08T21:50:28+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d6c1de80c86b",
-   "title": "Ministro del interior de Keiko Fujimori minimiza muertes a manos de la PNP (VIDEO)",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ1VmY2d5eVNMRXdZLVE4N3hZRmJNbXFtNmJjRUw4Q2d6STdWalQ1SDM4UjhHTkJ5Tk9YVE54RnFTcGVLMkhSQU9keE5GVVhuYUpKRHlJdE1peXQ2Rno5R3hFUndQTEV4d2xuVG5taXlXS3FaWDRVNEJySjd3VE9FUG41N2JHVmV1LU9rS1lDRjJNemptd1h5MFIySGFKa0c4X2RJdXJJUjRtdTA?oc=5",
-   "date": "2026-12-08T21:47:41+00:00",
    "state": "posando",
    "place": null,
    "next": null
