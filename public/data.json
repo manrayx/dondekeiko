@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T14:41:07.535872+00:00",
+ "generated_at": "2026-12-10T15:02:02.170926+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -240,12 +240,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "eb105095b94a",
+   "title": "Fujimori prometió formalizar a los mineros artesanales, pero su Gobierno ignoró la propuesta y planteó extender plazo hasta 2028",
+   "excerpt": "La presidenta también ofreció reorganizar el Ministerio de Energía y Minas y facilitar créditos bancarios para los pequeños productores.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/10/keiko-fujimori-prometio-formalizar-a-los-mineros-artesanales-pero-su-gobierno-ignoro-la-propuesta-y-planteo-extender-plazo-hasta-2028-hnews-788810",
+   "date": "2026-12-10T14:53:18+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "12ed5b4a29e3",
    "title": "Keiko Fujimori rechaza minería ilegal y pide distinguirla del minero informal",
    "excerpt": "",
    "source": "Diario Ahora",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1bnNvX2pqaVM2RVpfbGtRbFdxSkV1eUNUWXNwdkcxMlE4M29qdEdFOGNjMENPVGpqMjBMc2R3SnFSMzl4TS1faW1XN19OREJtSHRKaURrYXNUcFVEQXloSmZ4OWJBTzRyYzU2bmRKam4wZ1Z5OHJWS1FhRm5pZw?oc=5",
-   "date": "2026-12-10T14:21:15+00:00",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tWndldnpHaEp1RGJKUTl5VVRSZERlT0NfTjhUblVzZF9FaU1vY3h0TFhKU0J1R2F3cGZkemlGX0kxdTFPbnVkUG5wRnN2NUEtcjNZM3hOYjdOdGVQbDhDR0Z3dzBodFpCUWhQUVZGalZ5azBLVmZ0MUxkNXhVcVU?oc=5",
+   "date": "2026-12-10T14:20:49+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -265,17 +276,6 @@
     "abroad": false,
     "city": "Cusco"
    },
-   "next": null
-  },
-  {
-   "id": "eb105095b94a",
-   "title": "Fujimori prometió formalizar a los mineros artesanales, pero su Gobierno ignoró la propuesta y planteó extender plazo hasta 2028",
-   "excerpt": "La presidenta también ofreció reorganizar el Ministerio de Energía y Minas y facilitar créditos bancarios para los pequeños productores.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/10/keiko-fujimori-prometio-formalizar-a-los-mineros-artesanales-pero-su-gobierno-ignoro-la-propuesta-y-planteo-extender-plazo-hasta-2028-hnews-788810",
-   "date": "2026-12-10T13:58:42+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
@@ -338,7 +338,7 @@
    "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
    "excerpt": "",
    "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHlNSnFPUjRmSWx0VWMydzJaZ1g5a016TUdrelBrOGpvNnF3UWxjaTZaX2t0Qm43SkZnb1BBcXdRSG9wMmEwMUExaFF6elhraDRENDJld0llaHRfZWpDSDY5WEQtWVhyUmNBWWE0NFkzOE1CNUN4aU4yN3AwZGx2Q0NIekRjZ3RTblNDSldRRjFwc1RRamU4ckdjdEkxaEoyU2p0bEZrUlBUbHRGTlFYS2NXOTJBQUdmLXdacGJXaVFITC1MWG9tS3Q2dGppSndZWWRmTHNCNUd0aTA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaWYzMzE1ZGV4bTI5Vl9tS2tKMFdIamtKLXhoRFg5dnRrcWtCTFNibXJXbWp6dW5LemZCVjY2dXZWUWtjel9ZbXFJSGFiWGhmTWRPNjYtZFd5VFRVcV9MeWdsN2wwMmtELUJyTnI5aDBVbEJPaDRCY2dXMzNhMTd4Wk5fOWJXczdfS0dRUFhSLVlDcVdyLXU3S2x4dTAtbGRPSDFfLUVDOEpPZ29SWUZVeHpGSU9kM05jd2QxSkRxRDFGbFRfYjFZcng3VkRsVllOVGtycXBMUjktMDhmQXJlZw?oc=5",
    "date": "2026-12-10T11:09:00+00:00",
    "state": "posando",
    "place": {
@@ -602,6 +602,17 @@
    "next": null
   },
   {
+   "id": "8e44b6a65b28",
+   "title": "Presidenta Keiko Fujimori se dirige a la actividad minera que busca formalizarse: \"El Estado debe protegerlo\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRGsyYmZubDUwTC1jRDdlSmVMcmlQZ29SRWF3eG5lNVNaekpMeXh6eVFKMlVNbzRoOTJVUHNSVEwyVUFISm14UEhvSFhVTmxNcldVOENORnNrOWd5eUNTTUE5M1hCamFWZFdfWm1NdElVY1lfZm0zYnhOejA3dDFvY3habW5aMElxSkoyZlJMYWFsNEwtV1FibWttN01xcXZLWlRraXQzVml3QlVBOHZULUYtc2tDSHFGdWJ2Qm9PaDN2Z3ZNelZSb2QyREZxYzNnMk9lQjR5Sm1ncUtYOXhV?oc=5",
+   "date": "2026-12-09T18:35:53+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6504f68825d1",
    "title": "Presidenta Keiko Fujimori participa en ceremonia por aniversario de la batalla de Ayacucho y Día del Ejército del Perú",
    "excerpt": "",
@@ -663,17 +674,6 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNWRQUHFBTU5HTTlEeHpGTmtiVXRnRkE1T21XOGFHYkVyV0kxeTVzRGVMWXRQNDBuVWRHc2pGeVUxV2UyNEVfam50SzQ2R3RYZnFzY2RicVBJQzkySFpIdW83eHJlM2hRejY2VjdRWGVWejdnWlFJZVRFcjhzMFo2d1lxR3J2VkJ1eWU4ZDNnanBlR0tkR3ZyQ2x0S3RhRHR5NmFURTNmOXhqZlEwRHNjakk0ME1ySzhYS09qUmZmZWhvVWRsSGtfbmdoT3lTemIyMHdFc2JrLTlVbWRCRFVPWHFXNmJ6eTJ5em1Yam03TlAtb09MVUJZbFpLLWFZOXNrNXpZdmQtMVk?oc=5",
    "date": "2026-12-09T17:37:30+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8e44b6a65b28",
-   "title": "Presidenta Keiko Fujimori se dirige a la actividad minera que busca formalizarse: \"El Estado debe protegerlo\"",
-   "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkFsYUN4T3dsQzI3WEdERjRCUXdqMzZfV2E4aEFOdnRJTFNXMnpNS3hnWGNRSGtZMVpaVElYZWhDSC1EOUowTmI2TWVMNlNSZVB2OEtlNmFrS09DSElKeHNSZVdka0FZTnpURlRjSHZCNUJBNzdReV9ZMUY1dnc4dFNIWXMwMVZFTzQ2NFIxeWVjcEFlSnB1RXZUUVBHYVRjelVYdlItZ21jd2pwMlZ5YkVwc2UwdzhjVUJ5X0FEUVNtLXk0QjhpNWRiVGxhODZIemFDRUFpSQ?oc=5",
-   "date": "2026-12-09T17:18:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -759,8 +759,8 @@
    "id": "f875ee03b473",
    "title": "Keiko Fujimori en aniversario por batalla de Ayacucho: \"Enfrentamos nuevas y complejas amenazas\"",
    "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHdtQ3N1RS1SX19uZnBaaS0yMGd5ZV8ydmRZN1lyQTJsZFNoLXZ0RUgtN1k0UjNjZWw2LXBlRW1iaEx5bWJSaUh1eGk5SDhWcTFMc2dKd2VkZkdnYVlBZFdrcHVjYWFQX01IZFBtWGVSdmJZM1hvQ2ZGLUhGU0dzTGowVEFoeUZadm1FSVBEY3dzZ1NFME1XS1hhdi1PRlBodVdvRnNzUGhzSmwzM3ZOZVg1YVZtc19EWm5XM2ZKWHF6ckI2U2c?oc=5",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGdiV19UdTg4Q2dkTFFEWXRkS3IwWDZpWjRaVlYtOUpldC01T3BQbE1VUlFHVkMxWW9WTEV6cDNnVC1oNFZnR3EwWmMwMWpvMnk1ZDFwRVZ2X21KbkFQb2JHRGZwR2JiR2xqb0NwU2Y3endhRkx1YVdGd1BoVUlvN3FTNnNZU3hrOUdZcDJTTXZTU3hYYjdvRE9BaEFTTm1iQmo3eFRPZDFTT29ISWs3cWRwbzVwclZOOG1SWGZmZFJSRWJjNFYtQ29MWQ?oc=5",
    "date": "2026-12-09T16:08:00+00:00",
    "state": "posando",
    "place": null,
@@ -774,6 +774,17 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOczFUTTFlRHlRaWNvbkloRmtvU3E0bGhFeUdHQUtZMmVuaUZTdVVQQlR2WW5QMU9tc1A4TzkyVkhIOEtOTUxXWjZzWVhfVW40LWtBMnlHakVzdndYeFkzb3hOcVRuSEd0cnkzeC1CSy14TnM2Smg3cFNFTVByX21Bd3EwOHhpc0pUbnF0b0FFek54elBJemNndFBjTmZ4MDRWTmtEamd6dWhLMF9seGVMM1FKSU1PU09xWHJlREpGUVhjR1FMYkxnS1pB?oc=5",
    "date": "2026-12-09T15:34:00+00:00",
    "state": "transmitiendo",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ee570e52a2bf",
+   "title": "Keiko Fujimori destaca inversión millonaria de PepsiCo y pide más empresas que apuesten por Perú",
+   "excerpt": "",
+   "source": "Gestión",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE5VLTVhREhaa1huTm5aOFNuVF9HZFhaWE14MlZEQ3VCY0VteHcwc2lSQ2xONzVJd2lhTFV5NjJva0M2V0tNakliR0Z2MmNsTi1NWFBibG1NdWo0cGJLWUJlMjJzZGl4LVh5dmduVThxVGlXNXRORDh5WV96b1ZKay1HOVpsbTFfclNwN1JyNVYtbUtyNGYtR1IyLVFFYkpYNVFZa045dFU1QQ?oc=5",
+   "date": "2026-12-09T15:01:00+00:00",
+   "state": "posando",
    "place": null,
    "next": null
   },
@@ -828,17 +839,6 @@
    "next": null
   },
   {
-   "id": "ee570e52a2bf",
-   "title": "Keiko Fujimori destaca inversión millonaria de PepsiCo y pide más empresas que apuesten por Perú",
-   "excerpt": "",
-   "source": "Gestión",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE5VLTVhREhaa1huTm5aOFNuVF9HZFhaWE14MlZEQ3VCY0VteHcwc2lSQ2xONzVJd2lhTFV5NjJva0M2V0tNakliR0Z2MmNsTi1NWFBibG1NdWo0cGJLWUJlMjJzZGl4LVh5dmduVThxVGlXNXRORDh5WV96b1ZKay1HOVpsbTFfclNwN1JyNVYtbUtyNGYtR1IyLVFFYkpYNVFZa045dFU1QQ?oc=5",
-   "date": "2026-12-09T12:46:17+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "56a35675b1d5",
    "title": "Google confirmó que el Mundial, Keiko Fujimori y Bad Bunny fueron lo más buscado por los peruanos en 2026",
    "excerpt": "El informe anual \"Year in Search\" del buscador registró más de 1.000 millones de consultas en el país y trazó un mapa de las pasiones colectivas del año que termina",
@@ -856,6 +856,17 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVEVwU0NaeGdnUjRPb1VPMDdpOHJrVTlpSDVRanBlVFpKVjlGaWl6dFZuX21LTWM1U2NYRG5MTTBPdmRzelZaYlo5Z2VLZHpIV1Z5TFhBN1FhYThYS0pzZ3dicGVhOGNsZGdvSmotQmR0MkJMNnBjcGVtY3lmUDFYdEM3SkZ6VG1tbWNvZC00dExRWXdhbUhTMWlfODF4bFl3OS1PVGNPOWtJUnVJWklnbXlCN3liUFpqNlpmNWpuZ1c2MTJHUWZ6RmJpYXBmOXRIRmpTNUtLd1g1QdIB7gFBVV95cUxOTFBOUEdUYktXSGw2REh2a2wyS2xaR3Q0MTRBLUpaUGFGSVkyRHlWR25VRXowcTVFRnFVVWt4X2owOEczVDNHRVNGRGlyajVGeUdBRW9rNW9ZRFhHZXVYMTQ4ZnA0eFY5ZEdWOTU3THFncE4wV0FwWkQ5UUtjbnVwOXF0VXlmMFY3MWFBWVNtRDhFT09wTHkyamxndzZ3N212ZWx0em5yNHRuS0VMVjVhUDFjN1FHRkUwdUZPSllyYzNMa3pORlluMHRURVlwYzlwcGZCNHFXSGFxWWJTV3dPZlpCM1IxNHY4MGFURFBn?oc=5",
    "date": "2026-12-09T09:15:32+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "4dd6b836c9f2",
+   "title": "Presidenta Keiko Fujimori anuncia restablecimiento de vuelos cívicos a Purús",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS080ZnB3a3ZySnBweEFRQ0pudXFBVExyV3I5S1NQTVBocjA1ajVWYmNwUV9qc0d2UFJJWmxzX1ZIbTlGYjlFQVZEc1Y3TjFGbkV6SmxCZDh5UGh2M3hZRnNsb05nVzktemJ0ekFYSnRqRXJtNURTMi11R3RyUEcyeTNWSlgtWUYyOUVjME1jTFo1bkx0cFNUVGhxdTQ0aGZPbUh2TzRQU09oVm5QakZPQ1cyQXBzU0Y2UnQzSQ?oc=5",
+   "date": "2026-12-09T08:00:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -900,17 +911,6 @@
    "source": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLXFrRU00SktwTkMyR05kOThaUFBYMWYxSzBGUS1mVGJKNXJkSV9IeEVSYUFVS2lKandWLUREYl9LZjNfWXN0STFnVHE5THVHMzZJLWJ6dzNuSHdoWUlUdjdscHI3RldaM2lQaHllQ1FSemVlcDVVeGZpUnkweTV0RUZCLTFTWmRxZlVoVjFYVHFxeWVaeXcwTXFqal9lY2NpM2xYOFZzV3lrOE9pbFh4akMzVXlpcW55QmE1aFpuYzJNb0tVTFk2dlpQVkR6a2I2VDRlUGV0RmZScm9lczRF0gH6AUFVX3lxTE90Y3U4TlNaT2doR0tCcGpTbGZyV1M0NThkQnNjM1NOdmlleV9qRDhYZEo3eWVzbW54QXdJLUpURlREZG4tUHo1YmxHZDRYM055T3FiYmxfNVBVSkZ0MkUxSUJXUk1ISjVGMXdwOHd1OGt0NkplMW1GQW9fRmRhM2ZfQkJPMTJkZkdZWGxRelBwSFR6S1dfeU44bFZtMEhITEVzMWh2Z0J6RjdqVUxCZTgtT3NtMGJtbi1mSmFoajJDZ2tfUl9oQ3l6QXFfc3IwMmpMSURiYkFiMkFydEpyN0hhOEhQSTAzTmxJOVdzcmxrT0lnUEJxd0dDZUE?oc=5",
    "date": "2026-12-08T22:04:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "9c73bb944728",
-   "title": "Ministro de Keiko Fujimori dice que hay muertos a diario tras caso en Oxapampa (VIDEO)",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGR5T1FmNlBieXJOcGVPOEpEQnoxbUt5a3BJMEhNZHNuQ1lJRlZJRURfQUwwQ0o1ZHZjdUlXVlFZVV9ZaEVnQkIxLUpuaFdCc1F0dXNuWlVvRDFlbWZYSVd5Sk4zaWlFcWdFeGdkTFlubEthOTRCV3FxTVBnekV6WlBBY2VkTDZxLTJsMXFqYTNvNTNJX0MwZkVjc1pBakVkb1lWbV95N09VT0s3WTVMUw?oc=5",
-   "date": "2026-12-08T21:50:28+00:00",
    "state": "posando",
    "place": null,
    "next": null
