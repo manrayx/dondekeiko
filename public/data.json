@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:29:38.548330+00:00",
+ "generated_at": "2026-12-10T21:50:53.849549+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Lima"
   },
   "source": "Infobae Perú",
-  "date": "2026-12-10T21:24:44+00:00"
+  "date": "2026-12-10T21:42:30+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -261,7 +261,7 @@
    "excerpt": "Bernie Navarro, representante de la administración de Trump en Lima, respaldó al gabinete peruano en medio de los cuestionamientos de la oposición y la moción de censura contra el canciller…",
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/10/eeuu-afirma-que-los-ministros-de-keiko-fujimori-son-un-equipo-de-estrellas-que-trabaja-dia-y-noche-por-su-pais/",
-   "date": "2026-12-10T21:24:44+00:00",
+   "date": "2026-12-10T21:42:30+00:00",
    "state": "posando",
    "place": {
     "name": "Lima",
@@ -270,6 +270,28 @@
     "abroad": false,
     "city": "Lima"
    },
+   "next": null
+  },
+  {
+   "id": "8c728c845b85",
+   "title": "Keiko Fujimori plantea recuperar la educación cívica y destaca fortalecimiento docente",
+   "excerpt": "La presidenta Keiko Fujimori destacó el papel de los docentes en la transformación de la educación peruana y sostuvo que fortalecer su labor debe ser una prioridad para mejorar los…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/keiko-fujimori-destaca-fortalecimiento-docente-y-plantea-recuperar-la-educacion-publica-y-civica-noticia/",
+   "date": "2026-12-10T21:40:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "a7eb6efd849a",
+   "title": "China y Perú abren nueva etapa cooperación en comercio, inversión y prevención de desastres tras reunión entre Xi Jinping y Keiko Fujimori",
+   "excerpt": "",
+   "source": "Revista Caretas",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORHdYMEpZYnhvZ25iaGpseC0wQXpwOVV5cHd6MmZaV0lxWDI3bjBUT0VpcGRIZ0RtTnBXRGtvSVJSUFRmTjFVZllWdl9LSkx3YTdIZHBVRFdweHZFNjUtUjNRdzE5T2dpR1ZSS1ozSzgwc0ZCUnQ5NHhGZEhLeWloQ2lXX1o4T01aTEFGX0xmSHNTZk5XMGJJVlpudm95azIxUENuQUNuVWotd2Zvb0w3SnRoT2p4R1dfNXM2ekExRDJmNENJbEQ5cVZmbGp3LWk1bi02eEY4SHNaSW1scGNQQ1htcnB3S1hFZWxGWUZBZWNKdEJNTDBtbnBn?oc=5",
+   "date": "2026-12-10T21:27:07+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -284,23 +306,23 @@
    "next": null
   },
   {
-   "id": "8c728c845b85",
-   "title": "Keiko Fujimori plantea recuperar la educación cívica y destaca fortalecimiento docente",
-   "excerpt": "La presidenta Keiko Fujimori destacó el papel de los docentes en la transformación de la educación peruana y sostuvo que fortalecer su labor debe ser una prioridad para mejorar los…",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/keiko-fujimori-destaca-fortalecimiento-docente-y-plantea-recuperar-la-educacion-publica-y-civica-noticia/",
-   "date": "2026-12-10T18:29:14+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "f913aa4fbe0f",
    "title": "Presidenta Keiko Fujimori entregó “Palmas Magisteriales” a destacados maestros por su valioso aporte a la educación peruana",
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPclFXamVLSUUwMWlFMmFhMnpDQ2ttLTdMRG12cGpjRW9KWUJ6WkdMdE9ibkZRbHdJcVlqSmVvSlVuQUFFNE1xakNlbDlLdmgzeTAyaERJX0NleXNTLUNfSUI0SzdOSzRIX3BmQ1ZaR0lXbmlNTWhpSzVjdndFNzBuRlZXV3F3NjJyUDlvVkw3YkwyamFHRjdYS1ZDUWhWY0pIdTFZazZtTkh6dFVkNll6eERTcVJHUDNaa01KajF5YXk2QzJHQlAtMlF0ZnhHam1zZlFaNzB6cEVJYXdKVWZObDdoNDJwYnItR2xoc2RWaVA?oc=5",
    "date": "2026-12-10T18:05:21+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "97d7e18dd552",
+   "title": "Keiko Fujimori sobre escolares en Perú: \"No basta que estén matriculados, tenemos que garantizar que aprendan\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR2VyaWx6bXZMVUJWQ01ZeE42SVJmekpPbTIwelFFWVFPVUczcmxFMURUUDdNTXlNUFh6aVNqb1BhYlpUdU43TGNUWEppWEZSa01qemJDYkh1X3B4RTJVTnRocGw0aHRMQUJVUHBXWng1d3RmVmJ0dEZNekM1QUtBR2pEdDlLbGhXNUFpRjhRYm5fU3JjY3J1a0tMZXlXdmE0M1pDOHBIaVlsYzZfY1hWRzNYM0xPN01IUXZDR01VQmF3SmM4WGkxbG04NmlrRl9FdHpMUFVwTS0?oc=5",
+   "date": "2026-12-10T17:54:29+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -381,9 +403,9 @@
    "id": "554aaf6bd301",
    "title": "Keiko Fujimori pide diferenciar a mineros artesanales de organizaciones criminales %",
    "excerpt": "",
-   "source": "larazon.pe",
+   "source": "La Razón",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTVZqMWtzUXp2QjhYVG5GNU15SUdyMTNGcGlTUDh1ZFRuR3hTcXVqRXBIbW9Oc2paLVhuVjFnLUFiYmJWa0hGbkJINGhPb2lXcWFDUzR4ZzE2elVuTFNmckl2bzVjV2pVRi11WHkxODNnM2s1TC1qYm11YnNyUG1BWUFfbnNkUWhXXzNpUy1nMGI3UTNsXzRPLWx5NDBBUTE1Ykszcw?oc=5",
-   "date": "2026-12-10T15:33:54+00:00",
+   "date": "2026-12-10T15:32:57+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -917,28 +939,6 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-debemos-distinguir-con-absoluta-claridad-entre-el-peruano-que-quiere-avanzar-hacia-la-formalidad-de-aquel-que-utiliza-la-actividad-minera-para-delinquir-reinfo-mineria-informal-ultimas-noticia/",
    "date": "2026-12-09T16:49:40+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ecd95323a6c7",
-   "title": "Keiko Fujimori: “Al que utiliza la actividad minera para delinquir, el Estado debe enfrentarlo con toda la fuerza de la ley”",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU3doWE81UmNmMDlVTDRZN1VVMTdfeXMyMFZxU3U2X29iQnNET3MzNHE4N3ZfN1lMUXJsTlBHV2NMR1ZBSjZNNlFwSHVKNUd6RXRtakVVcVhwVFpiVUVublVxNmRMWTBLaU5tbVJfT0pobkdqcWoyd3BmVlNEb2hVV0JQRUd6cWt0MndsY3dCRW53UUhWTjJZbFFoWEZ2d2dGMkJjZ3BoaHdSVGdBRHlmb05sallGc0FnRVBGTzhWalBfaXk0T3dv?oc=5",
-   "date": "2026-12-09T16:34:43+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b38a83564fb3",
-   "title": "Keiko Fujimori pide diferenciar a mineros en proceso de formalización de organizaciones criminales",
-   "excerpt": "",
-   "source": "América TV",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORWNFNkt4LVpvRi1ZNDExT0N6NFFGZEQ3bkhldXlnOW5mUXZVMUJ4dXAweUY1VUdVbGFoc1h5dzVlQjZmcUlxTHFpbGtsYTZlZUhBQWRobEtidWlPNWNvS0JfUHYwR1F0VUxmNDVodF82WVhDMUZ5ZVhUQ0wzR2JxTHMxNWZBNVVCWF9WNXE3V1pVdnZsZ1NTLThOX2FQSmM0OTctUFNydUVIYmZmSG5udC1FcC10MC1IM0hOQmNpSFg4V0drUFJnZVRPZmhsVG4xRGtXUHZ2Si0xWDZEQVU3dWN30gHnAUFVX3lxTFBWYVVTWnVVYVhxRjgzclkyZnYxdjN2UzNoMXk0TkRWcjY0OFkySFMzaEk5VGlDRFo0SGFwYlhHd0c4am1VQ250T0RZdmwtdzdDMTNIQUlwWHVuNWRrNWVyVG5jakpjbVZLMWR1aFAwWm90dXYwcmVERzJuZnNqdTFGdGRwaVFtSlllZ011SS1yNl81bFI1NUpyRVhILTRLSk9DaW92SXJYU1ZibGhIR0lCTERJZUw4SmtLaTNpT0d2OFVudXBxY0w2V2tTa3NUNUsycEZ4TVZGS3hfT29JYk5hTmd1ejRaSQ?oc=5",
-   "date": "2026-12-09T16:30:49+00:00",
    "state": "posando",
    "place": null,
    "next": null
