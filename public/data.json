@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:59:58.308944+00:00",
+ "generated_at": "2026-12-10T01:04:23.869579+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -257,6 +257,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "2b7e77f7c79f",
+   "title": "Presidenta Fujimori afirma que el Estado protegerá a mineros que buscan formalizarse",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkFRblpIRjNabGQta2piSzVrNE0xdGlhOXV4a2czRklYcWJuVk0wUGN6NzNkVlJpM2FXRXRLc1IzNjBURm9XeXFhQ0k0YWxJdE1sV3FZYTVPMjM2SHg0NEVGbFd6ajN1VUgyUWdXaElONmFuRDRUaDNJM3lrV3FEUUc3ams4M1VaR1FiNnEtVlFNLXl5OVF0ckYtR0U3Z1JPTlNSOFBXM2NIX3BCeFphQ1NvTlpnRzFYOGpjNVRuTGpYQQ?oc=5",
+   "date": "2026-12-10T00:47:41+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "2ec8248c533e",
    "title": "Carlos Espá sería el primer ministro censurado del Gobierno de Keiko Fujimori",
    "excerpt": "Con el voto de los congresistas de oposición, la suerte del titular de la Cancillería estaría echada. Diputados como García Huby (Partido del Buen Gobierno) y Roxana Rocha (Renovación Popular)…",
@@ -384,17 +395,6 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/09/keiko-fujimori-en-el-dia-del-ejercito-el-enemigo-interno-que-enfrentamos-no-usa-uniforme-pero-esta-organizado-tiene-armas/",
    "date": "2026-12-09T18:46:22+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2b7e77f7c79f",
-   "title": "Presidenta Fujimori afirma que el Estado protegerá a mineros que buscan formalizarse",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkFRblpIRjNabGQta2piSzVrNE0xdGlhOXV4a2czRklYcWJuVk0wUGN6NzNkVlJpM2FXRXRLc1IzNjBURm9XeXFhQ0k0YWxJdE1sV3FZYTVPMjM2SHg0NEVGbFd6ajN1VUgyUWdXaElONmFuRDRUaDNJM3lrV3FEUUc3ams4M1VaR1FiNnEtVlFNLXl5OVF0ckYtR0U3Z1JPTlNSOFBXM2NIX3BCeFphQ1NvTlpnRzFYOGpjNVRuTGpYQQ?oc=5",
-   "date": "2026-12-09T18:45:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
