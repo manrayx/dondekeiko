@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:50:13.602783+00:00",
+ "generated_at": "2026-12-10T17:11:40.311836+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Cusco",
-   "lat": -13.532,
-   "lng": -71.967,
+   "name": "Ayacucho",
+   "lat": -13.159,
+   "lng": -74.224,
    "abroad": false,
-   "city": "Cusco"
+   "city": "Ayacucho"
   },
-  "source": "Willax",
-  "date": "2026-12-10T14:09:55+00:00"
+  "source": "jornada.com.pe",
+  "date": "2026-12-10T16:50:13+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -256,6 +256,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "7c28fbc754f5",
+   "title": "Keiko Fujimori homenajeó a los héroes, pero no llegó a Ayacucho",
+   "excerpt": "",
+   "source": "jornada.com.pe",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFhhb1BrT2lrZnpad1ctaGN3dEh4SW1MRE5DOXA1MmxDbngzRUx2Tk9DM2V1aFk2dnh3MmdrTzQ3akVqQ1hWYVpRVmd5WlBRTUtOcmpsQWxSUkduTy1kRkxYTDhmVFYwemtxM20wNXA2YWp2am9xa19aVEtpdnJTT2UtanJKTzhiV2ppQXUzeXN1UXd6TWVIV3B0UWtXbm84Ym15RDlDTWc?oc=5",
+   "date": "2026-12-10T16:50:13+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Ayacucho",
+    "lat": -13.159,
+    "lng": -74.224,
+    "abroad": false,
+    "city": "Ayacucho"
+   },
+   "next": null
+  },
+  {
+   "id": "4a3837da1958",
+   "title": "¡Descontento ciudadano! Aprobación de Keiko Fujimori sigue cayendo y ya va en 33%",
+   "excerpt": "",
+   "source": "Noticias Trujillo",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVERxV1lnT0dha3VBRFZ5ZzhOU2oxTUtZYzktZ0FZQ21vQmN4RXRkYVBSOHJUZ25BSzhIal9PbW1PSFVuTjRpRkMtR2h3SUstd2xwUnBSUXdZRENEOTg5a1M5T0FjSk5mbjktWUZKVTU0bmVYNGwtcHExRFRSbkNHTnF3RHhFZ0ptakRlTTdfQlR6dzVPVWdrcmxYdkJ1RmgzNFJnOHRnc1V4LXczODRBeHl1V0lrakt1OHlEazNn?oc=5",
+   "date": "2026-12-10T16:48:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "4326a991e467",
    "title": "Keiko Fujimori: “La educación pública debe volver a ser una verdadera herramienta de movilidad social”",
    "excerpt": "",
@@ -316,7 +344,7 @@
    "excerpt": "",
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUE8wR0pEUkVzTWl2XzVYcG95aS1rc2pBc1gzaW9BdkZ2c2hhT0Q2TXdJU1UwYUhaTTJmZ3pKdHprSDB4RG5HSlZxQjBZYlhzcTJSdDlZWE10cXBaSkJ5SXprQldEU0w2aUd5ZEt1dGNwb2htRW9XZzVqVjZkSUE4MjFBaUQwMnIxSlphZDRBU1BfSGRueDVXbW5ZekZmdmlVX1E?oc=5",
-   "date": "2026-12-10T14:09:55+00:00",
+   "date": "2026-12-10T14:07:27+00:00",
    "state": "posando",
    "place": {
     "name": "Cusco",
@@ -400,6 +428,17 @@
    "next": null
   },
   {
+   "id": "54f3ef58e2f6",
+   "title": "Keiko Fujimori condena atentado con dron contra presidente de Colombia y reafirma alianza frente al terrorismo",
+   "excerpt": "La presidenta peruana expresó su solidaridad con Abelardo de la Espriella luego del atentado con un dron registrado en Pasto, Nariño. A través de X, reafirmó el compromiso de fortalecer…",
+   "source": "Perú Informa",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk1oSk5YVnJYNDdnMnQ5U19JR2gwV1dhemp0NHhoWUQwMDF0OG1MdUppRTlLeUMtUjJoWnNHQ0VSdDl1WlNRb3RyNk9IVkN5RnNBN1NReEdmNTF1MmhVTVVaNk43ZEp3Q2syZ054RHZNcm95VTdtdGRPTlplVmlodmZWbGE4NXN1SEFuVV9TcUFxeUZ3MDc3Ym52RGxTSVVHeVFSeGFOUnBPVXFycGNqdm5GR1RPdlJPMnJqMDFtWWJTWkpWZkNoT1JMTnkzMlRlM0lVSWNR?oc=5",
+   "date": "2026-12-10T12:22:05+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "b3ffe085d503",
    "title": "Encuesta IPSOS: 60% rechaza la gestión de Keiko Fujimori para enfrentar el fenómeno El Niño",
    "excerpt": "El rechazo es mayor en el interior del país, alcanzando el 61%, y se distribuye en diversas regiones: 56% en el norte, 70% en el centro y 60% en el…",
@@ -444,17 +483,6 @@
    "url": "https://larepublica.pe/politica/2026/12/09/keiko-fujimori-cuestiona-mineria-ilegal-pese-a-que-su-proyecto-mantenia-a-beneficiarios-por-reinfo-hasta-2028-hnews-808992",
    "date": "2026-12-10T10:51:07+00:00",
    "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "54f3ef58e2f6",
-   "title": "Keiko Fujimori condena atentado con dron contra presidente de Colombia y reafirma alianza contra el terrorismo",
-   "excerpt": "La presidenta peruana expresó su solidaridad con Abelardo de la Espriella luego del atentado con un dron registrado en Pasto, Nariño. A través de X, reafirmó el compromiso de fortalecer…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/10/keiko-fujimori-condena-atentado-con-dron-contra-presidente-de-colombia-y-reafirma-alianza-contra-el-terrorismo/",
-   "date": "2026-12-10T10:16:01+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   },
@@ -679,6 +707,17 @@
    "next": null
   },
   {
+   "id": "8e44b6a65b28",
+   "title": "Presidenta Keiko Fujimori se dirige a la actividad minera que busca formalizarse: \"El Estado debe protegerlo\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRGsyYmZubDUwTC1jRDdlSmVMcmlQZ29SRWF3eG5lNVNaekpMeXh6eVFKMlVNbzRoOTJVUHNSVEwyVUFISm14UEhvSFhVTmxNcldVOENORnNrOWd5eUNTTUE5M1hCamFWZFdfWm1NdElVY1lfZm0zYnhOejA3dDFvY3habW5aMElxSkoyZlJMYWFsNEwtV1FibWttN01xcXZLWlRraXQzVml3QlVBOHZULUYtc2tDSHFGdWJ2Qm9PaDN2Z3ZNelZSb2QyREZxYzNnMk9lQjR5Sm1ncUtYOXhV?oc=5",
+   "date": "2026-12-09T18:35:53+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6504f68825d1",
    "title": "Presidenta Keiko Fujimori participa en ceremonia por aniversario de la batalla de Ayacucho y Día del Ejército del Perú",
    "excerpt": "",
@@ -740,17 +779,6 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNWRQUHFBTU5HTTlEeHpGTmtiVXRnRkE1T21XOGFHYkVyV0kxeTVzRGVMWXRQNDBuVWRHc2pGeVUxV2UyNEVfam50SzQ2R3RYZnFzY2RicVBJQzkySFpIdW83eHJlM2hRejY2VjdRWGVWejdnWlFJZVRFcjhzMFo2d1lxR3J2VkJ1eWU4ZDNnanBlR0tkR3ZyQ2x0S3RhRHR5NmFURTNmOXhqZlEwRHNjakk0ME1ySzhYS09qUmZmZWhvVWRsSGtfbmdoT3lTemIyMHdFc2JrLTlVbWRCRFVPWHFXNmJ6eTJ5em1Yam03TlAtb09MVUJZbFpLLWFZOXNrNXpZdmQtMVk?oc=5",
    "date": "2026-12-09T17:37:30+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8e44b6a65b28",
-   "title": "Presidenta Keiko Fujimori se dirige a la actividad minera que busca formalizarse: \"El Estado debe protegerlo\"",
-   "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkFsYUN4T3dsQzI3WEdERjRCUXdqMzZfV2E4aEFOdnRJTFNXMnpNS3hnWGNRSGtZMVpaVElYZWhDSC1EOUowTmI2TWVMNlNSZVB2OEtlNmFrS09DSElKeHNSZVdka0FZTnpURlRjSHZCNUJBNzdReV9ZMUY1dnc4dFNIWXMwMVZFTzQ2NFIxeWVjcEFlSnB1RXZUUVBHYVRjelVYdlItZ21jd2pwMlZ5YkVwc2UwdzhjVUJ5X0FEUVNtLXk0QjhpNWRiVGxhODZIemFDRUFpSQ?oc=5",
-   "date": "2026-12-09T17:18:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -913,28 +941,6 @@
     "abroad": false,
     "city": "Ucayali"
    },
-   "next": null
-  },
-  {
-   "id": "56a35675b1d5",
-   "title": "Google confirmó que el Mundial, Keiko Fujimori y Bad Bunny fueron lo más buscado por los peruanos en 2026",
-   "excerpt": "El informe anual \"Year in Search\" del buscador registró más de 1.000 millones de consultas en el país y trazó un mapa de las pasiones colectivas del año que termina",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNckhwdVFhdlpDbHNUclF2UEFldXRYSUNVQzRnanExZ2g0blRXUUlWbVluTFN1RHNjVTBSRndVTlpyeU5iMWNoTVJfbzJkQU9zMEtWWGQwWmRlQ0c5VTg3Y1ZrOFpDc1lkRUZIYnFIdnc0Wi1IWVRBMkdUakhrandxd3Mzb3Jvd0VaWTBseWZkMm42M0JnamZGR3Q1X0tTb25hOW8xbUZLQ0tlU2x0NllRc3JvR0lMRENpQmd3a0ZYdm5IUllIMVlnLXFYWHVFOXpSTWFmYVVSd2dYWWt4dUHSAfgBQVVfeXFMTld0aVhPdGRyV0o2aW02TXUyVE91VU01cEI4U1F0QVhpQzZkMkNSdk9ZdmJ2dkg1Y0FlMjMyV1h3RDVxWUV2ZVpIVlRzMHZLWERkbVRtYlNVdlVpMUEwbHlEZF92TEx0NzJYbkRkUG5ndHJFaDRCLTVjRzBGNEI5LUFOQjZqTGgtWW94OGNmdUxXREdyaklCam5aZUtxWkVtREZ1REZqVDdqWE5qQmRrN3p4aHROMnFpdlVPOUcyTmVWYV9Dc010SVdMYzFjMDd6dl9UMlZ3YmdwUU90VzYyMjhOd2doR3lJc1FncjBHcmdJZXNaUkZGUXU?oc=5",
-   "date": "2026-12-09T12:19:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0e11c5bd8ae5",
-   "title": "Keiko Fujimori llega a Purús para entregar 3.83 toneladas de ayuda humanitaria a población de Ucayali",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVEVwU0NaeGdnUjRPb1VPMDdpOHJrVTlpSDVRanBlVFpKVjlGaWl6dFZuX21LTWM1U2NYRG5MTTBPdmRzelZaYlo5Z2VLZHpIV1Z5TFhBN1FhYThYS0pzZ3dicGVhOGNsZGdvSmotQmR0MkJMNnBjcGVtY3lmUDFYdEM3SkZ6VG1tbWNvZC00dExRWXdhbUhTMWlfODF4bFl3OS1PVGNPOWtJUnVJWklnbXlCN3liUFpqNlpmNWpuZ1c2MTJHUWZ6RmJpYXBmOXRIRmpTNUtLd1g1QdIB7gFBVV95cUxOTFBOUEdUYktXSGw2REh2a2wyS2xaR3Q0MTRBLUpaUGFGSVkyRHlWR25VRXowcTVFRnFVVWt4X2owOEczVDNHRVNGRGlyajVGeUdBRW9rNW9ZRFhHZXVYMTQ4ZnA0eFY5ZEdWOTU3THFncE4wV0FwWkQ5UUtjbnVwOXF0VXlmMFY3MWFBWVNtRDhFT09wTHkyamxndzZ3N212ZWx0em5yNHRuS0VMVjVhUDFjN1FHRkUwdUZPSllyYzNMa3pORlluMHRURVlwYzlwcGZCNHFXSGFxWWJTV3dPZlpCM1IxNHY4MGFURFBn?oc=5",
-   "date": "2026-12-09T09:15:32+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
