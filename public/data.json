@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:52:59.307729+00:00",
+ "generated_at": "2026-12-10T13:14:56.825793+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -100,8 +100,8 @@
    "abroad": true,
    "city": "Colombia"
   },
-  "source": "Exitosa Noticias",
-  "date": "2026-12-10T11:09:00+00:00"
+  "source": "AP Noticias",
+  "date": "2026-12-10T12:24:07+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -238,6 +238,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "4bcddeed2e77",
+   "title": "En regiones 61% de peruanos desaprueba gestión del Gobierno de Keiko Fujimori ante el FEN",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ0pkdEZUREtzQWJ1Y2hPM051WEtKRHI5d2N5VlJMamR3R3RZWWo4aE1GaGhGLUlnQkZuaGZBLVpOcmhDbVdLcjFCaGgxaVFFaTFoekNxVVgwdElSNmNadm54MzBVNnJwTHd4VkFueEhUQUdrM081V3RPOTBta3JacVB3M0dCako1ZkVHMzRnbC05UFBpSVF4SEJCVk9XS0JpbG1laDNVWWZCdnFGMnN5YUtiTG9mQQ?oc=5",
+   "date": "2026-12-10T13:09:02+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "121792adb2b5",
    "title": "Gobierno peruano entrega estos cuatro bonos en diciembre: ¿Quiénes son los beneficiarios?",
    "excerpt": "Los subsidios del gobierno de Keiko Fujimori se dirigen a paliar los impactos económicos por el fenómeno El Niño",
@@ -249,6 +260,21 @@
    "next": null
   },
   {
+   "id": "b85c975f0980",
+   "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
+   "excerpt": "",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUGdUdUFsSHgtOUpraDNrMGtDaTZUMkxoV0lENFBueFNzclJUa0ZoM3hFSWIwYTg3bXYzUnJNWE03amU4YXNCeWRGdnl2bkRMT2VyVm5HN0VUYmk2LTRDdnVXbWNUbEpNQ3MwTGtzbmpZa2RoX1BLY3QxUlBYSjRHZTVkYk5hN05tbFRfSVo4Rk1jRDNDVjMtZ0ZsMFFjTndUMzlKc3RKUnBXbnJOaTczTHdfUkpPOGV3dmJUdnlpRDJfTlo3R096UjJMbERVMXljdElubENkSkltNG8?oc=5",
+   "date": "2026-12-10T12:24:07+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Colombia",
+    "abroad": true,
+    "city": "Colombia"
+   },
+   "next": null
+  },
+  {
    "id": "b3ffe085d503",
    "title": "Encuesta IPSOS: 60% rechaza la gestión de Keiko Fujimori para enfrentar el fenómeno El Niño",
    "excerpt": "El rechazo es mayor en el interior del país, alcanzando el 61%, y se distribuye en diversas regiones: 56% en el norte, 70% en el centro y 60% en el…",
@@ -257,21 +283,6 @@
    "date": "2026-12-10T11:12:50+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "b85c975f0980",
-   "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHlNSnFPUjRmSWx0VWMydzJaZ1g5a016TUdrelBrOGpvNnF3UWxjaTZaX2t0Qm43SkZnb1BBcXdRSG9wMmEwMUExaFF6elhraDRENDJld0llaHRfZWpDSDY5WEQtWVhyUmNBWWE0NFkzOE1CNUN4aU4yN3AwZGx2Q0NIekRjZ3RTblNDSldRRjFwc1RRamU4ckdjdEkxaEoyU2p0bEZrUlBUbHRGTlFYS2NXOTJBQUdmLXdacGJXaVFITC1MWG9tS3Q2dGppSndZWWRmTHNCNUd0aTA?oc=5",
-   "date": "2026-12-10T11:09:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Colombia",
-    "abroad": true,
-    "city": "Colombia"
-   },
    "next": null
   },
   {
@@ -325,6 +336,17 @@
    "source": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUzc2ZEtoX3NNWTdaRVFKYnRKOThBVVF6aHAzSFliQ3JVNVVjdHJ5S0NvZVQyekUwdG03d0F4RlFqMEtqS1Y0SnNNdnNFY2NXaHBkM3BnNkRQd05RYVdQVElZcHVyajRpZThmaklVUUFwRkpJbnN3SzV5VHhMMThXYk9fTEE2R0dwNWEzRVFwSTZDX2Q4SV9rYTRMRV9VeFctdkRXZjJPZHk4WEZxaGFfbGJLX2VKUnJPNDlfN2QycVBBOUJvNXBxMkt0ZWJadk84ZDB2UHRSMmpiUG5BU3pRN2hzd09TTWs3cHctWEpfQ0RENnNSZ2c?oc=5",
    "date": "2026-12-10T06:12:21+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f2e022f64ac1",
+   "title": "Keiko Fujimori condena atentado contra Abelardo de la Espriella y pide cooperación antiterrorista",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZnotYW1kWjNOZnRiaHlUODZFaGV6QW1xNS1iSTgyV2tLQl9UQ2JqT2dRNXEteWdiVG9qUVhWcjZXcGtaSFpIRHBaNTgyVkVpcG5sbmNPY3JuMUtodlBmX0pEbExhcDNFdC1MbS1Zb1RQbWlvNzhZOEhPQ0hsM1VOX0VWX0U4TG5qZFNRenlPam9XbE1SRC0zUGtyaVhJaU1fcnVJQ3RrMHF3aG1jMFYzODVWbUFQZUtJR2VzUDN5bUVLSTIybEN3dUE4OVNDc1l3OWdNQ0pvWXJVeUlqbW9rS2JwS2FzbGNGeGQxRHh1M1IxbloySU1LbURaQ1p1SGlwSTk5Q0Npb0ZhQQ?oc=5",
+   "date": "2026-12-10T04:14:34+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -682,6 +704,17 @@
    "next": null
   },
   {
+   "id": "ee570e52a2bf",
+   "title": "Keiko Fujimori destaca inversión millonaria de PepsiCo y pide más empresas que apuesten por Perú",
+   "excerpt": "",
+   "source": "Gestión",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE5VLTVhREhaa1huTm5aOFNuVF9HZFhaWE14MlZEQ3VCY0VteHcwc2lSQ2xONzVJd2lhTFV5NjJva0M2V0tNakliR0Z2MmNsTi1NWFBibG1NdWo0cGJLWUJlMjJzZGl4LVh5dmduVThxVGlXNXRORDh5WV96b1ZKay1HOVpsbTFfclNwN1JyNVYtbUtyNGYtR1IyLVFFYkpYNVFZa045dFU1QQ?oc=5",
+   "date": "2026-12-09T15:01:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "05a92e69cf43",
    "title": "Keiko Fujimori participó en ceremonia por aniversario de la batalla de Ayacucho",
    "excerpt": "",
@@ -729,17 +762,6 @@
     "abroad": false,
     "city": "Ucayali"
    },
-   "next": null
-  },
-  {
-   "id": "ee570e52a2bf",
-   "title": "Keiko Fujimori destaca inversión millonaria de PepsiCo y pide más empresas que apuesten por Perú",
-   "excerpt": "",
-   "source": "Gestión",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE5VLTVhREhaa1huTm5aOFNuVF9HZFhaWE14MlZEQ3VCY0VteHcwc2lSQ2xONzVJd2lhTFV5NjJva0M2V0tNakliR0Z2MmNsTi1NWFBibG1NdWo0cGJLWUJlMjJzZGl4LVh5dmduVThxVGlXNXRORDh5WV96b1ZKay1HOVpsbTFfclNwN1JyNVYtbUtyNGYtR1IyLVFFYkpYNVFZa045dFU1QQ?oc=5",
-   "date": "2026-12-09T12:46:17+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
@@ -881,28 +903,6 @@
    "source": "Panamericana TV",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOajBmdmNGVDZvVnJVazhjZnJsQVFScjNfN1VUaWNuOFVMVHppNGhVc01jVWthNFRxR3NyS2VnMVJMeGZsZmxuYzhVSnFCWldHWl9MX2xqUmt0MTEyNGxFTlhVU1NuanA0OXFNazJjT1dvVDFUNEloWGw0eEJHZkg5REpHekE0NlpYVVlPTWR1MmRmTHBUSUIzeE1HdmQ5M0lEVXVQVm1jWUZvQdIBrwFBVV95cUxPdmFjZjBCbWNWZ2dQd3lSMnotNmVoSmI3cG9yeUxaTlNRelBlRGxKeEoxQWV4SlVkVUphSUZHYUNOYllhZ0xNOGlJeWI3RHpSaWstVnFpRGtwbFdFNnR2ZVZyd1ZBa01UZDJXMVp6RkRCZmY0WGU3bkt0dkxLOGc1QkI1QlJvYkxyVWxuSVh0Wmw2MXBYZ28waTFybG1pTUJ1ZDhsRnpWUjdTUkhSOHJB?oc=5",
    "date": "2026-12-08T16:52:19+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7eb9bbf022d2",
-   "title": "Adiós a la dama del pantano",
-   "excerpt": "Conocida la derrota de Roberto Sánchez frente a Keiko Fujimori, y acostumbrado a moverse en la política como si fuera una jungla, el expresidente Pedro Castillo urdió desde la cárcel…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/adios-a-la-dama-del-pantano-por-juan-paredes-castro-noticia/",
-   "date": "2026-12-08T16:42:48+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "456f571aa82f",
-   "title": "Keiko Fujimori: “No podemos dar resultados en 15 días, por favor, les pido paciencia, pero, sobre todo, que confíen en este gobierno”",
-   "excerpt": "",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQU3lldThmRU1vbU50VHBkV2hZS1VRbThvZUNKR3JNeGFsY21QOTBhRFczOEwtM3RDTTRFLUxocG1NUDYtRXpxMTBoOVFBU3VtNGJWa0cwLUVnWmo0SjVfZl9XTE43ekJ2MkJXWGp3SHV2dnB2dGJxU3JhNWdRWURWNmItSmtNbEZ6Y2tmV3dfVG1XaVZVV0JZUzZZR2lNMnVDbzJJa2w2MHJ5TjZtdEpSV0pzbk9oMjJadFViLVk4Tl8tRTU4SkU2SUpZaGxKX1ZtZ0NIN29ENkMxZFJVRE5TVi11UHBuSVVIYjBSanFMM214SmZPS2NtQUlYUUVqdE12cU9TU04zV3E2aFJQcWRVbG81VF8xQdIBqgJBVV95cUxNTmwwWWlXZlVMNzRaV0wycWVpRVlhMjhtcWVZR1g3MmMtTmVfMmJLR2RWZXVTeXBBWjZod1VwMFRLbDVPZkVBU1ZuSmxFaTM3Y3VVMVd1NmRXWngwS2dGRkpHekRvVDk5ZkpvMWd3MWREOXNEemVkYU5IVVdMVDVYOEhZTFhXTnNEWkxmYURBTW9vb2FzeVBtRUVYbXNjTlk3bHM0VzU5Mks0SXhUQjhhd0FZMmRnZkF4Y1J0bDhIUlc0SWlBbGZ6MWNkQkcxTDlIcG5CcVZjVlNfa2lUTDlQS1Axc3FvWm1QVHhkZkxhMzRRRnBGUV95SndvVk1IMHJ6Vi1MdmNEMUdEd0p2bkJYUUZyRl9HU2p1ZkYwOWlWYmN1dElNdUdSUkJ3?oc=5",
-   "date": "2026-12-08T16:12:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
