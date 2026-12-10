@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:02:02.170926+00:00",
+ "generated_at": "2026-12-10T15:23:08.425728+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Cusco"
   },
   "source": "Willax",
-  "date": "2026-12-10T14:07:27+00:00"
+  "date": "2026-12-10T14:09:55+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -267,7 +267,24 @@
    "excerpt": "",
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUE8wR0pEUkVzTWl2XzVYcG95aS1rc2pBc1gzaW9BdkZ2c2hhT0Q2TXdJU1UwYUhaTTJmZ3pKdHprSDB4RG5HSlZxQjBZYlhzcTJSdDlZWE10cXBaSkJ5SXprQldEU0w2aUd5ZEt1dGNwb2htRW9XZzVqVjZkSUE4MjFBaUQwMnIxSlphZDRBU1BfSGRueDVXbW5ZekZmdmlVX1E?oc=5",
-   "date": "2026-12-10T14:07:27+00:00",
+   "date": "2026-12-10T14:09:55+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Cusco",
+    "lat": -13.532,
+    "lng": -71.967,
+    "abroad": false,
+    "city": "Cusco"
+   },
+   "next": null
+  },
+  {
+   "id": "a69750973342",
+   "title": "Keiko Fujimori anuncia entrega de hospital en Cusco y usuarios reaccionan: “En la cara de Verónika Mendoza”",
+   "excerpt": "",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUHI1SElSbXgtSy11Qm1HY0t4V0dpa293SzdTamlCbG1Kb3paRDdObW5oUGdIRldsRVo4cTMwb1JGV2VuS1FJWXllRjJ6V0ltMncwMUtVNkllVTJnWW9rVVFlSzVJM2RZXy1wa01JcHhCdWNnSkdEUGN0SUFCMlpxcnhRa3dpa21INVROVlIwdlBFY21xZ09NMWJEMG9vaU1oTlNKM1BaMHRXX2hnUFhGNWVCR0l6b1p4YVBobVRmNW5XSkhpQ3Q5M1pzOVVRYThzQUxqWQ?oc=5",
+   "date": "2026-12-10T14:06:41+00:00",
    "state": "posando",
    "place": {
     "name": "Cusco",
@@ -296,6 +313,17 @@
    "source": "Rumbo Minero",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRW01UUxvUURzZk12c25mQ1l4cFUydkZNSjEweldycEE2WTZOX0VmSWdQYmk5ck5KQk45WEdkRHEwLXYwNUYtUjZDMmZrSEdPbFhBWnVERmdJaHhTNUZzOUhBZzRhMVhXN0VjeFNfMnlNUTl2QXpwa0J4amdXSHA2aHJuMkhnbDRTc01CZVc1SWsxa2VONV94amZLOTNaS29taW03Z1dvY1ozYWs4ajB5bzJ0eHhlNjUy?oc=5",
    "date": "2026-12-10T13:15:23+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "c4fe233cbe5a",
+   "title": "Presidenta Keiko hace el alto a la minería ilegal y rechaza actividad minera para delinquir",
+   "excerpt": "",
+   "source": "Ojo",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVk9Odl9VbFhpOVBsRWdmUHlJQUdQYXl6MWJBY1JET2MwQTZwQ2MxWlNhZ05oYjlXTFhwbkVwcXZ0cmI5UXZLNGZEZU5qNjFSODRlMWVlSWdQaktrcFU5X1l4ZFgtQmViT2ZsLUY1YW1sOXZYc0FsOEVkNjJNNFF6SlhCbzkxNkFYT051T2F0dER3ZmVHUFFWVlhZWHhuTmhrUWozcndXeVRyZ1l3U2I2aDNVOVR5b3lEYThJVXNibGNES2s3bVA5RWd5RTdEdVg5RF83cg?oc=5",
+   "date": "2026-12-10T13:10:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -338,7 +366,7 @@
    "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
    "excerpt": "",
    "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaWYzMzE1ZGV4bTI5Vl9tS2tKMFdIamtKLXhoRFg5dnRrcWtCTFNibXJXbWp6dW5LemZCVjY2dXZWUWtjel9ZbXFJSGFiWGhmTWRPNjYtZFd5VFRVcV9MeWdsN2wwMmtELUJyTnI5aDBVbEJPaDRCY2dXMzNhMTd4Wk5fOWJXczdfS0dRUFhSLVlDcVdyLXU3S2x4dTAtbGRPSDFfLUVDOEpPZ29SWUZVeHpGSU9kM05jd2QxSkRxRDFGbFRfYjFZcng3VkRsVllOVGtycXBMUjktMDhmQXJlZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHlNSnFPUjRmSWx0VWMydzJaZ1g5a016TUdrelBrOGpvNnF3UWxjaTZaX2t0Qm43SkZnb1BBcXdRSG9wMmEwMUExaFF6elhraDRENDJld0llaHRfZWpDSDY5WEQtWVhyUmNBWWE0NFkzOE1CNUN4aU4yN3AwZGx2Q0NIekRjZ3RTblNDSldRRjFwc1RRamU4ckdjdEkxaEoyU2p0bEZrUlBUbHRGTlFYS2NXOTJBQUdmLXdacGJXaVFITC1MWG9tS3Q2dGppSndZWWRmTHNCNUd0aTA?oc=5",
    "date": "2026-12-10T11:09:00+00:00",
    "state": "posando",
    "place": {
@@ -602,17 +630,6 @@
    "next": null
   },
   {
-   "id": "8e44b6a65b28",
-   "title": "Presidenta Keiko Fujimori se dirige a la actividad minera que busca formalizarse: \"El Estado debe protegerlo\"",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRGsyYmZubDUwTC1jRDdlSmVMcmlQZ29SRWF3eG5lNVNaekpMeXh6eVFKMlVNbzRoOTJVUHNSVEwyVUFISm14UEhvSFhVTmxNcldVOENORnNrOWd5eUNTTUE5M1hCamFWZFdfWm1NdElVY1lfZm0zYnhOejA3dDFvY3habW5aMElxSkoyZlJMYWFsNEwtV1FibWttN01xcXZLWlRraXQzVml3QlVBOHZULUYtc2tDSHFGdWJ2Qm9PaDN2Z3ZNelZSb2QyREZxYzNnMk9lQjR5Sm1ncUtYOXhV?oc=5",
-   "date": "2026-12-09T18:35:53+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "6504f68825d1",
    "title": "Presidenta Keiko Fujimori participa en ceremonia por aniversario de la batalla de Ayacucho y Día del Ejército del Perú",
    "excerpt": "",
@@ -674,6 +691,17 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNWRQUHFBTU5HTTlEeHpGTmtiVXRnRkE1T21XOGFHYkVyV0kxeTVzRGVMWXRQNDBuVWRHc2pGeVUxV2UyNEVfam50SzQ2R3RYZnFzY2RicVBJQzkySFpIdW83eHJlM2hRejY2VjdRWGVWejdnWlFJZVRFcjhzMFo2d1lxR3J2VkJ1eWU4ZDNnanBlR0tkR3ZyQ2x0S3RhRHR5NmFURTNmOXhqZlEwRHNjakk0ME1ySzhYS09qUmZmZWhvVWRsSGtfbmdoT3lTemIyMHdFc2JrLTlVbWRCRFVPWHFXNmJ6eTJ5em1Yam03TlAtb09MVUJZbFpLLWFZOXNrNXpZdmQtMVk?oc=5",
    "date": "2026-12-09T17:37:30+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "8e44b6a65b28",
+   "title": "Presidenta Keiko Fujimori se dirige a la actividad minera que busca formalizarse: \"El Estado debe protegerlo\"",
+   "excerpt": "",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkFsYUN4T3dsQzI3WEdERjRCUXdqMzZfV2E4aEFOdnRJTFNXMnpNS3hnWGNRSGtZMVpaVElYZWhDSC1EOUowTmI2TWVMNlNSZVB2OEtlNmFrS09DSElKeHNSZVdka0FZTnpURlRjSHZCNUJBNzdReV9ZMUY1dnc4dFNIWXMwMVZFTzQ2NFIxeWVjcEFlSnB1RXZUUVBHYVRjelVYdlItZ21jd2pwMlZ5YkVwc2UwdzhjVUJ5X0FEUVNtLXk0QjhpNWRiVGxhODZIemFDRUFpSQ?oc=5",
+   "date": "2026-12-09T17:18:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -759,8 +787,8 @@
    "id": "f875ee03b473",
    "title": "Keiko Fujimori en aniversario por batalla de Ayacucho: \"Enfrentamos nuevas y complejas amenazas\"",
    "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGdiV19UdTg4Q2dkTFFEWXRkS3IwWDZpWjRaVlYtOUpldC01T3BQbE1VUlFHVkMxWW9WTEV6cDNnVC1oNFZnR3EwWmMwMWpvMnk1ZDFwRVZ2X21KbkFQb2JHRGZwR2JiR2xqb0NwU2Y3endhRkx1YVdGd1BoVUlvN3FTNnNZU3hrOUdZcDJTTXZTU3hYYjdvRE9BaEFTTm1iQmo3eFRPZDFTT29ISWs3cWRwbzVwclZOOG1SWGZmZFJSRWJjNFYtQ29MWQ?oc=5",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHdtQ3N1RS1SX19uZnBaaS0yMGd5ZV8ydmRZN1lyQTJsZFNoLXZ0RUgtN1k0UjNjZWw2LXBlRW1iaEx5bWJSaUh1eGk5SDhWcTFMc2dKd2VkZkdnYVlBZFdrcHVjYWFQX01IZFBtWGVSdmJZM1hvQ2ZGLUhGU0dzTGowVEFoeUZadm1FSVBEY3dzZ1NFME1XS1hhdi1PRlBodVdvRnNzUGhzSmwzM3ZOZVg1YVZtc19EWm5XM2ZKWHF6ckI2U2c?oc=5",
    "date": "2026-12-09T16:08:00+00:00",
    "state": "posando",
    "place": null,
@@ -889,28 +917,6 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOWtFeENyejllX0F6LVdHMEdQQlpubnJJek85N19pd3V6WlVwb045TkVfdDJXNHhjZTBoMm1wTklZdzRObVVCOG5OcXRlbmhxdVNWVUQyd2I3b1I5VUVnU0hBU3ctR29mcTVYU1V5UER6eGktb2JFVWd5R0dJVnN0N0FDU05JX2JqUVI2QnpmREo?oc=5",
    "date": "2026-12-09T02:59:16+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7f403bee1e53",
-   "title": "Francis Allison aceptaría ser ministro de Keiko Fujimori y revela que sus opciones son Vivienda o Interior",
-   "excerpt": "",
-   "source": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVk9mRnNXOUFsQi0zUUVsZU14R2k4dm5yRWltRGN1Y0Zua0tmWTRobnlNSXpXQlVfUkNqVjVKLThBeXh3OG1CUEF3UFlCWklzRVk4SXlIZTJScnJ0WGk5U2JLN3pkVkQ4T0ZiUWhLQV9EUDJWTFdGSjBSem1IWW5BQXVEZ09jRTNWTHdMUjFZVi1DcWpCc2ZGa19ZY3c4NmJIeURIRHNLbEJmUm9DYzd5YkdFaXc4WHdLZTd3UDIwUTNROUlXMHFabG9pdGZzMGZTZUtVNFc0NkdhTnUtdGdRY29SeGJ4UThqajlNeHZ2QUNEZnFqTlNBaw?oc=5",
-   "date": "2026-12-08T23:38:45+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "00c4ffdb44b7",
-   "title": "Rafael López Aliaga pide a Keiko Fujimori declarar al Perú en “catástrofe nacional” ante impacto de El Niño",
-   "excerpt": "El líder de Renovación Popular indicó que la declaratoria permitiría gestionar ayuda internacional de manera anticipada para atender las inundaciones y prevenir una emergencia sanitaria por el posible aumento de…",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLXFrRU00SktwTkMyR05kOThaUFBYMWYxSzBGUS1mVGJKNXJkSV9IeEVSYUFVS2lKandWLUREYl9LZjNfWXN0STFnVHE5THVHMzZJLWJ6dzNuSHdoWUlUdjdscHI3RldaM2lQaHllQ1FSemVlcDVVeGZpUnkweTV0RUZCLTFTWmRxZlVoVjFYVHFxeWVaeXcwTXFqal9lY2NpM2xYOFZzV3lrOE9pbFh4akMzVXlpcW55QmE1aFpuYzJNb0tVTFk2dlpQVkR6a2I2VDRlUGV0RmZScm9lczRF0gH6AUFVX3lxTE90Y3U4TlNaT2doR0tCcGpTbGZyV1M0NThkQnNjM1NOdmlleV9qRDhYZEo3eWVzbW54QXdJLUpURlREZG4tUHo1YmxHZDRYM055T3FiYmxfNVBVSkZ0MkUxSUJXUk1ISjVGMXdwOHd1OGt0NkplMW1GQW9fRmRhM2ZfQkJPMTJkZkdZWGxRelBwSFR6S1dfeU44bFZtMEhITEVzMWh2Z0J6RjdqVUxCZTgtT3NtMGJtbi1mSmFoajJDZ2tfUl9oQ3l6QXFfc3IwMmpMSURiYkFiMkFydEpyN0hhOEhQSTAzTmxJOVdzcmxrT0lnUEJxd0dDZUE?oc=5",
-   "date": "2026-12-08T22:04:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
