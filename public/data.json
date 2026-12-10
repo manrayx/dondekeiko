@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:23:08.425728+00:00",
+ "generated_at": "2026-12-10T15:45:01.092046+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -240,6 +240,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "554aaf6bd301",
+   "title": "Keiko Fujimori pide diferenciar a mineros artesanales de organizaciones criminales %",
+   "excerpt": "",
+   "source": "larazon.pe",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTVZqMWtzUXp2QjhYVG5GNU15SUdyMTNGcGlTUDh1ZFRuR3hTcXVqRXBIbW9Oc2paLVhuVjFnLUFiYmJWa0hGbkJINGhPb2lXcWFDUzR4ZzE2elVuTFNmckl2bzVjV2pVRi11WHkxODNnM2s1TC1qYm11YnNyUG1BWUFfbnNkUWhXXzNpUy1nMGI3UTNsXzRPLWx5NDBBUTE1Ykszcw?oc=5",
+   "date": "2026-12-10T15:33:54+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "61c032f6cc07",
+   "title": "Keiko Fujimori registra menor aprobación que Pedro Castillo en su primer año de gobierno",
+   "excerpt": "",
+   "source": "Noticias Trujillo 60",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPblRjcjhZOXhZazVzLVRpT1I1QjlSQzBWTVNVTGVDd3JlS1VBNklBUWZtczNRcW1HZTY0UnV5cVVvSTB5X2twLTVRMWtTRENqcGhKaEU5LTN2NkJ1XzBhbkNWZUFCcGM5aWwySllfNlZEMDBCVlBXY1hMbjFoMm5tXzFvRmpSYkg0QnFLVkoyOWFvLUg3d0NTelpVSEFDMWFYbVB5NXdRVQ?oc=5",
+   "date": "2026-12-10T15:20:31+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "eb105095b94a",
    "title": "Fujimori prometió formalizar a los mineros artesanales, pero su Gobierno ignoró la propuesta y planteó extender plazo hasta 2028",
    "excerpt": "La presidenta también ofreció reorganizar el Ministerio de Energía y Minas y facilitar créditos bancarios para los pequeños productores.",
@@ -366,7 +388,7 @@
    "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
    "excerpt": "",
    "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHlNSnFPUjRmSWx0VWMydzJaZ1g5a016TUdrelBrOGpvNnF3UWxjaTZaX2t0Qm43SkZnb1BBcXdRSG9wMmEwMUExaFF6elhraDRENDJld0llaHRfZWpDSDY5WEQtWVhyUmNBWWE0NFkzOE1CNUN4aU4yN3AwZGx2Q0NIekRjZ3RTblNDSldRRjFwc1RRamU4ckdjdEkxaEoyU2p0bEZrUlBUbHRGTlFYS2NXOTJBQUdmLXdacGJXaVFITC1MWG9tS3Q2dGppSndZWWRmTHNCNUd0aTA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaWYzMzE1ZGV4bTI5Vl9tS2tKMFdIamtKLXhoRFg5dnRrcWtCTFNibXJXbWp6dW5LemZCVjY2dXZWUWtjel9ZbXFJSGFiWGhmTWRPNjYtZFd5VFRVcV9MeWdsN2wwMmtELUJyTnI5aDBVbEJPaDRCY2dXMzNhMTd4Wk5fOWJXczdfS0dRUFhSLVlDcVdyLXU3S2x4dTAtbGRPSDFfLUVDOEpPZ29SWUZVeHpGSU9kM05jd2QxSkRxRDFGbFRfYjFZcng3VkRsVllOVGtycXBMUjktMDhmQXJlZw?oc=5",
    "date": "2026-12-10T11:09:00+00:00",
    "state": "posando",
    "place": {
@@ -630,6 +652,17 @@
    "next": null
   },
   {
+   "id": "8e44b6a65b28",
+   "title": "Presidenta Keiko Fujimori se dirige a la actividad minera que busca formalizarse: \"El Estado debe protegerlo\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRGsyYmZubDUwTC1jRDdlSmVMcmlQZ29SRWF3eG5lNVNaekpMeXh6eVFKMlVNbzRoOTJVUHNSVEwyVUFISm14UEhvSFhVTmxNcldVOENORnNrOWd5eUNTTUE5M1hCamFWZFdfWm1NdElVY1lfZm0zYnhOejA3dDFvY3habW5aMElxSkoyZlJMYWFsNEwtV1FibWttN01xcXZLWlRraXQzVml3QlVBOHZULUYtc2tDSHFGdWJ2Qm9PaDN2Z3ZNelZSb2QyREZxYzNnMk9lQjR5Sm1ncUtYOXhV?oc=5",
+   "date": "2026-12-09T18:35:53+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6504f68825d1",
    "title": "Presidenta Keiko Fujimori participa en ceremonia por aniversario de la batalla de Ayacucho y Día del Ejército del Perú",
    "excerpt": "",
@@ -691,17 +724,6 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNWRQUHFBTU5HTTlEeHpGTmtiVXRnRkE1T21XOGFHYkVyV0kxeTVzRGVMWXRQNDBuVWRHc2pGeVUxV2UyNEVfam50SzQ2R3RYZnFzY2RicVBJQzkySFpIdW83eHJlM2hRejY2VjdRWGVWejdnWlFJZVRFcjhzMFo2d1lxR3J2VkJ1eWU4ZDNnanBlR0tkR3ZyQ2x0S3RhRHR5NmFURTNmOXhqZlEwRHNjakk0ME1ySzhYS09qUmZmZWhvVWRsSGtfbmdoT3lTemIyMHdFc2JrLTlVbWRCRFVPWHFXNmJ6eTJ5em1Yam03TlAtb09MVUJZbFpLLWFZOXNrNXpZdmQtMVk?oc=5",
    "date": "2026-12-09T17:37:30+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8e44b6a65b28",
-   "title": "Presidenta Keiko Fujimori se dirige a la actividad minera que busca formalizarse: \"El Estado debe protegerlo\"",
-   "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkFsYUN4T3dsQzI3WEdERjRCUXdqMzZfV2E4aEFOdnRJTFNXMnpNS3hnWGNRSGtZMVpaVElYZWhDSC1EOUowTmI2TWVMNlNSZVB2OEtlNmFrS09DSElKeHNSZVdka0FZTnpURlRjSHZCNUJBNzdReV9ZMUY1dnc4dFNIWXMwMVZFTzQ2NFIxeWVjcEFlSnB1RXZUUVBHYVRjelVYdlItZ21jd2pwMlZ5YkVwc2UwdzhjVUJ5X0FEUVNtLXk0QjhpNWRiVGxhODZIemFDRUFpSQ?oc=5",
-   "date": "2026-12-09T17:18:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -889,34 +911,12 @@
    "next": null
   },
   {
-   "id": "4dd6b836c9f2",
-   "title": "Presidenta Keiko Fujimori anuncia restablecimiento de vuelos cívicos a Purús",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS080ZnB3a3ZySnBweEFRQ0pudXFBVExyV3I5S1NQTVBocjA1ajVWYmNwUV9qc0d2UFJJWmxzX1ZIbTlGYjlFQVZEc1Y3TjFGbkV6SmxCZDh5UGh2M3hZRnNsb05nVzktemJ0ekFYSnRqRXJtNURTMi11R3RyUEcyeTNWSlgtWUYyOUVjME1jTFo1bkx0cFNUVGhxdTQ0aGZPbUh2TzRQU09oVm5QakZPQ1cyQXBzU0Y2UnQzSQ?oc=5",
-   "date": "2026-12-09T08:00:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "4b6e9d173aed",
    "title": "Presidenta Fujimori pide al Congreso dar celeridad a las facultades: “Es muy fácil quedarnos atrapados en las diferencias”",
    "excerpt": "",
    "source": "El Comercio Perú",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNXd2TUNINVhBck9yMlV0d2NuSkp4VUc4UXFEdDVIdElWUHpwTGFpWl9YdW9ZenBWazZreUxSUXJzd1JQb0NpODIzczBuSmZld1R0ZlRfZUF3dHRsTlp0YjVtYy05cTI5dGhSbHp1bUgteHlPMTJqQ1hrSlR5T2RMVFBRS21QZGNGVTgxSGJtX3BHNF93ek5IOEgzZ1BMdS1Qblg5UEhHYXNkZW5lcHJESFJpOU1WbGF5eE5zSk1hMEVna0JOUEVYSUJUOWhzRXJVRjVJV08zeUtCM3BPSkVvYmdyTUk0VVV4cGdqWHRnUDXSAYQCQVVfeXFMT3JaQmhHSW4zekJtbmtOVTFXXy1FVlY1UDB3dC1LbUZMNHJUQlF0OEhvYzl5Nm5FaEFrNzVQQ0Y4NlMzQm1CNEdUWjVYVVNsT3dPRTFlTFBRcWJIX2lCeWRDMlY5Vk14ZGI0dlJMeGt4RU56QUEyX0JmczBPbUZ0Q3NMWkJvWlQ1NEx5X2g1TDYxWDN4N3QxWTBUejBSMmkxSDViLVhBZ2Z2Q3VzOU05SUtpa1dfTGMwNXd1dFFPMGU2R0NZNURWbFB2QVdxWVJuVmw5bVBMY3NLeWN3UGFDc1ZfQ3J1T1psdDNSMEZxNEpvaTExZzZ4aklzRUhkYmR1UUo2YUM?oc=5",
    "date": "2026-12-09T03:54:04+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "dc37113e2f40",
-   "title": "Exjefe del INEI denuncia despido inesperado del gobierno de Keiko Fujimori: recibió presiones políticas para alterar cifras de inseguridad",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOWtFeENyejllX0F6LVdHMEdQQlpubnJJek85N19pd3V6WlVwb045TkVfdDJXNHhjZTBoMm1wTklZdzRObVVCOG5OcXRlbmhxdVNWVUQyd2I3b1I5VUVnU0hBU3ctR29mcTVYU1V5UER6eGktb2JFVWd5R0dJVnN0N0FDU05JX2JqUVI2QnpmREo?oc=5",
-   "date": "2026-12-09T02:59:16+00:00",
    "state": "posando",
    "place": null,
    "next": null
