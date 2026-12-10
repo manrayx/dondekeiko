@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:04:23.869579+00:00",
+ "generated_at": "2026-12-10T01:26:08.429576+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -94,25 +94,15 @@
   "abroad": false
  },
  "silence_limit": 24,
- "last_place": {
-  "place": {
-   "name": "Palacio de Gobierno",
-   "city": null,
-   "lat": -12.04491,
-   "lng": -77.0298,
-   "abroad": false
-  },
-  "source": "El Comercio",
-  "date": "2026-12-08T01:18:23+00:00"
- },
+ "last_place": null,
  "next": null,
  "counts_7d": {
   "transmitiendo": 1,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
-  "posando": 57
+  "triste": 3,
+  "posando": 56
  },
  "total_7d": 60,
  "silence": {
@@ -609,6 +599,17 @@
    "next": null
   },
   {
+   "id": "c56dce607c0e",
+   "title": "Cuestionan la respuesta del Gobierno de Keiko Fujimori ante El Niño",
+   "excerpt": "",
+   "source": "Diario Altavoz",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdlFmbmxhRjdEVE96VExfbHlsdFl4QkNTUm5TZXU1djl6Umg5bzRsWGxFNWFacDkyVEowVFZXYy1OSU9MVk4tUUtuV2RRa2ZsTlBfUVVhZlE5cmhrSktRVlE0Y3hFT0ltTkhoTE1DdEpHWUJNZm85MDhIRDVFV25XN1RFQkUtY01UYkRlNkVRZURmRGVncXYzeU8xQUc?oc=5",
+   "date": "2026-12-09T13:57:42+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e58f5d05ea9c",
    "title": "Keiko Fujimori participará en ceremonia por aniversario de la batalla de Ayacucho",
    "excerpt": "",
@@ -865,8 +866,8 @@
    "id": "b35cb16c656b",
    "title": "Presidenta Fujimori convoca a Carlos Espá a Palacio (VIDEO)",
    "excerpt": "",
-   "source": "Perú 21",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmtXUHRDS3FaVXdGNHc3ZEt2djluaUxIcTl2SWpyeWpFWHpWRW1wT1lnQ0M1cTJ6eFVOeW00RmVxR1JPMFFxUlhlY0hBNS02UjFzenRsZkxmQlJVa2hhY1pLZ3MtNUc5c25EdDJnZWg2NTR0dnNfeFpJQzNzV3dLUjUwbDlNTjZ3cnkzQmhhR000UGxja2lPX1QzVloxWlFjRHVlLVlVTEQ?oc=5",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3ptc3V4MHFiTm0xLXFEQko1dUpTVk5KVlBnUk9CcDB1SEpBMjN0MmtJeWlpNG9Sbll6R1Z4TDhDUDZ5ZkNqTVBreXlVdWVicU9UNVhhN0lpMmszRW9oV3ZzTmhmQXI1anFTcXJrVUNjcVo1V3h6SkwxczJhLVBwYWw2ZURfOGxXMXJnMU1KVFlfcVdrWWVpREhDRkVvbWtYVmxIaHVwaEJIVnhkTkE?oc=5",
    "date": "2026-12-08T02:35:45+00:00",
    "state": "posando",
    "place": null,
@@ -887,17 +888,11 @@
    "id": "dd8c7ca6f709",
    "title": "Keiko Fujimori aborda con canciller Carlos Espá prioridades del Perú en la presidencia pro témpore de la Alianza del Pacífico",
    "excerpt": "La presidenta de la república, Keiko Fujimori, se reunió en Palacio de Gobierno con el ministro de Relaciones Exteriores, Carlos Espá, con quien abordó las prioridades que impulsará el Perú…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-aborda-con-canciller-carlos-espa-prioridades-del-peru-en-la-presidencia-pro-tempore-de-la-alianza-del-pacifico-ultimas-noticia/",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTlhFUTdBaTdTRDlGekgybVo5bjVmUzdTTHV1bEV3NWtUWFJDNUxEUDJHZkFkaXROTU5ld0FNZUpfdW43ZVBwZGxYam1MTm1xSHZpSVhXbUN5bHJxRHBSaG5fNVJEeWRIeUhMSXdUY3ZIcHFhN2ROYWdMNi11TE9OZl9veS1FVU9TU3ZiaDVuaGZjRC1QUWFyRVhsZ2h1bTNQOTFfSV90VFBjRnZBQmM4dG5qOEU4ek9BeEhqZDFnckpPWUItRnZ4MFdaZEFDRHJLRHRXd1k4N05KaHlTaVZib0JzZXYtUmFqS2dxLVZVQVFRRGYtdTdYVHpSa3pxLVFWRW5wdjhhQ3d2TXZXelNF0gGjAkFVX3lxTE5ERjloWFowRHF2VzBsc2c4RVRidC11T3N2Z0lKQ0RYN3Z3cFRqNFVQZFhNeWxZeXdySmRHaHI5NF91MUMySWdtTXphTlhTSnVFcTFmcm5nYW1Lc3R1cWFXNk5XbUdIRnBPNkEzVUItenB4ZmdxUmxYNHdCdEdhWWZ4aEwxQ1lKSl91NG1JeVBSdGtLZ2FOSFdLalRWY2RESldwRGdkMWtZaldRS1d0OGVwXzZqX2JOekszOUpBTlBlN3R4M1RVRF9fWVFINzROTWFSVlllcWRmV0VITG52TTFBWFhaaWl2WGpfUDBjRWg1LUxQUkIybk1Zc2lSMjhUX090S0trSXhOZzQ2YkFweTJZWnhZSFdlLTFMRkJhc3V2eEhUcw?oc=5",
    "date": "2026-12-08T01:18:23+00:00",
    "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
+   "place": null,
    "next": null
   },
   {
@@ -907,17 +902,6 @@
    "source": "Gestión",
    "url": "https://gestion.pe/peru/fujimorismo-no-obtiene-ninguna-gobernacion-regional-en-las-elecciones-de-peru-noticia/",
    "date": "2026-12-08T00:30:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8f1afb59d2c7",
-   "title": "Rafael López Aliaga apoya a Keiko Fujimori y revela que le envía mensajes por WhatsApp",
-   "excerpt": "",
-   "source": "Uruguay Al Día",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWxaTTVwNzdUa19QY3h4Ny13bDhsa2xFd1BPd1ZsajVIZlBITzNQODU0SGFtcXNpTHcwN3ZRWFgyY3hPcWhqclgzUlpSMXd0V0RCNFNyN184V2lUOHRUUlJRQnh3S2ljOW1nMlEzYkUxSHMtdmE4R0JMY3JzQ3c1Ymh4dXhDTXljOS1ZbzJ2ekoxVzlnVVFNc1YyWmNPdGpuODZUMi1hb3djRzE4TENJMHhwRlE2QQ?oc=5",
-   "date": "2026-12-07T20:42:47+00:00",
    "state": "posando",
    "place": null,
    "next": null
