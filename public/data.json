@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:14:56.825793+00:00",
+ "generated_at": "2026-12-10T13:36:43.911341+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -100,8 +100,8 @@
    "abroad": true,
    "city": "Colombia"
   },
-  "source": "AP Noticias",
-  "date": "2026-12-10T12:24:07+00:00"
+  "source": "Exitosa Noticias",
+  "date": "2026-12-10T11:09:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -238,6 +238,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "e281b94646a1",
+   "title": "Keiko Fujimori garantiza respaldo a la formalización minera y firme lucha contra la minería ilegal",
+   "excerpt": "",
+   "source": "Rumbo Minero",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRW01UUxvUURzZk12c25mQ1l4cFUydkZNSjEweldycEE2WTZOX0VmSWdQYmk5ck5KQk45WEdkRHEwLXYwNUYtUjZDMmZrSEdPbFhBWnVERmdJaHhTNUZzOUhBZzRhMVhXN0VjeFNfMnlNUTl2QXpwa0J4amdXSHA2aHJuMkhnbDRTc01CZVc1SWsxa2VONV94amZLOTNaS29taW03Z1dvY1ozYWs4ajB5bzJ0eHhlNjUy?oc=5",
+   "date": "2026-12-10T13:15:23+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "4bcddeed2e77",
    "title": "En regiones 61% de peruanos desaprueba gestión del Gobierno de Keiko Fujimori ante el FEN",
    "excerpt": "",
@@ -260,21 +271,6 @@
    "next": null
   },
   {
-   "id": "b85c975f0980",
-   "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
-   "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUGdUdUFsSHgtOUpraDNrMGtDaTZUMkxoV0lENFBueFNzclJUa0ZoM3hFSWIwYTg3bXYzUnJNWE03amU4YXNCeWRGdnl2bkRMT2VyVm5HN0VUYmk2LTRDdnVXbWNUbEpNQ3MwTGtzbmpZa2RoX1BLY3QxUlBYSjRHZTVkYk5hN05tbFRfSVo4Rk1jRDNDVjMtZ0ZsMFFjTndUMzlKc3RKUnBXbnJOaTczTHdfUkpPOGV3dmJUdnlpRDJfTlo3R096UjJMbERVMXljdElubENkSkltNG8?oc=5",
-   "date": "2026-12-10T12:24:07+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Colombia",
-    "abroad": true,
-    "city": "Colombia"
-   },
-   "next": null
-  },
-  {
    "id": "b3ffe085d503",
    "title": "Encuesta IPSOS: 60% rechaza la gestión de Keiko Fujimori para enfrentar el fenómeno El Niño",
    "excerpt": "El rechazo es mayor en el interior del país, alcanzando el 61%, y se distribuye en diversas regiones: 56% en el norte, 70% en el centro y 60% en el…",
@@ -283,6 +279,21 @@
    "date": "2026-12-10T11:12:50+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "b85c975f0980",
+   "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaWYzMzE1ZGV4bTI5Vl9tS2tKMFdIamtKLXhoRFg5dnRrcWtCTFNibXJXbWp6dW5LemZCVjY2dXZWUWtjel9ZbXFJSGFiWGhmTWRPNjYtZFd5VFRVcV9MeWdsN2wwMmtELUJyTnI5aDBVbEJPaDRCY2dXMzNhMTd4Wk5fOWJXczdfS0dRUFhSLVlDcVdyLXU3S2x4dTAtbGRPSDFfLUVDOEpPZ29SWUZVeHpGSU9kM05jd2QxSkRxRDFGbFRfYjFZcng3VkRsVllOVGtycXBMUjktMDhmQXJlZw?oc=5",
+   "date": "2026-12-10T11:09:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Colombia",
+    "abroad": true,
+    "city": "Colombia"
+   },
    "next": null
   },
   {
@@ -597,8 +608,8 @@
    "id": "8e44b6a65b28",
    "title": "Presidenta Keiko Fujimori se dirige a la actividad minera que busca formalizarse: \"El Estado debe protegerlo\"",
    "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUWN0dWRnU1JYYndWM21HcDFndUhCNmRHR3VfVDA1ckNmY2xUX292MDU2ZE9pYTNYVlg5VjJvVDdlQldvQVp0UlBzRE9VZElXMlhzd3A4bF9vOVFaOFo3VGJXcjNxRkZmMFdHMGpxeWZFZGp1dEVPWUU3TmJTMTJCbXVpWnJhT1BRU1pUM2V1TzU3MmhtRjZwZTRCWWdfd1pjOGN6VF82U1l1U2k1dExUbGpOWVJtSXRxbXlfTV8zRmJoZXZ6eDQ1aEh0LXNSMlNFOERzSUx0SXI1QQ?oc=5",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkFsYUN4T3dsQzI3WEdERjRCUXdqMzZfV2E4aEFOdnRJTFNXMnpNS3hnWGNRSGtZMVpaVElYZWhDSC1EOUowTmI2TWVMNlNSZVB2OEtlNmFrS09DSElKeHNSZVdka0FZTnpURlRjSHZCNUJBNzdReV9ZMUY1dnc4dFNIWXMwMVZFTzQ2NFIxeWVjcEFlSnB1RXZUUVBHYVRjelVYdlItZ21jd2pwMlZ5YkVwc2UwdzhjVUJ5X0FEUVNtLXk0QjhpNWRiVGxhODZIemFDRUFpSQ?oc=5",
    "date": "2026-12-09T17:18:00+00:00",
    "state": "posando",
    "place": null,
@@ -892,17 +903,6 @@
    "source": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOU5PYS03alE1OXEzV21kSldJd0pFM1dydVRJRS1aRnJiY3Z0RDNzYXd4b2psdGdhMWp0RW1oaFVoWmpVY3NSOTRLWjhvVzJSOWc3bzNiR3E5cEZobHRSdTIzTDdjc0NXTjk3QXNnWnFDczBlZk1lb0J6bDBJWHMtQTZJMWExd2JlM1lvOTBSNkh3S29wZ290VTFqSjNQTUc1dVEyNjBPaXZsZzdZWnZoMzBQOTNKSmdCN1RJNUt4WGZ0c0lQUURCUW5EMkdjT2R1T2d3YlJ4VkdyWTNpcmhQeUFB0gH8AUFVX3lxTE5vaktsSXJuMlhQOWlBUmF2Z3dNUHRTdmo2RG15R3ZCVlExbDJKRFhIQTJkYVRPUmR1VTlLN3p5UjJzRFFxcWFTV2JjQXVPc3RqYWZOZldZWVk5d2NMYzFaMGlzLXowaHYyYllnckZqbGY0V1c4b2Jkd09MZlE3N1phdzh6ajNlNnlvb1lrUktfRWhJb2JLZ0EwVjE4SlJtX1NwcVpWdzdCcGZTeWRpS2Fkbm5mbFNLOV9NQUMwRUZFYWdqakpXNkZGU3VsODR6TVdXX3BsY1dsRFM5SC1lSGMyZFFNMUhTN3dfR2t0Ym9qTkx5WUM3NUExX1Byag?oc=5",
    "date": "2026-12-08T18:50:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "58c251cf6624",
-   "title": "Keiko Fujimori solicita permiso al Senado para...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOajBmdmNGVDZvVnJVazhjZnJsQVFScjNfN1VUaWNuOFVMVHppNGhVc01jVWthNFRxR3NyS2VnMVJMeGZsZmxuYzhVSnFCWldHWl9MX2xqUmt0MTEyNGxFTlhVU1NuanA0OXFNazJjT1dvVDFUNEloWGw0eEJHZkg5REpHekE0NlpYVVlPTWR1MmRmTHBUSUIzeE1HdmQ5M0lEVXVQVm1jWUZvQdIBrwFBVV95cUxPdmFjZjBCbWNWZ2dQd3lSMnotNmVoSmI3cG9yeUxaTlNRelBlRGxKeEoxQWV4SlVkVUphSUZHYUNOYllhZ0xNOGlJeWI3RHpSaWstVnFpRGtwbFdFNnR2ZVZyd1ZBa01UZDJXMVp6RkRCZmY0WGU3bkt0dkxLOGc1QkI1QlJvYkxyVWxuSVh0Wmw2MXBYZ28waTFybG1pTUJ1ZDhsRnpWUjdTUkhSOHJB?oc=5",
-   "date": "2026-12-08T16:52:19+00:00",
    "state": "posando",
    "place": null,
    "next": null
