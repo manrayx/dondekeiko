@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:50:53.849549+00:00",
+ "generated_at": "2026-12-10T22:16:34.010399+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Lima"
   },
   "source": "Infobae Perú",
-  "date": "2026-12-10T21:42:30+00:00"
+  "date": "2026-12-10T21:54:31+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 59
+  "triste": 2,
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -261,7 +261,7 @@
    "excerpt": "Bernie Navarro, representante de la administración de Trump en Lima, respaldó al gabinete peruano en medio de los cuestionamientos de la oposición y la moción de censura contra el canciller…",
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/10/eeuu-afirma-que-los-ministros-de-keiko-fujimori-son-un-equipo-de-estrellas-que-trabaja-dia-y-noche-por-su-pais/",
-   "date": "2026-12-10T21:42:30+00:00",
+   "date": "2026-12-10T21:54:31+00:00",
    "state": "posando",
    "place": {
     "name": "Lima",
@@ -270,6 +270,17 @@
     "abroad": false,
     "city": "Lima"
    },
+   "next": null
+  },
+  {
+   "id": "4446973d7297",
+   "title": "Gobierno de Keiko Fujimori busca culpar a los gobiernos locales y regionales para evitar críticas por el FEN",
+   "excerpt": "La senadora fujimorista Karla Schaefer pidió al fiscal de la Nación investigar al gobernador de Piura y a los alcaldes por presunta omisión de funciones. Al respecto, Tomás Gálvez aseguró…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/10/gobierno-de-keiko-fujimori-busca-culpar-a-los-gobiernos-locales-y-regionales-para-evitar-criticas-por-el-fen-hnews-507070",
+   "date": "2026-12-10T21:53:05+00:00",
+   "state": "triste",
+   "place": null,
    "next": null
   },
   {
@@ -928,17 +939,6 @@
    "source": "El Comercio Perú",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbUdjeEYxYnRqc0ZudlRHNDh1Y0lDU3AwOW5FWVd6MDh0OUpQLW5KUkt3NmVjZ1NNR29kYkp3U1h5cTVhaXE2RGdIRUE3b2ZUajhpUDdaZUZwemk0N1M1SGR5a1hldTBobkotZWc2M000NV9DU1oxRWJUM1JVNG1abERueUhiLWNEVURFXzg3NTJYcFN0N1hHQ2lENGkxRUtfRUxKcFFOLWFqVXBvMGJ2cGVsckV0VVB5WjVYUVdBeFZBdUVSbXNlZmRZMG14aWlYVEpSTENKR1dKVEtjcVF3aVR30gH2AUFVX3lxTFBZMmRPYWJ1WjlFblE4cG95VkJ4LVVoV2dmSXdyYXlyYlVtX2xyWmxwX2lnU1dYbXp5cmc4dGMzTlV1akpzQXZHWFhsWVFvZWVXRllNdzUwb0hVNFFoZVRHbTVjaWRacXBvanVLMW5XVWdVMlh2VjdNNGRhMzhDYkpjak40UG15S0paRUZHR3BDYlVfTGxGWkFSRWF6amt4R1B3YjFiNGUtMksyMzNrSzUtRDNMdWtUVG5nekwwOWJ3Ykh6RVVLWHMwTUpUYk4zMGtMVzdfeVhhRy1TRGRNMmNXTjhiR2M0aWJCQ2d1M204cGZoQ3E2UQ?oc=5",
    "date": "2026-12-09T16:53:02+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f332faeb2ff5",
-   "title": "Keiko Fujimori: “Debemos distinguir entre el peruano que quiere avanzar hacia la formalidad de aquel que utiliza la actividad minera para delinquir”",
-   "excerpt": "La presidenta Keiko Fujimori afirmó este miércoles 9 de diciembre que el país distinguir entre los mineros artesanales e informales que quieren trabajar avanzar hacia la formalidad de aquel que…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-debemos-distinguir-con-absoluta-claridad-entre-el-peruano-que-quiere-avanzar-hacia-la-formalidad-de-aquel-que-utiliza-la-actividad-minera-para-delinquir-reinfo-mineria-informal-ultimas-noticia/",
-   "date": "2026-12-09T16:49:40+00:00",
    "state": "posando",
    "place": null,
    "next": null
