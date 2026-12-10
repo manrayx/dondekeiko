@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:15:53.407866+00:00",
+ "generated_at": "2026-12-10T18:37:37.899306+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
-  "posando": 57
+  "triste": 1,
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -255,6 +255,17 @@
  "agenda_minutes_7d": 522,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "8c728c845b85",
+   "title": "Keiko Fujimori plantea recuperar la educación cívica y destaca fortalecimiento docente",
+   "excerpt": "La presidenta Keiko Fujimori destacó el papel de los docentes en la transformación de la educación peruana y sostuvo que fortalecer su labor debe ser una prioridad para mejorar los…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/keiko-fujimori-destaca-fortalecimiento-docente-y-plantea-recuperar-la-educacion-publica-y-civica-noticia/",
+   "date": "2026-12-10T18:29:14+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "f913aa4fbe0f",
    "title": "Presidenta Keiko Fujimori entregó “Palmas Magisteriales” a destacados maestros por su valioso aporte a la educación peruana",
@@ -406,6 +417,17 @@
    "next": null
   },
   {
+   "id": "54f3ef58e2f6",
+   "title": "Keiko Fujimori condena atentado con dron contra presidente de Colombia y reafirma alianza frente al terrorismo",
+   "excerpt": "La presidenta peruana expresó su solidaridad con Abelardo de la Espriella luego del atentado con un dron registrado en Pasto, Nariño. A través de X, reafirmó el compromiso de fortalecer…",
+   "source": "Perú Informa",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk1oSk5YVnJYNDdnMnQ5U19JR2gwV1dhemp0NHhoWUQwMDF0OG1MdUppRTlLeUMtUjJoWnNHQ0VSdDl1WlNRb3RyNk9IVkN5RnNBN1NReEdmNTF1MmhVTVVaNk43ZEp3Q2syZ054RHZNcm95VTdtdGRPTlplVmlodmZWbGE4NXN1SEFuVV9TcUFxeUZ3MDc3Ym52RGxTSVVHeVFSeGFOUnBPVXFycGNqdm5GR1RPdlJPMnJqMDFtWWJTWkpWZkNoT1JMTnkzMlRlM0lVSWNR?oc=5",
+   "date": "2026-12-10T13:26:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e281b94646a1",
    "title": "Keiko Fujimori garantiza respaldo a la formalización minera y firme lucha contra la minería ilegal",
    "excerpt": "",
@@ -445,17 +467,6 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/09/estos-son-los-cuatro-bonos-que-entrega-el-gobierno-peruano-en-diciembre-y-sus-beneficiarios/",
    "date": "2026-12-10T12:51:05+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "54f3ef58e2f6",
-   "title": "Keiko Fujimori condena atentado con dron contra presidente de Colombia y reafirma alianza frente al terrorismo",
-   "excerpt": "La presidenta peruana expresó su solidaridad con Abelardo de la Espriella luego del atentado con un dron registrado en Pasto, Nariño. A través de X, reafirmó el compromiso de fortalecer…",
-   "source": "Perú Informa",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk1oSk5YVnJYNDdnMnQ5U19JR2gwV1dhemp0NHhoWUQwMDF0OG1MdUppRTlLeUMtUjJoWnNHQ0VSdDl1WlNRb3RyNk9IVkN5RnNBN1NReEdmNTF1MmhVTVVaNk43ZEp3Q2syZ054RHZNcm95VTdtdGRPTlplVmlodmZWbGE4NXN1SEFuVV9TcUFxeUZ3MDc3Ym52RGxTSVVHeVFSeGFOUnBPVXFycGNqdm5GR1RPdlJPMnJqMDFtWWJTWkpWZkNoT1JMTnkzMlRlM0lVSWNR?oc=5",
-   "date": "2026-12-10T12:22:05+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -923,17 +934,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS0ZSdHFqRWZPb3FQNExWenMwUkpNdlU0N1NITHRXRFEwamF6VHlHUFZYMGlVVHZjMDRtWDBVS18wN1lINWE2WDhYelFLNUEyRlNYN3Q3Z0FKUVRvcVR2Z05La2JiMTN6X2RvMG41WjQxUGp5WUI4UmVlZFhCcGZOZUFiSGZrVUlJM3RHZkRnaE5HbEZWbld0bG5pdm1SZEtVNUNwb3lhWWNsc3ZFeWRDTkExQmxIb0hVWHR6UHNVZVnSAdQBQVVfeXFMTXdra25RVV83VjVXZHpMRTRjT1czTUVxbEVUNnpuenBEOWY5djhiVkN5Rkg4c2VRSmlSdmNQaWU4SmZWbzJndmRoOHpJenNxOWl0TDdGTnowb21IVkU3eTFkaEpKZ2NJWlpkb0VidGNqa09FNS01X3hNdjQzQnlBMGtER2hqU3UwdWg1N0Rqc3pNemJWeEJ2emtSWkJUSXRCWTI4bmlMdGNodVFVX05CZ09aVWNSQjAySEVuNkNOdjJkTWtjVDdpcmdJR00zcjQxNGlTMjY?oc=5",
    "date": "2026-12-09T14:26:00+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c56dce607c0e",
-   "title": "Cuestionan la respuesta del Gobierno de Keiko Fujimori ante El Niño",
-   "excerpt": "",
-   "source": "Diario Altavoz",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdlFmbmxhRjdEVE96VExfbHlsdFl4QkNTUm5TZXU1djl6Umg5bzRsWGxFNWFacDkyVEowVFZXYy1OSU9MVk4tUUtuV2RRa2ZsTlBfUVVhZlE5cmhrSktRVlE0Y3hFT0ltTkhoTE1DdEpHWUJNZm85MDhIRDVFV25XN1RFQkUtY01UYkRlNkVRZURmRGVncXYzeU8xQUc?oc=5",
-   "date": "2026-12-09T13:57:42+00:00",
-   "state": "triste",
    "place": null,
    "next": null
   }
