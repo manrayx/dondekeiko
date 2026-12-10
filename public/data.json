@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:57:52.229148+00:00",
+ "generated_at": "2026-12-10T10:02:39.534384+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -230,6 +230,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "54f3ef58e2f6",
+   "title": "Keiko Fujimori condena atentado con dron contra presidente de Colombia y reafirma alianza contra el terrorismo",
+   "excerpt": "La presidenta peruana expresó su solidaridad con Abelardo de la Espriella luego del atentado con un dron registrado en Pasto, Nariño. A través de X, reafirmó el compromiso de fortalecer…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/10/keiko-fujimori-condena-atentado-con-dron-contra-presidente-de-colombia-y-reafirma-alianza-contra-el-terrorismo/",
+   "date": "2026-12-10T09:46:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "2b7e77f7c79f",
    "title": "Presidenta Fujimori afirma que el Estado protegerá a mineros que buscan formalizarse",
    "excerpt": "",
@@ -258,17 +269,6 @@
    "source": "Latina Noticias",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ2JTNmYtUmNMUkE0YXp4QjM4VllMT2ktVzVKU3NiM1RZVGhKSkNvM0ZBb25ENzQ2Sm5IVTJUeGZaWk9NSnhESzRWekZCWi1SbmlvQnEwSVY1Z2VZYkpFUlN1LU5fUkNIdmpjYng4YktmMHNDb3hUUnB3cVBWcmt5NWwtc0VaY2xZbUhxSm01U2ZqTXVmamFoM2kwS2FHRXFMMWpFZjhETWNYZDVOMW9jcGpGSE9RRTZKcnpUUEN3MEFEaU1xRFBCQlQ5WjFQdS1GR19j?oc=5",
    "date": "2026-12-10T04:11:54+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "54f3ef58e2f6",
-   "title": "Keiko Fujimori condena atentado con dron contra presidente de Colombia y reafirma alianza contra el terrorismo",
-   "excerpt": "La presidenta peruana expresó su solidaridad con Abelardo de la Espriella luego del atentado con un dron registrado en Pasto, Nariño. A través de X, reafirmó el compromiso de fortalecer…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/10/keiko-fujimori-condena-atentado-con-dron-contra-presidente-de-colombia-y-reafirma-alianza-contra-el-terrorismo/",
-   "date": "2026-12-10T03:46:05+00:00",
    "state": "posando",
    "place": null,
    "next": null
