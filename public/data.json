@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:28:00.673180+00:00",
+ "generated_at": "2026-12-10T12:31:51.995564+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,12 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Ucayali",
-   "lat": -8.379,
-   "lng": -74.554,
-   "abroad": false,
-   "city": "Ucayali"
+   "name": "Colombia",
+   "abroad": true,
+   "city": "Colombia"
   },
-  "source": "El Comercio Perú",
-  "date": "2026-12-09T13:03:00+00:00"
+  "source": "AP Noticias",
+  "date": "2026-12-10T12:24:07+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -111,8 +109,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 3,
-  "posando": 56
+  "triste": 2,
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -239,6 +237,21 @@
  "agenda_minutes_7d": 463,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "b85c975f0980",
+   "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
+   "excerpt": "",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUGdUdUFsSHgtOUpraDNrMGtDaTZUMkxoV0lENFBueFNzclJUa0ZoM3hFSWIwYTg3bXYzUnJNWE03amU4YXNCeWRGdnl2bkRMT2VyVm5HN0VUYmk2LTRDdnVXbWNUbEpNQ3MwTGtzbmpZa2RoX1BLY3QxUlBYSjRHZTVkYk5hN05tbFRfSVo4Rk1jRDNDVjMtZ0ZsMFFjTndUMzlKc3RKUnBXbnJOaTczTHdfUkpPOGV3dmJUdnlpRDJfTlo3R096UjJMbERVMXljdElubENkSkltNG8?oc=5",
+   "date": "2026-12-10T12:24:07+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Colombia",
+    "abroad": true,
+    "city": "Colombia"
+   },
+   "next": null
+  },
   {
    "id": "b3ffe085d503",
    "title": "Encuesta IPSOS: 60% rechaza la gestión de Keiko Fujimori para enfrentar el fenómeno El Niño",
@@ -891,17 +904,6 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjFVWDJCcjFlS3lqTFpiZUhveWNpdTY0eUcwYW1LcHhoR091XzRMYXVoWlZxR3o5V3JwbldmZWthN1E4ZVBwUjlLRXd1TFpURkpxSFEyT0tmdzdtR3M2Y2x1T0N0Z0ZHZW1ieEgyU3FVT1Foa2g5R05mb0lHYTB0ZFBlTktmT0h3UWcwVENZejloNVl4SzA5X1R0VmVZTnd1Zy11NmQ5QkVGLW5WZFo2dGd6SnU4TWpNUzFrZndBaFJHbEhJeWc?oc=5",
    "date": "2026-12-08T15:10:40+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "efaad4319d7c",
-   "title": "Keiko Fujimori se defiende tras críticas de Verónika Mendoza: \"Aquí lo importante es dar soluciones e inaugurar obras\"",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXVsSlA4MlBreWRwNDFmVkQ2Q2tkRmRKMXM2OFRRR3RyOHhFQ3VVVGxmdXlaVmlrRDJONlkzeWtUMFhLMlBjbGRrcmRWcG1MUU1QUjVnV0QzZVhEakU2NE5FQnBJWXE3RjJqNzZIQk9QYkozTkIzR2w4d0xHbjJXXzBQSDZBWFFpQVhWbkpLYm4?oc=5",
-   "date": "2026-12-08T13:57:20+00:00",
-   "state": "triste",
    "place": null,
    "next": null
   }
