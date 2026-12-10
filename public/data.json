@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T04:18:25.373802+00:00",
+ "generated_at": "2026-12-10T05:01:28.881817+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -224,26 +224,9 @@
     "abroad": false,
     "approx": true
    }
-  },
-  {
-   "start": "2026-12-02T11:35:00-05:00",
-   "end": "2026-12-02T12:20:00-05:00",
-   "minutes": 45,
-   "subject": "Inaugura nueva planta industrial de placas de yeso.",
-   "lugar": "Distrito de San Antonio, provincia de Huarochirí",
-   "state": "posando",
-   "place": {
-    "name": "Distrito de San Antonio",
-    "full": "Distrito de San Antonio, provincia de Huarochirí",
-    "city": null,
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "approx": true
-   }
   }
  ],
- "agenda_minutes_7d": 508,
+ "agenda_minutes_7d": 463,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
