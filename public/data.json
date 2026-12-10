@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:20:13.908362+00:00",
+ "generated_at": "2026-12-10T19:41:31.571825+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,12 +107,12 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 1,
+  "transmitiendo": 0,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 58
+  "posando": 59
  },
  "total_7d": 60,
  "silence": {
@@ -289,6 +289,17 @@
    "next": null
   },
   {
+   "id": "0f4c49ad1007",
+   "title": "Keiko Fujimori destaca a maestros y expresa expectativas sobre educación pública: \"Debe volver a ser una verdadera herramienta de movilidad social”",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOcjlwblctR0xqcllhdFFwTGEzdk5Ld1JKREcxQTJFQ3dzbVh4RGZmNmx2RjYycUNTWDZyMDFGZm1OLWhtdHEwbVlBLWE2U0dTYUJEM2NBSXRQQjY3bjZVWkUxUU9zYklWSEJhUG1lck1ISFRjSjRub2c3VmpFMHJUNFZhT3Jsd1V2S2RQY1A1MlJWZDhhYXNJWVBkMkhpUjVKdTNBRFN0bmFlNnVsN1lGdVk4dnpNQTZpSXBtTHN1MFprZl92QWM2TzJjVlowN3VTcTkzSkNoMmJFTFJsc1ZJU3Rma3M5a09lWDJNNlo1d3FLS1Y2MmF0WVQtNVhNM1haS3F2MDF3QVY5c1M3bVNCR3JYdldCMGktN0EzdWcwUWhqZ0g0aUt5MWpBNnZvdzNyaGwzbTBSSkNlc1MwOTVMazJLbHVJUXh6WE4yNVBzRHdRakct?oc=5",
+   "date": "2026-12-10T17:00:54+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "7c28fbc754f5",
    "title": "Keiko Fujimori homenajeó a los héroes, pero no llegó a Ayacucho",
    "excerpt": "",
@@ -334,6 +345,17 @@
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZUhOYm5tb3VNUFg1QnRQbk5ITkNfTFExbjBPUnM5X1VyaE1ZS3pzdWttQmM0SU9DdTVFX3dCQWhxWHREZkdFWnFsNnNlMFpWOENHZWhVdVhWdG1xOVB2TUJHRVBVS3FGdjhqS2ZWR3h0YXlmZkxCZEN4cnFYYlp0cXlzc0dIWFNiZFE5ejJSM1VGUThQMmlvWnJuYVd2V3BfT0tjTmMyZFBRWFVLT0VhcWRoQWpKUQ?oc=5",
    "date": "2026-12-10T16:25:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "00568c5d5156",
+   "title": "Desaprobación a Keiko Fujimori sube a 56% y su aprobación baja a 33%",
+   "excerpt": "",
+   "source": "Noticias SIN",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXVqa2x0TGtyV0prc0s1RzZKYVN6ay1nU2lRUmhjUHlubG1tbFNZd1BPSWNuQ0hzSDBHZUI2X0dlYUVyM1o1YXl5LVBRR0V6R3M1NDRIeEdseWpXV0dTRWFWNS1uU1hlTEtKbzczRG1iUUQxdVFBRDBwZlZQZzNvbTJSeWtBbF9veThmbFFoWWhZUTZJeE9Xc2xTWkJ1RDlqLV9BaWt6c0JiNllyM3dKcHVXNlXSAbwBQVVfeXFMUFNudnJlY1JVM0hRYnZkVl9vejVBc1VWYjBtOFlJS1dobHUxLXRtN1FYc00xWjhCSDRBYkQyY3F3cVBWd3ZFc24wNWtEdVM2bDNPZllkNVpHdXI1Z2hORkIwX1BSUWwyenItYXE5MDYxdTNBWC1aamVVMDdvanpyRk5MQXJsS3FINUhyeXdydkVTNmJMTl8tTVJoZE9yalk0OXltUjgtREkwM3ZseFI2RklyY193cGlac2dKSEw?oc=5",
+   "date": "2026-12-10T15:44:02+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -911,28 +933,6 @@
    "source": "AP Noticias",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHdtQ3N1RS1SX19uZnBaaS0yMGd5ZV8ydmRZN1lyQTJsZFNoLXZ0RUgtN1k0UjNjZWw2LXBlRW1iaEx5bWJSaUh1eGk5SDhWcTFMc2dKd2VkZkdnYVlBZFdrcHVjYWFQX01IZFBtWGVSdmJZM1hvQ2ZGLUhGU0dzTGowVEFoeUZadm1FSVBEY3dzZ1NFME1XS1hhdi1PRlBodVdvRnNzUGhzSmwzM3ZOZVg1YVZtc19EWm5XM2ZKWHF6ckI2U2c?oc=5",
    "date": "2026-12-09T16:08:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e6b28cf1c179",
-   "title": "Presidenta Fujimori participa en ceremonia por 202.º aniversario de batalla de Ayacucho [en vivo]",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOczFUTTFlRHlRaWNvbkloRmtvU3E0bGhFeUdHQUtZMmVuaUZTdVVQQlR2WW5QMU9tc1A4TzkyVkhIOEtOTUxXWjZzWVhfVW40LWtBMnlHakVzdndYeFkzb3hOcVRuSEd0cnkzeC1CSy14TnM2Smg3cFNFTVByX21Bd3EwOHhpc0pUbnF0b0FFek54elBJemNndFBjTmZ4MDRWTmtEamd6dWhLMF9seGVMM1FKSU1PU09xWHJlREpGUVhjR1FMYkxnS1pB?oc=5",
-   "date": "2026-12-09T15:34:00+00:00",
-   "state": "transmitiendo",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ee570e52a2bf",
-   "title": "Keiko Fujimori destaca inversión millonaria de PepsiCo y pide más empresas que apuesten por Perú",
-   "excerpt": "",
-   "source": "Gestión",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE5VLTVhREhaa1huTm5aOFNuVF9HZFhaWE14MlZEQ3VCY0VteHcwc2lSQ2xONzVJd2lhTFV5NjJva0M2V0tNakliR0Z2MmNsTi1NWFBibG1NdWo0cGJLWUJlMjJzZGl4LVh5dmduVThxVGlXNXRORDh5WV96b1ZKay1HOVpsbTFfclNwN1JyNVYtbUtyNGYtR1IyLVFFYkpYNVFZa045dFU1QQ?oc=5",
-   "date": "2026-12-09T15:01:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
