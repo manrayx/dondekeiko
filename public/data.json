@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:06:41.487078+00:00",
+ "generated_at": "2026-12-10T11:28:00.673180+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -94,7 +94,17 @@
   "abroad": false
  },
  "silence_limit": 24,
- "last_place": null,
+ "last_place": {
+  "place": {
+   "name": "Ucayali",
+   "lat": -8.379,
+   "lng": -74.554,
+   "abroad": false,
+   "city": "Ucayali"
+  },
+  "source": "El Comercio Perú",
+  "date": "2026-12-09T13:03:00+00:00"
+ },
  "next": null,
  "counts_7d": {
   "transmitiendo": 1,
@@ -229,6 +239,17 @@
  "agenda_minutes_7d": 463,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "b3ffe085d503",
+   "title": "Encuesta IPSOS: 60% rechaza la gestión de Keiko Fujimori para enfrentar el fenómeno El Niño",
+   "excerpt": "El rechazo es mayor en el interior del país, alcanzando el 61%, y se distribuye en diversas regiones: 56% en el norte, 70% en el centro y 60% en el…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/09/encuesta-ipsos-60-rechaza-la-gestion-de-keiko-fujimori-para-enfrentar-el-fenomeno-el-nino-hnews-374094",
+   "date": "2026-12-10T11:12:50+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "2ec8248c533e",
    "title": "Carlos Espá sería el primer ministro censurado del Gobierno de Keiko Fujimori",
@@ -368,17 +389,6 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzA0ODJzX0dVTlRkNVdwWWZMdzZZM2J3OFJENnA1bGRyekpyWUpxdnVhd1lsUkR3ODRWYUlFb2dPWmIxR3B0TEg0RjYxcEpNNlNBOFFDeGkwV2FqZkZlU3gyb3BXb1BnZ2dQTUxVblFHTHEyeWhkczVuZlVfTkZ3b0pGU3U?oc=5",
    "date": "2026-12-09T21:44:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b3ffe085d503",
-   "title": "Encuesta IPSOS: 60% rechaza la gestión de Keiko Fujimori para enfrentar el fenómeno El Niño",
-   "excerpt": "El rechazo es mayor en el interior del país, alcanzando el 61%, y se distribuye en diversas regiones: 56% en el norte, 70% en el centro y 60% en el…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/09/encuesta-ipsos-60-rechaza-la-gestion-de-keiko-fujimori-para-enfrentar-el-fenomeno-el-nino-hnews-374094",
-   "date": "2026-12-09T21:12:34+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -681,6 +691,23 @@
    "next": null
   },
   {
+   "id": "ac81c7f818d6",
+   "title": "Keiko Fujimori viaja a Purús en Ucayali para anunciar vuelos cívicos y entrega de ayuda humanitaria",
+   "excerpt": "",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORTl4em5CZ0NJam1JaWtQc0p4aDM0TW1oQ2QxUUtxdGFOV1BzXzhwbTNBTTlnUTZNbUYyVWhKeWNVOHZwaUxIUUhIMWNvaEVld0RaMzN6bS1TX3FXQUJhOHl6X2YtQUp1UVQ5MHE2dS0wcTFKZlAyVW5qM3hlTXZEZWlNaW9lNDlJQVE5NDlYbG01Sl9rOGNrallOa183X0Z4RzJIbW85MDFtS3NUWXVVWkptTFFEQ2JQcXVqeFBiczYyQVYtMWNabk9jbDBITUhXcWswQUM2S2taVGpqYk4tdmp1OUNyRDVsdnhZaElKa9IBgwJBVV95cUxNUW1BYkxfMnlZLVFDYjFGLVJGYmJERW9vR0h5dTQzdjZLMDBkV2FIRW5xeFRlYmNITlhXV2tEVTNjaF9NSHJ4VnVjd01RRngxdkc2MnNUMlZZTlJkU1NqU3QwSjdlT0VUX0VDSW9hbm1YWHlYNHJmNHpHSGxvY0NXSlM3NDlVbHRlLTAzUUNldTJpdTFDTUUzNFZ4MTVBTFh0VWFSTjlidDBZMEtmT3lWekVhTkFWQXkwWHFjMmJNdnBnSFhlNk9VTmE5eUhfNHlHMHNVUkZ4Mkt4VWU1TE1SZnRsbmpuZWJOSEhhbGtoLW96QmRCXzZoUmtIc3YtRU5Sd3dB?oc=5",
+   "date": "2026-12-09T13:03:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Ucayali",
+    "lat": -8.379,
+    "lng": -74.554,
+    "abroad": false,
+    "city": "Ucayali"
+   },
+   "next": null
+  },
+  {
    "id": "ee570e52a2bf",
    "title": "Keiko Fujimori destaca inversión millonaria de PepsiCo y pide más empresas que apuesten por Perú",
    "excerpt": "",
@@ -875,17 +902,6 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXVsSlA4MlBreWRwNDFmVkQ2Q2tkRmRKMXM2OFRRR3RyOHhFQ3VVVGxmdXlaVmlrRDJONlkzeWtUMFhLMlBjbGRrcmRWcG1MUU1QUjVnV0QzZVhEakU2NE5FQnBJWXE3RjJqNzZIQk9QYkozTkIzR2w4d0xHbjJXXzBQSDZBWFFpQVhWbkpLYm4?oc=5",
    "date": "2026-12-08T13:57:20+00:00",
    "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "81607b081c06",
-   "title": "López Aliaga respalda a Keiko Fujimori y afirma que debe completar sus cinco años de gobierno",
-   "excerpt": "",
-   "source": "Radio Yaraví Arequipa",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNajFRQnhpak1jRFoybGJmT0M5YzdnOUFxa2hZVHlXaHhieXZienY1NExyaUExV2dsUDJjZnRteVpVNTRsXzVhR2VvdUNPajRWdWttZkJ0eDA0c0ZMa0NzSGhBejFsb2NjTVhnejliR09XWVNyc0JUZDlaUlhfa1ZYTHBnd1ZEWlhOanF0UjdlQ3BGN2RBT25RX1dYQm5QclJWT0kwd29DbHRVLXhqYXVHSFo0NElkSW9XRnhVc3dxWEgzRmk4dnFpcElQeGVBX1JFU29mZA?oc=5",
-   "date": "2026-12-08T11:21:27+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   }
