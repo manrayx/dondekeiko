@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:58:06.690922+00:00",
+ "generated_at": "2026-12-10T14:19:53.163702+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,12 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Colombia",
-   "abroad": true,
-   "city": "Colombia"
+   "name": "Cusco",
+   "lat": -13.532,
+   "lng": -71.967,
+   "abroad": false,
+   "city": "Cusco"
   },
-  "source": "Exitosa Noticias",
-  "date": "2026-12-10T11:09:00+00:00"
+  "source": "Willax",
+  "date": "2026-12-10T14:07:27+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -238,6 +240,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "e6321b2c63b1",
+   "title": "Keiko Fujimori anuncia entrega de hospital en Cusco y usuarios reaccionan: \"En la cara de Verónika Mendoza\"",
+   "excerpt": "",
+   "source": "Willax",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUE8wR0pEUkVzTWl2XzVYcG95aS1rc2pBc1gzaW9BdkZ2c2hhT0Q2TXdJU1UwYUhaTTJmZ3pKdHprSDB4RG5HSlZxQjBZYlhzcTJSdDlZWE10cXBaSkJ5SXprQldEU0w2aUd5ZEt1dGNwb2htRW9XZzVqVjZkSUE4MjFBaUQwMnIxSlphZDRBU1BfSGRueDVXbW5ZekZmdmlVX1E?oc=5",
+   "date": "2026-12-10T14:07:27+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Cusco",
+    "lat": -13.532,
+    "lng": -71.967,
+    "abroad": false,
+    "city": "Cusco"
+   },
+   "next": null
+  },
+  {
+   "id": "eb105095b94a",
+   "title": "Fujimori prometió formalizar a los mineros artesanales, pero su Gobierno ignoró la propuesta y planteó extender plazo hasta 2028",
+   "excerpt": "La presidenta también ofreció reorganizar el Ministerio de Energía y Minas y facilitar créditos bancarios para los pequeños productores.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/10/keiko-fujimori-prometio-formalizar-a-los-mineros-artesanales-pero-su-gobierno-ignoro-la-propuesta-y-planteo-extender-plazo-hasta-2028-hnews-788810",
+   "date": "2026-12-10T13:58:42+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "2ebe6fe11e49",
    "title": "Keiko Fujimori rechaza atentado contra Abelardo De la Espriella y ofrece cooperación frente al terrorismo",
    "excerpt": "",
@@ -297,7 +327,7 @@
    "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
    "excerpt": "",
    "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHlNSnFPUjRmSWx0VWMydzJaZ1g5a016TUdrelBrOGpvNnF3UWxjaTZaX2t0Qm43SkZnb1BBcXdRSG9wMmEwMUExaFF6elhraDRENDJld0llaHRfZWpDSDY5WEQtWVhyUmNBWWE0NFkzOE1CNUN4aU4yN3AwZGx2Q0NIekRjZ3RTblNDSldRRjFwc1RRamU4ckdjdEkxaEoyU2p0bEZrUlBUbHRGTlFYS2NXOTJBQUdmLXdacGJXaVFITC1MWG9tS3Q2dGppSndZWWRmTHNCNUd0aTA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaWYzMzE1ZGV4bTI5Vl9tS2tKMFdIamtKLXhoRFg5dnRrcWtCTFNibXJXbWp6dW5LemZCVjY2dXZWUWtjel9ZbXFJSGFiWGhmTWRPNjYtZFd5VFRVcV9MeWdsN2wwMmtELUJyTnI5aDBVbEJPaDRCY2dXMzNhMTd4Wk5fOWJXczdfS0dRUFhSLVlDcVdyLXU3S2x4dTAtbGRPSDFfLUVDOEpPZ29SWUZVeHpGSU9kM05jd2QxSkRxRDFGbFRfYjFZcng3VkRsVllOVGtycXBMUjktMDhmQXJlZw?oc=5",
    "date": "2026-12-10T11:09:00+00:00",
    "state": "posando",
    "place": {
@@ -737,6 +767,17 @@
    "next": null
   },
   {
+   "id": "ee570e52a2bf",
+   "title": "Keiko Fujimori destaca inversión millonaria de PepsiCo y pide más empresas que apuesten por Perú",
+   "excerpt": "",
+   "source": "Gestión",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE5VLTVhREhaa1huTm5aOFNuVF9HZFhaWE14MlZEQ3VCY0VteHcwc2lSQ2xONzVJd2lhTFV5NjJva0M2V0tNakliR0Z2MmNsTi1NWFBibG1NdWo0cGJLWUJlMjJzZGl4LVh5dmduVThxVGlXNXRORDh5WV96b1ZKay1HOVpsbTFfclNwN1JyNVYtbUtyNGYtR1IyLVFFYkpYNVFZa045dFU1QQ?oc=5",
+   "date": "2026-12-09T15:01:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "05a92e69cf43",
    "title": "Keiko Fujimori participó en ceremonia por aniversario de la batalla de Ayacucho",
    "excerpt": "",
@@ -784,17 +825,6 @@
     "abroad": false,
     "city": "Ucayali"
    },
-   "next": null
-  },
-  {
-   "id": "ee570e52a2bf",
-   "title": "Keiko Fujimori destaca inversión millonaria de PepsiCo y pide más empresas que apuesten por Perú",
-   "excerpt": "",
-   "source": "Gestión",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE5VLTVhREhaa1huTm5aOFNuVF9HZFhaWE14MlZEQ3VCY0VteHcwc2lSQ2xONzVJd2lhTFV5NjJva0M2V0tNakliR0Z2MmNsTi1NWFBibG1NdWo0cGJLWUJlMjJzZGl4LVh5dmduVThxVGlXNXRORDh5WV96b1ZKay1HOVpsbTFfclNwN1JyNVYtbUtyNGYtR1IyLVFFYkpYNVFZa045dFU1QQ?oc=5",
-   "date": "2026-12-09T12:46:17+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
@@ -881,28 +911,6 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ1VmY2d5eVNMRXdZLVE4N3hZRmJNbXFtNmJjRUw4Q2d6STdWalQ1SDM4UjhHTkJ5Tk9YVE54RnFTcGVLMkhSQU9keE5GVVhuYUpKRHlJdE1peXQ2Rno5R3hFUndQTEV4d2xuVG5taXlXS3FaWDRVNEJySjd3VE9FUG41N2JHVmV1LU9rS1lDRjJNemptd1h5MFIySGFKa0c4X2RJdXJJUjRtdTA?oc=5",
    "date": "2026-12-08T21:47:41+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "95a834aa91e4",
-   "title": "Alcalde de Trujillo priorizó cuatro temas para reunión con Keiko Fujimori",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZnFCeWtvWlBZMUJfbDNSNmFqdl8wdk5HdUpoR00xSlpsQXhkRE05YWFhVVh0eG10WFRCSUk1ZGR5ZzVIVVVDRklqR2p4YUZhbEx5QTZJQk55eUJraktEQk9qTHJzOEZVVElRSjBzdnRFMmFodmd2SXZiWkN6TG5pQ2o5MG5HM0FMRGdhRGRrT2I2ZWt4R0xmV01RSjhnbnpQZDV6R0NVZzhmRjZ2T1Z6d1FZdG1Na0c1TGdzRnBQU1loYWdjaFgxaHJPV2ttNFZSLXJIStIB6AFBVV95cUxQQTc0LW94ZkNEbG5FYzludm9WNFM0Vl91d0dYRHk3N1NyVFhodUV6dXJGRkRuWnI1bmtNQmcwRkNSQ0lDSnlqRHVIalZiYkkxSGZ0U1BNa2VnNFc2dTFXNUYxYmFPUnFtWDNTU1RZNDBsNGNUdU1ZSUl2TENQYTZ2LVpmYjZFYUp0WDYwdURjNHVCbk9sODZYSFhyLWpBRWgtV0x2TzdWenJKZnVpdXRDZTJIZHViTzNtZGgxMF9Fak5TSU9OelJnaXhVNnJCV20xeW5menAtT05wYXNOcHg2V2VMNG5XWnEx?oc=5",
-   "date": "2026-12-08T21:09:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0a183dfce544",
-   "title": "Nombramiento docente 2026-2027: el gobierno de Keiko Fujimori establece una nota mínima de 14",
-   "excerpt": "",
-   "source": "Lima Gris",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOME50VWhXdzFISm1QQmhMZmRfY3NXLTFhTlRfT1VsVXgtdjlFM0I2OU5Bbm9FNDBiNUxYV2hIamtSaFNlaERDb3AxV3lnMXJORURaaXdYYmNRRzFFMUF3THh1aWlQMmJUdVRPSnFreUZxcGFDdTVkNjBRN0JhZ1dmbHJEVzVIN2tSa2FxNkgzbUJCWE5wNE81YUZteGY3NnlFVEs0dlMwei1sVXpOY21lQTBOYVrSAboBQVVfeXFMT2MyYjdGdWJPdjVaYUNlUjhfM1o3SFdvYTZvM2UwQXBhYllmSEtBdzhYbDZKMVNRbHNubHcxaWJqVWxDdVlLRUFaYUlRazRobWlEcXpBTEhTdE9pYU9mX29CM1RBdkh4VGM3d3hxTXppY3NBdEZyZ1kxc1d5dlpiMkRDTGx4cGtPWXpPWXFlS053cEpFMWZFcnM3NXk5OF9WSTVrNjZPS2p4UU1nRUtTcHhac2wtUThsc1lB?oc=5",
-   "date": "2026-12-08T20:35:17+00:00",
    "state": "posando",
    "place": null,
    "next": null
