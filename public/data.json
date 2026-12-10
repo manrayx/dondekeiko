@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:45:01.092046+00:00",
+ "generated_at": "2026-12-10T16:28:17.053277+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -122,6 +122,22 @@
  },
  "agenda": [
   {
+   "start": "2026-12-10T10:15:00-05:00",
+   "end": "2026-12-10T11:14:00-05:00",
+   "minutes": 59,
+   "subject": "Lidera ceremonia de entrega de Palmas Magisteriales, edición 2025, a 12 destacados maestros.",
+   "lugar": "Centro Cultural Ccori Wasi, Miraflores",
+   "state": "posando",
+   "place": {
+    "name": "Centro Cultural Ccori Wasi",
+    "full": "Centro Cultural Ccori Wasi, Miraflores",
+    "city": null,
+    "lat": -12.11754,
+    "lng": -77.02953,
+    "abroad": false
+   }
+  },
+  {
    "start": "2026-12-09T10:04:00-05:00",
    "end": "2026-12-09T12:31:00-05:00",
    "minutes": 147,
@@ -236,9 +252,20 @@
    }
   }
  ],
- "agenda_minutes_7d": 463,
+ "agenda_minutes_7d": 522,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "4326a991e467",
+   "title": "Keiko Fujimori: “La educación pública debe volver a ser una verdadera herramienta de movilidad social”",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZUhOYm5tb3VNUFg1QnRQbk5ITkNfTFExbjBPUnM5X1VyaE1ZS3pzdWttQmM0SU9DdTVFX3dCQWhxWHREZkdFWnFsNnNlMFpWOENHZWhVdVhWdG1xOVB2TUJHRVBVS3FGdjhqS2ZWR3h0YXlmZkxCZEN4cnFYYlp0cXlzc0dIWFNiZFE5ejJSM1VGUThQMmlvWnJuYVd2V3BfT0tjTmMyZFBRWFVLT0VhcWRoQWpKUQ?oc=5",
+   "date": "2026-12-10T16:25:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "554aaf6bd301",
    "title": "Keiko Fujimori pide diferenciar a mineros artesanales de organizaciones criminales %",
@@ -909,17 +936,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "4b6e9d173aed",
-   "title": "Presidenta Fujimori pide al Congreso dar celeridad a las facultades: “Es muy fácil quedarnos atrapados en las diferencias”",
-   "excerpt": "",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNXd2TUNINVhBck9yMlV0d2NuSkp4VUc4UXFEdDVIdElWUHpwTGFpWl9YdW9ZenBWazZreUxSUXJzd1JQb0NpODIzczBuSmZld1R0ZlRfZUF3dHRsTlp0YjVtYy05cTI5dGhSbHp1bUgteHlPMTJqQ1hrSlR5T2RMVFBRS21QZGNGVTgxSGJtX3BHNF93ek5IOEgzZ1BMdS1Qblg5UEhHYXNkZW5lcHJESFJpOU1WbGF5eE5zSk1hMEVna0JOUEVYSUJUOWhzRXJVRjVJV08zeUtCM3BPSkVvYmdyTUk0VVV4cGdqWHRnUDXSAYQCQVVfeXFMT3JaQmhHSW4zekJtbmtOVTFXXy1FVlY1UDB3dC1LbUZMNHJUQlF0OEhvYzl5Nm5FaEFrNzVQQ0Y4NlMzQm1CNEdUWjVYVVNsT3dPRTFlTFBRcWJIX2lCeWRDMlY5Vk14ZGI0dlJMeGt4RU56QUEyX0JmczBPbUZ0Q3NMWkJvWlQ1NEx5X2g1TDYxWDN4N3QxWTBUejBSMmkxSDViLVhBZ2Z2Q3VzOU05SUtpa1dfTGMwNXd1dFFPMGU2R0NZNURWbFB2QVdxWVJuVmw5bVBMY3NLeWN3UGFDc1ZfQ3J1T1psdDNSMEZxNEpvaTExZzZ4aklzRUhkYmR1UUo2YUM?oc=5",
-   "date": "2026-12-09T03:54:04+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1112,6 +1128,10 @@
   "cuartel general del ejercito, san borja, peru": [
    -12.10176,
    -76.98461
+  ],
+  "centro cultural ccori wasi, miraflores, peru": [
+   -12.11754,
+   -77.02953
   ]
  }
 }
