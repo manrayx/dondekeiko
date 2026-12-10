@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:36:43.911341+00:00",
+ "generated_at": "2026-12-10T13:58:06.690922+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -238,6 +238,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "2ebe6fe11e49",
+   "title": "Keiko Fujimori rechaza atentado contra Abelardo De la Espriella y ofrece cooperación frente al terrorismo",
+   "excerpt": "",
+   "source": "ELHERALDO.CO",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT0d0Nk1vVVMwODdlNzI2Z3RpVzE5VG1NX3VSLUM2cUJheDVINHloWC1qVEdVR2k5dUVCWU0tYjU1NkktX0ZEalA2YjBfT1oxbWd0enNxY0NpQVB2Y0ZjOGxkeW5wVG10aHhvQUdfaVpCM0RvLUhQV3R5bkpCNmt3dFVLcU9qb0J6MXNtMUNrOWtHb3o2eEIzMkpmZXN2Ym5NcVBKMy03Qmpza0twYUFWM1RqSHNJRWxEenRJZW1rY1BaczM3eHh4bWItOFRsY2NuQzQwWWY2SnRRTnhUMjQ3SWxjWnBPQQ?oc=5",
+   "date": "2026-12-10T13:29:56+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e281b94646a1",
    "title": "Keiko Fujimori garantiza respaldo a la formalización minera y firme lucha contra la minería ilegal",
    "excerpt": "",
@@ -286,7 +297,7 @@
    "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
    "excerpt": "",
    "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaWYzMzE1ZGV4bTI5Vl9tS2tKMFdIamtKLXhoRFg5dnRrcWtCTFNibXJXbWp6dW5LemZCVjY2dXZWUWtjel9ZbXFJSGFiWGhmTWRPNjYtZFd5VFRVcV9MeWdsN2wwMmtELUJyTnI5aDBVbEJPaDRCY2dXMzNhMTd4Wk5fOWJXczdfS0dRUFhSLVlDcVdyLXU3S2x4dTAtbGRPSDFfLUVDOEpPZ29SWUZVeHpGSU9kM05jd2QxSkRxRDFGbFRfYjFZcng3VkRsVllOVGtycXBMUjktMDhmQXJlZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHlNSnFPUjRmSWx0VWMydzJaZ1g5a016TUdrelBrOGpvNnF3UWxjaTZaX2t0Qm43SkZnb1BBcXdRSG9wMmEwMUExaFF6elhraDRENDJld0llaHRfZWpDSDY5WEQtWVhyUmNBWWE0NFkzOE1CNUN4aU4yN3AwZGx2Q0NIekRjZ3RTblNDSldRRjFwc1RRamU4ckdjdEkxaEoyU2p0bEZrUlBUbHRGTlFYS2NXOTJBQUdmLXdacGJXaVFITC1MWG9tS3Q2dGppSndZWWRmTHNCNUd0aTA?oc=5",
    "date": "2026-12-10T11:09:00+00:00",
    "state": "posando",
    "place": {
@@ -336,6 +347,17 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkFRblpIRjNabGQta2piSzVrNE0xdGlhOXV4a2czRklYcWJuVk0wUGN6NzNkVlJpM2FXRXRLc1IzNjBURm9XeXFhQ0k0YWxJdE1sV3FZYTVPMjM2SHg0NEVGbFd6ajN1VUgyUWdXaElONmFuRDRUaDNJM3lrV3FEUUc3ams4M1VaR1FiNnEtVlFNLXl5OVF0ckYtR0U3Z1JPTlNSOFBXM2NIX3BCeFphQ1NvTlpnRzFYOGpjNVRuTGpYQQ?oc=5",
    "date": "2026-12-10T08:34:32+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "dde513bd88fb",
+   "title": "Keiko Fujimori pide diferenciar minería informal de organizaciones criminales",
+   "excerpt": "",
+   "source": "Revelación.pe",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdlc4dl90WXplamxMSDdHNzExSFBmN05UdTZKSlFKcFl3bnE4TXYxYXlhX2JwOEpHZ3ViTWMzZ25qZGJZeDdKX3V2emRKbWU2NHNYaTZmcm9nWVdJaHBlUEZRY0cyVW5GTmEwbnlmUjZEQVRVVWFrTG1rRHBLYl8xR3pwa0Q4NUdFTGxxR2c1aGhnS3pkV1BoRnFpNUVDcF9ySWNvdVZPeWZjM1libVdNdmZnY3RjYVMwLUh5OGZPRUpJaWdkVjRpbHYtMzlNNlJjUFFz?oc=5",
+   "date": "2026-12-10T07:53:17+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -715,17 +737,6 @@
    "next": null
   },
   {
-   "id": "ee570e52a2bf",
-   "title": "Keiko Fujimori destaca inversión millonaria de PepsiCo y pide más empresas que apuesten por Perú",
-   "excerpt": "",
-   "source": "Gestión",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE5VLTVhREhaa1huTm5aOFNuVF9HZFhaWE14MlZEQ3VCY0VteHcwc2lSQ2xONzVJd2lhTFV5NjJva0M2V0tNakliR0Z2MmNsTi1NWFBibG1NdWo0cGJLWUJlMjJzZGl4LVh5dmduVThxVGlXNXRORDh5WV96b1ZKay1HOVpsbTFfclNwN1JyNVYtbUtyNGYtR1IyLVFFYkpYNVFZa045dFU1QQ?oc=5",
-   "date": "2026-12-09T15:01:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "05a92e69cf43",
    "title": "Keiko Fujimori participó en ceremonia por aniversario de la batalla de Ayacucho",
    "excerpt": "",
@@ -773,6 +784,17 @@
     "abroad": false,
     "city": "Ucayali"
    },
+   "next": null
+  },
+  {
+   "id": "ee570e52a2bf",
+   "title": "Keiko Fujimori destaca inversión millonaria de PepsiCo y pide más empresas que apuesten por Perú",
+   "excerpt": "",
+   "source": "Gestión",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE5VLTVhREhaa1huTm5aOFNuVF9HZFhaWE14MlZEQ3VCY0VteHcwc2lSQ2xONzVJd2lhTFV5NjJva0M2V0tNakliR0Z2MmNsTi1NWFBibG1NdWo0cGJLWUJlMjJzZGl4LVh5dmduVThxVGlXNXRORDh5WV96b1ZKay1HOVpsbTFfclNwN1JyNVYtbUtyNGYtR1IyLVFFYkpYNVFZa045dFU1QQ?oc=5",
+   "date": "2026-12-09T12:46:17+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -881,28 +903,6 @@
    "source": "Lima Gris",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOME50VWhXdzFISm1QQmhMZmRfY3NXLTFhTlRfT1VsVXgtdjlFM0I2OU5Bbm9FNDBiNUxYV2hIamtSaFNlaERDb3AxV3lnMXJORURaaXdYYmNRRzFFMUF3THh1aWlQMmJUdVRPSnFreUZxcGFDdTVkNjBRN0JhZ1dmbHJEVzVIN2tSa2FxNkgzbUJCWE5wNE81YUZteGY3NnlFVEs0dlMwei1sVXpOY21lQTBOYVrSAboBQVVfeXFMT2MyYjdGdWJPdjVaYUNlUjhfM1o3SFdvYTZvM2UwQXBhYllmSEtBdzhYbDZKMVNRbHNubHcxaWJqVWxDdVlLRUFaYUlRazRobWlEcXpBTEhTdE9pYU9mX29CM1RBdkh4VGM3d3hxTXppY3NBdEZyZ1kxc1d5dlpiMkRDTGx4cGtPWXpPWXFlS053cEpFMWZFcnM3NXk5OF9WSTVrNjZPS2p4UU1nRUtTcHhac2wtUThsc1lB?oc=5",
    "date": "2026-12-08T20:35:17+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "4dd6b836c9f2",
-   "title": "Presidenta Keiko Fujimori anuncia restablecimiento de vuelos cívicos a Purús",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS080ZnB3a3ZySnBweEFRQ0pudXFBVExyV3I5S1NQTVBocjA1ajVWYmNwUV9qc0d2UFJJWmxzX1ZIbTlGYjlFQVZEc1Y3TjFGbkV6SmxCZDh5UGh2M3hZRnNsb05nVzktemJ0ekFYSnRqRXJtNURTMi11R3RyUEcyeTNWSlgtWUYyOUVjME1jTFo1bkx0cFNUVGhxdTQ0aGZPbUh2TzRQU09oVm5QakZPQ1cyQXBzU0Y2UnQzSQ?oc=5",
-   "date": "2026-12-08T19:05:59+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "4bd264fb7972",
-   "title": "Francis Allison afirma que aceptaría ser ministro de Keiko Fujimori: Vivienda o Interior serían sus opciones",
-   "excerpt": "Pese a su disponibilidad, el excandidato a la alcaldía de Lima indicó que aceptaría hacerse cargo de alguna de estas carteras, “pero con condiciones” que aún no ha revelado",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOU5PYS03alE1OXEzV21kSldJd0pFM1dydVRJRS1aRnJiY3Z0RDNzYXd4b2psdGdhMWp0RW1oaFVoWmpVY3NSOTRLWjhvVzJSOWc3bzNiR3E5cEZobHRSdTIzTDdjc0NXTjk3QXNnWnFDczBlZk1lb0J6bDBJWHMtQTZJMWExd2JlM1lvOTBSNkh3S29wZ290VTFqSjNQTUc1dVEyNjBPaXZsZzdZWnZoMzBQOTNKSmdCN1RJNUt4WGZ0c0lQUURCUW5EMkdjT2R1T2d3YlJ4VkdyWTNpcmhQeUFB0gH8AUFVX3lxTE5vaktsSXJuMlhQOWlBUmF2Z3dNUHRTdmo2RG15R3ZCVlExbDJKRFhIQTJkYVRPUmR1VTlLN3p5UjJzRFFxcWFTV2JjQXVPc3RqYWZOZldZWVk5d2NMYzFaMGlzLXowaHYyYllnckZqbGY0V1c4b2Jkd09MZlE3N1phdzh6ajNlNnlvb1lrUktfRWhJb2JLZ0EwVjE4SlJtX1NwcVpWdzdCcGZTeWRpS2Fkbm5mbFNLOV9NQUMwRUZFYWdqakpXNkZGU3VsODR6TVdXX3BsY1dsRFM5SC1lSGMyZFFNMUhTN3dfR2t0Ym9qTkx5WUM3NUExX1Byag?oc=5",
-   "date": "2026-12-08T18:50:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
