@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:31:51.995564+00:00",
+ "generated_at": "2026-12-10T12:52:59.307729+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -100,8 +100,8 @@
    "abroad": true,
    "city": "Colombia"
   },
-  "source": "AP Noticias",
-  "date": "2026-12-10T12:24:07+00:00"
+  "source": "Exitosa Noticias",
+  "date": "2026-12-10T11:09:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -238,18 +238,14 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
-   "id": "b85c975f0980",
-   "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
-   "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUGdUdUFsSHgtOUpraDNrMGtDaTZUMkxoV0lENFBueFNzclJUa0ZoM3hFSWIwYTg3bXYzUnJNWE03amU4YXNCeWRGdnl2bkRMT2VyVm5HN0VUYmk2LTRDdnVXbWNUbEpNQ3MwTGtzbmpZa2RoX1BLY3QxUlBYSjRHZTVkYk5hN05tbFRfSVo4Rk1jRDNDVjMtZ0ZsMFFjTndUMzlKc3RKUnBXbnJOaTczTHdfUkpPOGV3dmJUdnlpRDJfTlo3R096UjJMbERVMXljdElubENkSkltNG8?oc=5",
-   "date": "2026-12-10T12:24:07+00:00",
+   "id": "121792adb2b5",
+   "title": "Gobierno peruano entrega estos cuatro bonos en diciembre: ¿Quiénes son los beneficiarios?",
+   "excerpt": "Los subsidios del gobierno de Keiko Fujimori se dirigen a paliar los impactos económicos por el fenómeno El Niño",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/09/estos-son-los-cuatro-bonos-que-entrega-el-gobierno-peruano-en-diciembre-y-sus-beneficiarios/",
+   "date": "2026-12-10T12:51:05+00:00",
    "state": "posando",
-   "place": {
-    "name": "Colombia",
-    "abroad": true,
-    "city": "Colombia"
-   },
+   "place": null,
    "next": null
   },
   {
@@ -261,6 +257,21 @@
    "date": "2026-12-10T11:12:50+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "b85c975f0980",
+   "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHlNSnFPUjRmSWx0VWMydzJaZ1g5a016TUdrelBrOGpvNnF3UWxjaTZaX2t0Qm43SkZnb1BBcXdRSG9wMmEwMUExaFF6elhraDRENDJld0llaHRfZWpDSDY5WEQtWVhyUmNBWWE0NFkzOE1CNUN4aU4yN3AwZGx2Q0NIekRjZ3RTblNDSldRRjFwc1RRamU4ckdjdEkxaEoyU2p0bEZrUlBUbHRGTlFYS2NXOTJBQUdmLXdacGJXaVFITC1MWG9tS3Q2dGppSndZWWRmTHNCNUd0aTA?oc=5",
+   "date": "2026-12-10T11:09:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Colombia",
+    "abroad": true,
+    "city": "Colombia"
+   },
    "next": null
   },
   {
@@ -892,17 +903,6 @@
    "source": "El Comercio Perú",
    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQU3lldThmRU1vbU50VHBkV2hZS1VRbThvZUNKR3JNeGFsY21QOTBhRFczOEwtM3RDTTRFLUxocG1NUDYtRXpxMTBoOVFBU3VtNGJWa0cwLUVnWmo0SjVfZl9XTE43ekJ2MkJXWGp3SHV2dnB2dGJxU3JhNWdRWURWNmItSmtNbEZ6Y2tmV3dfVG1XaVZVV0JZUzZZR2lNMnVDbzJJa2w2MHJ5TjZtdEpSV0pzbk9oMjJadFViLVk4Tl8tRTU4SkU2SUpZaGxKX1ZtZ0NIN29ENkMxZFJVRE5TVi11UHBuSVVIYjBSanFMM214SmZPS2NtQUlYUUVqdE12cU9TU04zV3E2aFJQcWRVbG81VF8xQdIBqgJBVV95cUxNTmwwWWlXZlVMNzRaV0wycWVpRVlhMjhtcWVZR1g3MmMtTmVfMmJLR2RWZXVTeXBBWjZod1VwMFRLbDVPZkVBU1ZuSmxFaTM3Y3VVMVd1NmRXWngwS2dGRkpHekRvVDk5ZkpvMWd3MWREOXNEemVkYU5IVVdMVDVYOEhZTFhXTnNEWkxmYURBTW9vb2FzeVBtRUVYbXNjTlk3bHM0VzU5Mks0SXhUQjhhd0FZMmRnZkF4Y1J0bDhIUlc0SWlBbGZ6MWNkQkcxTDlIcG5CcVZjVlNfa2lUTDlQS1Axc3FvWm1QVHhkZkxhMzRRRnBGUV95SndvVk1IMHJ6Vi1MdmNEMUdEd0p2bkJYUUZyRl9HU2p1ZkYwOWlWYmN1dElNdUdSUkJ3?oc=5",
    "date": "2026-12-08T16:12:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ef013152b0aa",
-   "title": "Presidenta Fujimori anuncia en Purús estudios para conectividad definitiva con el país",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjFVWDJCcjFlS3lqTFpiZUhveWNpdTY0eUcwYW1LcHhoR091XzRMYXVoWlZxR3o5V3JwbldmZWthN1E4ZVBwUjlLRXd1TFpURkpxSFEyT0tmdzdtR3M2Y2x1T0N0Z0ZHZW1ieEgyU3FVT1Foa2g5R05mb0lHYTB0ZFBlTktmT0h3UWcwVENZejloNVl4SzA5X1R0VmVZTnd1Zy11NmQ5QkVGLW5WZFo2dGd6SnU4TWpNUzFrZndBaFJHbEhJeWc?oc=5",
-   "date": "2026-12-08T15:10:40+00:00",
    "state": "posando",
    "place": null,
    "next": null
