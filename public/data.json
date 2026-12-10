@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T03:35:23.740837+00:00",
+ "generated_at": "2026-12-10T03:56:38.793799+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -247,6 +247,39 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "54f3ef58e2f6",
+   "title": "Keiko Fujimori condena atentado con dron contra presidente de Colombia y reafirma alianza contra el terrorismo",
+   "excerpt": "La presidenta peruana expresó su solidaridad con Abelardo de la Espriella luego del atentado con un dron registrado en Pasto, Nariño. A través de X, reafirmó el compromiso de fortalecer…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/10/keiko-fujimori-condena-atentado-con-dron-contra-presidente-de-colombia-y-reafirma-alianza-contra-el-terrorismo/",
+   "date": "2026-12-10T03:46:05+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "950e7cea6da7",
+   "title": "Keiko Fujimori condena atentado denunciado por presidente de Colombia y llama a reforzar cooperación",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTk5uRUxOdl9SYlp2ZEx3elNFWnVFUkdOdmFRUnllWkR6c3VtdkU5cE41U25Dd2RXNnVCRF9UUGxrNHRSV0FNdXpjV3dIMWlQREtXZUpUMDQxV0xhdUJHY3JpVnFDeHVMTG9seWhtdWI3Nm12SW1teWxwM2ZqcHpKZkRMT1FoaG81bzFwVWx0MW5UZ0Vqb1NfMFN3MW9wQQ?oc=5",
+   "date": "2026-12-10T03:28:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "b0fe5afa6a0c",
+   "title": "¿Qué le depara el 2027 a Keiko Fujimori y su gobierno? Esto predice Soralla de los Ángeles",
+   "excerpt": "",
+   "source": "Trome.com",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR19iVFFVcjhPeVhNbFZPbnhsY0FTSHhSRXNzRm1MM2dPX3ZsTkdfMjdxNlUzUzdqck5TUGlCcXJmTVMzNkNPZUFDTS0yampOTXBvZ1Z3b21zMWhwNDNUSG9tZ1Q4OHV4bzg2eWpYRS1sZ0pFemFXX2NGM0U4Zjg4bjVhT0hIaHM1ZjZ4R3M0ZG5Ic1JPS2Fid1ZqUGZXUUJzVDlfeEhQOTJZMXc3RXlVVUxzZVY4SEtaZDlDNmJuREg2QXNScGNOVGl2LUtHYWt1V1hLS1hyWFBib1nSAe8BQVVfeXFMT1V0NlBwNTVUOGc1ZVl5RnE1OUJZLWljX2U2WnVXdUhoUUdqN19TU1A4clB4cW1rOEZiZFd5d042YzRKbDdlMGd5R1BoNVU5T0M0am9LUVRMWmszTFNXNFlMUFVxR0Qyc2lRWGo1NFQ2RE10S1p6LTBrcVBkbTlZTjBJSVFWdGoxMWtPZS1saXpzTzRpb2k1czNLMzJxemhyM1NJbThtU0tSQldkbVl1VHV3WUc3SFZZaGdzWDlfeXBlSGFSTkdXV2pkc3JHRElGcE1SNTBqX3E2RXBNRjBSRjdHS1JMU01zZDRtM1ozMms?oc=5",
+   "date": "2026-12-10T03:23:54+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "f3ccb6943e2a",
    "title": "Víctimas del 9 de enero exigen justicia a Keiko Fujimori antes de su llegada a Juliaca",
    "excerpt": "",
@@ -286,6 +319,17 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/09/carlos-espa-seria-el-primer-ministro-censurado-del-gobierno-de-keiko-fujimori-hnews-291330",
    "date": "2026-12-09T23:45:37+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "9c2f27a39844",
+   "title": "Del Mundial 2026 a Keiko Fujimori y el fenómeno ’67’: esto es lo que los peruanos buscaron en Google este año",
+   "excerpt": "",
+   "source": "Latina Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRVp2blcyeXZGc2w1UU04eEI5UkJGY0YwSUpfSktUMjM4S2ZweEo3VFNWX095cnhhQmlPZTQ1MzNxNllLSEhrV1ExNzExRmVXMkZkc2wydW01U1V6QjNneTRYMUNYRHg5TjNwWjZGN3VpZ3hYZFFZdUNVaU5pQjlfNXhJaHd1NXhNcmJfSlBtT1BaTWNFcUNsNFUtY0Q4aGZPVWpsNFlERmEwaGprMThDRjJVVmpJU20xbjJUbTRteDlwVGNMZUdlTzhfbEZDc0JGLUpnSmRPd1kyWHBFS2ROOGdkNVI5X3dy?oc=5",
+   "date": "2026-12-09T23:29:19+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -858,50 +902,6 @@
    "source": "Radio Yaraví Arequipa",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNajFRQnhpak1jRFoybGJmT0M5YzdnOUFxa2hZVHlXaHhieXZienY1NExyaUExV2dsUDJjZnRteVpVNTRsXzVhR2VvdUNPajRWdWttZkJ0eDA0c0ZMa0NzSGhBejFsb2NjTVhnejliR09XWVNyc0JUZDlaUlhfa1ZYTHBnd1ZEWlhOanF0UjdlQ3BGN2RBT25RX1dYQm5QclJWT0kwd29DbHRVLXhqYXVHSFo0NElkSW9XRnhVc3dxWEgzRmk4dnFpcElQeGVBX1JFU29mZA?oc=5",
    "date": "2026-12-08T11:21:27+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7db1211de5b3",
-   "title": "Keiko Fujimori a bodegueros: \"Confíen en este gobierno, les devolveremos la tranquilidad\"",
-   "excerpt": "",
-   "source": "Perú 21",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkVVc2lCckxocjdNNDU3Zy15Q3ZXbWhqbWFKbzhTZV9iTm1SaFIwOFBicE9ZdkI5VnpWc09RN2YtVlpYcUZmS2VFM1dWaUR5YzJlNHhjVF9pNjAyUjdUQm1CYURyXzEwbzNNUzFaM0dfVkVFdklLUTJnQzdTSW51THN6X2RkQ1RZbG0tWVhOZkt6VXM0VWtvN3Nn?oc=5",
-   "date": "2026-12-08T08:03:22+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b35cb16c656b",
-   "title": "Presidenta Fujimori convoca a Carlos Espá a Palacio (VIDEO)",
-   "excerpt": "",
-   "source": "Perú 21",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmtXUHRDS3FaVXdGNHc3ZEt2djluaUxIcTl2SWpyeWpFWHpWRW1wT1lnQ0M1cTJ6eFVOeW00RmVxR1JPMFFxUlhlY0hBNS02UjFzenRsZkxmQlJVa2hhY1pLZ3MtNUc5c25EdDJnZWg2NTR0dnNfeFpJQzNzV3dLUjUwbDlNTjZ3cnkzQmhhR000UGxja2lPX1QzVloxWlFjRHVlLVlVTEQ?oc=5",
-   "date": "2026-12-08T02:35:45+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2595fb0e8558",
-   "title": "Víctimas del 9 de Enero exigirán justicia ante eventual visita de Keiko Fujimori a Juliaca",
-   "excerpt": "",
-   "source": "La Decana Radio Juliaca",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN2JTYzZleGtFcTYzRUZMdnp5dE9XQWhfdjR5VTRjWUhNV1JXb3oxclVuTkFEcXI3cnE3YU5xMWVzOXFQRG5yelI4WnVFSWRVQ0tEM3AxVng3b1lZWm5aRm41S0xDUllzYXo4R0hxZ2VYdTRzS3ZtaFlGV3VuYUNrLXlYVW1ZbzBFeEloUWxUOW1PaWVWSElYS3FvRzVXVDFZNDVjaDltMzVIVUthSEhjWEdYYWNYaUN4U0xJdWFqeFNkcVJpdU1TajBMMEo?oc=5",
-   "date": "2026-12-08T01:24:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "dd8c7ca6f709",
-   "title": "Keiko Fujimori aborda con canciller Carlos Espá prioridades del Perú en la presidencia pro témpore de la Alianza del Pacífico",
-   "excerpt": "La presidenta de la república, Keiko Fujimori, se reunió en Palacio de Gobierno con el ministro de Relaciones Exteriores, Carlos Espá, con quien abordó las prioridades que impulsará el Perú…",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTlhFUTdBaTdTRDlGekgybVo5bjVmUzdTTHV1bEV3NWtUWFJDNUxEUDJHZkFkaXROTU5ld0FNZUpfdW43ZVBwZGxYam1MTm1xSHZpSVhXbUN5bHJxRHBSaG5fNVJEeWRIeUhMSXdUY3ZIcHFhN2ROYWdMNi11TE9OZl9veS1FVU9TU3ZiaDVuaGZjRC1QUWFyRVhsZ2h1bTNQOTFfSV90VFBjRnZBQmM4dG5qOEU4ek9BeEhqZDFnckpPWUItRnZ4MFdaZEFDRHJLRHRXd1k4N05KaHlTaVZib0JzZXYtUmFqS2dxLVZVQVFRRGYtdTdYVHpSa3pxLVFWRW5wdjhhQ3d2TXZXelNF0gGjAkFVX3lxTE5ERjloWFowRHF2VzBsc2c4RVRidC11T3N2Z0lKQ0RYN3Z3cFRqNFVQZFhNeWxZeXdySmRHaHI5NF91MUMySWdtTXphTlhTSnVFcTFmcm5nYW1Lc3R1cWFXNk5XbUdIRnBPNkEzVUItenB4ZmdxUmxYNHdCdEdhWWZ4aEwxQ1lKSl91NG1JeVBSdGtLZ2FOSFdLalRWY2RESldwRGdkMWtZaldRS1d0OGVwXzZqX2JOekszOUpBTlBlN3R4M1RVRF9fWVFINzROTWFSVlllcWRmV0VITG52TTFBWFhaaWl2WGpfUDBjRWg1LUxQUkIybk1Zc2lSMjhUX090S0trSXhOZzQ2YkFweTJZWnhZSFdlLTFMRkJhc3V2eEhUcw?oc=5",
-   "date": "2026-12-08T01:18:23+00:00",
    "state": "posando",
    "place": null,
    "next": null
