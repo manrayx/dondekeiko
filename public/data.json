@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:43:05.834917+00:00",
+ "generated_at": "2026-12-11T05:04:22.802253+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -217,44 +217,22 @@
     "abroad": false,
     "approx": true
    }
-  },
-  {
-   "start": "2026-12-03T16:09:00-05:00",
-   "end": "2026-12-03T16:35:00-05:00",
-   "minutes": 26,
-   "subject": "Lidera anuncio de medidas económicas de protección a familias frente a los efectos del fenómeno El Niño.",
-   "lugar": "Palacio de Gobierno",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "full": "Palacio de Gobierno",
-    "city": "Lima",
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-03T09:50:00-05:00",
-   "end": "2026-12-03T10:13:00-05:00",
-   "minutes": 23,
-   "subject": "Inspecciona reinicio de obras en la Institución Educativa N° 1245 José Carlos Mariátegui.",
-   "lugar": "Huaycán, distrito de Ate",
-   "state": "posando",
-   "place": {
-    "name": "Huaycán",
-    "full": "Huaycán, distrito de Ate",
-    "city": null,
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "approx": true
-   }
   }
  ],
- "agenda_minutes_7d": 522,
+ "agenda_minutes_7d": 473,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "642bd0dc4cfe",
+   "title": "Presidentes Keiko Fujimori y Rodrigo Paz lideran...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdVlHUUM5V0JjVWp0T2kzRTBId0tJQ2wxMHltS0NLd3lGYU4tNzh6NEpyVU15Q1RfcGY1VW9iSkZvbDVlMDc4R2tpbDZQUF96NVRDU3BwdHFSX0VqYklyVW5PcXZtZ3dBc1ZrRlo4Q3VPc2UtTUg0amxnblZvYUdBbVFfMEpYMVlTZmFhcjJKTEp2ZFVUNWZIM2xrOWstYW9vQVlQR05ad1pYYXZGNnJycl8tdGd1NXFOOVNNbFdfYkxweXPSAcgBQVVfeXFMUHRCT3EyNlpIUV8xQ01kSUpESm5qaXdmX3FCaml0c2lRYnM0QU8wRVN6aGF5TWRpdmhBR1B5aGJ3Y2Y1MTAtczltdVVCSk9fSWtHWERYbmpSZlUwZ3JVWkVrbjlTalB5NGFyV0RTcDZ2V2NrNFpval9RRzJrLWV4UkZZLVBSSF82V21ONVpKR083amkyUFBPSFRZYVh3bG1sM2hnV25LX0FJRjFwQnFtd1c0QmlCQUlwSS1JRFdhZk9sODZ0ak9qeE4?oc=5",
+   "date": "2026-12-11T04:21:55+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "e7fccdbd175f",
    "title": "Keiko Fujimori recibe cartas credenciales de embajadores de Ecuador, Costa Rica, Canadá y México",
@@ -262,6 +240,17 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmU5R3psekxkbzlyZVkxN1JVcENhYlpvdWVwNkpGNXoxa3BfejhLakFQdWlIVHQ5dGNVeW96V1Z6ZGNZNHZtcURFYWU5V191c0hpVzhWLUF4SjA3Q1M4S01ZVm5NUXUtQThLaUdfakM1QUxyMHNRZ2F1TnNLMkFnRHZlU2xIZW41cGtod05fOVNuTzlSbkF6ODJfRXNVczNVTWg3WjgtYzlEV0VibnJ2T3d1djIyLXZFMGpIMldMTTBqeWQtMmxPdTJVR2YtTkpoWGfSAeYBQVVfeXFMT0J3bWlkZ1ZLbWxZWlIxQTgxUF80d244U3B6NlBoaGEtYzBtaEJWcTVOVm5PZzl5Z29xY09pZFc4dUxMcDhXeHIyVzZqaEk3RjdlVkFPMGV2ZG8wQkxpMGtDM09qNjNFM2dvZUNXLUxGSlpTdVdaMFZkV3ptay1sTlh2YWZ1NHgzdUZyTEIyTW9NencwQzBvTTJUWVVsLUlDeGF2U2V5aFNNTEpMOEZINWZ4bFRSY2oyMy1Bc2tnT0RDQ1pEM2hPTjBVREpDWnFNNmFzdlZKNkExMWxIaFBiSnMtbllxT2c?oc=5",
    "date": "2026-12-11T04:02:03+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "52a4d95d10fc",
+   "title": "Keiko Fujimori acredita a embajadores de Ecuador, México, Canadá y Costa Rica",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcnVvdlh5alBsREIxZEcyNW5zQ1QySHgwSUw1MGIxN0xLd0J2ek5WbVUxZXAwUnNaN1NEUDFYcTMzZmFlZEM4VEZQWGNidXZyRmVNUG9yUzUzVEJRanF6aGxOUmMza1MzaU1zUHNDNEt5Y2Y4RjFrMjFHU21nUGp0UmhQVFowWDFHcWhzVlZRT1VWamhFR3lpbkNkRmplczZnTE1hc2V5am5HQjhYUEowa2ozNFdFaGdEY0NENlJ1SDZheEtobHZkZjFlSTctS0d4bi1mbmUydXNSeG5BUG9Eak1tMmN6MGMzN2E4eHRZb0RuX0RYVUNKMC0wUklNNEpVa3VsUUg3RUNURGM?oc=5",
+   "date": "2026-12-11T03:30:56+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -569,7 +558,7 @@
    "title": "Desaprobación a Keiko Fujimori sube a 56% y su aprobación baja a 33%",
    "excerpt": "",
    "source": "Noticias SIN",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU252cmVjUlUzSFFidmRWX296NUFzVVZiMG04WUlLV2hsdTEtdG03UVhzTTFaOEJINEFiRDJjcXdxUFZ3dkVzbjA1a0R1UzZsM09mWWQ1Wkd1cjVnaE5GQjBfUFJRbDJ6ci1hcTkwNjF1M0FYLVpqZVUwN29qenJGTkxBcmxLcUg1SHJ5d3J2RVM2YkxOXy1NUmhkT3JqWTQ5eW1SOC1ESTAzdmx4UjZGSXJjX3dwaVpzZ0pITNIBvAFBVV95cUxQU252cmVjUlUzSFFidmRWX296NUFzVVZiMG04WUlLV2hsdTEtdG03UVhzTTFaOEJINEFiRDJjcXdxUFZ3dkVzbjA1a0R1UzZsM09mWWQ1Wkd1cjVnaE5GQjBfUFJRbDJ6ci1hcTkwNjF1M0FYLVpqZVUwN29qenJGTkxBcmxLcUg1SHJ5d3J2RVM2YkxOXy1NUmhkT3JqWTQ5eW1SOC1ESTAzdmx4UjZGSXJjX3dwaVpzZ0pITA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXVqa2x0TGtyV0prc0s1RzZKYVN6ay1nU2lRUmhjUHlubG1tbFNZd1BPSWNuQ0hzSDBHZUI2X0dlYUVyM1o1YXl5LVBRR0V6R3M1NDRIeEdseWpXV0dTRWFWNS1uU1hlTEtKbzczRG1iUUQxdVFBRDBwZlZQZzNvbTJSeWtBbF9veThmbFFoWWhZUTZJeE9Xc2xTWkJ1RDlqLV9BaWt6c0JiNllyM3dKcHVXNlXSAbwBQVVfeXFMUFNudnJlY1JVM0hRYnZkVl9vejVBc1VWYjBtOFlJS1dobHUxLXRtN1FYc00xWjhCSDRBYkQyY3F3cVBWd3ZFc24wNWtEdVM2bDNPZllkNVpHdXI1Z2hORkIwX1BSUWwyenItYXE5MDYxdTNBWC1aamVVMDdvanpyRk5MQXJsS3FINUhyeXdydkVTNmJMTl8tTVJoZE9yalk0OXltUjgtREkwM3ZseFI2RklyY193cGlac2dKSEw?oc=5",
    "date": "2026-12-10T15:44:02+00:00",
    "state": "posando",
    "place": null,
@@ -746,7 +735,7 @@
    "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
    "excerpt": "",
    "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHlNSnFPUjRmSWx0VWMydzJaZ1g5a016TUdrelBrOGpvNnF3UWxjaTZaX2t0Qm43SkZnb1BBcXdRSG9wMmEwMUExaFF6elhraDRENDJld0llaHRfZWpDSDY5WEQtWVhyUmNBWWE0NFkzOE1CNUN4aU4yN3AwZGx2Q0NIekRjZ3RTblNDSldRRjFwc1RRamU4ckdjdEkxaEoyU2p0bEZrUlBUbHRGTlFYS2NXOTJBQUdmLXdacGJXaVFITC1MWG9tS3Q2dGppSndZWWRmTHNCNUd0aTA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaWYzMzE1ZGV4bTI5Vl9tS2tKMFdIamtKLXhoRFg5dnRrcWtCTFNibXJXbWp6dW5LemZCVjY2dXZWUWtjel9ZbXFJSGFiWGhmTWRPNjYtZFd5VFRVcV9MeWdsN2wwMmtELUJyTnI5aDBVbEJPaDRCY2dXMzNhMTd4Wk5fOWJXczdfS0dRUFhSLVlDcVdyLXU3S2x4dTAtbGRPSDFfLUVDOEpPZ29SWUZVeHpGSU9kM05jd2QxSkRxRDFGbFRfYjFZcng3VkRsVllOVGtycXBMUjktMDhmQXJlZw?oc=5",
    "date": "2026-12-10T11:09:00+00:00",
    "state": "posando",
    "place": {
@@ -917,28 +906,6 @@
    "source": "Evidencia.pe",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXhqYXhvenktTTFNZVctN2FXLThiSHAybmpiNDBTZWlnTVl2Y1hFZ2JrZ2VCV0dadnJLQVZYQ3Iyc1VyMFpiVlBDYzBZZVBBd3hCbUd0dTctcXNSSk93WWR3eEx6NmZYeWctbEgxX1c4Tm9EdDZNYlQtNTFSY2RVWkZ5YjhZT294b1ZvbHhZbWdiUVN6UVEtNdIBngFBVV95cUxPT0MxUDJ6a1ItVmtSSGV0Z3dfTktkUW84bUVMamRMUGVlVXA2RTNoeEZJUExXQ2RuLVhYQXNFYzY1al9RZmRMRFI3UXJ3T3VxUDQ4NUtqODlsQ050UzY4SXhpMk41UmRSVEJaZHJvaks0VjlCRy1kdG1YUHNDUmZLdHkwdWM2SVZpZ1dLcFZYQ0tLdmZvV3pEU0Z6STJ5UQ?oc=5",
    "date": "2026-12-09T21:00:35+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6528d879420c",
-   "title": "Keiko Fujimori diferenció al minero que busca la formalización del que delinque y prometió “vamos a enfrentar esas amenazas y derrotarlas”",
-   "excerpt": "La mandataria peruana pronunció estas palabras durante la ceremonia por el 202.º aniversario de la batalla de Ayacucho, donde también llamó a distinguir entre mineros que buscan formalizarse y quienes…",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVGR1Vi1INVBsdlhRaEdSZTctWU0xeDY2b0JLNzdldm5mZmNYLVhUUHZ2dmE3MXFHc1JzdE95NEMtQWRnRk9pUWVCeXJnYlhoZm9FMWJkaVNsWVBDNDVXQmtwT0F5WllTREFDRW5ySmlUakpWVXNORUdCNGVfVlI4a2tyNWsxcUk3cHRBb2RHOFprY0ptT2JvX3MxWERKcFJPWkMtdXA1VFFIZXRYNjh2SG9TNGs4NUs3QzhtMTZfYmM5b2wwMWo0RkdaV2xUUEtuREJQdXB6RmcwaHl0VEowcGNlbUF4eWxnNHJVaXNwU1hqdUpm0gGPAkFVX3lxTE9NSC1iSmlmZjlNTTdFYzdYUnBsUDFOWVJlcHpPbENxOHhqczBQZ1Rla1NYTTlQbEc0bTdWRVZsZUYtcWJURWFCRFIwdElPTWhid3ZtRDZncGF0Sld2NjdoMzlERlpYbVNDSjlVaGZNeFEzNTB2YXZQbjJRakM5LVFRYVhHN3dRaDFUWVhpelNpN3VPaFgzTWVIM3oyOEZiOWFuRXhkdTZYeEtGUTJsYVNNTExxeGNNX3RrTWRYbUpkdmJ0Zmo3eVFzMnRFUXBWdDc0OE9tXy1LTUMyd2tJQU5fcUFrSFphcTQydWhzRVR6ZDdxb0xOa2xLTE8xTndKM0Jsdlk4eGVENzctQndzSnc?oc=5",
-   "date": "2026-12-09T20:54:13+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a96a54c17a3e",
-   "title": "Keiko Fujimori: “El Estado no puede responder de manera fragmentada” ante la minería ilegal",
-   "excerpt": "Las organizaciones criminales vinculadas a la minería ilegal representan una de las amenazas más preocupantes para la seguridad del país, advirtió la presidenta Keiko Fujimori durante su discurso por el…",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/keiko-fujimori-el-estado-no-puede-responder-de-manera-fragmentada-ante-la-mineria-ilegal-reinfo-noticia/",
-   "date": "2026-12-09T20:30:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
