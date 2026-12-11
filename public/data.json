@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:31:19.972724+00:00",
+ "generated_at": "2026-12-11T16:52:17.660918+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 4,
-  "posando": 56
+  "triste": 3,
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -223,12 +223,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "42f2bccaa0f5",
+   "title": "Cámara de Diputados reanuda su sesión con la censura al canciller Carlos Espá",
+   "excerpt": "La votación, pospuesta por los incidentes protagonizados por el gobernador de Piura en la sesión del jueves, definirá si el gobierno de Keiko Fujimori sufre su primera baja ministerial",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/11/camara-de-diputados-reanuda-hoy-su-sesion-con-la-censura-a-carlos-espa-como-principal-punto-de-agenda/",
+   "date": "2026-12-11T16:49:56+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "2cdc7bceaa58",
    "title": "Embajador de EE. UU. califica de “equipo de estrellas” al gabinete de Keiko Fujimori",
    "excerpt": "",
    "source": "DIARIO VIRAL",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb01ZU2Q4X0R4cHllM2R6bl9DdkMzalhvT01qbmcwQnhYdUxoX2hIVi1BWXJ0SkR5alVvX3dsd0lyX3hoUUcyZ0IteTdYSlBSVG4xbXdZYldQYzhzOHJHaHdZc0xuV19tU05GSnhrczhwV2FpN3NmSFo0X0NocmpUN1FBSl8yQVBEMzNzRXM4NVU4Y3VqM1NSZVQ1MGNfVkVZRW53R3QtMzU1SnVlM2ItZmtwN251ODlDVEE?oc=5",
-   "date": "2026-12-11T15:22:28+00:00",
+   "date": "2026-12-11T15:23:09+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -890,17 +901,6 @@
    "url": "https://larepublica.pe/politica/2026/12/09/carlos-espa-seria-el-primer-ministro-censurado-del-gobierno-de-keiko-fujimori-hnews-291330",
    "date": "2026-12-10T10:51:41+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "449ef364c5a0",
-   "title": "Keiko Fujimori cuestiona minería ilegal, pese a que su proyecto mantenía a beneficiarios por Reinfo hasta 2028",
-   "excerpt": "Palabras de Fujimori llegaron durante celebración de aniversario por la Batalla de Ayacucho. Por su parte, la Cámara de Diputados redujo el plazo en el proyecto para los inscritos del…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/09/keiko-fujimori-cuestiona-mineria-ilegal-pese-a-que-su-proyecto-mantenia-a-beneficiarios-por-reinfo-hasta-2028-hnews-808992",
-   "date": "2026-12-10T10:51:07+00:00",
-   "state": "triste",
    "place": null,
    "next": null
   }
