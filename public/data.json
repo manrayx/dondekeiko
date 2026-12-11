@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:45:00.640930+00:00",
+ "generated_at": "2026-12-11T20:06:47.805963+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -236,6 +236,17 @@
  "agenda_minutes_7d": 550,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "1774d06c5a39",
+   "title": "Presidenta Fujimori: “Modernizamos la FAP para enfrentar los desafíos del fenómeno El Niño”",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSTBrRjkySzlEMXU0bTVLdWFiTjhkZktpR2RGUzlFbXdMRmN0dk9nVHBjOXIzTDJFOGU1b2FxcVNXTEVnREdCOHV6UkgydlAzeWlaeHlYSGJyUXJ5UHNIVWFSTDd3TV9ZclMzcklJdXpiSjJYWk9MU1J5Zjd0Ym14LXI2aW43MjBxU2djOVduYzNfNWt3UE5VSUVXQnFTblRyOFd6U0N0Rlc1dllZeFMtTWVCQjlsaThN?oc=5",
+   "date": "2026-12-11T19:38:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "cc683d176089",
    "title": "Fujimori tras incorporación de 24 aviones F-16: capacidad operativa de la FAP es indispensable",
@@ -891,23 +902,6 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUE8wR0pEUkVzTWl2XzVYcG95aS1rc2pBc1gzaW9BdkZ2c2hhT0Q2TXdJU1UwYUhaTTJmZ3pKdHprSDB4RG5HSlZxQjBZYlhzcTJSdDlZWE10cXBaSkJ5SXprQldEU0w2aUd5ZEt1dGNwb2htRW9XZzVqVjZkSUE4MjFBaUQwMnIxSlphZDRBU1BfSGRueDVXbW5ZekZmdmlVX1E?oc=5",
    "date": "2026-12-10T14:10:42+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Cusco",
-    "lat": -13.532,
-    "lng": -71.967,
-    "abroad": false,
-    "city": "Cusco"
-   },
-   "next": null
-  },
-  {
-   "id": "a69750973342",
-   "title": "Keiko Fujimori anuncia entrega de hospital en Cusco y usuarios reaccionan: “En la cara de Verónika Mendoza”",
-   "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUHI1SElSbXgtSy11Qm1HY0t4V0dpa293SzdTamlCbG1Kb3paRDdObW5oUGdIRldsRVo4cTMwb1JGV2VuS1FJWXllRjJ6V0ltMncwMUtVNkllVTJnWW9rVVFlSzVJM2RZXy1wa01JcHhCdWNnSkdEUGN0SUFCMlpxcnhRa3dpa21INVROVlIwdlBFY21xZ09NMWJEMG9vaU1oTlNKM1BaMHRXX2hnUFhGNWVCR0l6b1p4YVBobVRmNW5XSkhpQ3Q5M1pzOVVRYThzQUxqWQ?oc=5",
-   "date": "2026-12-10T14:06:41+00:00",
    "state": "posando",
    "place": {
     "name": "Cusco",
