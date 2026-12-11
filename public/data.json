@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:46:30.604791+00:00",
+ "generated_at": "2026-12-11T01:30:02.292362+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -256,6 +256,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "c2650e37e987",
+   "title": "Aumenta desaprobación mayoritaria a presidenta Fujimori en Perú",
+   "excerpt": "",
+   "source": "Prensa Latina",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQU1sUEtyTWlGUFd0YTJiRUdJOGluVzRLR3lVb041MlNMalpjRlhaTk5iMjBwbDl5UVpsSUhzdmVZS1U5VGM3aTVqVHNBUW5ISW11STZEMkk1OXRsbkc1VUJGMjdRM3J2a0xLZnBvUVRJeVJXbXlKTmZLblJ4Y1h1UjdwU2djZmVwTjdJYk9Dc1hraEh6WGpSUHBDMEZ6X0VKbzJsMDJDUQ?oc=5",
+   "date": "2026-12-11T00:49:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "f913aa4fbe0f",
    "title": "Presidenta Keiko Fujimori entregó “Palmas Magisteriales” a destacados maestros por su valioso aporte a la educación peruana",
    "excerpt": "",
@@ -405,17 +416,6 @@
    "next": null
   },
   {
-   "id": "97d7e18dd552",
-   "title": "Keiko Fujimori sobre escolares en Perú: \"No basta que estén matriculados, tenemos que garantizar que aprendan\"",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR2VyaWx6bXZMVUJWQ01ZeE42SVJmekpPbTIwelFFWVFPVUczcmxFMURUUDdNTXlNUFh6aVNqb1BhYlpUdU43TGNUWEppWEZSa01qemJDYkh1X3B4RTJVTnRocGw0aHRMQUJVUHBXWng1d3RmVmJ0dEZNekM1QUtBR2pEdDlLbGhXNUFpRjhRYm5fU3JjY3J1a0tMZXlXdmE0M1pDOHBIaVlsYzZfY1hWRzNYM0xPN01IUXZDR01VQmF3SmM4WGkxbG04NmlrRl9FdHpMUFVwTS0?oc=5",
-   "date": "2026-12-10T17:54:29+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "1a9544ecb085",
    "title": "Keiko Fujimori homenajeó a héroes de Ayacucho, pero no asistió a la escenificación",
    "excerpt": "",
@@ -472,6 +472,17 @@
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZUhOYm5tb3VNUFg1QnRQbk5ITkNfTFExbjBPUnM5X1VyaE1ZS3pzdWttQmM0SU9DdTVFX3dCQWhxWHREZkdFWnFsNnNlMFpWOENHZWhVdVhWdG1xOVB2TUJHRVBVS3FGdjhqS2ZWR3h0YXlmZkxCZEN4cnFYYlp0cXlzc0dIWFNiZFE5ejJSM1VGUThQMmlvWnJuYVd2V3BfT0tjTmMyZFBRWFVLT0VhcWRoQWpKUQ?oc=5",
    "date": "2026-12-10T16:25:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "97d7e18dd552",
+   "title": "Keiko Fujimori sobre escolares en Perú: \"No basta que estén matriculados, tenemos que garantizar que aprendan\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR2VyaWx6bXZMVUJWQ01ZeE42SVJmekpPbTIwelFFWVFPVUczcmxFMURUUDdNTXlNUFh6aVNqb1BhYlpUdU43TGNUWEppWEZSa01qemJDYkh1X3B4RTJVTnRocGw0aHRMQUJVUHBXWng1d3RmVmJ0dEZNekM1QUtBR2pEdDlLbGhXNUFpRjhRYm5fU3JjY3J1a0tMZXlXdmE0M1pDOHBIaVlsYzZfY1hWRzNYM0xPN01IUXZDR01VQmF3SmM4WGkxbG04NmlrRl9FdHpMUFVwTS0?oc=5",
+   "date": "2026-12-10T16:08:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -928,17 +939,6 @@
    "source": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNM1ZQV0x3aklyanVfU1FIanpBZFVPUml6dnlCRUJXY1FSajhod0xTMU5zaEtVeF92OC1CTVA0blhNZDRGei1MZTA5SXhSd05OenlsaG1DdGZ1Q1JrU3VNTXlyU1NCRDFzLUZXQURKRWRZU2lmM3Z0Wm5tRkFBLVA2M2R6Q3pLRE5CTW1ZTjNwcTVtVUFLLVFmQ2RELUE3cF9QVWVmQmw0SThPWHQ3bnNITnNkOVlSVHc2NGJYMFp5YkFRQWFmT0JnZ0E5UzlzRjFuczg5YTUycTdCWEJOd3RxOUJJVXhWdVBFZDl4SGRra3FBYnZxeV9qeENVc2t5T1U?oc=5",
    "date": "2026-12-09T18:13:09+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "024a6f6a5101",
-   "title": "Presidenta Fujimori afirma que enfrentará con toda la fuerza de la ley a la minería ilegal",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOGZLdmY1TjVHNlRJbEZ1dWdfZnpDeFRLeHhjNXYwcjQ3LWNKUXFYZUZjeHAtRXhtYXZ6b1NtcFQ3OHhvREgxLUNCSUtJTG8xZ1R6c2RSYVJEbThOb1hkeHV6RG9WSzA5M2Q5QVNvMzVJRzdmR3hmQjFsWVk3cXNhS1IxU0pZN2kyMDBnOGctNExFdG1IOE4xaXliSUF6VXJsUG9XRm1FVUpnYk1xZFQtcDcxUjhjRTJaSjJVT25TbmZYaE0?oc=5",
-   "date": "2026-12-09T18:07:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
