@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:37:30.212608+00:00",
+ "generated_at": "2026-12-11T22:58:43.541360+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Piura",
-   "lat": -5.194,
-   "lng": -80.632,
-   "abroad": false,
-   "city": "Piura"
+   "name": "Palacio de Gobierno",
+   "city": null,
+   "lat": -12.04491,
+   "lng": -77.0298,
+   "abroad": false
   },
-  "source": "La República",
-  "date": "2026-12-11T21:14:27+00:00"
+  "source": "Agencia Andina",
+  "date": "2026-12-11T22:49:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -239,6 +239,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "1d530d853f23",
+   "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ0c4VThPUGo1Y21zc3lWZlhlaG5mLWJZRHoxYVpKcGwzckE0OUtES3pQUmx6aGdhZThua2VRX1dWcWdQWWczejg4WWN6Z1hDUGs4RlhjTGtieGdNY3ZzQ2pTdDVkdHRnN2xvSDNxVlZrdGZpNVFCWFVua0VycFlDZXI2MkZhbFFVX3RiVl8wdHYwTkNVXzhxYzFrUGFpcWhreVctSmZPc2I2UEdXeGdsRFVXMG9ZVWZ1YlVzQW53RjM2aGc?oc=5",
+   "date": "2026-12-11T22:49:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
    "id": "5d7023a7cf3a",
    "title": "Keiko Fujimori destaca modernización de la FAP ante posible impacto del fenómeno El Niño",
    "excerpt": "",
@@ -273,6 +290,17 @@
    "source": "notiecuador",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaUFmWDZ0aTlOZnk2aVNTTEM4emZMcGwzR1o3bTRWUGRPOUNNY2VQUWVaX1pQZURST19tREQ2VkNEMXA3TjA0QmxINjNsb056LWlzZFBTOGJTM2Y5Y2Q1RTgwZTF4QVlQMl9hbkhlQlpObDNEaGdLeE5YTVpfMTNaZ2JQV25WcWswM05rMHV4d1UtRS1pVDVYajE4OVBCMUFOMVNjNFAwX1FCdlMyRFBrWXp5S3ZlUWdpRDFlcHdyb2lOdzlHM2ZGbw?oc=5",
    "date": "2026-12-11T21:08:32+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "c941651d1f16",
+   "title": "Keiko Fujimori destaca adquisición de cazas F-16 para reforzar la defensa peruana",
+   "excerpt": "",
+   "source": "El Universo",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTzUxaEc2RUd3a1h4ek50bWpsZ1FFMW04Z2lld1kyWFpWbUxRd2xVdlFYcTRvOGpqYlo2NkE5SUdtS0VFU1liMjlNOUxuOXloUGp1NTBrZ2M2b1cxTVZJVndjQXktd0dZQzR5ZnJjNllteVd0cXlsejEyekpXNUVETVBBM2h2TmpQZkZYZTV1OUs2YTBFWFlIYmF0dEpjMEpCRmhTdlc5ZXp6TjJfNjhOSTVRYm8tdk80Skx0bWxJTVJNQlcydEpCTjhWV3NlY0RGelUyaEktU0w4QdIB7gFBVV95cUxNZnU1MDV3NVM5Y1NPZlV5WHMweXNNa3hlT0NhRWNpdHlRLWlTeHdDb01NbTFqQ29SSmZnM2h3VGsteXJ1djg4eWVVNGVPWE5vN2hDZ0hHRVRobXZLWkFrY3B1MDZqX0UwRl9WLWpvZlloNWtZX2M4ak1xbUJsc2Mwem1KdnBSaC1jWEpxOHFocGxiSDNpOXA1UW9ob3NJUF9HVk0xcmxsMnprTC1uSUpuRURxVWZXdlRoSWhDMVhxT0QybTBCc0N6NXR4R3Y1UVByTHVmMEgxUkpLZnRtVklTWVVzZk9pMWY5RWdqeVFB?oc=5",
+   "date": "2026-12-11T21:03:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -890,28 +918,6 @@
     "abroad": false,
     "city": "Ayacucho"
    },
-   "next": null
-  },
-  {
-   "id": "4a3837da1958",
-   "title": "¡Descontento ciudadano! Aprobación de Keiko Fujimori sigue cayendo y ya va en 33%",
-   "excerpt": "",
-   "source": "Noticias Trujillo",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVERxV1lnT0dha3VBRFZ5ZzhOU2oxTUtZYzktZ0FZQ21vQmN4RXRkYVBSOHJUZ25BSzhIal9PbW1PSFVuTjRpRkMtR2h3SUstd2xwUnBSUXdZRENEOTg5a1M5T0FjSk5mbjktWUZKVTU0bmVYNGwtcHExRFRSbkNHTnF3RHhFZ0ptakRlTTdfQlR6dzVPVWdrcmxYdkJ1RmgzNFJnOHRnc1V4LXczODRBeHl1V0lrakt1OHlEazNn?oc=5",
-   "date": "2026-12-10T16:48:57+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "4326a991e467",
-   "title": "Keiko Fujimori: “La educación pública debe volver a ser una verdadera herramienta de movilidad social”",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZUhOYm5tb3VNUFg1QnRQbk5ITkNfTFExbjBPUnM5X1VyaE1ZS3pzdWttQmM0SU9DdTVFX3dCQWhxWHREZkdFWnFsNnNlMFpWOENHZWhVdVhWdG1xOVB2TUJHRVBVS3FGdjhqS2ZWR3h0YXlmZkxCZEN4cnFYYlp0cXlzc0dIWFNiZFE5ejJSM1VGUThQMmlvWnJuYVd2V3BfT0tjTmMyZFBRWFVLT0VhcWRoQWpKUQ?oc=5",
-   "date": "2026-12-10T16:25:15+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
