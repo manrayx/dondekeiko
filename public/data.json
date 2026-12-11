@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:28:25.817752+00:00",
+ "generated_at": "2026-12-11T21:11:32.972993+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -237,6 +237,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "8c7045c433ed",
+   "title": "Una joven alférez recibe Espada de Honor de la FAP de manos de la presidenta Fujimori",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYnZYenI3QXozNzlhdkpjRG41N3k2VkZlbEtuamNIU3lPS2pERDZXXzZBY3F2Y3hxdEEwV0RrbEZRQ0hhR0NucFlrVC1QbzNTbGQwcE52QVFVaUZhYmJ4WndGNVotX1FFRU5raWs0R0lfeFZwQ2thekFGNk1lZ25PSjFoLW5lU3kwVzk4Z3JHTnYyNzl2M1dYSEwyRC11T3R1NkQ3a19wY0tKcEZxLUkwZnJ4dWEyLU9jSDZVWQ?oc=5",
+   "date": "2026-12-11T21:03:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "a032012b5037",
+   "title": "Keiko Fujimori anuncia incorporación de 24 aviones F-16 Block 70 para modernizar la FAP",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdWJoaXZIeHJuTXh6akFhQmIyTXFUSHdHUzZES0ZHUEx4aWRYZEEwWDJBSFE3YzVuS2VzMnBKdmsyZFJuQnptSHk2X0hDVnZsd3ByeDR6VjdUTXZ4Vi1ocENzWmxhcmNqaF9EbXBqbFQ2QS1yUWFJUDVpQlk4d0JZUWhXVDJLQ0pPMVVRMkhDVzJndlM5UXJqNzU0dXRtak9XN3I4MW5VaGVqdy15ZkRKOFNqQjROcHh4LThwQVlpeFpwSXctNmVtZNIB3AFBVV95cUxQTk1GMENBWExvUklPZjQ5QmowOF9OMWVFUXI0NzBEdW1kelRaUGdqSWtiUzN2aVhGNEc0SEZqZ1R5Ry1OSlUyOWxkVGl4NTB1QXRQQUxNUGlra0l3RWViQmdCT0tBVXNJMVdvdVZGOV9Hd2hDMVNvcWV5alo0N1VNaFI4WTB5eU9GZ0M3My1sYXhBclQwcHJyOEswSG1lZFp3Sndpa1JyVVM1WTBnc2NXVm9EOUFOdHByWS13SFROU2ItbUxibVlaRG0zTDB4eWlKbEdXVGI5TWQ2eG9r?oc=5",
+   "date": "2026-12-11T20:45:20+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "f0d20f3b635a",
    "title": "Keiko Fujimori: “Frente a este meganiño, el Perú necesita una mega respuesta”",
    "excerpt": "",
@@ -325,6 +347,17 @@
    "next": null
   },
   {
+   "id": "7955d1536693",
+   "title": "Keiko Fujimori recuerda a los 8 fallecidos en accidente de helicóptero en el VRAEM: \"Honrar su memoria\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPazNFNXp5ZUdXdFdIVnhNaGhZbllUSmJCS0R1bVFTTHNxTWZsRGt1Q0hTSVFsV0RwWHo2QWxHOTZFOFZWLWhRX1haOUdIQnZWTGwtaGVKblQ0T2NKZHAtblExaHlZcTVScGRjU2tHd1dKcDhBQWlZSUxwbHNmbnlBLTJWWGl2OGh3ZkZXQ29NQ2JIamZkdG1jdm5aS2drMU5FWmV2N1RqWG5uUl9DWFpTZy1KdDE4aTRhQ1ROdWhiczNuNVplc3FrQ0lKeXNQdzJENEE?oc=5",
+   "date": "2026-12-11T18:36:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "b36e4dd23b29",
    "title": "Presidenta Keiko Fujimori lidera clausura del Año Académico 2026 de la Escuela de Oficiales de la FAP",
    "excerpt": "",
@@ -385,17 +418,6 @@
    "excerpt": "",
    "source": "Exitosa Noticias",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDRfdDNpMkdMbHhZdllDOGdndUV0bmhITEltazhTZTdTcENacS1SaFZLSFJEWklzcFRRVWlFeGlMY1B4aW9PMFZ4clc5Nm80dFZlN01sTVZFSDUzMFFQaHBpek9NRl9NVzRkNktYT2lvbzZjSzJ0N2tnOGVRYUhBOXV0MV9SektqdHV2c1ZNaVRMLVdxRjVxTmZhWURxbnpBTkdxVU42OERGRlNyOExXWmFzclYtejVpM3NCRUVfVmZRQQ?oc=5",
-   "date": "2026-12-11T17:08:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7955d1536693",
-   "title": "Keiko Fujimori recuerda a los 8 fallecidos en accidente de helicóptero en el VRAEM: \"Honrar su memoria\"",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb1Ryd0JaU2I4Smo3cThGcGptZklKLVM3UDhTSUppa1NqUEwtX1N4NWdQU1k4YUVsMDlhMFd0YkZ6TVhhd3ZCOU1rWTZ5b1BmQ2liMXdrckJoby1kcFZPTzBnSERNdjBJb2szdjBwSmRWTTNGdWpSYmRCQ2RTTm12enhxWjR0SS1vME1TSERfS2ZWNnA0V1ZBamJkc3dHTnZBbTFlWndpeHVJMlpZd0JpYm5EdGlFVVl4WUp1U1FfTE1QWWQtU1BaUWszUVM?oc=5",
    "date": "2026-12-11T17:08:00+00:00",
    "state": "posando",
    "place": null,
@@ -880,28 +902,6 @@
    "source": "Noticias SIN",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU252cmVjUlUzSFFidmRWX296NUFzVVZiMG04WUlLV2hsdTEtdG03UVhzTTFaOEJINEFiRDJjcXdxUFZ3dkVzbjA1a0R1UzZsM09mWWQ1Wkd1cjVnaE5GQjBfUFJRbDJ6ci1hcTkwNjF1M0FYLVpqZVUwN29qenJGTkxBcmxLcUg1SHJ5d3J2RVM2YkxOXy1NUmhkT3JqWTQ5eW1SOC1ESTAzdmx4UjZGSXJjX3dwaVpzZ0pITNIBvAFBVV95cUxQU252cmVjUlUzSFFidmRWX296NUFzVVZiMG04WUlLV2hsdTEtdG03UVhzTTFaOEJINEFiRDJjcXdxUFZ3dkVzbjA1a0R1UzZsM09mWWQ1Wkd1cjVnaE5GQjBfUFJRbDJ6ci1hcTkwNjF1M0FYLVpqZVUwN29qenJGTkxBcmxLcUg1SHJ5d3J2RVM2YkxOXy1NUmhkT3JqWTQ5eW1SOC1ESTAzdmx4UjZGSXJjX3dwaVpzZ0pITA?oc=5",
    "date": "2026-12-10T15:44:02+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "554aaf6bd301",
-   "title": "Keiko Fujimori pide diferenciar a mineros artesanales de organizaciones criminales %",
-   "excerpt": "",
-   "source": "La Razón",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTVZqMWtzUXp2QjhYVG5GNU15SUdyMTNGcGlTUDh1ZFRuR3hTcXVqRXBIbW9Oc2paLVhuVjFnLUFiYmJWa0hGbkJINGhPb2lXcWFDUzR4ZzE2elVuTFNmckl2bzVjV2pVRi11WHkxODNnM2s1TC1qYm11YnNyUG1BWUFfbnNkUWhXXzNpUy1nMGI3UTNsXzRPLWx5NDBBUTE1Ykszcw?oc=5",
-   "date": "2026-12-10T15:32:57+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "61c032f6cc07",
-   "title": "Keiko Fujimori registra menor aprobación que Pedro Castillo en su primer año de gobierno",
-   "excerpt": "",
-   "source": "Noticias Trujillo 60",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPblRjcjhZOXhZazVzLVRpT1I1QjlSQzBWTVNVTGVDd3JlS1VBNklBUWZtczNRcW1HZTY0UnV5cVVvSTB5X2twLTVRMWtTRENqcGhKaEU5LTN2NkJ1XzBhbkNWZUFCcGM5aWwySllfNlZEMDBCVlBXY1hMbjFoMm5tXzFvRmpSYkg0QnFLVkoyOWFvLUg3d0NTelpVSEFDMWFYbVB5NXdRVQ?oc=5",
-   "date": "2026-12-10T15:21:41+00:00",
    "state": "posando",
    "place": null,
    "next": null
