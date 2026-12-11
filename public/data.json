@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:22:07.764153+00:00",
+ "generated_at": "2026-12-11T10:48:09.027965+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -223,6 +223,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "13b533fa1168",
+   "title": "Familiares de víctimas instan a Keiko Fujimori a venir a Juliaca para responder por las muertes de 2023",
+   "excerpt": "Se prevé que la mandataria arribe a Juliaca el sábado 12 de diciembre para iniciar el proyecto PIAS.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/10/familiares-de-victimas-instan-a-keiko-fujimori-a-venir-a-juliaca-para-responder-por-las-muertes-de-2023-hnews-891790",
+   "date": "2026-12-11T10:36:31+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "b66b1dafffef",
    "title": "Presidenta Keiko Fujimori recibe cartas credenciales de embajadores de cuatro países",
    "excerpt": "",
@@ -281,7 +292,7 @@
    "id": "52a4d95d10fc",
    "title": "Keiko Fujimori acredita a embajadores de Ecuador, México, Canadá y Costa Rica",
    "excerpt": "",
-   "source": "Diario Expreso",
+   "source": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcnVvdlh5alBsREIxZEcyNW5zQ1QySHgwSUw1MGIxN0xLd0J2ek5WbVUxZXAwUnNaN1NEUDFYcTMzZmFlZEM4VEZQWGNidXZyRmVNUG9yUzUzVEJRanF6aGxOUmMza1MzaU1zUHNDNEt5Y2Y4RjFrMjFHU21nUGp0UmhQVFowWDFHcWhzVlZRT1VWamhFR3lpbkNkRmplczZnTE1hc2V5am5HQjhYUEowa2ozNFdFaGdEY0NENlJ1SDZheEtobHZkZjFlSTctS0d4bi1mbmUydXNSeG5BUG9Eak1tMmN6MGMzN2E4eHRZb0RuX0RYVUNKMC0wUklNNEpVa3VsUUg3RUNURGM?oc=5",
    "date": "2026-12-11T03:30:56+00:00",
    "state": "posando",
@@ -372,17 +383,6 @@
    "source": "Diario Altavoz",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qOUJfZHRJazFYd3pGS1lsWVB4bmVHNHJKdGZMNk5RNG53UWZUN2xiNFhTb1NzdFR5SkNkWDd0ZGl3aDl1RnRjU2V3dEtLemp1RTB2b2xPSGVGMDYwN2xLSjJFQUFGVXNWX1Bpd2lTZmJQRHRhZ1NzUTVELWk?oc=5",
    "date": "2026-12-10T23:04:58+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "13b533fa1168",
-   "title": "Familiares de víctimas instan a Keiko Fujimori a venir a Juliaca para responder por las muertes de 2023",
-   "excerpt": "Se prevé que la mandataria arribe a Juliaca el sábado 12 de diciembre para iniciar el proyecto PIAS.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/10/familiares-de-victimas-instan-a-keiko-fujimori-a-venir-a-juliaca-para-responder-por-las-muertes-de-2023-hnews-891790",
-   "date": "2026-12-10T22:34:02+00:00",
    "state": "posando",
    "place": null,
    "next": null
