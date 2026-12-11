@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:51:16.561918+00:00",
+ "generated_at": "2026-12-11T02:12:27.469974+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -256,12 +256,45 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "b66b1dafffef",
+   "title": "Presidenta Keiko Fujimori recibe cartas credenciales de embajadores de cuatro países",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUWYzbGVCOC1RY0xoNHNWSzZxVDNtVkpYaXhRbWNNcWhZOTVZdkhOZTFjdjFlVFlnOXpIX2NvVnJHc1BpdTNJWVdlM3dlY1N2MW5FVGE3ZlloS0lqZDZOZnktb1JoaFNGclpwMDNqR1ZWaUQxM05HNUpwOHVfTnA5M01vX0RrNU9Salp5TlhWMFBSc0tLZGN0MzBCZjVEV1RMZ093dVZxTkptVzVXM0Exb2xqU3ZPMmlEVFJHcnNUeUExM00?oc=5",
+   "date": "2026-12-11T02:05:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "973acd14ed8e",
+   "title": "Presidenta Keiko Fujimori recibió cartas credenciales de embajadores de Ecuador, Costa Rica, Canadá y México",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSE5iU1B0QUhGaVdLNEpvQmcwalg1b0thVktzd0VQOVF2OHNHUDZJbDlreHQ3ZXlXRFJneWwtbGVpNDljcERNb3NSQXdOc3ZpVWxFYzZWNlBwSFhRV2hMZkFPWnRNWGFhakhHaU9hUGs2VHIwSWM4cU40OFZEN1hNVzc0N1MzY0k5dzV4WjlZdFhjSTRNUFFrTGl1QzRfRG9JNGV2X1NkWF96NnVyTzBwNkNYQ092bzFtU0sxUDFuWV9YV1NsVDlNVDk0TTRnbktBN0wzSFJrWW9sOGRNdVE?oc=5",
+   "date": "2026-12-11T02:01:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "c2650e37e987",
    "title": "Aumenta desaprobación mayoritaria a presidenta Fujimori en Perú",
    "excerpt": "",
    "source": "Prensa Latina",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQU1sUEtyTWlGUFd0YTJiRUdJOGluVzRLR3lVb041MlNMalpjRlhaTk5iMjBwbDl5UVpsSUhzdmVZS1U5VGM3aTVqVHNBUW5ISW11STZEMkk1OXRsbkc1VUJGMjdRM3J2a0xLZnBvUVRJeVJXbXlKTmZLblJ4Y1h1UjdwU2djZmVwTjdJYk9Dc1hraEh6WGpSUHBDMEZ6X0VKbzJsMDJDUQ?oc=5",
    "date": "2026-12-11T00:49:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f913aa4fbe0f",
+   "title": "Presidenta Keiko Fujimori entregó “Palmas Magisteriales” a destacados maestros por su valioso aporte a la educación peruana",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPclFXamVLSUUwMWlFMmFhMnpDQ2ttLTdMRG12cGpjRW9KWUJ6WkdMdE9ibkZRbHdJcVlqSmVvSlVuQUFFNE1xakNlbDlLdmgzeTAyaERJX0NleXNTLUNfSUI0SzdOSzRIX3BmQ1ZaR0lXbmlNTWhpSzVjdndFNzBuRlZXV3F3NjJyUDlvVkw3YkwyamFHRjdYS1ZDUWhWY0pIdTFZazZtTkh6dFVkNll6eERTcVJHUDNaa01KajF5YXk2QzJHQlAtMlF0ZnhHam1zZlFaNzB6cEVJYXdKVWZObDdoNDJwYnItR2xoc2RWaVA?oc=5",
+   "date": "2026-12-11T00:06:13+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -400,17 +433,6 @@
    "source": "Exitosa Noticias",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZkpSaEZyRjFBSnZQb0plMDhEZGxadGV1dWcyajctTUE1Uk1JeDZITUNmN2NCeVNkd3JGaVlMeW1DMzhHbGVfMnpseUd6Vk9GSXRhc0dlaGpfUlhkc0Nvd3JTMUFRZGJ6Yks2ZnJEV0tKeUtsWWtMZEtYQzMtYU9rOWVlVDduVEVEQmF2NEhWOFBmTG9PTXVXNGo2dkRXVTVHWkZvUTdNWUdka1dONGxLZHduWFo1T2l5c2hIRlAtMWl5aXUtRXRLWE10dkNrWEE?oc=5",
    "date": "2026-12-10T18:14:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f913aa4fbe0f",
-   "title": "Presidenta Keiko Fujimori entregó “Palmas Magisteriales” a destacados maestros por su valioso aporte a la educación peruana",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPclFXamVLSUUwMWlFMmFhMnpDQ2ttLTdMRG12cGpjRW9KWUJ6WkdMdE9ibkZRbHdJcVlqSmVvSlVuQUFFNE1xakNlbDlLdmgzeTAyaERJX0NleXNTLUNfSUI0SzdOSzRIX3BmQ1ZaR0lXbmlNTWhpSzVjdndFNzBuRlZXV3F3NjJyUDlvVkw3YkwyamFHRjdYS1ZDUWhWY0pIdTFZazZtTkh6dFVkNll6eERTcVJHUDNaa01KajF5YXk2QzJHQlAtMlF0ZnhHam1zZlFaNzB6cEVJYXdKVWZObDdoNDJwYnItR2xoc2RWaVA?oc=5",
-   "date": "2026-12-10T18:06:12+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -917,28 +939,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOMzZMekJzUmhucXBZVVhXNVJRekhPOEpnNEUyendZR2h3eUpxRndydG4xY3cwNl91bVVnQzFuSFlFa3BQNU1GSkdRVGxIVktpVl9oRWtSN0hoTzlrRXg5MGhmb2JqN0g1eXowTWRGNXBERHE5UUpCV1RxZl84TGhRWlZGd1lmSjFzTUFUMDdTTml6Y3ZoMUJiMTZXVW0yZVpUUUpsbHF1U2xJN2ZqTWJjYVZiUjJNaVMxa2lfNGpLVXVxZXVkMUp1dkFNYXI0MEh0N3JaQUZxZm1RS0lUajRqdVp6UkR2VlUwaUg0OTlxaktfYzF2N05rZjFzalNfanMzajgxcDBkM1BoTDNndUM1U2VGQmJGX1pYQVVB0gGvAkFVX3lxTE0tUlNnLWhpbEFpYWpCYk5BOVRwM2NJR0xFUWIzalJ0bFlaZXJPd29ncDJaY09vd0dsVVhWWUN0TmlnZmVhYk1XRElYV2NGLW1JWlEyYTFvSVdOZjVtc1ZDMzdTT1FPclZSbWRyWWVqX1JYdEdyLXJiQVBOSjNQNmpINGl0Q2lfSzhNdWQ2ZV96d3czeFNhRkZUZWlPYVRQV2FEYU00di1kVHowU0FWZnB0enFvazVzY1IxRmtCU0RPTmlfQlVieG5qUFlMY21ybXdnVThRalEybXJFc2EtcDhsUGhHS1hiMl9IQlYxR1gtYWNQOTRLb19zOXZDNV9mOEFiaXhZVEtlZERUeE15SUJIM3pLWFFDS0ViWERYMS10UzQ4Z1Q4Q3NJNFRQaHR6dw?oc=5",
    "date": "2026-12-09T18:37:36+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6504f68825d1",
-   "title": "Presidenta Keiko Fujimori participa en ceremonia por aniversario de la batalla de Ayacucho y Día del Ejército del Perú",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdTR1XzNwOHlGTDVHbEVsNW1nSXVLbXVXM2JzUi12ekNJVF9iSmtrUUdvc1BNUHZqV1dWdUpDU181T1RGcTZZU1dwWGw1T1NDN3E0SVlTZXlUaWZ0aGpMWExMWHZBcTgxZnNqNjdzdTAtV1I3TkJ3cGFJVlVvdHBqcnBNMnc2VGV2LXFqMUsyRzVGbjFFNXUtc2dIUGY2bEpHNFZZX2hBM210QnZ1b1NIcDB0RnV6N3JRZnh4QjhDRjJRMmt4OE5sWnRhWGFsaTlMZjdJWkVYWXFlYm1kR1hDbkZJbTQ?oc=5",
-   "date": "2026-12-09T18:27:37+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d0b8cb3e78f1",
-   "title": "Mundial, Keiko Fujimori y Bad Bunny destacan entre lo más buscado en Google Perú durante 2026",
-   "excerpt": "",
-   "source": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNM1ZQV0x3aklyanVfU1FIanpBZFVPUml6dnlCRUJXY1FSajhod0xTMU5zaEtVeF92OC1CTVA0blhNZDRGei1MZTA5SXhSd05OenlsaG1DdGZ1Q1JrU3VNTXlyU1NCRDFzLUZXQURKRWRZU2lmM3Z0Wm5tRkFBLVA2M2R6Q3pLRE5CTW1ZTjNwcTVtVUFLLVFmQ2RELUE3cF9QVWVmQmw0SThPWHQ3bnNITnNkOVlSVHc2NGJYMFp5YkFRQWFmT0JnZ0E5UzlzRjFuczg5YTUycTdCWEJOd3RxOUJJVXhWdVBFZDl4SGRra3FBYnZxeV9qeENVc2t5T1U?oc=5",
-   "date": "2026-12-09T18:13:09+00:00",
    "state": "posando",
    "place": null,
    "next": null
