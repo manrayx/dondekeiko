@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:02:16.693035+00:00",
+ "generated_at": "2026-12-11T19:23:42.623687+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -239,12 +239,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "cc683d176089",
+   "title": "Fujimori tras incorporación de 24 aviones F-16: capacidad operativa de la FAP es indispensable",
+   "excerpt": "La presidenta de la República, Keiko Fujimori, anunció que su gobierno impulsa la modernización de la aviación de combate de la Fuerza Aérea del Perú (FAP), mediante un programa que…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/keiko-fujimori-tras-incorporacion-de-24-aviones-f-16-capacidad-operativa-de-la-fap-es-indispensable-para-vigilar-y-proteger-nuestro-espacio-aereo-noticia/",
+   "date": "2026-12-11T19:16:56+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "bd556c02de1d",
    "title": "Keiko Fujimori: \"Frente al",
    "excerpt": "",
-   "source": "geniostv.pe",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqYmM1YmJTeWVTaTlFS1JMZDFiTnRLR2xndC1JMnVJamQ2RzZoQlNsaVFzWEdlenRrbXhzanFYTlNzMlVuV2szc3RsTmx4czRpa3NNZm5VV1FNN0JUbGJpNFd3?oc=5",
-   "date": "2026-12-11T19:01:42+00:00",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jOFVvQVRHRk42WkM1cjBlbWdLS25sc1FNVnp6aFFDNl9waGszeGlTWmpQS0YyM2hKVWV4bGhIc1pUNDktQ0xIVHh3LVVMOVY1NnFjQ1N3ZU5CNkhndl85ajVOb2NEQnlZblhoU1ptMHgtQQ?oc=5",
+   "date": "2026-12-11T19:01:32+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -321,6 +332,28 @@
    "excerpt": "",
    "source": "Exitosa Noticias",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0xYWG1rUnE3NTBfS0NNQjNiTmJwX1hjUzdQYmhJeFE1SDlWRF9oNktSZlR2R3luU1ZrYmR5R280Ym1NZ3BGdmVFUk1tbHJQZ1pBTkVLcXhHcXJCWFo1cXNhTmVENkZwVklxTmlHU1BWOTBBTWNfWXhZRU1HS3FPdFFZcGllV3dQVkNHbnFNUGtvVnhTVWJmNGtzWGNaMm1vUTBKaHFwS1BwS1BMZnRUMFNKSFE?oc=5",
+   "date": "2026-12-11T17:08:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "6e5864c324cc",
+   "title": "Keiko Fujimori recuerda a los 8 militares fallecidos en accidente de helicóptero en el VRAEM",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDRfdDNpMkdMbHhZdllDOGdndUV0bmhITEltazhTZTdTcENacS1SaFZLSFJEWklzcFRRVWlFeGlMY1B4aW9PMFZ4clc5Nm80dFZlN01sTVZFSDUzMFFQaHBpek9NRl9NVzRkNktYT2lvbzZjSzJ0N2tnOGVRYUhBOXV0MV9SektqdHV2c1ZNaVRMLVdxRjVxTmZhWURxbnpBTkdxVU42OERGRlNyOExXWmFzclYtejVpM3NCRUVfVmZRQQ?oc=5",
+   "date": "2026-12-11T17:08:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "7955d1536693",
+   "title": "Keiko Fujimori recuerda a los 8 fallecidos en accidente de helicóptero en el VRAEM: \"Honrar su memoria\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb1Ryd0JaU2I4Smo3cThGcGptZklKLVM3UDhTSUppa1NqUEwtX1N4NWdQU1k4YUVsMDlhMFd0YkZ6TVhhd3ZCOU1rWTZ5b1BmQ2liMXdrckJoby1kcFZPTzBnSERNdjBJb2szdjBwSmRWTTNGdWpSYmRCQ2RTTm12enhxWjR0SS1vME1TSERfS2ZWNnA0V1ZBamJkc3dHTnZBbTFlWndpeHVJMlpZd0JpYm5EdGlFVVl4WUp1U1FfTE1QWWQtU1BaUWszUVM?oc=5",
    "date": "2026-12-11T17:08:00+00:00",
    "state": "posando",
    "place": null,
@@ -879,39 +912,6 @@
    "source": "ELHERALDO.CO",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT0d0Nk1vVVMwODdlNzI2Z3RpVzE5VG1NX3VSLUM2cUJheDVINHloWC1qVEdVR2k5dUVCWU0tYjU1NkktX0ZEalA2YjBfT1oxbWd0enNxY0NpQVB2Y0ZjOGxkeW5wVG10aHhvQUdfaVpCM0RvLUhQV3R5bkpCNmt3dFVLcU9qb0J6MXNtMUNrOWtHb3o2eEIzMkpmZXN2Ym5NcVBKMy03Qmpza0twYUFWM1RqSHNJRWxEenRJZW1rY1BaczM3eHh4bWItOFRsY2NuQzQwWWY2SnRRTnhUMjQ3SWxjWnBPQQ?oc=5",
    "date": "2026-12-10T13:29:56+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "54f3ef58e2f6",
-   "title": "Keiko Fujimori condena atentado con dron contra presidente de Colombia y reafirma alianza frente al terrorismo",
-   "excerpt": "La presidenta peruana expresó su solidaridad con Abelardo de la Espriella luego del atentado con un dron registrado en Pasto, Nariño. A través de X, reafirmó el compromiso de fortalecer…",
-   "source": "Perú Informa",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk1oSk5YVnJYNDdnMnQ5U19JR2gwV1dhemp0NHhoWUQwMDF0OG1MdUppRTlLeUMtUjJoWnNHQ0VSdDl1WlNRb3RyNk9IVkN5RnNBN1NReEdmNTF1MmhVTVVaNk43ZEp3Q2syZ054RHZNcm95VTdtdGRPTlplVmlodmZWbGE4NXN1SEFuVV9TcUFxeUZ3MDc3Ym52RGxTSVVHeVFSeGFOUnBPVXFycGNqdm5GR1RPdlJPMnJqMDFtWWJTWkpWZkNoT1JMTnkzMlRlM0lVSWNR?oc=5",
-   "date": "2026-12-10T13:26:45+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e281b94646a1",
-   "title": "Keiko Fujimori garantiza respaldo a la formalización minera y firme lucha contra la minería ilegal",
-   "excerpt": "",
-   "source": "Rumbo Minero",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRW01UUxvUURzZk12c25mQ1l4cFUydkZNSjEweldycEE2WTZOX0VmSWdQYmk5ck5KQk45WEdkRHEwLXYwNUYtUjZDMmZrSEdPbFhBWnVERmdJaHhTNUZzOUhBZzRhMVhXN0VjeFNfMnlNUTl2QXpwa0J4amdXSHA2aHJuMkhnbDRTc01CZVc1SWsxa2VONV94amZLOTNaS29taW03Z1dvY1ozYWs4ajB5bzJ0eHhlNjUy?oc=5",
-   "date": "2026-12-10T13:15:23+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c4fe233cbe5a",
-   "title": "Presidenta Keiko hace el alto a la minería ilegal y rechaza actividad minera para delinquir",
-   "excerpt": "",
-   "source": "Ojo",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVk9Odl9VbFhpOVBsRWdmUHlJQUdQYXl6MWJBY1JET2MwQTZwQ2MxWlNhZ05oYjlXTFhwbkVwcXZ0cmI5UXZLNGZEZU5qNjFSODRlMWVlSWdQaktrcFU5X1l4ZFgtQmViT2ZsLUY1YW1sOXZYc0FsOEVkNjJNNFF6SlhCbzkxNkFYT051T2F0dER3ZmVHUFFWVlhZWHhuTmhrUWozcndXeVRyZ1l3U2I2aDNVOVR5b3lEYThJVXNibGNES2s3bVA5RWd5RTdEdVg5RF83cg?oc=5",
-   "date": "2026-12-10T13:10:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
