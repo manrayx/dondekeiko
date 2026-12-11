@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:40:24.403287+00:00",
+ "generated_at": "2026-12-11T19:02:16.693035+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 3,
-  "posando": 57
+  "triste": 2,
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -239,6 +239,39 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "bd556c02de1d",
+   "title": "Keiko Fujimori: \"Frente al",
+   "excerpt": "",
+   "source": "geniostv.pe",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqYmM1YmJTeWVTaTlFS1JMZDFiTnRLR2xndC1JMnVJamQ2RzZoQlNsaVFzWEdlenRrbXhzanFYTlNzMlVuV2szc3RsTmx4czRpa3NNZm5VV1FNN0JUbGJpNFd3?oc=5",
+   "date": "2026-12-11T19:01:42+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "0195d6ec9a1c",
+   "title": "Keiko Fujimori: \"Frente al 'meganiño', el Perú necesita una megarespuesta\"",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOd0R1UWZ2cTdWRE5VbzcyU1VMVWRFaVRsRDY4aWFqdmFiaU5pWW1LcDNiY1RaVklQRENvbDk5Yk56OF9WX2laNktGZW53WmdaeC12MXVTZW9fNnl0eC0wd0hXcTNTTWd3RF8zZm9NUHdOUXRReHNTWmNHWW40bHZaVEFRZ1NwT0NabGlPQURPeUZNbE5RQzMtRDVKazhvbFppcV9EMFRHOE5YQS1CVEw2WmZqOFdwVHQwV1VfNkdsUzBTTUhjQ3RiVnMtcWNVbkJZNjdKUXhDck9HYjhWQTBEV3NoMlV5MXJlWnlTOC1zeGM?oc=5",
+   "date": "2026-12-11T18:42:46+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "40d12d70eb36",
+   "title": "Presidenta Keiko Fujimori: Es decisión de Estado impulsar la modernización de la FAP [video]",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSkVNdTNWQkROdXloajc1d1pjcG4yZ3IyRXMycWtWMGJMVmVrcFVCSllnd3RxSExDUUp1VExYa05HcDRtcV9xTU1XLXpYLVhGemhod3pYN2FXMHlDM1F6dUY5UjBZcXlNbUdiR3hZREVKWVI4YTQxMUpjVlB1LVhFYWtCN0t3NEhWNldjNE5iSGl6LUhOXzB2NXlzd3hEM093NTJjWkVHSmpoMjhjNnB3X3ZMN0R6NVJhYmkwN1BiOFNubUE?oc=5",
+   "date": "2026-12-11T18:29:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "b36e4dd23b29",
    "title": "Presidenta Keiko Fujimori lidera clausura del Año Académico 2026 de la Escuela de Oficiales de la FAP",
    "excerpt": "",
@@ -327,13 +360,13 @@
    "next": null
   },
   {
-   "id": "7f46ae0ffb26",
-   "title": "Deudos exigen a Keiko Fujimori por víctimas de protestas (VIDEO)",
+   "id": "c2650e37e987",
+   "title": "Aumenta desaprobación mayoritaria a presidenta Fujimori en Perú",
    "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV2s0X1J5aWVzTGxJMGRUb3paaC1GYkRwOUhnUzBrbFd4UzYzQVlXc1VOcjRQREFadFlPS1ItSVJuOEFoblYyVS1Vb3BCd1NpOTdpdjRKYjhkZ2d2a0kzQ3dWeXJpMVJHNS1Td01zLWdpV2JURGtveGJTcGRMMFFJaldlWFk0N1daLVRMYjJUdnJZNFE?oc=5",
-   "date": "2026-12-11T14:19:18+00:00",
-   "state": "triste",
+   "source": "Ciudad MCY",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQW5JMWZTSU5JeWNlbzJTRFdCZklHMHgyYkI0bHJCekVNNU9IUUZNSnVyVm42Sjg4OFI3MHFxb1VRdUdlUk5pdDdRaGRnR0wzV19oc3NiYlVLUDhjZ1pCQXJaZWtjTW5YZkotQjNPS3BhU1JHSm9mQl82NzhPdWtkZmViNGhSelFqME1ZSzJsbVJsb0E?oc=5",
+   "date": "2026-12-11T14:00:58+00:00",
+   "state": "posando",
    "place": null,
    "next": null
   },
@@ -509,17 +542,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSE5iU1B0QUhGaVdLNEpvQmcwalg1b0thVktzd0VQOVF2OHNHUDZJbDlreHQ3ZXlXRFJneWwtbGVpNDljcERNb3NSQXdOc3ZpVWxFYzZWNlBwSFhRV2hMZkFPWnRNWGFhakhHaU9hUGs2VHIwSWM4cU40OFZEN1hNVzc0N1MzY0k5dzV4WjlZdFhjSTRNUFFrTGl1QzRfRG9JNGV2X1NkWF96NnVyTzBwNkNYQ092bzFtU0sxUDFuWV9YV1NsVDlNVDk0TTRnbktBN0wzSFJrWW9sOGRNdVE?oc=5",
    "date": "2026-12-11T02:01:45+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c2650e37e987",
-   "title": "Aumenta desaprobación mayoritaria a presidenta Fujimori en Perú",
-   "excerpt": "",
-   "source": "Prensa Latina",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQU1sUEtyTWlGUFd0YTJiRUdJOGluVzRLR3lVb041MlNMalpjRlhaTk5iMjBwbDl5UVpsSUhzdmVZS1U5VGM3aTVqVHNBUW5ISW11STZEMkk1OXRsbkc1VUJGMjdRM3J2a0xLZnBvUVRJeVJXbXlKTmZLblJ4Y1h1UjdwU2djZmVwTjdJYk9Dc1hraEh6WGpSUHBDMEZ6X0VKbzJsMDJDUQ?oc=5",
-   "date": "2026-12-11T00:49:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -890,28 +912,6 @@
    "source": "Ojo",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVk9Odl9VbFhpOVBsRWdmUHlJQUdQYXl6MWJBY1JET2MwQTZwQ2MxWlNhZ05oYjlXTFhwbkVwcXZ0cmI5UXZLNGZEZU5qNjFSODRlMWVlSWdQaktrcFU5X1l4ZFgtQmViT2ZsLUY1YW1sOXZYc0FsOEVkNjJNNFF6SlhCbzkxNkFYT051T2F0dER3ZmVHUFFWVlhZWHhuTmhrUWozcndXeVRyZ1l3U2I2aDNVOVR5b3lEYThJVXNibGNES2s3bVA5RWd5RTdEdVg5RF83cg?oc=5",
    "date": "2026-12-10T13:10:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "4bcddeed2e77",
-   "title": "En regiones 61% de peruanos desaprueba gestión del Gobierno de Keiko Fujimori ante el FEN",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ0pkdEZUREtzQWJ1Y2hPM051WEtKRHI5d2N5VlJMamR3R3RZWWo4aE1GaGhGLUlnQkZuaGZBLVpOcmhDbVdLcjFCaGgxaVFFaTFoekNxVVgwdElSNmNadm54MzBVNnJwTHd4VkFueEhUQUdrM081V3RPOTBta3JacVB3M0dCako1ZkVHMzRnbC05UFBpSVF4SEJCVk9XS0JpbG1laDNVWWZCdnFGMnN5YUtiTG9mQQ?oc=5",
-   "date": "2026-12-10T13:09:08+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "121792adb2b5",
-   "title": "Gobierno peruano entrega estos cuatro bonos en diciembre: ¿Quiénes son los beneficiarios?",
-   "excerpt": "Los subsidios del gobierno de Keiko Fujimori se dirigen a paliar los impactos económicos por el fenómeno El Niño",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/09/estos-son-los-cuatro-bonos-que-entrega-el-gobierno-peruano-en-diciembre-y-sus-beneficiarios/",
-   "date": "2026-12-10T12:51:05+00:00",
    "state": "posando",
    "place": null,
    "next": null
