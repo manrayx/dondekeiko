@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:23:42.623687+00:00",
+ "generated_at": "2026-12-11T19:45:00.640930+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,12 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Ayacucho",
-   "lat": -13.159,
-   "lng": -74.224,
-   "abroad": false,
-   "city": "Ayacucho"
+   "name": "Palacio de Gobierno",
+   "city": "México",
+   "abroad": true
   },
-  "source": "jornada.com.pe",
-  "date": "2026-12-10T16:50:13+00:00"
+  "source": "Exitosa Noticias",
+  "date": "2026-12-11T17:48:59+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -280,6 +278,21 @@
    "date": "2026-12-11T18:29:00+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "326eca604493",
+   "title": "Keiko Fujimori recibe credenciales de cuatro embajadores en Palacio de Gobierno, entre ellos la de México",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcEVUeTE3QTU5QlhyZUlNLWdzQXFDX2M2TkNrQ21LbFVMRnV4M2N6WVdnemthT0hDal9kX3FKZkVLaVR5WUExVVNicVYtMUJNTDc0eTZlS2k3ZVVoNWUxY3o2YmctbUQ2cGFwVERDeFdfOHpOeXdIWGxDamNWSE1QU1lKQXJ4LUNQLW1WY2diOGhUN2l0X0NJSVhBN3NyRFlJQ1lvN1ZmRWNTX0p5aWRsOFpNekxRaW4ySGw3WkN1Q25jREItQkJBcjJicU1MNHVy?oc=5",
+   "date": "2026-12-11T17:48:59+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": "México",
+    "abroad": true
+   },
    "next": null
   },
   {
@@ -903,17 +916,6 @@
     "abroad": false,
     "city": "Cusco"
    },
-   "next": null
-  },
-  {
-   "id": "2ebe6fe11e49",
-   "title": "Keiko Fujimori rechaza atentado contra Abelardo De la Espriella y ofrece cooperación frente al terrorismo",
-   "excerpt": "",
-   "source": "ELHERALDO.CO",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT0d0Nk1vVVMwODdlNzI2Z3RpVzE5VG1NX3VSLUM2cUJheDVINHloWC1qVEdVR2k5dUVCWU0tYjU1NkktX0ZEalA2YjBfT1oxbWd0enNxY0NpQVB2Y0ZjOGxkeW5wVG10aHhvQUdfaVpCM0RvLUhQV3R5bkpCNmt3dFVLcU9qb0J6MXNtMUNrOWtHb3o2eEIzMkpmZXN2Ym5NcVBKMy03Qmpza0twYUFWM1RqSHNJRWxEenRJZW1rY1BaczM3eHh4bWItOFRsY2NuQzQwWWY2SnRRTnhUMjQ3SWxjWnBPQQ?oc=5",
-   "date": "2026-12-10T13:29:56+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
