@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T12:14:18.377623+00:00",
+ "generated_at": "2026-12-11T12:35:47.744071+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Lima",
-   "lat": -12.046,
-   "lng": -77.043,
+   "name": "Ayacucho",
+   "lat": -13.159,
+   "lng": -74.224,
    "abroad": false,
-   "city": "Lima"
+   "city": "Ayacucho"
   },
-  "source": "Infobae Perú",
-  "date": "2026-12-10T21:54:31+00:00"
+  "source": "jornada.com.pe",
+  "date": "2026-12-10T16:50:13+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -222,6 +222,17 @@
  "agenda_minutes_7d": 473,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "0e35c9810fcb",
+   "title": "Cámara de Diputados reanuda hoy su sesión con la censura a Carlos Espá como principal punto de agenda",
+   "excerpt": "La votación, pospuesta por los incidentes protagonizados por el gobernador de Piura en la sesión del jueves, definirá si el gobierno de Keiko Fujimori sufre su primera baja ministerial",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/11/camara-de-diputados-reanuda-hoy-su-sesion-con-la-censura-a-carlos-espa-como-principal-punto-de-agenda/",
+   "date": "2026-12-11T12:22:29+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "537a34f5c5f8",
    "title": "Familiares de víctimas de las protestas retan a Keiko Fujimori a llegar personalmente a Juliaca | Al Vuelo",
@@ -424,17 +435,11 @@
    "id": "8f67f297ae2b",
    "title": "EEUU afirma que los ministros de Keiko Fujimori son “un equipo de estrellas” que “trabaja día y noche por su país”",
    "excerpt": "Bernie Navarro, representante de la administración de Trump en Lima, respaldó al gabinete peruano en medio de los cuestionamientos de la oposición y la moción de censura contra el canciller…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/10/eeuu-afirma-que-los-ministros-de-keiko-fujimori-son-un-equipo-de-estrellas-que-trabaja-dia-y-noche-por-su-pais/",
-   "date": "2026-12-10T21:54:31+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSWliWFRkT0lhbXAtN1hHeWtleldSeEtQcE1EY0lqY2l0RTRTblVYdS1ERlF5MWNRYUlEWENzeWN2Q0s3NGdKZkZsRmlMdE83bWpja00wRkNGZ0pFRXFSdlBJblU2aVlHWHFUdFlWTUpMdGt6S25wMzI5Rm9BSklUOGVzMUdUeVN0MXdzbGtBWEVucWM3YlBlVEgxRjMxdEpWVWNDeTAyNWdiRGtLbTlkZ201Mm85UzdWVlZpWTRaWC0tQno5UXBLaHdQdGMzNGtTSy1IY0h3NzhYNTBwVktKWlNONTdVQdIBgAJBVV95cUxQcnBNcWVTajRObHlSdE5ON1RCQ3ZEWFRUSlBBWVQzMGZNYTRyajc1RHJkNllXT3pDVjRFckNaZEdxMTd4N1NlWUF4bmU4UmRTVWlZM0pvQUV0c2QtWEprOUtkUVl3T2t4cHhwZExjaE1odXhwb2o2UXA3MmItN1N6UkhUNF9tblhXbWRGYXpFdm9MZXVyQ0hySlBVeERpNzRwdlJVaXF1V2R1WjZ5b2xwVVhreGVUOU5Ccng5c2tkZ29QZDNlZ1BGN0pZY1BNbEduS0RKU2EtVEs5NnJFYzZQTVlBZE52UGhmcm9CYkoxMnA0eE9EbWRfYVpzOFNXQzVn?oc=5",
+   "date": "2026-12-10T21:54:00+00:00",
    "state": "posando",
-   "place": {
-    "name": "Lima",
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "city": "Lima"
-   },
+   "place": null,
    "next": null
   },
   {
@@ -515,23 +520,23 @@
    "next": null
   },
   {
+   "id": "1a9544ecb085",
+   "title": "Keiko Fujimori homenajeó a héroes de Ayacucho, pero no asistió a la escenificación",
+   "excerpt": "",
+   "source": "Pachamama Radio",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSk1PWktTZDlqcko0UlB2cXlYV0EyMkdFVE1hSjJyMHdlODNtMkpfVWRfQlotUm1FdVQ1UlgzV3YxWXFReHJ1ZEhpNTBxaGZHSldJaUtrQ0JoTVlrSnBRNktfOFJDVnNobG5nYXdCLTNLWnpwNlNtTDJ3MnBCanp0R3RlcDVSdkNKRHlYMlpCUkltWWtRNURsVFR6NTZ1cGJvc2Z1YklldG9MaEJIRVE?oc=5",
+   "date": "2026-12-10T17:34:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "0f4c49ad1007",
    "title": "Keiko Fujimori destaca a maestros y expresa expectativas sobre educación pública: \"Debe volver a ser una verdadera herramienta de movilidad social”",
    "excerpt": "",
    "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOcjlwblctR0xqcllhdFFwTGEzdk5Ld1JKREcxQTJFQ3dzbVh4RGZmNmx2RjYycUNTWDZyMDFGZm1OLWhtdHEwbVlBLWE2U0dTYUJEM2NBSXRQQjY3bjZVWkUxUU9zYklWSEJhUG1lck1ISFRjSjRub2c3VmpFMHJUNFZhT3Jsd1V2S2RQY1A1MlJWZDhhYXNJWVBkMkhpUjVKdTNBRFN0bmFlNnVsN1lGdVk4dnpNQTZpSXBtTHN1MFprZl92QWM2TzJjVlowN3VTcTkzSkNoMmJFTFJsc1ZJU3Rma3M5a09lWDJNNlo1d3FLS1Y2MmF0WVQtNVhNM1haS3F2MDF3QVY5c1M3bVNCR3JYdldCMGktN0EzdWcwUWhqZ0g0aUt5MWpBNnZvdzNyaGwzbTBSSkNlc1MwOTVMazJLbHVJUXh6WE4yNVBzRHdRakct?oc=5",
    "date": "2026-12-10T17:00:54+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "1a9544ecb085",
-   "title": "Keiko Fujimori homenajeó a héroes de Ayacucho, pero no asistió a la escenificación",
-   "excerpt": "",
-   "source": "Jornada",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFhhb1BrT2lrZnpad1ctaGN3dEh4SW1MRE5DOXA1MmxDbngzRUx2Tk9DM2V1aFk2dnh3MmdrTzQ3akVqQ1hWYVpRVmd5WlBRTUtOcmpsQWxSUkduTy1kRkxYTDhmVFYwemtxM20wNXA2YWp2am9xa19aVEtpdnJTT2UtanJKTzhiV2ppQXUzeXN1UXd6TWVIV3B0UWtXbm84Ym15RDlDTWc?oc=5",
-   "date": "2026-12-10T16:50:13+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -698,6 +703,17 @@
    "next": null
   },
   {
+   "id": "54f3ef58e2f6",
+   "title": "Keiko Fujimori condena atentado con dron contra presidente de Colombia y reafirma alianza frente al terrorismo",
+   "excerpt": "La presidenta peruana expresó su solidaridad con Abelardo de la Espriella luego del atentado con un dron registrado en Pasto, Nariño. A través de X, reafirmó el compromiso de fortalecer…",
+   "source": "Perú Informa",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk1oSk5YVnJYNDdnMnQ5U19JR2gwV1dhemp0NHhoWUQwMDF0OG1MdUppRTlLeUMtUjJoWnNHQ0VSdDl1WlNRb3RyNk9IVkN5RnNBN1NReEdmNTF1MmhVTVVaNk43ZEp3Q2syZ054RHZNcm95VTdtdGRPTlplVmlodmZWbGE4NXN1SEFuVV9TcUFxeUZ3MDc3Ym52RGxTSVVHeVFSeGFOUnBPVXFycGNqdm5GR1RPdlJPMnJqMDFtWWJTWkpWZkNoT1JMTnkzMlRlM0lVSWNR?oc=5",
+   "date": "2026-12-10T13:26:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e281b94646a1",
    "title": "Keiko Fujimori garantiza respaldo a la formalización minera y firme lucha contra la minería ilegal",
    "excerpt": "",
@@ -801,17 +817,6 @@
    "next": null
   },
   {
-   "id": "54f3ef58e2f6",
-   "title": "Keiko Fujimori condena atentado con dron contra presidente de Colombia y reafirma alianza contra el terrorismo",
-   "excerpt": "La presidenta peruana expresó su solidaridad con Abelardo de la Espriella luego del atentado con un dron registrado en Pasto, Nariño. A través de X, reafirmó el compromiso de fortalecer…",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWjQ3VVh2MEVIWXNRdWVmUVAtVUJmZFlhd2liaDVZa3lfc05BUTFWazRtVUN4dDlnUlNBTTZwektGSHVna1cyT1Q0SzJsaUMtY0lEaHA4SzZiZHlhcjRfR2hxM1daN3VudWRNUWhobXpiZkoxS3JjbE8xUUhMNnZPQnRjWnFXZFpEQWF6V0pGQjAtcENVM1BPRENwZXJnOFVwM3N1VlRfMjdkV2g3SzJGR3YwaHBRZ2VRR2cxcmFiTnpZaW5Oakh3MTdzYkZ1ZUxIQ2dCR0otVTMzR3RhUW50QlZ3Rjl1QdIBgAJBVV95cUxQMTZxMHRZUURkdjhodjRfM2FsYmNJblQ4SXVpWE11TV9wUWpLc1hyUTVfeFhUekJsY3BqWm9GRk1JN3h4ZU5xcGF1SVRMNmRRZ3pBVEV4WE9vQ1dTN2djNU52ek94N2tBWDByM0FIbnAtaFZERmNmS1RBM3F4NUJtS0FyeEk3QjhpYzJGM1lxN1gzUHdSRDhIRi1wbERmWmdxWThYNVhQNGVlQ2ZfNW9GWkJ2OEFxQWw4U3RNTy1iZmlMb1c4N3RVRERya01Pa3lwTHRsN2Z1YkEzSVEwRXZvTC1GT3Y3NE5mcGxOZlpTZ21HRWRqX3lURFN2ZkRFVG5t?oc=5",
-   "date": "2026-12-10T10:16:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "a8c06fb9e18f",
    "title": "Keiko Fujimori: “Nuevamente vamos a reinstalar las expulsiones, los maestros pondrán nota de conducta”",
    "excerpt": "",
@@ -895,17 +900,6 @@
    "source": "Trome.com",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR19iVFFVcjhPeVhNbFZPbnhsY0FTSHhSRXNzRm1MM2dPX3ZsTkdfMjdxNlUzUzdqck5TUGlCcXJmTVMzNkNPZUFDTS0yampOTXBvZ1Z3b21zMWhwNDNUSG9tZ1Q4OHV4bzg2eWpYRS1sZ0pFemFXX2NGM0U4Zjg4bjVhT0hIaHM1ZjZ4R3M0ZG5Ic1JPS2Fid1ZqUGZXUUJzVDlfeEhQOTJZMXc3RXlVVUxzZVY4SEtaZDlDNmJuREg2QXNScGNOVGl2LUtHYWt1V1hLS1hyWFBib1nSAe8BQVVfeXFMT1V0NlBwNTVUOGc1ZVl5RnE1OUJZLWljX2U2WnVXdUhoUUdqN19TU1A4clB4cW1rOEZiZFd5d042YzRKbDdlMGd5R1BoNVU5T0M0am9LUVRMWmszTFNXNFlMUFVxR0Qyc2lRWGo1NFQ2RE10S1p6LTBrcVBkbTlZTjBJSVFWdGoxMWtPZS1saXpzTzRpb2k1czNLMzJxemhyM1NJbThtU0tSQldkbVl1VHV3WUc3SFZZaGdzWDlfeXBlSGFSTkdXV2pkc3JHRElGcE1SNTBqX3E2RXBNRjBSRjdHS1JMU01zZDRtM1ozMms?oc=5",
    "date": "2026-12-10T03:23:54+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f3ccb6943e2a",
-   "title": "Víctimas del 9 de enero exigen justicia a Keiko Fujimori antes de su llegada a Juliaca",
-   "excerpt": "",
-   "source": "Pachamama Radio",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdXVad2tTckZTNkFUc1FCSmp6dU9YbklDQ3d2a05xWkJBYWhfZmhJaDNyN3BhYU50UExRcnBIWjY1N0Y3Y09BQV9NTlJkUkg1dGRHWEdHUmpoZVFVeVNGYlRLZmtjaEpQbFhrSF83UGRzalBna0MzMU4tZGxLUHFoSmNxcDF6Y0RyNTBwXzhhUUN5M20tWXI3aVhEa0ZTaW5tZXJ2cEFiM1E4bkxhdm0tLWdvQS0?oc=5",
-   "date": "2026-12-10T03:16:42+00:00",
    "state": "posando",
    "place": null,
    "next": null
