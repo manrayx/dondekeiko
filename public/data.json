@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:58:43.541360+00:00",
+ "generated_at": "2026-12-11T23:19:50.844135+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "abroad": false
   },
   "source": "Agencia Andina",
-  "date": "2026-12-11T22:49:00+00:00"
+  "date": "2026-12-11T22:51:12+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -239,12 +239,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "4f6e5404fdc2",
+   "title": "Presidenta Keiko Fujimori lidera una nueva sesión del Consejo de Ministros",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdFhWQmNjc1NpLVZvLVVGNU83WmI3MmprTVVjaVB5UlFmLWhwb0szTnhWLUdibEJkTDM1NThXRXpKSW4xbFg2MEVpWmZ5ck1rVWZWVkZhVWhMR256TFR6U0hqem1sY3ZHTlA0dm84SnRPeHcxbExSX2xnQ1JwNk5OcW9TWFA5c0diVzJSbWhoN1JLcDhyd0cwMWNzWWgyS0NOMlIxOE1iQ0hzcUxDNXZz?oc=5",
+   "date": "2026-12-11T22:53:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "1d530d853f23",
    "title": "Presidenta Keiko Fujimori lidera sesión del Consejo de Ministros en Palacio de Gobierno",
    "excerpt": "",
    "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ0c4VThPUGo1Y21zc3lWZlhlaG5mLWJZRHoxYVpKcGwzckE0OUtES3pQUmx6aGdhZThua2VRX1dWcWdQWWczejg4WWN6Z1hDUGs4RlhjTGtieGdNY3ZzQ2pTdDVkdHRnN2xvSDNxVlZrdGZpNVFCWFVua0VycFlDZXI2MkZhbFFVX3RiVl8wdHYwTkNVXzhxYzFrUGFpcWhreVctSmZPc2I2UEdXeGdsRFVXMG9ZVWZ1YlVzQW53RjM2aGc?oc=5",
-   "date": "2026-12-11T22:49:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVzVKTlZqUjY4enVZTi1xQ1JjTXp5aV9SME9Xd2hnNl80d2xFUldURTE3NWhTU3FXbm0zck5TMV9tZ3plQ3R5OTVtZlpZeVpiV0lGQThjc1ctT2EtMG45VmFtR1dyQ3h1ODgyMmJFcW1heXd4NWUxOEFKOU1ESWllZEtjaVR6aEZ1YkN4N2lEVjZBdDFqdkljeUduLXVvSndhREJVZTBLT25WZGYxbWI0WkNCWHNaaHBiZm96Mzl6TFc?oc=5",
+   "date": "2026-12-11T22:51:12+00:00",
    "state": "posando",
    "place": {
     "name": "Palacio de Gobierno",
@@ -676,7 +687,7 @@
    "id": "52a4d95d10fc",
    "title": "Keiko Fujimori acredita a embajadores de Ecuador, México, Canadá y Costa Rica",
    "excerpt": "",
-   "source": "Diario Expreso",
+   "source": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcnVvdlh5alBsREIxZEcyNW5zQ1QySHgwSUw1MGIxN0xLd0J2ek5WbVUxZXAwUnNaN1NEUDFYcTMzZmFlZEM4VEZQWGNidXZyRmVNUG9yUzUzVEJRanF6aGxOUmMza1MzaU1zUHNDNEt5Y2Y4RjFrMjFHU21nUGp0UmhQVFowWDFHcWhzVlZRT1VWamhFR3lpbkNkRmplczZnTE1hc2V5am5HQjhYUEowa2ozNFdFaGdEY0NENlJ1SDZheEtobHZkZjFlSTctS0d4bi1mbmUydXNSeG5BUG9Eak1tMmN6MGMzN2E4eHRZb0RuX0RYVUNKMC0wUklNNEpVa3VsUUg3RUNURGM?oc=5",
    "date": "2026-12-11T03:30:56+00:00",
    "state": "posando",
@@ -901,23 +912,6 @@
    "date": "2026-12-10T17:00:54+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "7c28fbc754f5",
-   "title": "Keiko Fujimori homenajeó a los héroes, pero no llegó a Ayacucho",
-   "excerpt": "",
-   "source": "jornada.com.pe",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFhhb1BrT2lrZnpad1ctaGN3dEh4SW1MRE5DOXA1MmxDbngzRUx2Tk9DM2V1aFk2dnh3MmdrTzQ3akVqQ1hWYVpRVmd5WlBRTUtOcmpsQWxSUkduTy1kRkxYTDhmVFYwemtxM20wNXA2YWp2am9xa19aVEtpdnJTT2UtanJKTzhiV2ppQXUzeXN1UXd6TWVIV3B0UWtXbm84Ym15RDlDTWc?oc=5",
-   "date": "2026-12-10T16:50:13+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Ayacucho",
-    "lat": -13.159,
-    "lng": -74.224,
-    "abroad": false,
-    "city": "Ayacucho"
-   },
    "next": null
   }
  ],
