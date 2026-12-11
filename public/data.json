@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:06:47.805963+00:00",
+ "generated_at": "2026-12-11T20:28:25.817752+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -101,7 +101,7 @@
    "abroad": true
   },
   "source": "Exitosa Noticias",
-  "date": "2026-12-11T17:48:59+00:00"
+  "date": "2026-12-11T15:36:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -237,12 +237,45 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "f0d20f3b635a",
+   "title": "Keiko Fujimori: “Frente a este meganiño, el Perú necesita una mega respuesta”",
+   "excerpt": "",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/actualidad/keiko-fujimori-frente-a-este-meganino-el-peru-necesita-una-mega-respuesta-ultimas-noticia/",
+   "date": "2026-12-11T20:14:21+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "1774d06c5a39",
    "title": "Presidenta Fujimori: “Modernizamos la FAP para enfrentar los desafíos del fenómeno El Niño”",
    "excerpt": "",
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSTBrRjkySzlEMXU0bTVLdWFiTjhkZktpR2RGUzlFbXdMRmN0dk9nVHBjOXIzTDJFOGU1b2FxcVNXTEVnREdCOHV6UkgydlAzeWlaeHlYSGJyUXJ5UHNIVWFSTDd3TV9ZclMzcklJdXpiSjJYWk9MU1J5Zjd0Ym14LXI2aW43MjBxU2djOVduYzNfNWt3UE5VSUVXQnFTblRyOFd6U0N0Rlc1dllZeFMtTWVCQjlsaThN?oc=5",
    "date": "2026-12-11T19:38:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "40d12d70eb36",
+   "title": "Presidenta Keiko Fujimori: Es decisión de Estado impulsar la modernización de la FAP [video]",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSkVNdTNWQkROdXloajc1d1pjcG4yZ3IyRXMycWtWMGJMVmVrcFVCSllnd3RxSExDUUp1VExYa05HcDRtcV9xTU1XLXpYLVhGemhod3pYN2FXMHlDM1F6dUY5UjBZcXlNbUdiR3hZREVKWVI4YTQxMUpjVlB1LVhFYWtCN0t3NEhWNldjNE5iSGl6LUhOXzB2NXlzd3hEM093NTJjWkVHSmpoMjhjNnB3X3ZMN0R6NVJhYmkwN1BiOFNubUE?oc=5",
+   "date": "2026-12-11T19:36:11+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "91459dac0648",
+   "title": "Keiko Fujimori recibe credenciales de embajadora mexicana en Perú",
+   "excerpt": "",
+   "source": "MILENIO",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjhzelRXMS02WjZIZzJNTVgxczBIcW82c1MxUHJZYmk0bDhKLXAzQ3laMWRUM0U5Z2N4WEtKVXVCZ0hsZ1dhRWJ6YTU1NXVJODdkY1BKS25pZk1GbGdZUGk5VUpWMTltYnkyMzBNSWJ5UXYtbDdkM2dWTk0waUFYYUZwaVlMRkYzZHdVZHVRUkE3Yk1yWUpyQ0xyNmhjX3JQbGfSAaIBQVVfeXFMUEtLRE9mVWZHbWJIOGY5R3lNZHdtZnM1NkFjQ3BMUzhsYWlfSndFeXh3M0JmclcyUnRqekZsRFE5a2hGb0xQM0J5VDRFRnprZ2ZLd0UyUWZSREZ3b3F5VlhMRDZYektHb0g0RTV0ZzFwS1g2emcwbVlNcFdBNk81UDZpVFg2RWZ5QjFxMkd0MGU3RjQwTS1lLWFqbFY2aUxWVWd3?oc=5",
+   "date": "2026-12-11T19:17:40+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -270,6 +303,17 @@
    "next": null
   },
   {
+   "id": "01f6ef50c0b4",
+   "title": "Keiko Fujimori recibe a la embajadora de México en Perú, al reanudar las relaciones diplomáticas",
+   "excerpt": "",
+   "source": "La Crónica de Hoy",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdWZPbmJPRV9aZ1RxNnUyeXJoRVRTd2p4OF9xU0FCc1J1RU9ycjZBdFFhYW9uZkNaZXFfSHE0ZllfcE1Jb2JHZWd4eGVWU1BCMlRxdUN5TkJsbHpNTkQ3blNmSTE1NFgxTmYtZVJBWjFhVnp3Q0FfN1FxVEUwM29Qa1A4d2h1SXd5dmExSW1zRmxZMnNFREo2RktKVFJtUnEwOWk3bEdCSl9wcGtCVWtpVnlQYTNDMzNoWkFmdDVSQnJQZ1VhdFcySUZoVmlTalpGZUc2RDZRZ1lncDA?oc=5",
+   "date": "2026-12-11T18:59:38+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "0195d6ec9a1c",
    "title": "Keiko Fujimori: \"Frente al 'meganiño', el Perú necesita una megarespuesta\"",
    "excerpt": "",
@@ -278,32 +322,6 @@
    "date": "2026-12-11T18:42:46+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "40d12d70eb36",
-   "title": "Presidenta Keiko Fujimori: Es decisión de Estado impulsar la modernización de la FAP [video]",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSkVNdTNWQkROdXloajc1d1pjcG4yZ3IyRXMycWtWMGJMVmVrcFVCSllnd3RxSExDUUp1VExYa05HcDRtcV9xTU1XLXpYLVhGemhod3pYN2FXMHlDM1F6dUY5UjBZcXlNbUdiR3hZREVKWVI4YTQxMUpjVlB1LVhFYWtCN0t3NEhWNldjNE5iSGl6LUhOXzB2NXlzd3hEM093NTJjWkVHSmpoMjhjNnB3X3ZMN0R6NVJhYmkwN1BiOFNubUE?oc=5",
-   "date": "2026-12-11T18:29:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "326eca604493",
-   "title": "Keiko Fujimori recibe credenciales de cuatro embajadores en Palacio de Gobierno, entre ellos la de México",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcEVUeTE3QTU5QlhyZUlNLWdzQXFDX2M2TkNrQ21LbFVMRnV4M2N6WVdnemthT0hDal9kX3FKZkVLaVR5WUExVVNicVYtMUJNTDc0eTZlS2k3ZVVoNWUxY3o2YmctbUQ2cGFwVERDeFdfOHpOeXdIWGxDamNWSE1QU1lKQXJ4LUNQLW1WY2diOGhUN2l0X0NJSVhBN3NyRFlJQ1lvN1ZmRWNTX0p5aWRsOFpNekxRaW4ySGw3WkN1Q25jREItQkJBcjJicU1MNHVy?oc=5",
-   "date": "2026-12-11T17:48:59+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": "México",
-    "abroad": true
-   },
    "next": null
   },
   {
@@ -381,6 +399,21 @@
    "date": "2026-12-11T17:08:00+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "326eca604493",
+   "title": "Keiko Fujimori recibe credenciales de cuatro embajadores en Palacio de Gobierno, entre ellos la de México",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOakh0djd6dk1xZUNPQnVnelNReGtIeERFc2hqclpvRGQxcHpScjZydk5oWHR4QXBtZnRXYmhBYUJLQ0J6YUIyNzFfY1BISzZKNVBxYWFaSE5IVFpOUkp5V2tmNHFZYk93aDc0YU5CSnpyUm8tZVF5TFFGM1NhWDhHMm45WHFreHNkaEkza2I5anhIUjYxU3paR0g1YUo2WFUzZzAwcE4yRW0yTmMwVUtLc1ZBalpMY1ZwT25tMUdibjk5YXNudFZqUTN5Zw?oc=5",
+   "date": "2026-12-11T15:36:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": "México",
+    "abroad": true
+   },
    "next": null
   },
   {
@@ -871,45 +904,6 @@
    "date": "2026-12-10T15:21:41+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "eb105095b94a",
-   "title": "Fujimori prometió formalizar a los mineros artesanales, pero su Gobierno ignoró la propuesta y planteó extender plazo hasta 2028",
-   "excerpt": "La presidenta también ofreció reorganizar el Ministerio de Energía y Minas y facilitar créditos bancarios para los pequeños productores.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/10/keiko-fujimori-prometio-formalizar-a-los-mineros-artesanales-pero-su-gobierno-ignoro-la-propuesta-y-planteo-extender-plazo-hasta-2028-hnews-788810",
-   "date": "2026-12-10T14:53:18+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "12ed5b4a29e3",
-   "title": "Keiko Fujimori rechaza minería ilegal y pide distinguirla del minero informal",
-   "excerpt": "",
-   "source": "Diario Ahora",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tWndldnpHaEp1RGJKUTl5VVRSZERlT0NfTjhUblVzZF9FaU1vY3h0TFhKU0J1R2F3cGZkemlGX0kxdTFPbnVkUG5wRnN2NUEtcjNZM3hOYjdOdGVQbDhDR0Z3dzBodFpCUWhQUVZGalZ5azBLVmZ0MUxkNXhVcVU?oc=5",
-   "date": "2026-12-10T14:20:49+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e6321b2c63b1",
-   "title": "Keiko Fujimori anuncia entrega de hospital en Cusco y usuarios reaccionan: \"En la cara de Verónika Mendoza\"",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUE8wR0pEUkVzTWl2XzVYcG95aS1rc2pBc1gzaW9BdkZ2c2hhT0Q2TXdJU1UwYUhaTTJmZ3pKdHprSDB4RG5HSlZxQjBZYlhzcTJSdDlZWE10cXBaSkJ5SXprQldEU0w2aUd5ZEt1dGNwb2htRW9XZzVqVjZkSUE4MjFBaUQwMnIxSlphZDRBU1BfSGRueDVXbW5ZekZmdmlVX1E?oc=5",
-   "date": "2026-12-10T14:10:42+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Cusco",
-    "lat": -13.532,
-    "lng": -71.967,
-    "abroad": false,
-    "city": "Cusco"
-   },
    "next": null
   }
  ],
