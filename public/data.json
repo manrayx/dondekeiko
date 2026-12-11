@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:11:32.972993+00:00",
+ "generated_at": "2026-12-11T21:33:17.647301+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,12 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Palacio de Gobierno",
-   "city": "México",
-   "abroad": true
+   "name": "Piura",
+   "lat": -5.194,
+   "lng": -80.632,
+   "abroad": false,
+   "city": "Piura"
   },
-  "source": "Exitosa Noticias",
-  "date": "2026-12-11T15:36:00+00:00"
+  "source": "La República",
+  "date": "2026-12-11T21:14:27+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -237,12 +239,29 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "8a89202ebe80",
+   "title": "Gobernador de Piura ante pedido de Roxana Rocha para que se le declare persona no grata: “Viniendo del Congreso, sería un honor”",
+   "excerpt": "El gobernador cuestionó al Gobierno de Keiko Fujimori por no brindar presupuestos de emergencia. También reconoció fallas en las obras de descolmatación durante su gestión en Piura.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/11/gobernador-de-piura-ante-pedido-de-roxana-rocha-para-que-se-le-declare-persona-no-grata-viniendo-del-congreso-seria-un-honor-hnews-963490",
+   "date": "2026-12-11T21:14:27+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
    "id": "8c7045c433ed",
    "title": "Una joven alférez recibe Espada de Honor de la FAP de manos de la presidenta Fujimori",
    "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYnZYenI3QXozNzlhdkpjRG41N3k2VkZlbEtuamNIU3lPS2pERDZXXzZBY3F2Y3hxdEEwV0RrbEZRQ0hhR0NucFlrVC1QbzNTbGQwcE52QVFVaUZhYmJ4WndGNVotX1FFRU5raWs0R0lfeFZwQ2thekFGNk1lZ25PSjFoLW5lU3kwVzk4Z3JHTnYyNzl2M1dYSEwyRC11T3R1NkQ3a19wY0tKcEZxLUkwZnJ4dWEyLU9jSDZVWQ?oc=5",
-   "date": "2026-12-11T21:03:00+00:00",
+   "source": "notiecuador",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaUFmWDZ0aTlOZnk2aVNTTEM4emZMcGwzR1o3bTRWUGRPOUNNY2VQUWVaX1pQZURST19tREQ2VkNEMXA3TjA0QmxINjNsb056LWlzZFBTOGJTM2Y5Y2Q1RTgwZTF4QVlQMl9hbkhlQlpObDNEaGdLeE5YTVpfMTNaZ2JQV25WcWswM05rMHV4d1UtRS1pVDVYajE4OVBCMUFOMVNjNFAwX1FCdlMyRFBrWXp5S3ZlUWdpRDFlcHdyb2lOdzlHM2ZGbw?oc=5",
+   "date": "2026-12-11T21:08:32+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -424,6 +443,17 @@
    "next": null
   },
   {
+   "id": "2cdc7bceaa58",
+   "title": "Embajador de EE. UU. califica de “equipo de estrellas” al gabinete de Keiko Fujimori",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb01ZU2Q4X0R4cHllM2R6bl9DdkMzalhvT01qbmcwQnhYdUxoX2hIVi1BWXJ0SkR5alVvX3dsd0lyX3hoUUcyZ0IteTdYSlBSVG4xbXdZYldQYzhzOHJHaHdZc0xuV19tU05GSnhrczhwV2FpN3NmSFo0X0NocmpUN1FBSl8yQVBEMzNzRXM4NVU4Y3VqM1NSZVQ1MGNfVkVZRW53R3QtMzU1SnVlM2ItZmtwN251ODlDVEE?oc=5",
+   "date": "2026-12-11T15:53:56+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "326eca604493",
    "title": "Keiko Fujimori recibe credenciales de cuatro embajadores en Palacio de Gobierno, entre ellos la de México",
    "excerpt": "",
@@ -436,17 +466,6 @@
     "city": "México",
     "abroad": true
    },
-   "next": null
-  },
-  {
-   "id": "2cdc7bceaa58",
-   "title": "Embajador de EE. UU. califica de “equipo de estrellas” al gabinete de Keiko Fujimori",
-   "excerpt": "",
-   "source": "DIARIO VIRAL",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb01ZU2Q4X0R4cHllM2R6bl9DdkMzalhvT01qbmcwQnhYdUxoX2hIVi1BWXJ0SkR5alVvX3dsd0lyX3hoUUcyZ0IteTdYSlBSVG4xbXdZYldQYzhzOHJHaHdZc0xuV19tU05GSnhrczhwV2FpN3NmSFo0X0NocmpUN1FBSl8yQVBEMzNzRXM4NVU4Y3VqM1NSZVQ1MGNfVkVZRW53R3QtMzU1SnVlM2ItZmtwN251ODlDVEE?oc=5",
-   "date": "2026-12-11T15:23:09+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
@@ -891,17 +910,6 @@
    "source": "Exitosa Noticias",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcGViS0Z6Y3VJMVVHMnUyOUJWMnp6Vlh2M3lTWEFwU1U2MUJyNnJ1Y2JnSHdxZ1h1cEdHajhmbEk0cEVyUGlSLXJBZWRuaWRqUF9RcE13T0k0TzFzRW1NeFFJNFdwZkVIQzJEbjY4RjUyUFdnaGowc0VGZExPbTMwcDVvanNlLWxNTU1wLVE2X2cycG8zQmNQNEY3dzRmOUM4TjJraWEwU3NEbXZrZkhnSkI1TW5URktLWi11N2tPX3ZGeXBtNm1tS2xmN0dOaW0zbVJmWkhSMHNOTi1wMFhmNHVCTDllREk?oc=5",
    "date": "2026-12-10T16:08:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "00568c5d5156",
-   "title": "Desaprobación a Keiko Fujimori sube a 56% y su aprobación baja a 33%",
-   "excerpt": "",
-   "source": "Noticias SIN",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU252cmVjUlUzSFFidmRWX296NUFzVVZiMG04WUlLV2hsdTEtdG03UVhzTTFaOEJINEFiRDJjcXdxUFZ3dkVzbjA1a0R1UzZsM09mWWQ1Wkd1cjVnaE5GQjBfUFJRbDJ6ci1hcTkwNjF1M0FYLVpqZVUwN29qenJGTkxBcmxLcUg1SHJ5d3J2RVM2YkxOXy1NUmhkT3JqWTQ5eW1SOC1ESTAzdmx4UjZGSXJjX3dwaVpzZ0pITNIBvAFBVV95cUxQU252cmVjUlUzSFFidmRWX296NUFzVVZiMG04WUlLV2hsdTEtdG03UVhzTTFaOEJINEFiRDJjcXdxUFZ3dkVzbjA1a0R1UzZsM09mWWQ1Wkd1cjVnaE5GQjBfUFJRbDJ6ci1hcTkwNjF1M0FYLVpqZVUwN29qenJGTkxBcmxLcUg1SHJ5d3J2RVM2YkxOXy1NUmhkT3JqWTQ5eW1SOC1ESTAzdmx4UjZGSXJjX3dwaVpzZ0pITA?oc=5",
-   "date": "2026-12-10T15:44:02+00:00",
    "state": "posando",
    "place": null,
    "next": null
