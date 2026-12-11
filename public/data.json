@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:48:09.027965+00:00",
+ "generated_at": "2026-12-11T11:09:19.399160+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
-  "posando": 58
+  "triste": 3,
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -222,6 +222,17 @@
  "agenda_minutes_7d": 473,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "537a34f5c5f8",
+   "title": "Familiares de víctimas de las protestas retan a Keiko Fujimori a llegar personalmente a Juliaca | Al Vuelo",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWjVVZnlQZHNSVHNVbUFXYWpCRk9SZ3VaY3dxZ3ZLQWdyX2sweDZuMy1XbFN1dGtreDB0Nml5T0ZhQlpYTHJNa0F4T2huU3k3dXc3aUJOUHQ5dFFHdmFWcE5pWlgyYzhQNWNnX0JobFZKVGJ4dzcxRWNNb1phRUZEcTFnZ1FwelRjaTVMbnRGdUNWZU9EdWNjMDgyNWo5ODhCaWRvUE15V29aLVEwNkEwQ3hWZkVxc3JJNHNmSHA3Z3J1ZXphQ3h0b3NfZw?oc=5",
+   "date": "2026-12-11T11:01:12+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
   {
    "id": "13b533fa1168",
    "title": "Familiares de víctimas instan a Keiko Fujimori a venir a Juliaca para responder por las muertes de 2023",
@@ -757,7 +768,7 @@
    "title": "Keiko Fujimori expresa su solidaridad con el presidente Abelardo de la Espriella tras su atentado en Colombia",
    "excerpt": "",
    "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHlNSnFPUjRmSWx0VWMydzJaZ1g5a016TUdrelBrOGpvNnF3UWxjaTZaX2t0Qm43SkZnb1BBcXdRSG9wMmEwMUExaFF6elhraDRENDJld0llaHRfZWpDSDY5WEQtWVhyUmNBWWE0NFkzOE1CNUN4aU4yN3AwZGx2Q0NIekRjZ3RTblNDSldRRjFwc1RRamU4ckdjdEkxaEoyU2p0bEZrUlBUbHRGTlFYS2NXOTJBQUdmLXdacGJXaVFITC1MWG9tS3Q2dGppSndZWWRmTHNCNUd0aTA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaWYzMzE1ZGV4bTI5Vl9tS2tKMFdIamtKLXhoRFg5dnRrcWtCTFNibXJXbWp6dW5LemZCVjY2dXZWUWtjel9ZbXFJSGFiWGhmTWRPNjYtZFd5VFRVcV9MeWdsN2wwMmtELUJyTnI5aDBVbEJPaDRCY2dXMzNhMTd4Wk5fOWJXczdfS0dRUFhSLVlDcVdyLXU3S2x4dTAtbGRPSDFfLUVDOEpPZ29SWUZVeHpGSU9kM05jd2QxSkRxRDFGbFRfYjFZcng3VkRsVllOVGtycXBMUjktMDhmQXJlZw?oc=5",
    "date": "2026-12-10T11:09:00+00:00",
    "state": "posando",
    "place": {
@@ -895,17 +906,6 @@
    "source": "Crónica Viva",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNDBBakllZnJqaVFOa0FZc2JsZHdaRDZLVGJXSEloZE1GOEFrNDJHcHJCdHZLWGFOM0g3S0szSWNMdnJLdERKa1dWNWF2Q2FVdEF6eUJuS1B0OU1CeVJ0Ql9lNjRRbDFrMnhMem1feExCSkZxX2xOSy1POEM2WTg4TFRKSWx4QVRtNzZHTzVJMHpyRlNRdXhMMzRhb3d2V1dPYUxzb09rOUF6VVdPQXdfdmw1OGM?oc=5",
    "date": "2026-12-10T03:14:37+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "9c2f27a39844",
-   "title": "Del Mundial 2026 a Keiko Fujimori y el fenómeno ’67’: esto es lo que los peruanos buscaron en Google este año",
-   "excerpt": "",
-   "source": "Latina Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRVp2blcyeXZGc2w1UU04eEI5UkJGY0YwSUpfSktUMjM4S2ZweEo3VFNWX095cnhhQmlPZTQ1MzNxNllLSEhrV1ExNzExRmVXMkZkc2wydW01U1V6QjNneTRYMUNYRHg5TjNwWjZGN3VpZ3hYZFFZdUNVaU5pQjlfNXhJaHd1NXhNcmJfSlBtT1BaTWNFcUNsNFUtY0Q4aGZPVWpsNFlERmEwaGprMThDRjJVVmpJU20xbjJUbTRteDlwVGNMZUdlTzhfbEZDc0JGLUpnSmRPd1kyWHBFS2ROOGdkNVI5X3dy?oc=5",
-   "date": "2026-12-09T23:29:19+00:00",
    "state": "posando",
    "place": null,
    "next": null
