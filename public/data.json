@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:53:35.142456+00:00",
+ "generated_at": "2026-12-12T23:15:25.805600+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Juliaca"
   },
-  "source": "Evidencia.pe",
-  "date": "2026-12-12T20:06:15+00:00"
+  "source": "Diario EP",
+  "date": "2026-12-12T23:02:23+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 59
+  "triste": 3,
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -253,6 +253,34 @@
  "agenda_minutes_7d": 585,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "10a3df60526e",
+   "title": "Keiko Fujimori llega a Juliaca entre protestas y pedidos de justicia",
+   "excerpt": "",
+   "source": "Diario EP",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm9DVWV0VmtvU3hpRXhPMTVaQUMtMlVtUkZjUmN3dml6ck5HeVI0eHR1LUEwVjY5cmY3RGVFcURoZ2NNUUdVTjFoZWplcmJaZllOYWhjRFJHN3NRc0R6ek85LXhGLXlra2lwbVU2TWR1d21FUFVhU0NIOXNQYnIyYk52Zl9kN3FXWm8xTWg3V3hDWnhWOUFCT0hSd0c?oc=5",
+   "date": "2026-12-12T23:02:23+00:00",
+   "state": "triste",
+   "place": {
+    "name": "Juliaca",
+    "lat": -15.5,
+    "lng": -70.133,
+    "abroad": false,
+    "city": "Juliaca"
+   },
+   "next": null
+  },
+  {
+   "id": "ca70b2261bcc",
+   "title": "Dirigentes de las Cuatro Zonas de Juliaca cuestionan visita de Keiko Fujimori y exigen atención a las demandas de la ciudad",
+   "excerpt": "",
+   "source": "Radio Onda Azul",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRXdFWWVrb2tIeTNLamNWUWc1VkJJVG9DQ2c0VV81cVlTbmZSVXVLUDBlVHJncE5GQzhvamgxd2c5Vmp6cWNRRnM1eG4xQkpXMkR5Q3BVZHM1UGVjX2xnUE5Fd1BRVUpENkZ2WF9fV3k1MHR0dndub0pSbVBhWEdnekdOYUdYbjdHWElmTmduOXNGMkVyaVdfdHhwVjk2TzI1WHRxR0V5UmFsNnBLNnZjaTNySjVoOHZqZHBjMm50SUVlVVE3OTh5LUtCSDdfUXI2blNpMjZmTnQtaFEtT1hNUDhURXE?oc=5",
+   "date": "2026-12-12T22:23:51+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
   {
    "id": "3d1df12a7d43",
    "title": "Familiares de víctimas del 9 de enero protestan ante llegada de Keiko Fujimori en Juliaca",
@@ -935,28 +963,6 @@
     "city": "México",
     "abroad": true
    },
-   "next": null
-  },
-  {
-   "id": "d1b17504a982",
-   "title": "Deudos de víctimas retan a Keiko Fujimori ir hasta Juliaca este sábado 12 (VIDEO)",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYTAtSUFtNGxNVmpNZmdUXzMyTjlsR2d3YXJzeVVLdFFfSno4YjNWbnBXTVlub0lselkzdXV3UThrRVI0bUhwbEVONWlaSnQ2Mzh2NEpmNlB0OEFGZ25wOUpXN1lZUEpqMU1QdTZyUXZuWDVVdEI3YWN4eUY4dnEtemJuOGNZQVlMWnhSSVoyR2hwNFNHSGNOaWYwVkt5ckxWWGx6QnVTMzFjUQ?oc=5",
-   "date": "2026-12-11T14:48:13+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3acec30d3049",
-   "title": "De La Espriella agradece a Keiko Fujimori tras atentado",
-   "excerpt": "",
-   "source": "Estrella Digital Colombia",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTWllSEFkamEySzUtd01ySmdEWWpHMnU5dkdYeGZRQjd6anREYUIxLXBiNEV0T2VsQzZ4T3Q3Y3FGanB3T3owN1NINm1oZ1JYcG1qWnR6N2g4cW02d2RjNVFubnpKUlZId1NEUHh6WkpIT2ptU1V5eHhiR0k4OXc?oc=5",
-   "date": "2026-12-11T14:30:34+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
