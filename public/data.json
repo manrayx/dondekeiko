@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:40:33.240792+00:00",
+ "generated_at": "2026-12-12T20:23:59.223695+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Juliaca",
-   "lat": -15.5,
-   "lng": -70.133,
+   "name": "Puno",
+   "lat": -15.84,
+   "lng": -70.022,
    "abroad": false,
-   "city": "Juliaca"
+   "city": "Puno"
   },
-  "source": "Diario Correo",
-  "date": "2026-12-12T16:50:56+00:00"
+  "source": "Expreso",
+  "date": "2026-12-12T18:40:37+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 0,
-  "posando": 60
+  "triste": 1,
+  "posando": 59
  },
  "total_7d": 60,
  "silence": {
@@ -254,6 +254,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "89fa6c6e88b5",
+   "title": "Keiko Fujimori pide dejar de lado diferencias políticas para impulsar obras en beneficio de la población",
+   "excerpt": "",
+   "source": "La Razón",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFJtWVpGeC1OeXFyTHJCZzFpbUgyQUlLZG9pRGR2bExHOWdGbVg0MTVuSjBiTndsUVdYdERGWGtUbTNYZDdsX0VJbFBoVXBzOHg5VXFJM3hpeGdfZHpsdE9Gc1BiN0RpODJRN3FJWEVnS3F6TEhCQWxzSS1lZ1dXUFc5R1NUR014bkY1MnVJQW5MSHpNc0xZVDFnZUQ4ZU1nNDZ6S1VUV2ljTmNjZUJ0RWdvQ3VhbmlmLXhqc281RG5kUQ?oc=5",
+   "date": "2026-12-12T20:03:50+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ef8c1f436331",
+   "title": "Keiko Fujimori arriba a Juliaca y desata protestas contra su presencia",
+   "excerpt": "La mandataria arribó a la ciudad calcetera para colocar la primera piedra de un proyecto integral de agua. Apenas se confirmó su llegada, se desataron protestas en los exteriores del…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/12/keiko-fujimori-arriba-a-juliaca-y-desata-protestas-contra-su-presencia-hnews-472824",
+   "date": "2026-12-12T20:03:39+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "9df36a9f0ef8",
    "title": "GOBIERNO DE KEIKO FUJIMORI DEBE APLICAR MANO DURA CONTRA PROMOTORES DE LA MINERÍA ILEGAL, SOSTIENE ANALISTA CÉSAR ZAMORA",
    "excerpt": "",
@@ -262,6 +284,23 @@
    "date": "2026-12-12T19:39:09+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "fe17a6ca6e0a",
+   "title": "Keiko Fujimori en Puno: “No hay diferencias políticas para obras importantes”",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWnV3VzhiVkdxd0VXWUZidzh2MkJTYXE5LTJxR2d0X1NSR0VaY05kTHV6d055dmNEczdkM25OTzdOcGRaMHZDY2NjaDBoMVVOM2V1TE14VF9PTFU3eWctLU1EbWtDS0xxWHd6RU1qQXJsdjBlS1FJSC1TRDJqdlBYa2NYQ1JEZU5aVWdWV0tReUhZQ3pvUjMxMDUxMEV5ZXRQcF9YTUJZeEVzVG9QdHMzR040ZHFBaTlQT3pPWWFPU2tmQkRJTmkyTHhIWTlka2pWQzZPZUNqaHlXYzRLTzVkZnduOF9oS21HbzNuZ19BcTlnSHlzVkkzWDN0S1d0UTRqaWtv?oc=5",
+   "date": "2026-12-12T18:40:37+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Puno",
+    "lat": -15.84,
+    "lng": -70.022,
+    "abroad": false,
+    "city": "Puno"
+   },
    "next": null
   },
   {
@@ -446,8 +485,8 @@
    "id": "f7382ecd020c",
    "title": "Keiko Fujimori critica trabas burocráticas del Estado desde inicio de su gestión: \"¡Nos ponían excusas por todo!\"",
    "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNnZTa1FlUWw0ZWV1SWxGYlRELU9ycnBHVnFITlowMFBKV0hncDdNZGc3LXg2RnF6TnJ3NlU1VHYya0NFZlI3ZUl4Ri02T3pXcTlkUWxLcjdzSVpsNktaTlUzUzBQMUI4WXhSNFZyb3BvSzRHVl8tNjhJOXRReW5MR25vbEV4RGJhU1UtQzJobUptMEJ5emh5a19Odkc4TTlIVk1YS3FVQXBOMWJYeTVoZHpMME5wb2hNZlB1OG9tLTNpemZmbDNyV01HMzI0VTRqaklmNS1iS2g?oc=5",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmY5TTJyVWg5bjg5bFZEUUlHMFlQQm1FVmp5WHQ0dW9NWVdWNjhldzdDUng2RGNBeklSLVVadG5ldmxseXM1azJSMkJxQzc4blpPdUF6TWRwUzl0TzdLVzBYXzNuRTJzaE0tOWFFSlNoYTJHdU9zQ08zcmhoVnU2a0Y1LXlSRmhUN2MxNEp1U3ZRNXcxMGVhMTVYN05OMlNRLWtlM0E1SHAzSWNSMWhfSjJUbDh1M1dKdHFUMmRrZkhpVmNZRDRjX1RPSFhLQUFpSktHemh6OUJRZw?oc=5",
    "date": "2026-12-12T14:47:00+00:00",
    "state": "posando",
    "place": null,
@@ -910,39 +949,6 @@
    "source": "Ciudad MCY",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQW5JMWZTSU5JeWNlbzJTRFdCZklHMHgyYkI0bHJCekVNNU9IUUZNSnVyVm42Sjg4OFI3MHFxb1VRdUdlUk5pdDdRaGRnR0wzV19oc3NiYlVLUDhjZ1pCQXJaZWtjTW5YZkotQjNPS3BhU1JHSm9mQl82NzhPdWtkZmViNGhSelFqME1ZSzJsbVJsb0E?oc=5",
    "date": "2026-12-11T14:00:58+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "69cbe34708ac",
-   "title": "Embajadora de México en Perú presenta cartas credenciales a Keiko Fujimori",
-   "excerpt": "",
-   "source": "El Universal",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVVVNTkZtYnhjWmM0VlR1QzktdzZ2cHNOdV9hUEljMWxrZXd4WUNYdTdjemxJTXZUUmphNno3ZTMzdzZWc083UG1Nakx1MGxXWHljdGVFUW54NVVaQm5YNi1jVmp1WUpsZHVLS2d0NmFGS1JOeG5OX05rNGRtYUtPVFhHY3RId0diRWdsb3J3UWlzR1RQX0l0cTBIUURvRGU1S01uSUZFN1c1NDVtekMzeXkyRlE3VnExbUJIZ0M5U2UweDdYaGNXWGZUcVRISmRLd0F1YVlmTWs4ZE12RTZGOTZ6bjJ4R203WVQ0X2JKN0s2dUt4T1dMRHRJOHB5aXfSAf8BQVVfeXFMUFVVTU5GbWJ4Y1pjNFZUdUM5LXc2dnBzTnVfYVBJYzFsa2V3eFlDWHU3Y3psSU12VFJqYTZ6N2UzM3c2VnNPN1BtTWpMdTBsV1h5Y3RlRVFueDVVWkJuWDYtY1ZqdVlKbGR1S0tndDZhRktSTnhuTl9OazRkbWFLT1RYR2N0SHdHYkVnbG9yd1Fpc0dUUF9JdHEwSFFEb0RlNUtNbklGRTdXNTQ1bXpDM3l5MkZRN1ZxMW1CSGdDOVNlMHg3WGhjV1hmVHFUSEpkS3dBdWFZZk1rOGRNdkU2Rjk2em4yeEdtN1lUNF9iSjdLNnVLeE9XTER0SThweWl3?oc=5",
-   "date": "2026-12-11T13:45:47+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "378b48415c81",
-   "title": "60% DESAPRUEBA RESPUESTA DE KEIKO FUJIMORI ANTE EL NIÑO",
-   "excerpt": "",
-   "source": "ProyContra",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaTdrczlnLXYtQjhUQ3FOVlFlTXJtbVlqb2xReGg4S2k3UnBGekZJdzlFVHZSNnZDZ3kxbzFkNjlzTDdnZElDU2kwc3p4XzlCVXJ6M2t5VnluSkVSQzFxaWVsS2M3Xzdmem51MTBiOGZyczhucEd2SmZRN3E3M3hubnRselhjUmxNNVpmRFdZeTVQSjQ?oc=5",
-   "date": "2026-12-11T13:40:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "418270ce09dd",
-   "title": "Keiko Fujimori recibe cartas credenciales de nuevos embajadores de Ecuador, Costa Rica, Canadá y México",
-   "excerpt": "La presidenta de la República, Keiko Fujimori, recibió las cartas credenciales de los nuevos embajadores extraordinarios y plenipotenciarios de Ecuador, Costa Rica, Canadá y México. El acto oficial se llevó…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/actualidad/keiko-fujimori-recibe-cartas-credenciales-de-nuevos-embajadores-de-ecuador-costa-rica-canada-y-mexico-ultimas-noticia/",
-   "date": "2026-12-11T13:29:35+00:00",
    "state": "posando",
    "place": null,
    "next": null
