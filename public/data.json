@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:41:23.703513+00:00",
+ "generated_at": "2026-12-12T05:03:07.794606+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -216,28 +216,22 @@
     "lng": -71.967,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-12-04T10:00:00-05:00",
-   "end": "2026-12-04T11:57:00-05:00",
-   "minutes": 117,
-   "subject": "Participa en la ceremonia conmemorativa por el XXXVIII Aniversario de la Policía Nacional del Perú (PNP).",
-   "lugar": "Escuela de Suboficiales de la PNP \"Héroe Nacional Capitán PNP Alipio Ponce Vásquez\", Puente Piedra",
-   "state": "posando",
-   "place": {
-    "name": "Escuela de Suboficiales de la PNP \"Héroe Nacional Capitán PNP Alipio Ponce Vásquez\"",
-    "full": "Escuela de Suboficiales de la PNP \"Héroe Nacional Capitán PNP Alipio Ponce Vásquez\", Puente Piedra",
-    "city": null,
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "approx": true
-   }
   }
  ],
- "agenda_minutes_7d": 550,
+ "agenda_minutes_7d": 433,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "fbf66d3620f2",
+   "title": "Presidenta Fujimori: “Frente al meganiño, el Perú necesita una megarespuesta”",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNGw0cXQwUGM4cE8zQi1hcTFoOElhTmdGbXdtMDJqOUZJRktRYTl4SnZmazFINVg2cHZoNldma3o4STkwZ0VRYjY5QmthS1lta05Da1FOUHBMb1dTbElVOHFodng4eGxUWG1WdTg1THgtVUY2QkhrbzBTSU52WHp4OFlQOFF4bnJibDJ3cnFjU1BIVVNYWG5id1FTVVlFeEZNcDhVV0hkSm5Xb0V4ZnJySmpB?oc=5",
+   "date": "2026-12-12T04:42:10+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "8c7045c433ed",
    "title": "Una joven alférez recibe Espada de Honor de la FAP de manos de la presidenta Fujimori",
@@ -300,6 +294,17 @@
    "source": "RCR Peru",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU2RxTmlzSnBWVnR1VVhudGdVQ3QycjV6MzRJeFFVdXRfRV9jMndsQTY3S05aMVlPZnFZZU1IQzZ0SkJmenN3aDNCalJ6RGY4LVhPempydDJ4LUVxYmdOUFRxbzBPbnp1Xzl1NzJDTUJhUU9YeFYzcndrb1V1a0JqREZMZzM2WGp3b3dSY3BaWWdWa1pNZXVvRWVZNWhnenhhT2ZLNWZSSkFCTUZxXzJCalBubW5PT2ZKUFNsMHdlaHRRb0RIWnVpalZWV3VBcEsteUdJNnRn?oc=5",
    "date": "2026-12-12T00:20:20+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "3b1d54e7bc81",
+   "title": "Keiko Fujimori encabeza Consejo de Ministros: Gabinete evalúa medidas frente al fenómeno El Niño",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNckxJMm9rTGdBZUQzd0tfbFJXakFLVXdhU0tqQzRyTFlwZktBNlhTSFFicWNRazlZcFZFVGRQdjJPNWNUT2RpWFJyWkljNE9lR2RtTVlqbHpVMjlWSkZxa21XckQ0WFk1SmlDVFE5anZkdERVVlZhMkE4dnVoQ0Z3LXdJeC1KVHpISzlwYzZJNXBiOUw0Z2wxY1VnU0t4OFd5NWkybGU5WC13TFdXTzJZNHZmMUVSNkJ1VEp1UmQ4VkxoUG9UVnhlSWRiemYzem9wY1ZqT0FuVFRBWlpfSnl0NmtlaWxHM1puVVUxUG9UN0hKM21vRmc?oc=5",
+   "date": "2026-12-11T23:35:46+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -889,28 +894,6 @@
    "url": "https://larepublica.pe/politica/2026/12/10/gobierno-de-keiko-fujimori-busca-culpar-a-los-gobiernos-locales-y-regionales-para-evitar-criticas-por-el-fen-hnews-507070",
    "date": "2026-12-10T21:53:05+00:00",
    "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "775de891385c",
-   "title": "El 60 % de los peruanos desaprueba la gestión del gobierno de Fujimori ante el fenómeno de El Niño",
-   "excerpt": "",
-   "source": "Confirmado",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEk4TnVyVWR5N2R4NzlpLWVleTZ0Q1N3b282VTVQR1ZoZHdkYkctY29vWEdoanVCZS1GN3paMGdtTHJ0bmhsek1GNGZMMC1RTFFSMnNERjRwLVJqZ0dCVEc2a3hUVmctUDRKeVNvUlQxd09QNERDQ3ZzRGVwWWI0VGpQcFU2cWtMWmtyYzlzWHFwUFhwYTR2VzhCdWx4V21SRmhRN2VFX2tQeTNmOEw3OUtXWVBFY3FSbU9mS3lKYnc?oc=5",
-   "date": "2026-12-10T21:36:30+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a7eb6efd849a",
-   "title": "China y Perú abren nueva etapa cooperación en comercio, inversión y prevención de desastres tras reunión entre Xi Jinping y Keiko Fujimori",
-   "excerpt": "",
-   "source": "Revista Caretas",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORHdYMEpZYnhvZ25iaGpseC0wQXpwOVV5cHd6MmZaV0lxWDI3bjBUT0VpcGRIZ0RtTnBXRGtvSVJSUFRmTjFVZllWdl9LSkx3YTdIZHBVRFdweHZFNjUtUjNRdzE5T2dpR1ZSS1ozSzgwc0ZCUnQ5NHhGZEhLeWloQ2lXX1o4T01aTEFGX0xmSHNTZk5XMGJJVlpudm95azIxUENuQUNuVWotd2Zvb0w3SnRoT2p4R1dfNXM2ekExRDJmNENJbEQ5cVZmbGp3LWk1bi02eEY4SHNaSW1scGNQQ1htcnB3S1hFZWxGWUZBZWNKdEJNTDBtbnBn?oc=5",
-   "date": "2026-12-10T21:27:07+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   }
