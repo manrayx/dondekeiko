@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:11:00.236222+00:00",
+ "generated_at": "2026-12-12T22:53:35.142456+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Puno",
-   "lat": -15.84,
-   "lng": -70.022,
+   "name": "Juliaca",
+   "lat": -15.5,
+   "lng": -70.133,
    "abroad": false,
-   "city": "Puno"
+   "city": "Juliaca"
   },
-  "source": "Expreso",
-  "date": "2026-12-12T18:40:37+00:00"
+  "source": "Evidencia.pe",
+  "date": "2026-12-12T20:06:15+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -253,6 +253,23 @@
  "agenda_minutes_7d": 585,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "3d1df12a7d43",
+   "title": "Familiares de víctimas del 9 de enero protestan ante llegada de Keiko Fujimori en Juliaca",
+   "excerpt": "",
+   "source": "Evidencia.pe",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNGRlV29wSjlMOVMydzR3M19NSWlUUW0wQldESGtnejc0OUZ6WENOV3V1UVdseU82SVRpR3Zyd202TXhyMk1vU0VDMVhGemhJbXFBQkltQ1VXZzZ4OWpNZmxma1FiLUxuZXBWaURmdTJlUFlKU1l2U3lBVkcwdElNTFpxSVhMZ3k4Y3k2dWFUMzJSeXN6cWdoMlJHRdIBoAFBVV95cUxOc1NoeVBoMi1lcGdFcklra0RkSHVFX0Jma0drZVZhRUVYV2R5eThiVHVDajkyZ1VIb1l6NGRfbTBRal9SOXkzNTg1aWJxSGR1WHY0Tkc2UmNtQ0lISlVaeThnaDk0WDlQTE5DSDZkdTVQTXVub3htT1ctQ2cxX0ZkV2pyR2NnTzNwMi1uSWtIZVhJZWpyeE5IRXF6NERwRnh3?oc=5",
+   "date": "2026-12-12T20:06:15+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Juliaca",
+    "lat": -15.5,
+    "lng": -70.133,
+    "abroad": false,
+    "city": "Juliaca"
+   },
+   "next": null
+  },
   {
    "id": "89fa6c6e88b5",
    "title": "Keiko Fujimori pide dejar de lado diferencias políticas para impulsar obras en beneficio de la población",
@@ -485,8 +502,8 @@
    "id": "f7382ecd020c",
    "title": "Keiko Fujimori critica trabas burocráticas del Estado desde inicio de su gestión: \"¡Nos ponían excusas por todo!\"",
    "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmY5TTJyVWg5bjg5bFZEUUlHMFlQQm1FVmp5WHQ0dW9NWVdWNjhldzdDUng2RGNBeklSLVVadG5ldmxseXM1azJSMkJxQzc4blpPdUF6TWRwUzl0TzdLVzBYXzNuRTJzaE0tOWFFSlNoYTJHdU9zQ08zcmhoVnU2a0Y1LXlSRmhUN2MxNEp1U3ZRNXcxMGVhMTVYN05OMlNRLWtlM0E1SHAzSWNSMWhfSjJUbDh1M1dKdHFUMmRrZkhpVmNZRDRjX1RPSFhLQUFpSktHemh6OUJRZw?oc=5",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNnZTa1FlUWw0ZWV1SWxGYlRELU9ycnBHVnFITlowMFBKV0hncDdNZGc3LXg2RnF6TnJ3NlU1VHYya0NFZlI3ZUl4Ri02T3pXcTlkUWxLcjdzSVpsNktaTlUzUzBQMUI4WXhSNFZyb3BvSzRHVl8tNjhJOXRReW5MR25vbEV4RGJhU1UtQzJobUptMEJ5emh5a19Odkc4TTlIVk1YS3FVQXBOMWJYeTVoZHpMME5wb2hNZlB1OG9tLTNpemZmbDNyV01HMzI0VTRqaklmNS1iS2g?oc=5",
    "date": "2026-12-12T14:47:00+00:00",
    "state": "posando",
    "place": null,
@@ -938,17 +955,6 @@
    "source": "Estrella Digital Colombia",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTWllSEFkamEySzUtd01ySmdEWWpHMnU5dkdYeGZRQjd6anREYUIxLXBiNEV0T2VsQzZ4T3Q3Y3FGanB3T3owN1NINm1oZ1JYcG1qWnR6N2g4cW02d2RjNVFubnpKUlZId1NEUHh6WkpIT2ptU1V5eHhiR0k4OXc?oc=5",
    "date": "2026-12-11T14:30:34+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f3be0808de97",
-   "title": "Presidenta Keiko Fujimori recibe cartas credenciales de cuatro embajadores",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTlctandPTkg2WERCdGc3VW96RF9OWm5XSlRvb0hHaGI5SXlRamxTR04yWGJKcTVKb3A2aHd6QVQ2bW9NTG5NTW1saVhJal9UN09rUHV2UjJoTmxTa1hPSmJlWnZiSXVnT1c1Ym9zTlE4R2FPMWRFM2lTaXNSMVBCLXVBMlJtWm9aQ1R1NWZwcTF6QndGM3JMcVhCOXdPMU1odnJfZVhRYklCb2dZdG1KRXR6RldjWk9RVlE?oc=5",
-   "date": "2026-12-11T14:27:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
