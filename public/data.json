@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T15:23:28.291749+00:00",
+ "generated_at": "2026-12-12T15:44:39.207611+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -122,6 +122,38 @@
  },
  "agenda": [
   {
+   "start": "2026-12-12T09:36:00-05:00",
+   "end": "2026-12-12T10:37:00-05:00",
+   "minutes": 61,
+   "subject": "Lidera ceremonia de lanzamiento de la IV Etapa del Proyecto Integral de Agua Potable y Alcantarillado (PIAA) de Juliaca y San Miguel que beneficiará a más de 370 mil habitantes.",
+   "lugar": "Ciudad de Juliaca, provincia de San Román, región Puno",
+   "state": "posando",
+   "place": {
+    "name": "Ciudad de Juliaca",
+    "full": "Ciudad de Juliaca, provincia de San Román, región Puno",
+    "city": "Juliaca",
+    "lat": -15.5,
+    "lng": -70.133,
+    "abroad": false
+   }
+  },
+  {
+   "start": "2026-12-12T09:10:00-05:00",
+   "end": "2026-12-12T09:35:00-05:00",
+   "minutes": 25,
+   "subject": "Participa en el tradicional Pago a la Tierra.",
+   "lugar": "Ciudad de Juliaca, provincia de San Román, región Puno",
+   "state": "posando",
+   "place": {
+    "name": "Ciudad de Juliaca",
+    "full": "Ciudad de Juliaca, provincia de San Román, región Puno",
+    "city": "Juliaca",
+    "lat": -15.5,
+    "lng": -70.133,
+    "abroad": false
+   }
+  },
+  {
    "start": "2026-12-11T11:05:00-05:00",
    "end": "2026-12-11T12:22:00-05:00",
    "minutes": 77,
@@ -234,7 +266,7 @@
    }
   }
  ],
- "agenda_minutes_7d": 498,
+ "agenda_minutes_7d": 584,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -244,6 +276,17 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
    "date": "2026-12-12T15:05:36+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "0001d8519b18",
+   "title": "Presidenta Fujimori lidera IV Etapa del Proyecto Integral de Agua y Alcantarillado de Juliaca",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3hiMVh2SWJBaGxvbGkzS3h4VmhxaWxTSUlXMERibTlHMDdEYjV0N08zeGtBRVY4NlN6ZS1xSDRLaGEzbEU4RUJtOW1WWVRCclppXzN0NjQzd1V5eVpKR2Z4aGVvTHpPTVc4SVA3SnhGcl9lc3pGLTZycXhsRy1XRDY3dzA1bWlvdUdGcjJsTnZCWTRaSTY0aV9UQ1FRVzN2bWs2eFFURGRRd3lnUTlkNg?oc=5",
+   "date": "2026-12-12T14:39:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -901,17 +944,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "aef8bc421da7",
-   "title": "Susana Baca: “Keiko Fujimori no me representa”",
-   "excerpt": "",
-   "source": "Diario Altavoz",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qOUJfZHRJazFYd3pGS1lsWVB4bmVHNHJKdGZMNk5RNG53UWZUN2xiNFhTb1NzdFR5SkNkWDd0ZGl3aDl1RnRjU2V3dEtLemp1RTB2b2xPSGVGMDYwN2xLSjJFQUFGVXNWX1Bpd2lTZmJQRHRhZ1NzUTVELWk?oc=5",
-   "date": "2026-12-10T23:04:58+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1108,6 +1140,8 @@
   "centro cultural ccori wasi, miraflores, peru": [
    -12.11754,
    -77.02953
-  ]
+  ],
+  "ciudad de juliaca, provincia de san roman, region puno, peru": null,
+  "ciudad de juliaca, region puno, peru": null
  }
 }
