@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T15:44:39.207611+00:00",
+ "generated_at": "2026-12-12T16:06:15.551739+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -122,26 +122,10 @@
  },
  "agenda": [
   {
-   "start": "2026-12-12T09:36:00-05:00",
-   "end": "2026-12-12T10:37:00-05:00",
-   "minutes": 61,
-   "subject": "Lidera ceremonia de lanzamiento de la IV Etapa del Proyecto Integral de Agua Potable y Alcantarillado (PIAA) de Juliaca y San Miguel que beneficiará a más de 370 mil habitantes.",
-   "lugar": "Ciudad de Juliaca, provincia de San Román, región Puno",
-   "state": "posando",
-   "place": {
-    "name": "Ciudad de Juliaca",
-    "full": "Ciudad de Juliaca, provincia de San Román, región Puno",
-    "city": "Juliaca",
-    "lat": -15.5,
-    "lng": -70.133,
-    "abroad": false
-   }
-  },
-  {
    "start": "2026-12-12T09:10:00-05:00",
-   "end": "2026-12-12T09:35:00-05:00",
-   "minutes": 25,
-   "subject": "Participa en el tradicional Pago a la Tierra.",
+   "end": "2026-12-12T10:37:00-05:00",
+   "minutes": 87,
+   "subject": "Lidera ceremonia de lanzamiento de la IV Etapa del Proyecto Integral de Agua Potable y Alcantarillado (PIAA) de Juliaca y San Miguel que beneficiará a más de 370 mil habitantes.",
    "lugar": "Ciudad de Juliaca, provincia de San Román, región Puno",
    "state": "posando",
    "place": {
@@ -266,9 +250,20 @@
    }
   }
  ],
- "agenda_minutes_7d": 584,
+ "agenda_minutes_7d": 585,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "90de18f46e53",
+   "title": "Keiko Fujimori: “Acá no hay diferencias políticas para esas obras importantes”",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX1Q1ZWlaaXYwTEtHNHJQMXVvOGFoenVlV0RRc0tOR294VE1HNl95U0hwb3I4YmZ1RFE2VE9IdGRqUENDNHhzZEZ3UHVGdWNMNmZkQVZpY2xPWXE1ZmlwVUZsTXd6RzZMeFJzTjYxWWNOWjJQb0RsZU1uSTdlaGZCcG54LXpOVExfR1BXVHRnazlVVkJpcGVLcmtfVFJFZ2pwbjMwNFpNRkpWMDBRWDVTdjJ0c2Y?oc=5",
+   "date": "2026-12-12T16:00:29+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "a64e06d13b4c",
    "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
@@ -286,7 +281,7 @@
    "excerpt": "",
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3hiMVh2SWJBaGxvbGkzS3h4VmhxaWxTSUlXMERibTlHMDdEYjV0N08zeGtBRVY4NlN6ZS1xSDRLaGEzbEU4RUJtOW1WWVRCclppXzN0NjQzd1V5eVpKR2Z4aGVvTHpPTVc4SVA3SnhGcl9lc3pGLTZycXhsRy1XRDY3dzA1bWlvdUdGcjJsTnZCWTRaSTY0aV9UQ1FRVzN2bWs2eFFURGRRd3lnUTlkNg?oc=5",
-   "date": "2026-12-12T14:39:00+00:00",
+   "date": "2026-12-12T15:03:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -930,17 +925,6 @@
    "source": "Revista Caretas",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZEx2MlJ5WEZzNnhIRTVmRGFFcnAxX29UbkN1bnpOQ1UyQ1J0UnBOYlAwOV9YWjl4QmRLVXdMWkRRelRnX3Z2NE5mSWxoNElQUTV4eXh2ZXliYTVYV3FtdUtDUVpqTjdGZ1dUX3dXNFJDUjZVRmFMbjJrV1FkMzlIUm1TNWhEVHJTbzVxUHhvNy10a2VaYklzVUpMWXFOeDZGVG1Qel82OWxXQmpBWmpyMTRnS0RDU1hjYVZNMl9hSl9wVEgxek1LM0JRUE04TllkbHhEaU9vbGdTQ2ZfdEYxUU1TaGVGRW5wRUNrYWpXZw?oc=5",
    "date": "2026-12-10T23:39:33+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "07219ffdc9b0",
-   "title": "Keiko Fujimori: Los pasivos de los últimos gobiernos, son también del fujimorismo",
-   "excerpt": "",
-   "source": "Convoca",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY25sdFZyeW05clVOZnJJNlNUbnMyTEhNbzVCb05vZlpSZ0FTWmVKckp1aE1HQUhOZXBGUTM4cElGeE5iZjFteGgtNDd3bnViLUZZeGctYTc3UGNhRkxCT2QtUWhxNnpUc3BKbUpBVDNtbmVvS2JvQzFNckVvSzV5SmE3M08wTWRaNXg4LVdkaWFDemRidzgzdWw4ejF3NXl2VEtGcU1NeTJpZ0psbkltZGJB?oc=5",
-   "date": "2026-12-10T23:31:38+00:00",
    "state": "posando",
    "place": null,
    "next": null
