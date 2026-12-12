@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T23:15:25.805600+00:00",
+ "generated_at": "2026-12-12T23:36:39.992434+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Juliaca"
   },
-  "source": "Diario EP",
-  "date": "2026-12-12T23:02:23+00:00"
+  "source": "DIARIO VIRAL",
+  "date": "2026-12-12T23:16:21+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 3,
-  "posando": 57
+  "triste": 4,
+  "posando": 56
  },
  "total_7d": 60,
  "silence": {
@@ -254,6 +254,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "6e79ea4d3cff",
+   "title": "Keiko Fujimori llega a Juliaca entre protestas por víctimas de 2023",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYXNkUGhEdF9XVEFFdzBmNkdNcXo0UDI5aHpFSjAzQUxENVQ0T2xwSlhFempqUWc1em9OQWUteE5YY291a2h5Uk1idjV1Z1A0VUxib1NjdHh0NkhIaGVRTVpxeXYyWUM3SGRMT01FRXNTdW9rMGdmQWR5emxMZUFlU0pvaTFDZzBZVmJsZW03b3VDb01TSVJobzRuV1ZlQUt3Rmc?oc=5",
+   "date": "2026-12-12T23:16:21+00:00",
+   "state": "triste",
+   "place": {
+    "name": "Juliaca",
+    "lat": -15.5,
+    "lng": -70.133,
+    "abroad": false,
+    "city": "Juliaca"
+   },
+   "next": null
+  },
+  {
    "id": "10a3df60526e",
    "title": "Keiko Fujimori llega a Juliaca entre protestas y pedidos de justicia",
    "excerpt": "",
@@ -346,7 +363,7 @@
    "id": "fe17a6ca6e0a",
    "title": "Keiko Fujimori en Puno: “No hay diferencias políticas para obras importantes”",
    "excerpt": "",
-   "source": "Expreso",
+   "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWnV3VzhiVkdxd0VXWUZidzh2MkJTYXE5LTJxR2d0X1NSR0VaY05kTHV6d055dmNEczdkM25OTzdOcGRaMHZDY2NjaDBoMVVOM2V1TE14VF9PTFU3eWctLU1EbWtDS0xxWHd6RU1qQXJsdjBlS1FJSC1TRDJqdlBYa2NYQ1JEZU5aVWdWV0tReUhZQ3pvUjMxMDUxMEV5ZXRQcF9YTUJZeEVzVG9QdHMzR040ZHFBaTlQT3pPWWFPU2tmQkRJTmkyTHhIWTlka2pWQzZPZUNqaHlXYzRLTzVkZnduOF9oS21HbzNuZ19BcTlnSHlzVkkzWDN0S1d0UTRqaWtv?oc=5",
    "date": "2026-12-12T18:40:37+00:00",
    "state": "posando",
@@ -374,9 +391,20 @@
    "id": "9957ce94bd77",
    "title": "Keiko Fujimori anuncia financiamiento del BID por US$10 mil millones para proyectos públicos y privados",
    "excerpt": "",
-   "source": "Expreso",
+   "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUm1LY3JWOFVVbFBMVUlTUWxTTkphdTg3T1k2Q1pDalhMMDd4TE84bGFId2VLeDV4Ry1LbFJYTElsYlBkbFlZakdUbVVpemhmS2lvSUVxZ01NR0hsc0hDalVCTllVMVBXVTljM0pUS0d2QTBNRnlpeHh4cDNFakxJZW9QNzY5dkQtTTJTTWpBM08wcTBFQnRFWHNhenZSLWFfWWFaOVpUS3ZQdVVnalcxYnE1LTVzOF9TMGUwYTdfVk53RlhtMF9yVEVjc1NBTGhJQzU1MmJvamh6U0x3N2s2WUpmNUp5ZkdHMXVpVTE5WXd5bm8xNjJhdFd0dW02SXNwTnJnLS1YR2EwOTU0eVBIUQ?oc=5",
    "date": "2026-12-12T17:24:31+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "420c8bfc34fd",
+   "title": "Keiko Fujimori y la Alianza del Pacífico: entre dos fuegos",
+   "excerpt": "",
+   "source": "elciudadano.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRHhtVE9jNjZKMUlaQ3RGZjNYbHNtd3dkQnR2Qm5WczlDUER2NEQxZFVFRmxkVFQ1Z1VJekVQemRZMWFHQ09FSFM1ZVQtaE1oNU8xMmtoRS1JM3dad0NneWxDSjlFMmtzVm1Qclp3RUxHOUh0R0J5YXlqQ01fNVh0SDM1NXBQX29NRVRiOTdfeFdmdF9iaU9maUljMjVzYjQ?oc=5",
+   "date": "2026-12-12T17:17:58+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -530,8 +558,8 @@
    "id": "f7382ecd020c",
    "title": "Keiko Fujimori critica trabas burocráticas del Estado desde inicio de su gestión: \"¡Nos ponían excusas por todo!\"",
    "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNnZTa1FlUWw0ZWV1SWxGYlRELU9ycnBHVnFITlowMFBKV0hncDdNZGc3LXg2RnF6TnJ3NlU1VHYya0NFZlI3ZUl4Ri02T3pXcTlkUWxLcjdzSVpsNktaTlUzUzBQMUI4WXhSNFZyb3BvSzRHVl8tNjhJOXRReW5MR25vbEV4RGJhU1UtQzJobUptMEJ5emh5a19Odkc4TTlIVk1YS3FVQXBOMWJYeTVoZHpMME5wb2hNZlB1OG9tLTNpemZmbDNyV01HMzI0VTRqaklmNS1iS2g?oc=5",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmY5TTJyVWg5bjg5bFZEUUlHMFlQQm1FVmp5WHQ0dW9NWVdWNjhldzdDUng2RGNBeklSLVVadG5ldmxseXM1azJSMkJxQzc4blpPdUF6TWRwUzl0TzdLVzBYXzNuRTJzaE0tOWFFSlNoYTJHdU9zQ08zcmhoVnU2a0Y1LXlSRmhUN2MxNEp1U3ZRNXcxMGVhMTVYN05OMlNRLWtlM0E1SHAzSWNSMWhfSjJUbDh1M1dKdHFUMmRrZkhpVmNZRDRjX1RPSFhLQUFpSktHemh6OUJRZw?oc=5",
    "date": "2026-12-12T14:47:00+00:00",
    "state": "posando",
    "place": null,
@@ -673,7 +701,7 @@
    "id": "3b1d54e7bc81",
    "title": "Keiko Fujimori encabeza Consejo de Ministros: Gabinete evalúa medidas frente al fenómeno El Niño",
    "excerpt": "",
-   "source": "Expreso",
+   "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNckxJMm9rTGdBZUQzd0tfbFJXakFLVXdhU0tqQzRyTFlwZktBNlhTSFFicWNRazlZcFZFVGRQdjJPNWNUT2RpWFJyWkljNE9lR2RtTVlqbHpVMjlWSkZxa21XckQ0WFk1SmlDVFE5anZkdERVVlZhMkE4dnVoQ0Z3LXdJeC1KVHpISzlwYzZJNXBiOUw0Z2wxY1VnU0t4OFd5NWkybGU5WC13TFdXTzJZNHZmMUVSNkJ1VEp1UmQ4VkxoUG9UVnhlSWRiemYzem9wY1ZqT0FuVFRBWlpfSnl0NmtlaWxHM1puVVUxUG9UN0hKM21vRmc?oc=5",
    "date": "2026-12-11T23:35:46+00:00",
    "state": "posando",
@@ -863,17 +891,6 @@
    "next": null
   },
   {
-   "id": "7955d1536693",
-   "title": "Keiko Fujimori recuerda a los 8 fallecidos en accidente de helicóptero en el VRAEM: \"Honrar su memoria\"",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPazNFNXp5ZUdXdFdIVnhNaGhZbllUSmJCS0R1bVFTTHNxTWZsRGt1Q0hTSVFsV0RwWHo2QWxHOTZFOFZWLWhRX1haOUdIQnZWTGwtaGVKblQ0T2NKZHAtblExaHlZcTVScGRjU2tHd1dKcDhBQWlZSUxwbHNmbnlBLTJWWGl2OGh3ZkZXQ29NQ2JIamZkdG1jdm5aS2drMU5FWmV2N1RqWG5uUl9DWFpTZy1KdDE4aTRhQ1ROdWhiczNuNVplc3FrQ0lKeXNQdzJENEE?oc=5",
-   "date": "2026-12-11T18:36:24+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "40d12d70eb36",
    "title": "Presidenta Keiko Fujimori: Es decisión de Estado impulsar la modernización de la FAP [video]",
    "excerpt": "",
@@ -918,6 +935,17 @@
    "next": null
   },
   {
+   "id": "7955d1536693",
+   "title": "Keiko Fujimori recuerda a los 8 fallecidos en accidente de helicóptero en el VRAEM: \"Honrar su memoria\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb1Ryd0JaU2I4Smo3cThGcGptZklKLVM3UDhTSUppa1NqUEwtX1N4NWdQU1k4YUVsMDlhMFd0YkZ6TVhhd3ZCOU1rWTZ5b1BmQ2liMXdrckJoby1kcFZPTzBnSERNdjBJb2szdjBwSmRWTTNGdWpSYmRCQ2RTTm12enhxWjR0SS1vME1TSERfS2ZWNnA0V1ZBamJkc3dHTnZBbTFlWndpeHVJMlpZd0JpYm5EdGlFVVl4WUp1U1FfTE1QWWQtU1BaUWszUVM?oc=5",
+   "date": "2026-12-11T17:08:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "753b2807f330",
    "title": "Keiko Fujimori recuerda a los 8 fallecidos en accidente de helicóptero en el VRAEM",
    "excerpt": "",
@@ -937,32 +965,6 @@
    "date": "2026-12-11T17:08:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "2cdc7bceaa58",
-   "title": "Embajador de EE. UU. califica de “equipo de estrellas” al gabinete de Keiko Fujimori",
-   "excerpt": "",
-   "source": "DIARIO VIRAL",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb01ZU2Q4X0R4cHllM2R6bl9DdkMzalhvT01qbmcwQnhYdUxoX2hIVi1BWXJ0SkR5alVvX3dsd0lyX3hoUUcyZ0IteTdYSlBSVG4xbXdZYldQYzhzOHJHaHdZc0xuV19tU05GSnhrczhwV2FpN3NmSFo0X0NocmpUN1FBSl8yQVBEMzNzRXM4NVU4Y3VqM1NSZVQ1MGNfVkVZRW53R3QtMzU1SnVlM2ItZmtwN251ODlDVEE?oc=5",
-   "date": "2026-12-11T15:53:56+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "326eca604493",
-   "title": "Keiko Fujimori recibe credenciales de cuatro embajadores en Palacio de Gobierno, entre ellos la de México",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOakh0djd6dk1xZUNPQnVnelNReGtIeERFc2hqclpvRGQxcHpScjZydk5oWHR4QXBtZnRXYmhBYUJLQ0J6YUIyNzFfY1BISzZKNVBxYWFaSE5IVFpOUkp5V2tmNHFZYk93aDc0YU5CSnpyUm8tZVF5TFFGM1NhWDhHMm45WHFreHNkaEkza2I5anhIUjYxU3paR0g1YUo2WFUzZzAwcE4yRW0yTmMwVUtLc1ZBalpMY1ZwT25tMUdibjk5YXNudFZqUTN5Zw?oc=5",
-   "date": "2026-12-11T15:36:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": "México",
-    "abroad": true
-   },
    "next": null
   }
  ],
