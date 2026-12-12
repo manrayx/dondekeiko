@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:15:29.645795+00:00",
+ "generated_at": "2026-12-12T18:36:48.473215+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -254,12 +254,12 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
-   "id": "a64e06d13b4c",
-   "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
-   "excerpt": "Keiko, con más ganas que el gabinete, respaldó denodadamente a su canciller Carlos Espá. Este se salvó de la censura gracias al calculado ausentismo de algunos diputados de la oposición.",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
-   "date": "2026-12-12T17:05:00+00:00",
+   "id": "9957ce94bd77",
+   "title": "Keiko Fujimori anuncia financiamiento del BID por US$10 mil millones para proyectos públicos y privados",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUm1LY3JWOFVVbFBMVUlTUWxTTkphdTg3T1k2Q1pDalhMMDd4TE84bGFId2VLeDV4Ry1LbFJYTElsYlBkbFlZakdUbVVpemhmS2lvSUVxZ01NR0hsc0hDalVCTllVMVBXVTljM0pUS0d2QTBNRnlpeHh4cDNFakxJZW9QNzY5dkQtTTJTTWpBM08wcTBFQnRFWHNhenZSLWFfWWFaOVpUS3ZQdVVnalcxYnE1LTVzOF9TMGUwYTdfVk53RlhtMF9yVEVjc1NBTGhJQzU1MmJvamh6U0x3N2s2WUpmNUp5ZkdHMXVpVTE5WXd5bm8xNjJhdFd0dW02SXNwTnJnLS1YR2EwOTU0eVBIUQ?oc=5",
+   "date": "2026-12-12T17:24:31+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -269,7 +269,18 @@
    "title": "Keiko Fujimori: No hay diferencias políticas...",
    "excerpt": "",
    "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRG1GbGM4akJaVTFTODUxTWNZTy1Yc2tCeGN0dHpCaGZuUzZSdWE5VzVaMDlXdjRmTEg4bjc1cUphMXZwRTVYaEF3RFJnQWdicEZXMG4wOGliSTZFbWw1VmhkV01xTGRIS0IyMlpSNlVzRF9qVTh5MVppZC0wWDhRT01MYjBCd1VrTWdvODNldGJwY2l6blNPQkJDR1B1bnV1OHkxTFdQcFhHeXRraEdGaFV30gGyAUFVX3lxTFBsbEdLQ3E5UndHbFlVdnREbHlPVlNNNE5Nb1pBU2FOM192YjRjcGVSV1hPeWFMdk1wUnE1MEVvSU8xVVNaY201LVhRX3dEZS1mbHdjdVRBSGJLdlpSUkkwU2R0RHJxb3NKNnEyWjdCNmY3dUdQNkpsMG9SUWxxay1XcU5yQ1hGZ3RLWVZnLVhrNjBQQ3RpaWMzZVFRckxtbmk1LXFkSVNhMTlJZVRoQjIyYXc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVV5ME9NajlqekVpU0hFSDA1U20zd2liZV95M19BMFlYaFJCbU96OXRDUGR6cXN6RjFMS1JrREdrQUJTVU81cUg3dllkek05NHBPbEh3V0tiUFJCaGRYWWpjYkFQOU1nZHR1Y0VRWmJXNVB6VUhUVzFkWVFPZjg1Tkg4VzJfN195QUgtQUJOZU9EazVfamZiUFY3SkVkdzBWYXhuQnd3YmJEV1NJ0gGyAUFVX3lxTFBsbEdLQ3E5UndHbFlVdnREbHlPVlNNNE5Nb1pBU2FOM192YjRjcGVSV1hPeWFMdk1wUnE1MEVvSU8xVVNaY201LVhRX3dEZS1mbHdjdVRBSGJLdlpSUkkwU2R0RHJxb3NKNnEyWjdCNmY3dUdQNkpsMG9SUWxxay1XcU5yQ1hGZ3RLWVZnLVhrNjBQQ3RpaWMzZVFRckxtbmk1LXFkSVNhMTlJZVRoQjIyYXc?oc=5",
+   "date": "2026-12-12T17:20:09+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "a64e06d13b4c",
+   "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
+   "excerpt": "Keiko, con más ganas que el gabinete, respaldó denodadamente a su canciller Carlos Espá. Este se salvó de la censura gracias al calculado ausentismo de algunos diputados de la oposición.",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
    "date": "2026-12-12T17:05:00+00:00",
    "state": "posando",
    "place": null,
@@ -377,6 +388,17 @@
    "next": null
   },
   {
+   "id": "f7382ecd020c",
+   "title": "Keiko Fujimori critica trabas burocráticas del Estado desde inicio de su gestión: \"¡Nos ponían excusas por todo!\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUnVQY0d2ZDBrRHRvc2JxLVF3a1ZINkN3dHNxZkVKQVZmV192QTBzcjR1MWJqUkRZYXFrQ3VtNHhQc0ZQVDI0Y3ZfRlFzYllfOU5pUjlSbFl0NTZFMUJlcWg2WHMwdUJxUWlUV2w5UUxQS0FIU0ZfeDAyeTBZcW1BQXpRRjdTbm1sT1Q2MWE1ZnhLRk9oRS1keXJpWmRmLV9aWk1XU3J0bkpIMGMyYTdJZzRiUGdwVmlzYlc0cWxDSVFNcEdmN3lKWHhPTjN2dmU2RkdHZkl6RjVNMHp2Rmc?oc=5",
+   "date": "2026-12-12T16:28:22+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "90de18f46e53",
    "title": "Keiko Fujimori: “Acá no hay diferencias políticas para esas obras importantes”",
    "excerpt": "",
@@ -405,17 +427,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3hiMVh2SWJBaGxvbGkzS3h4VmhxaWxTSUlXMERibTlHMDdEYjV0N08zeGtBRVY4NlN6ZS1xSDRLaGEzbEU4RUJtOW1WWVRCclppXzN0NjQzd1V5eVpKR2Z4aGVvTHpPTVc4SVA3SnhGcl9lc3pGLTZycXhsRy1XRDY3dzA1bWlvdUdGcjJsTnZCWTRaSTY0aV9UQ1FRVzN2bWs2eFFURGRRd3lnUTlkNg?oc=5",
    "date": "2026-12-12T15:03:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f7382ecd020c",
-   "title": "Keiko Fujimori critica trabas burocráticas del Estado desde inicio de su gestión: \"¡Nos ponían excusas por todo!\"",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNnZTa1FlUWw0ZWV1SWxGYlRELU9ycnBHVnFITlowMFBKV0hncDdNZGc3LXg2RnF6TnJ3NlU1VHYya0NFZlI3ZUl4Ri02T3pXcTlkUWxLcjdzSVpsNktaTlUzUzBQMUI4WXhSNFZyb3BvSzRHVl8tNjhJOXRReW5MR25vbEV4RGJhU1UtQzJobUptMEJ5emh5a19Odkc4TTlIVk1YS3FVQXBOMWJYeTVoZHpMME5wb2hNZlB1OG9tLTNpemZmbDNyV01HMzI0VTRqaklmNS1iS2g?oc=5",
-   "date": "2026-12-12T14:47:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -534,7 +545,7 @@
    "id": "3b1d54e7bc81",
    "title": "Keiko Fujimori encabeza Consejo de Ministros: Gabinete evalúa medidas frente al fenómeno El Niño",
    "excerpt": "",
-   "source": "Diario Expreso",
+   "source": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNckxJMm9rTGdBZUQzd0tfbFJXakFLVXdhU0tqQzRyTFlwZktBNlhTSFFicWNRazlZcFZFVGRQdjJPNWNUT2RpWFJyWkljNE9lR2RtTVlqbHpVMjlWSkZxa21XckQ0WFk1SmlDVFE5anZkdERVVlZhMkE4dnVoQ0Z3LXdJeC1KVHpISzlwYzZJNXBiOUw0Z2wxY1VnU0t4OFd5NWkybGU5WC13TFdXTzJZNHZmMUVSNkJ1VEp1UmQ4VkxoUG9UVnhlSWRiemYzem9wY1ZqT0FuVFRBWlpfSnl0NmtlaWxHM1puVVUxUG9UN0hKM21vRmc?oc=5",
    "date": "2026-12-11T23:35:46+00:00",
    "state": "posando",
@@ -932,17 +943,6 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/10/familiares-de-victimas-instan-a-keiko-fujimori-a-venir-a-juliaca-para-responder-por-las-muertes-de-2023-hnews-891790",
    "date": "2026-12-11T10:36:31+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-11T07:27:02+00:00",
    "state": "posando",
    "place": null,
    "next": null
