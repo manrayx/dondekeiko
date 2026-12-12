@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:27:57.006291+00:00",
+ "generated_at": "2026-12-12T16:49:10.990331+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Palacio de Gobierno",
-   "city": null,
-   "lat": -12.04491,
-   "lng": -77.0298,
-   "abroad": false
+   "name": "Piura",
+   "lat": -5.194,
+   "lng": -80.632,
+   "abroad": false,
+   "city": "Piura"
   },
-  "source": "Agencia Andina",
-  "date": "2026-12-11T22:51:12+00:00"
+  "source": "La República",
+  "date": "2026-12-12T16:44:45+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -254,6 +254,84 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "a64e06d13b4c",
+   "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
+   "excerpt": "Keiko, con más ganas que el gabinete, respaldó denodadamente a su canciller Carlos Espá. Este se salvó de la censura gracias al calculado ausentismo de algunos diputados de la oposición.",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
+   "date": "2026-12-12T17:05:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "8a89202ebe80",
+   "title": "Gobernador de Piura ante pedido de Roxana Rocha para que se le declare persona no grata: “Viniendo del Congreso, sería un honor”",
+   "excerpt": "El gobernador cuestionó al Gobierno de Keiko Fujimori por no brindar presupuestos de emergencia. También reconoció fallas en las obras de descolmatación durante su gestión en Piura.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/11/gobernador-de-piura-ante-pedido-de-roxana-rocha-para-que-se-le-declare-persona-no-grata-viniendo-del-congreso-seria-un-honor-hnews-963490",
+   "date": "2026-12-12T16:44:45+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
+  {
+   "id": "7130ddf5174e",
+   "title": "Keiko Fujimori destaca que el BID ofrece al Perú hasta US$10 mil millones para proyectos",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR2tXU29fMExEZFVmUnYtSmMza2lmSVlaMnl6Y3p5bWVBVEswWWVtWmhNZl9mUjNOV3FTM3lWTEFDclpfUjhZSGtnNzU5QTEwZVo4ZklUSmVtd3NDTUxXZE9lUUdKSVZZVTFreTZ2VUUxd2tUQ004d2l2R0NnS2xOaFZFNlJLVk9pTGpDZnA1ckRYQ2IwUVFLektQeEhkamtOOUQtc0phU01FRnktQkZDYmhzWnBIcm5pX2Z4LXFuaV9Xa2tURHhGTkNiZ3NpNXFOVTRuNnQwSmpHUVd00gHcAUFVX3lxTE9Ha1dTb18wTERkVWZSdi1KYzNraWZJWVoyeXpjenltZUFUSzBZZW1aaE1mX2ZSM05XcVMzeVZMQUNyWl9SOFlIa2c3NTlBMTBlWjhmSVRKZW13c0NNTFdkT2VRR0pJVllVMWt5NnZVRTF3a1RDTTh3aXZHQ2dLbE5oVkU2UktWT2lMakNmcDVyRFhDYjBRUUt6S1B4SGRqa045RC1zSmFTTUVGeS1CRkNiaHNacEhybmlfZngtcW5pX1dra1REeEZOQ2Jnc2k1cU5VNG42dDBKakdRV3Q?oc=5",
+   "date": "2026-12-12T16:35:52+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f4dca2e966e2",
+   "title": "Presidenta Keiko Fujimori inició obra del Proyecto Integral de Agua y Alcantarillado en Juliaca (VIDEO)",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbE5MY0pULW53Sm8xb3RKa3huREM5YzNnTXJNcTRJaWpSLVM3UG1sZ3MtbVhlTlprSzBGQXlubG1GUXNicFBJRVN3VTFDbGxGY2NwWlI0bWJrUHo5OFhDX0I0SndIYkFTUVlxRVEtX1JkRERXT256d0NELXc1R0Rqcy1PRDJMWGNkQ2J6VDhoTVNvTk9DN255TW11Q1d6UWJVX0NjZGR0S0t6d3VzR1dFZjlQbGNNQjVXOVB1OTUxaXNXalVCR0JxdTRIOXd4QjZuUTRHSy1raEHSAewBQVVfeXFMTk9qT3NFV0ZFQ2hkc2IxVHY3SExqaE9lLUphRFh2a1JuUVRJNzdBdDY5Si16MkMzQWdDc0x2NjN3TU9Qdm9BbnFFVml1UnNSNUNhMGRtLXRNTzZBWmZaZF95anBhb0RMdUVkd2tlMHB4WXJaOG5oNUpmNXJJOXBGdWJTQW16RkVtM2NHS0FQNjY0QkswRlNSUkxTcktOejVqR2JLZ2lXaF9XMUQ0TnJnVWxyT3NfWXdnZTFIZWg3YzVJRFlLd2NaS1M1WWJXMUNRUzRmbFA4VWhQaDliSFpKOEJNbzZKUEp4ZGE0LWk?oc=5",
+   "date": "2026-12-12T16:34:45+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Juliaca",
+    "lat": -15.5,
+    "lng": -70.133,
+    "abroad": false,
+    "city": "Juliaca"
+   },
+   "next": null
+  },
+  {
+   "id": "aa8b40f9d085",
+   "title": "Keiko Fujimori resalta dureza del fenómeno de El Niño: \"Frente al 'meganiño', el Perú necesita una megarespuesta\"",
+   "excerpt": "",
+   "source": "Willax",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajdDdmVxaXZ6OVA5S1JZdkN0dGhRcWFDMVpHZHJOUTBqNlVYYUZoaVhvMlYzbTJtYnoxa0ZnNXM3SkkzY0JmNDdtUFBwLXozUFJNd29wdDV3RThTVEhRc3pYSFBjaXFaeEZJOXJ5OVlkWEJBUm82dGFnU0xLWC1oYm5WcG5NQnlYTlJpRVVLMUsxZEtpRkFPTWlURQ?oc=5",
+   "date": "2026-12-12T16:30:25+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f7382ecd020c",
+   "title": "Keiko Fujimori critica trabas burocráticas del Estado desde inicio de su gestión: \"¡Nos ponían excusas por todo!\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNnZTa1FlUWw0ZWV1SWxGYlRELU9ycnBHVnFITlowMFBKV0hncDdNZGc3LXg2RnF6TnJ3NlU1VHYya0NFZlI3ZUl4Ri02T3pXcTlkUWxLcjdzSVpsNktaTlUzUzBQMUI4WXhSNFZyb3BvSzRHVl8tNjhJOXRReW5MR25vbEV4RGJhU1UtQzJobUptMEJ5emh5a19Odkc4TTlIVk1YS3FVQXBOMWJYeTVoZHpMME5wb2hNZlB1OG9tLTNpemZmbDNyV01HMzI0VTRqaklmNS1iS2g?oc=5",
+   "date": "2026-12-12T16:28:22+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "90de18f46e53",
    "title": "Keiko Fujimori: “Acá no hay diferencias políticas para esas obras importantes”",
    "excerpt": "",
@@ -271,17 +349,6 @@
    "source": "América TV",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVkxzVEdsVTlKTnNqMUhUY3pvNHJ6TVh6MEhaUnB6cjNQek5rWC1FNGJpNzAycG84bjZiUktlMVg0ei1DWlZGWElyTnZjcGtjRGJ0YTFqQXJPU1laVlFWUkowaHphd2MtaWdQdTBPTkg2T1labGhLY0xRMVhqd0laQ3VfZEpfcWdJbkVaRklqdlJVY2kxVUU5WFRRTW1mZmVuT3FVZFdZMzNOSmQ5MktzMFlUZUJGNjVFWHZ1NUo4NVIzOFBfT0w0Z0pxRllhTzDSAdQBQVVfeXFMT2pyVzFXQl93SDU3ZU1WQzNSZ25SRGFkaTFhcEhiNUhjZWl5RVZzOS05OW5YVEdxSlRxczFKZlBJVGFKY2I5ODFtUHNIeWZxVVNfWW9WUnpTaGVJNS1hekRtWGxtZHVWNk93d0I1SGU4WkMyM3Y0TkpKamtSMGpQakJ3ZVhkMVR5eXhkR0VhaFZ3SU1MNnlYcFVZZllFemlaNzJUN1N1N0JERWxxQkdhOU8xQUtHQXBjY3M1YXAzaVlWenE4QWd1aW03WmhYRG92MVU1Q3E?oc=5",
    "date": "2026-12-12T15:59:41+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a64e06d13b4c",
-   "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
-   "excerpt": "Keiko, con más ganas que el gabinete, respaldó denodadamente a su canciller Carlos Espá. Este se salvó de la censura gracias al calculado ausentismo de algunos diputados de la oposición.",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
-   "date": "2026-12-12T15:05:36+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -499,23 +566,6 @@
    "date": "2026-12-11T22:35:56+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "8a89202ebe80",
-   "title": "Gobernador de Piura ante pedido de Roxana Rocha para que se le declare persona no grata: “Viniendo del Congreso, sería un honor”",
-   "excerpt": "El gobernador cuestionó al Gobierno de Keiko Fujimori por no brindar presupuestos de emergencia. También reconoció fallas en las obras de descolmatación durante su gestión en Piura.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/11/gobernador-de-piura-ante-pedido-de-roxana-rocha-para-que-se-le-declare-persona-no-grata-viniendo-del-congreso-seria-un-honor-hnews-963490",
-   "date": "2026-12-11T21:14:27+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   },
   {
@@ -881,50 +931,6 @@
    "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcnVvdlh5alBsREIxZEcyNW5zQ1QySHgwSUw1MGIxN0xLd0J2ek5WbVUxZXAwUnNaN1NEUDFYcTMzZmFlZEM4VEZQWGNidXZyRmVNUG9yUzUzVEJRanF6aGxOUmMza1MzaU1zUHNDNEt5Y2Y4RjFrMjFHU21nUGp0UmhQVFowWDFHcWhzVlZRT1VWamhFR3lpbkNkRmplczZnTE1hc2V5am5HQjhYUEowa2ozNFdFaGdEY0NENlJ1SDZheEtobHZkZjFlSTctS0d4bi1mbmUydXNSeG5BUG9Eak1tMmN6MGMzN2E4eHRZb0RuX0RYVUNKMC0wUklNNEpVa3VsUUg3RUNURGM?oc=5",
    "date": "2026-12-11T03:30:56+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "eb7acee6bb9a",
-   "title": "Keiko Fujimori recibió cartas credenciales de embajadores de Ecuador, Costa Rica, Canadá y México",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT0tySTJlZXlmVzgyT0FraE9CTjBnbWVkRThTQktiMUhnVmlPVndRODcyNk1LdlNGcEd6QnNFbjBQNnNzRkVERTJvNTZ3OFd4NEdnUE1qNmg4S1lfZW1zS3lSc1pyT0RCLUpYU0dROFc1TWFuU1JuckdENVE0aGRnSmp0WGozemF1ZGpvQjZCaHpDSjk4bTZiWm1SMGRSZzhFa1NoeHp2U2VJdWw4blJKNTBNMEI4SndpTzhpUVI2TGM?oc=5",
-   "date": "2026-12-11T03:30:10+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8c728c845b85",
-   "title": "Keiko Fujimori plantea recuperar la educación cívica y destaca fortalecimiento docente",
-   "excerpt": "La presidenta Keiko Fujimori destacó el papel de los docentes en la transformación de la educación peruana y sostuvo que fortalecer su labor debe ser una prioridad para mejorar los…",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/keiko-fujimori-destaca-fortalecimiento-docente-y-plantea-recuperar-la-educacion-publica-y-civica-noticia/",
-   "date": "2026-12-11T03:30:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b66b1dafffef",
-   "title": "Presidenta Keiko Fujimori recibe cartas credenciales de embajadores de cuatro países",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUWYzbGVCOC1RY0xoNHNWSzZxVDNtVkpYaXhRbWNNcWhZOTVZdkhOZTFjdjFlVFlnOXpIX2NvVnJHc1BpdTNJWVdlM3dlY1N2MW5FVGE3ZlloS0lqZDZOZnktb1JoaFNGclpwMDNqR1ZWaUQxM05HNUpwOHVfTnA5M01vX0RrNU9Salp5TlhWMFBSc0tLZGN0MzBCZjVEV1RMZ093dVZxTkptVzVXM0Exb2xqU3ZPMmlEVFJHcnNUeUExM00?oc=5",
-   "date": "2026-12-11T02:05:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "973acd14ed8e",
-   "title": "Presidenta Keiko Fujimori recibió cartas credenciales de embajadores de Ecuador, Costa Rica, Canadá y México",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSE5iU1B0QUhGaVdLNEpvQmcwalg1b0thVktzd0VQOVF2OHNHUDZJbDlreHQ3ZXlXRFJneWwtbGVpNDljcERNb3NSQXdOc3ZpVWxFYzZWNlBwSFhRV2hMZkFPWnRNWGFhakhHaU9hUGs2VHIwSWM4cU40OFZEN1hNVzc0N1MzY0k5dzV4WjlZdFhjSTRNUFFrTGl1QzRfRG9JNGV2X1NkWF96NnVyTzBwNkNYQ092bzFtU0sxUDFuWV9YV1NsVDlNVDk0TTRnbktBN0wzSFJrWW9sOGRNdVE?oc=5",
-   "date": "2026-12-11T02:01:45+00:00",
    "state": "posando",
    "place": null,
    "next": null
