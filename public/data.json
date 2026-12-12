@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:20:04.420039+00:00",
+ "generated_at": "2026-12-12T11:07:35.697422+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
-  "posando": 58
+  "triste": 1,
+  "posando": 59
  },
  "total_7d": 60,
  "silence": {
@@ -221,6 +221,17 @@
  "agenda_minutes_7d": 433,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "a64e06d13b4c",
+   "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
+   "excerpt": "Keiko, con más ganas que el gabinete, respaldó denodadamente a su canciller Carlos Espá. Este se salvó de la censura gracias al calculado ausentismo de algunos diputados de la oposición.",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
+   "date": "2026-12-12T11:00:17+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "8c7045c433ed",
    "title": "Una joven alférez recibe Espada de Honor de la FAP de manos de la presidenta Fujimori",
@@ -883,17 +894,6 @@
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSWliWFRkT0lhbXAtN1hHeWtleldSeEtQcE1EY0lqY2l0RTRTblVYdS1ERlF5MWNRYUlEWENzeWN2Q0s3NGdKZkZsRmlMdE83bWpja00wRkNGZ0pFRXFSdlBJblU2aVlHWHFUdFlWTUpMdGt6S25wMzI5Rm9BSklUOGVzMUdUeVN0MXdzbGtBWEVucWM3YlBlVEgxRjMxdEpWVWNDeTAyNWdiRGtLbTlkZ201Mm85UzdWVlZpWTRaWC0tQno5UXBLaHdQdGMzNGtTSy1IY0h3NzhYNTBwVktKWlNONTdVQdIBgAJBVV95cUxQcnBNcWVTajRObHlSdE5ON1RCQ3ZEWFRUSlBBWVQzMGZNYTRyajc1RHJkNllXT3pDVjRFckNaZEdxMTd4N1NlWUF4bmU4UmRTVWlZM0pvQUV0c2QtWEprOUtkUVl3T2t4cHhwZExjaE1odXhwb2o2UXA3MmItN1N6UkhUNF9tblhXbWRGYXpFdm9MZXVyQ0hySlBVeERpNzRwdlJVaXF1V2R1WjZ5b2xwVVhreGVUOU5Ccng5c2tkZ29QZDNlZ1BGN0pZY1BNbEduS0RKU2EtVEs5NnJFYzZQTVlBZE52UGhmcm9CYkoxMnA0eE9EbWRfYVpzOFNXQzVn?oc=5",
    "date": "2026-12-10T21:54:00+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "4446973d7297",
-   "title": "Gobierno de Keiko Fujimori busca culpar a los gobiernos locales y regionales para evitar críticas por el FEN",
-   "excerpt": "La senadora fujimorista Karla Schaefer pidió al fiscal de la Nación investigar al gobernador de Piura y a los alcaldes por presunta omisión de funciones. Al respecto, Tomás Gálvez aseguró…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/10/gobierno-de-keiko-fujimori-busca-culpar-a-los-gobiernos-locales-y-regionales-para-evitar-criticas-por-el-fen-hnews-507070",
-   "date": "2026-12-10T21:53:05+00:00",
-   "state": "triste",
    "place": null,
    "next": null
   }
