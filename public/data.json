@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T13:36:43.177230+00:00",
+ "generated_at": "2026-12-12T14:19:44.248814+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -138,6 +138,22 @@
    }
   },
   {
+   "start": "2026-12-10T17:10:00-05:00",
+   "end": "2026-12-10T18:15:00-05:00",
+   "minutes": 65,
+   "subject": "Recibe cartas credenciales de los nuevos embajadores extraordinarios y plenipotenciarios de Ecuador, Roberto Izurieta Canova; Costa Rica, Cindy Quesada Hernández; Canadá, Joya Donelly; y de México, Lydia Antonio de la Garza.",
+   "lugar": "Palacio de Gobierno",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "full": "Palacio de Gobierno",
+    "city": "Lima",
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   }
+  },
+  {
    "start": "2026-12-10T10:15:00-05:00",
    "end": "2026-12-10T11:14:00-05:00",
    "minutes": 59,
@@ -218,7 +234,7 @@
    }
   }
  ],
- "agenda_minutes_7d": 433,
+ "agenda_minutes_7d": 498,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
