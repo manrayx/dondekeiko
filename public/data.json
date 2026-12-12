@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:19:20.010538+00:00",
+ "generated_at": "2026-12-12T19:40:33.240792+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -254,6 +254,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "9df36a9f0ef8",
+   "title": "GOBIERNO DE KEIKO FUJIMORI DEBE APLICAR MANO DURA CONTRA PROMOTORES DE LA MINERÍA ILEGAL, SOSTIENE ANALISTA CÉSAR ZAMORA",
+   "excerpt": "",
+   "source": "RCR Peru",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUUEzaTdXVGtBdm81eWUzcmRmeXNsM1YwQmwzOVJSZXZjM0lmSlVQckpDc3NmSF91OWhSaFJvQ2hYUHphdzFtazBPd1h5Q3M3SXBTRWtvUnQyd1dwd1pTWjNHVUpVM0Q0X1pIcE5Lc2F6YmsxNEF4Vnk3bkRZblFpUnlyUGx2UDIwRzhRdkZLbmRqcXdkYWw0REVuV3U2YW9pcE5qZ1liQlgxcjlzT2JldTZhYVlvUzd5MjJ6OEtOQkhVVmN6bEN3ME1YMDFMV21aTUJoNjVUdXZfZlJz?oc=5",
+   "date": "2026-12-12T19:39:09+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "5c17c57a16da",
    "title": "Presidenta Keiko Fujimori: “No hay diferencias políticas para obras importantes”",
    "excerpt": "",
@@ -280,8 +291,8 @@
    "title": "Keiko Fujimori: No hay diferencias políticas...",
    "excerpt": "",
    "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGxHS0NxOVJ3R2xZVXZ0RGx5T1ZTTTROTW9aQVNhTjNfdmI0Y3BlUldYT3lhTHZNcFJxNTBFb0lPMVVTWmNtNS1YUV93RGUtZmx3Y3VUQUhiS3ZaUlJJMFNkdERycW9zSjZxMlo3QjZmN3VHUDZKbDBvUlFscWstV3FOckNYRmd0S1lWZy1YazYwUEN0aWljM2VRUXJMbW5pNS1xZElTYTE5SWVUaEIyMmF30gGyAUFVX3lxTFBsbEdLQ3E5UndHbFlVdnREbHlPVlNNNE5Nb1pBU2FOM192YjRjcGVSV1hPeWFMdk1wUnE1MEVvSU8xVVNaY201LVhRX3dEZS1mbHdjdVRBSGJLdlpSUkkwU2R0RHJxb3NKNnEyWjdCNmY3dUdQNkpsMG9SUWxxay1XcU5yQ1hGZ3RLWVZnLVhrNjBQQ3RpaWMzZVFRckxtbmk1LXFkSVNhMTlJZVRoQjIyYXc?oc=5",
-   "date": "2026-12-12T17:05:29+00:00",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRG1GbGM4akJaVTFTODUxTWNZTy1Yc2tCeGN0dHpCaGZuUzZSdWE5VzVaMDlXdjRmTEg4bjc1cUphMXZwRTVYaEF3RFJnQWdicEZXMG4wOGliSTZFbWw1VmhkV01xTGRIS0IyMlpSNlVzRF9qVTh5MVppZC0wWDhRT01MYjBCd1VrTWdvODNldGJwY2l6blNPQkJDR1B1bnV1OHkxTFdQcFhHeXRraEdGaFV30gGyAUFVX3lxTFBsbEdLQ3E5UndHbFlVdnREbHlPVlNNNE5Nb1pBU2FOM192YjRjcGVSV1hPeWFMdk1wUnE1MEVvSU8xVVNaY201LVhRX3dEZS1mbHdjdVRBSGJLdlpSUkkwU2R0RHJxb3NKNnEyWjdCNmY3dUdQNkpsMG9SUWxxay1XcU5yQ1hGZ3RLWVZnLVhrNjBQQ3RpaWMzZVFRckxtbmk1LXFkSVNhMTlJZVRoQjIyYXc?oc=5",
+   "date": "2026-12-12T17:05:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -399,17 +410,6 @@
    "next": null
   },
   {
-   "id": "f7382ecd020c",
-   "title": "Keiko Fujimori critica trabas burocráticas del Estado desde inicio de su gestión: \"¡Nos ponían excusas por todo!\"",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUnVQY0d2ZDBrRHRvc2JxLVF3a1ZINkN3dHNxZkVKQVZmV192QTBzcjR1MWJqUkRZYXFrQ3VtNHhQc0ZQVDI0Y3ZfRlFzYllfOU5pUjlSbFl0NTZFMUJlcWg2WHMwdUJxUWlUV2w5UUxQS0FIU0ZfeDAyeTBZcW1BQXpRRjdTbm1sT1Q2MWE1ZnhLRk9oRS1keXJpWmRmLV9aWk1XU3J0bkpIMGMyYTdJZzRiUGdwVmlzYlc0cWxDSVFNcEdmN3lKWHhPTjN2dmU2RkdHZkl6RjVNMHp2Rmc?oc=5",
-   "date": "2026-12-12T16:28:22+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "90de18f46e53",
    "title": "Keiko Fujimori: “Acá no hay diferencias políticas para esas obras importantes”",
    "excerpt": "",
@@ -438,6 +438,17 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3hiMVh2SWJBaGxvbGkzS3h4VmhxaWxTSUlXMERibTlHMDdEYjV0N08zeGtBRVY4NlN6ZS1xSDRLaGEzbEU4RUJtOW1WWVRCclppXzN0NjQzd1V5eVpKR2Z4aGVvTHpPTVc4SVA3SnhGcl9lc3pGLTZycXhsRy1XRDY3dzA1bWlvdUdGcjJsTnZCWTRaSTY0aV9UQ1FRVzN2bWs2eFFURGRRd3lnUTlkNg?oc=5",
    "date": "2026-12-12T15:03:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f7382ecd020c",
+   "title": "Keiko Fujimori critica trabas burocráticas del Estado desde inicio de su gestión: \"¡Nos ponían excusas por todo!\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNnZTa1FlUWw0ZWV1SWxGYlRELU9ycnBHVnFITlowMFBKV0hncDdNZGc3LXg2RnF6TnJ3NlU1VHYya0NFZlI3ZUl4Ri02T3pXcTlkUWxLcjdzSVpsNktaTlUzUzBQMUI4WXhSNFZyb3BvSzRHVl8tNjhJOXRReW5MR25vbEV4RGJhU1UtQzJobUptMEJ5emh5a19Odkc4TTlIVk1YS3FVQXBOMWJYeTVoZHpMME5wb2hNZlB1OG9tLTNpemZmbDNyV01HMzI0VTRqaklmNS1iS2g?oc=5",
+   "date": "2026-12-12T14:47:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -932,17 +943,6 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/actualidad/keiko-fujimori-recibe-cartas-credenciales-de-nuevos-embajadores-de-ecuador-costa-rica-canada-y-mexico-ultimas-noticia/",
    "date": "2026-12-11T13:29:35+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0e35c9810fcb",
-   "title": "Cámara de Diputados reanuda hoy su sesión con la censura a Carlos Espá como principal punto de agenda",
-   "excerpt": "La votación, pospuesta por los incidentes protagonizados por el gobernador de Piura en la sesión del jueves, definirá si el gobierno de Keiko Fujimori sufre su primera baja ministerial",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/11/camara-de-diputados-reanuda-hoy-su-sesion-con-la-censura-a-carlos-espa-como-principal-punto-de-agenda/",
-   "date": "2026-12-11T12:22:29+00:00",
    "state": "posando",
    "place": null,
    "next": null
