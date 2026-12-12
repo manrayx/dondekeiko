@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:57:58.582082+00:00",
+ "generated_at": "2026-12-12T19:19:20.010538+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 59
+  "triste": 0,
+  "posando": 60
  },
  "total_7d": 60,
  "silence": {
@@ -254,6 +254,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "5c17c57a16da",
+   "title": "Presidenta Keiko Fujimori: “No hay diferencias políticas para obras importantes”",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmtSeWZEWl9IdS1pWURpRnNxcnVXMnhMOXdoMzlMQ003WF9zOFVBZm84aXRnVzF0S0ZxRkptM1Q3dC1BWnZidzY1X3ZlaU10LUlrU293cktMelc5YXBzR2JYMWUxLVQtYW5VeC1yRVlPcWtreU5KQWtKTEVjN2hUX01QYXR3NXhCcmx4TU1LaXlDLXFjX085UzZSanVYVkJWSjJSN0RpcGdvMmdpLXNxdEdzcHN1S2tuanhCZ3ln?oc=5",
+   "date": "2026-12-12T18:26:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "9957ce94bd77",
    "title": "Keiko Fujimori anuncia financiamiento del BID por US$10 mil millones para proyectos públicos y privados",
    "excerpt": "",
@@ -388,6 +399,17 @@
    "next": null
   },
   {
+   "id": "f7382ecd020c",
+   "title": "Keiko Fujimori critica trabas burocráticas del Estado desde inicio de su gestión: \"¡Nos ponían excusas por todo!\"",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUnVQY0d2ZDBrRHRvc2JxLVF3a1ZINkN3dHNxZkVKQVZmV192QTBzcjR1MWJqUkRZYXFrQ3VtNHhQc0ZQVDI0Y3ZfRlFzYllfOU5pUjlSbFl0NTZFMUJlcWg2WHMwdUJxUWlUV2w5UUxQS0FIU0ZfeDAyeTBZcW1BQXpRRjdTbm1sT1Q2MWE1ZnhLRk9oRS1keXJpWmRmLV9aWk1XU3J0bkpIMGMyYTdJZzRiUGdwVmlzYlc0cWxDSVFNcEdmN3lKWHhPTjN2dmU2RkdHZkl6RjVNMHp2Rmc?oc=5",
+   "date": "2026-12-12T16:28:22+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "90de18f46e53",
    "title": "Keiko Fujimori: “Acá no hay diferencias políticas para esas obras importantes”",
    "excerpt": "",
@@ -416,17 +438,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3hiMVh2SWJBaGxvbGkzS3h4VmhxaWxTSUlXMERibTlHMDdEYjV0N08zeGtBRVY4NlN6ZS1xSDRLaGEzbEU4RUJtOW1WWVRCclppXzN0NjQzd1V5eVpKR2Z4aGVvTHpPTVc4SVA3SnhGcl9lc3pGLTZycXhsRy1XRDY3dzA1bWlvdUdGcjJsTnZCWTRaSTY0aV9UQ1FRVzN2bWs2eFFURGRRd3lnUTlkNg?oc=5",
    "date": "2026-12-12T15:03:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f7382ecd020c",
-   "title": "Keiko Fujimori critica trabas burocráticas del Estado desde inicio de su gestión: \"¡Nos ponían excusas por todo!\"",
-   "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmY5TTJyVWg5bjg5bFZEUUlHMFlQQm1FVmp5WHQ0dW9NWVdWNjhldzdDUng2RGNBeklSLVVadG5ldmxseXM1azJSMkJxQzc4blpPdUF6TWRwUzl0TzdLVzBYXzNuRTJzaE0tOWFFSlNoYTJHdU9zQ08zcmhoVnU2a0Y1LXlSRmhUN2MxNEp1U3ZRNXcxMGVhMTVYN05OMlNRLWtlM0E1SHAzSWNSMWhfSjJUbDh1M1dKdHFUMmRrZkhpVmNZRDRjX1RPSFhLQUFpSktHemh6OUJRZw?oc=5",
-   "date": "2026-12-12T14:47:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -933,17 +944,6 @@
    "url": "https://www.infobae.com/peru/2026/12/11/camara-de-diputados-reanuda-hoy-su-sesion-con-la-censura-a-carlos-espa-como-principal-punto-de-agenda/",
    "date": "2026-12-11T12:22:29+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "537a34f5c5f8",
-   "title": "Familiares de víctimas de las protestas retan a Keiko Fujimori a llegar personalmente a Juliaca | Al Vuelo",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWjVVZnlQZHNSVHNVbUFXYWpCRk9SZ3VaY3dxZ3ZLQWdyX2sweDZuMy1XbFN1dGtreDB0Nml5T0ZhQlpYTHJNa0F4T2huU3k3dXc3aUJOUHQ5dFFHdmFWcE5pWlgyYzhQNWNnX0JobFZKVGJ4dzcxRWNNb1phRUZEcTFnZ1FwelRjaTVMbnRGdUNWZU9EdWNjMDgyNWo5ODhCaWRvUE15V29aLVEwNkEwQ3hWZkVxc3JJNHNmSHA3Z3J1ZXphQ3h0b3NfZw?oc=5",
-   "date": "2026-12-11T11:01:12+00:00",
-   "state": "triste",
    "place": null,
    "next": null
   }
