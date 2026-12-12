@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:03:10.838603+00:00",
+ "generated_at": "2026-12-12T00:24:27.263319+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -239,6 +239,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "49284b5f6f65",
+   "title": "PRESIDENTA KEIKO FUJIMORI ANUNCIA ADQUISICIÓN DE 24 AVIONES F-16 BLOCK 70 PARA MODERNIZAR LA FUERZA AÉREA DEL PERÚ",
+   "excerpt": "",
+   "source": "RCR Peru",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU2RxTmlzSnBWVnR1VVhudGdVQ3QycjV6MzRJeFFVdXRfRV9jMndsQTY3S05aMVlPZnFZZU1IQzZ0SkJmenN3aDNCalJ6RGY4LVhPempydDJ4LUVxYmdOUFRxbzBPbnp1Xzl1NzJDTUJhUU9YeFYzcndrb1V1a0JqREZMZzM2WGp3b3dSY3BaWWdWa1pNZXVvRWVZNWhnenhhT2ZLNWZSSkFCTUZxXzJCalBubW5PT2ZKUFNsMHdlaHRRb0RIWnVpalZWV3VBcEsteUdJNnRn?oc=5",
+   "date": "2026-12-12T00:20:20+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e0b60d4fbce0",
    "title": "Presidenta Keiko Fujimori: es decisión de Estado impulsar la modernización de la FAP",
    "excerpt": "",
@@ -256,6 +267,17 @@
    "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUtCYUhrQ0NsWXRiNW1HTzZLaVJFN0ZQV3lySXJzRlNEX0dZTkhLdXJLRUIzcTZRYkJzb0U2T3YxTTFJLU5nU0ZhU3M5SlNNa2lKUDZhdlVWTlVLem5XY1UzemdGVjRZdUkyLXRqcHp1a2IxeEF3N3prXzlqQ3lUMDBHOTVfb1lyWUZ1YmdWcWc?oc=5",
    "date": "2026-12-11T23:19:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "33a53baddfc0",
+   "title": "Keiko Fujimori saluda investidura de nuevo primer ministro de Israel: \"Le deseo los mayores éxitos\"",
+   "excerpt": "",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXJDWFFGemFLVzRqLUdKcENUOEF6OUxCNk1qTVY0VVc1aDZVYlRyeWc1MWk2bVFqa1BYVjJSeTBNRmdJdnlWb2x5MFhMbUdXZ3FnVkpnRmZkMGdoQzg2eDBSNFhpRkNmbFpKSk5ydy1ncVpLT0NVdW96QmRZbTItSzVNcExPQklWZW9hd2FZSVpDVVkwOVVLRW9YU1I2SVJhVWh1bW91ejBfVUozbDRLWVg1OVNNVEEtUHY3ZVp3cDFma0JpV1RNWXN3?oc=5",
+   "date": "2026-12-11T23:12:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -888,28 +910,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPclFXamVLSUUwMWlFMmFhMnpDQ2ttLTdMRG12cGpjRW9KWUJ6WkdMdE9ibkZRbHdJcVlqSmVvSlVuQUFFNE1xakNlbDlLdmgzeTAyaERJX0NleXNTLUNfSUI0SzdOSzRIX3BmQ1ZaR0lXbmlNTWhpSzVjdndFNzBuRlZXV3F3NjJyUDlvVkw3YkwyamFHRjdYS1ZDUWhWY0pIdTFZazZtTkh6dFVkNll6eERTcVJHUDNaa01KajF5YXk2QzJHQlAtMlF0ZnhHam1zZlFaNzB6cEVJYXdKVWZObDdoNDJwYnItR2xoc2RWaVA?oc=5",
    "date": "2026-12-10T18:05:21+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "411dbe3b0346",
-   "title": "Rosemary Pioc: Keiko Fujimori no mueve ni un dedo ni se ha pronunciado sobre los casos de Condorcanqui",
-   "excerpt": "",
-   "source": "Ideele Radio",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN2FMUXlrSWdKX1ZIQmRLeGY1N1ZMYkw0dDZyM0xqQ0VOTGU4ZkpBeTJHYXg3QnEtdVdERkR4RWEyWWpSZmJ1U2R0ZmhhZjVva0ZTR3dySWx2a0ZxeWxWeUpIandsX19zaTVTdzI0bjFBYW5aUVpCaDEyYmhXenJnQnVvbFNXdGNUVWR3Q3FJUmhUSW9MU042WmQ1SHhKM25HSWdmdDNfTDdOZTRMVFdiRmNNLVFsTFQyaFh1UUNHNVktRERWZ0FrblhpUGlvbVhQRVRXa2VhV0Vldw?oc=5",
-   "date": "2026-12-10T17:58:54+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "1a9544ecb085",
-   "title": "Keiko Fujimori homenajeó a héroes de Ayacucho, pero no asistió a la escenificación",
-   "excerpt": "",
-   "source": "Pachamama Radio",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSk1PWktTZDlqcko0UlB2cXlYV0EyMkdFVE1hSjJyMHdlODNtMkpfVWRfQlotUm1FdVQ1UlgzV3YxWXFReHJ1ZEhpNTBxaGZHSldJaUtrQ0JoTVlrSnBRNktfOFJDVnNobG5nYXdCLTNLWnpwNlNtTDJ3MnBCanp0R3RlcDVSdkNKRHlYMlpCUkltWWtRNURsVFR6NTZ1cGJvc2Z1YklldG9MaEJIRVE?oc=5",
-   "date": "2026-12-10T17:34:59+00:00",
    "state": "posando",
    "place": null,
    "next": null
