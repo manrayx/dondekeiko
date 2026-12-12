@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:19:44.248814+00:00",
+ "generated_at": "2026-12-12T15:23:28.291749+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -238,6 +238,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "a64e06d13b4c",
+   "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
+   "excerpt": "Keiko, con más ganas que el gabinete, respaldó denodadamente a su canciller Carlos Espá. Este se salvó de la censura gracias al calculado ausentismo de algunos diputados de la oposición.",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
+   "date": "2026-12-12T15:05:36+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "a473d8ebcc71",
    "title": "El desgaste de la derecha latinoamericana alcanza a Keiko Fujimori",
    "excerpt": "",
@@ -255,17 +266,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHV4THlkZXZfWU9wdHZmTU4xckVCMzZXaW5xLW81QnRBWkhfZ3MxOGszeTMyY2s4LVRzamFtVWtoY0VvVEdjMkM4Y2FrZWFqaGwyY0VEclRyT1hOeFVWVm5YTFNkLTFmQ1pCV3psSzNvTER2NkNmOUxJbWJFMzdTa3JuRVZQcnNRWVhqSzU3ZVI0UdIBpgFBVV95cUxPd0Q3Vm81a2IyTEtNSHYzcHU3dWFfaEpBeEpnQ0VkX2M5WERZdjdldjYtYU9XYnQ5QmRhdGtoa1k4bTVDWGlwcWUyTGh1d0g2TnRqWG1NSHctMlY1cFBmSWRjb0hZVFRTaUZYV2NfbDRHT1JQM1EwandtTUtTcVZfcnZ0bGd3VTZTVDIwSzdVLVNoMkR6VE1tVExQa3RYWTJtUW0zRmNR?oc=5",
    "date": "2026-12-12T12:00:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a64e06d13b4c",
-   "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
-   "excerpt": "Keiko, con más ganas que el gabinete, respaldó denodadamente a su canciller Carlos Espá. Este se salvó de la censura gracias al calculado ausentismo de algunos diputados de la oposición.",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
-   "date": "2026-12-12T11:00:17+00:00",
    "state": "posando",
    "place": null,
    "next": null
