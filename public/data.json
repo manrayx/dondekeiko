@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T13:15:15.648999+00:00",
+ "generated_at": "2026-12-12T13:36:43.177230+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -222,6 +222,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "a473d8ebcc71",
+   "title": "El desgaste de la derecha latinoamericana alcanza a Keiko Fujimori",
+   "excerpt": "",
+   "source": "EL PAÍS",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUEJ2VnNmeVRRbi1iS3lPR0czQ2pRQzh1bGJUVjBEMlJ6WDBiYVljWU80eWVzR1lkQ2hORzZCQUdiZnlJbWdLd2pHN0VWTEV0aEJ6UnZmV3pZX3NIU1p0Yi1pbldWVWJEQjlpZEFWWEVRSG9yYUNrUVVEdkxIQUYzWGc2eDBqVmZydnB0bWpQOXgwSFNOYlZWUVN4X0V1SWRJSVcwNEg0aXhUU0NRNnfSAcIBQVVfeXFMTk5yVGJ4UDFVb0dNeHZUbnlEYmJXV2RpNnA2ekRrd2NNVU1pRGVxVUkzVklFdUY4RnM2cGVNdmZNaXhnejNCTXdFQURLRU1GNFljV2hDbzJDSU1od3p5S3U5eFNZUE9ONWVfRkJSMkdUZ3N2NUFPdlhwYlBFM1RYbjdPdV8zWEd6MDg4SC1pdEJPbjZhQVNCczgyUmVQMFI2NU9OeFdIbURVc3hkdGs5bTdRUmI0R3ZOQUE5YjA2X1lMc3c?oc=5",
+   "date": "2026-12-12T13:16:33+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "14b41a84fc7a",
    "title": "Keiko Fujimori: “Meganiño” necesita “megarespuesta”",
    "excerpt": "",
@@ -357,7 +368,7 @@
    "id": "09191b868160",
    "title": "Keiko Fujimori saluda investidura de Gadi Eisenkot como primer ministro del Estado de Israel",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUtCYUhrQ0NsWXRiNW1HTzZLaVJFN0ZQV3lySXJzRlNEX0dZTkhLdXJLRUIzcTZRYkJzb0U2T3YxTTFJLU5nU0ZhU3M5SlNNa2lKUDZhdlVWTlVLem5XY1UzemdGVjRZdUkyLXRqcHp1a2IxeEF3N3prXzlqQ3lUMDBHOTVfb1lyWUZ1YmdWcWc?oc=5",
    "date": "2026-12-11T23:19:24+00:00",
    "state": "posando",
@@ -656,6 +667,17 @@
    "next": null
   },
   {
+   "id": "3acec30d3049",
+   "title": "De La Espriella agradece a Keiko Fujimori tras atentado",
+   "excerpt": "",
+   "source": "Estrella Digital Colombia",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTWllSEFkamEySzUtd01ySmdEWWpHMnU5dkdYeGZRQjd6anREYUIxLXBiNEV0T2VsQzZ4T3Q3Y3FGanB3T3owN1NINm1oZ1JYcG1qWnR6N2g4cW02d2RjNVFubnpKUlZId1NEUHh6WkpIT2ptU1V5eHhiR0k4OXc?oc=5",
+   "date": "2026-12-11T14:30:34+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "f3be0808de97",
    "title": "Presidenta Keiko Fujimori recibe cartas credenciales de cuatro embajadores",
    "excerpt": "",
@@ -802,7 +824,7 @@
    "id": "eb7acee6bb9a",
    "title": "Keiko Fujimori recibió cartas credenciales de embajadores de Ecuador, Costa Rica, Canadá y México",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT0tySTJlZXlmVzgyT0FraE9CTjBnbWVkRThTQktiMUhnVmlPVndRODcyNk1LdlNGcEd6QnNFbjBQNnNzRkVERTJvNTZ3OFd4NEdnUE1qNmg4S1lfZW1zS3lSc1pyT0RCLUpYU0dROFc1TWFuU1JuckdENVE0aGRnSmp0WGozemF1ZGpvQjZCaHpDSjk4bTZiWm1SMGRSZzhFa1NoeHp2U2VJdWw4blJKNTBNMEI4SndpTzhpUVI2TGM?oc=5",
    "date": "2026-12-11T03:30:10+00:00",
    "state": "posando",
@@ -871,28 +893,6 @@
    "source": "Diario Altavoz",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qOUJfZHRJazFYd3pGS1lsWVB4bmVHNHJKdGZMNk5RNG53UWZUN2xiNFhTb1NzdFR5SkNkWDd0ZGl3aDl1RnRjU2V3dEtLemp1RTB2b2xPSGVGMDYwN2xLSjJFQUFGVXNWX1Bpd2lTZmJQRHRhZ1NzUTVELWk?oc=5",
    "date": "2026-12-10T23:04:58+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "50661849e2c5",
-   "title": "Francis Allison sobre integrar gabinete de Keiko Fujimori: \"Es una obligación de todo peruano apoyar a su país\"",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2lqQzN5YXZfS2Jiei16R09BVW9VcjRqOU1aUW5OQjJCQnBnQ1NQR0QxYnI5dE9GTjk5eU9zb0dIc0hUcXFOSXBvSlluVHhJSHlTSFdUMGNwTkMzWlNWX2hmYmx0RVdMNk44MjRuYkZ6bTRfbEZDOUpqZ20xaXN6T0h0Y2liWXFNcDRJSw?oc=5",
-   "date": "2026-12-10T22:27:08+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0733cd50ce55",
-   "title": "José Cueto pide reunión con Keiko Fujimori para abordar pensiones de policías y militares",
-   "excerpt": "",
-   "source": "CanalB.pe",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnZDVUpWRXZYSjc4a3drNjhKU3hkVDdjRzRJTFVXSFQ3ek9pa1BvVUl5QWJkQ0x6T0gzYU5vM216S0hJM3JIMS1OZVNHXzEyUm1KdGt2SHo3SndFcEJzVzVhel84Qm5xSXFMQV9hNUlvR01id3d5VHZKdXRwNm9fb0Z5MmNNeloyQmRYWDhCcTYybjI5RTlGU3ZQTVZCVnZfSl9SRWNzVjU0THZmVlVLWWNuVWgxLTdIdlhvLVdUVm1wVExnZ0Y4?oc=5",
-   "date": "2026-12-10T22:15:54+00:00",
    "state": "posando",
    "place": null,
    "next": null
