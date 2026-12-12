@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:49:10.990331+00:00",
+ "generated_at": "2026-12-12T17:10:59.953042+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Piura",
-   "lat": -5.194,
-   "lng": -80.632,
+   "name": "Juliaca",
+   "lat": -15.5,
+   "lng": -70.133,
    "abroad": false,
-   "city": "Piura"
+   "city": "Juliaca"
   },
-  "source": "La República",
-  "date": "2026-12-12T16:44:45+00:00"
+  "source": "Diario Correo",
+  "date": "2026-12-12T16:50:56+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -265,6 +265,51 @@
    "next": null
   },
   {
+   "id": "fc62e66456a6",
+   "title": "Piura bajo el agua mientras gobierno de Keiko Fujimori y gobernador se echan mutuamente la culpa (VIDEO)",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONnM4dnNXczQ2bHZ4bE9sS0g4Ym5iMXB6MUtKYkJib3BBMDdCdktzTS1qMkNERUxTQ2VEbS0tRW9JMHFJcmswVzdPbXJrMS1ZRUxXRE15N2M3Y3ZzRUFWUk9sZmhtclZIVTVQYjhoZkwxdzhPLXpQV1NLT3lEV2JQQjI1ekJkNkJGZGRrUzgtcGRJSXJLdjVfVG5mYjNUUFhEWGI3QUF1eW81TzR0LTk4aURuWlh0bWdodERzNnFCc0pOc1FGTWxWSQ?oc=5",
+   "date": "2026-12-12T16:52:02+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "cdde797e9486",
+   "title": "Keiko Fujimori destaca unidad política durante lanzamiento de obra de agua y alcantarillado en Juliaca",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNDREUnNfZDFVTGQ1cFpTRmpKSnpUdUhRMFgwS0p4bXBZUTQzY05EY3dETlkwS2xnSEltemg4QVMtRGlhbGRxYXZUYmZSdV9kNXpNSUxTYkxwRzFaSUFXekV2VC00djVnWWJUM3dYVkRpRnFoWXBSZkhaVEpBWmUxWkJPUTh2UFUySmVzQ3l5eGhkdG84TVJpVVI2M0xEeERGWXd4b1VzQk44NjVCUTRVR3FTZjZ3Mk9zcHlnQ0ZfTUc0SWZOMkhGRTM4N0hnMVBKZGFzSzB1VHUwR2hv0gHwAUFVX3lxTFBDbHJONHl3RWExRDlVUW1tWVhrNmFCcVExX0hHdUpvbmlVYXdLUi1sT19OLWRQRjNMa1Z0amhhYUh6Z29BYy1sQ0dlYkJSTF9yYmlZTzZOVjBCWU5ZVXhCNzJVZEdMLU5ESVNZdFJ1SDF6dUVhQlFXLWF4bFViTjd6NGQ0bklIdkdOZUhPSi1Lamh4TjQtRGFoVWM1UVhENFJ5bmltYVVyNWVHUGhhcFJRY0UxLThvOVdkTXFob0lVMHlhd1JnWTl0NzRuaWg4ZVJSVy1CNDBYVXVjaDN0Q1FJZE9qYlNwdERHSHB3NEp0ag?oc=5",
+   "date": "2026-12-12T16:50:56+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Juliaca",
+    "lat": -15.5,
+    "lng": -70.133,
+    "abroad": false,
+    "city": "Juliaca"
+   },
+   "next": null
+  },
+  {
+   "id": "57430f086989",
+   "title": "Keiko Fujimori en Puno: “No hay diferencias políticas para obras importantes, todos estamos acá unidos”",
+   "excerpt": "La presidenta de la República, Keiko Fujimori, encabezó el lanzamiento de la cuarta etapa del Proyecto Integral de Agua y Alcantarillado en el distrito de Juliaca, Puno. Durante la actividad…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/actualidad/keiko-fujimori-en-puno-no-hay-diferencias-politicas-para-obras-importantes-todos-estamos-aca-unidos-ultimas-noticia/",
+   "date": "2026-12-12T16:48:59+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Puno",
+    "lat": -15.84,
+    "lng": -70.022,
+    "abroad": false,
+    "city": "Puno"
+   },
+   "next": null
+  },
+  {
    "id": "8a89202ebe80",
    "title": "Gobernador de Piura ante pedido de Roxana Rocha para que se le declare persona no grata: “Viniendo del Congreso, sería un honor”",
    "excerpt": "El gobernador cuestionó al Gobierno de Keiko Fujimori por no brindar presupuestos de emergencia. También reconoció fallas en las obras de descolmatación durante su gestión en Piura.",
@@ -315,7 +360,7 @@
    "excerpt": "",
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajdDdmVxaXZ6OVA5S1JZdkN0dGhRcWFDMVpHZHJOUTBqNlVYYUZoaVhvMlYzbTJtYnoxa0ZnNXM3SkkzY0JmNDdtUFBwLXozUFJNd29wdDV3RThTVEhRc3pYSFBjaXFaeEZJOXJ5OVlkWEJBUm82dGFnU0xLWC1oYm5WcG5NQnlYTlJpRVVLMUsxZEtpRkFPTWlURQ?oc=5",
-   "date": "2026-12-12T16:30:25+00:00",
+   "date": "2026-12-12T16:31:07+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -898,39 +943,6 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1VZWlY2MURWWEZ4XzlTRmVHZ056R3NyVFprdTZrVklSd2ZoVzdsZjRCWFh6Q2NBSFBpaHlXY2NLbmR2c1F2QlEySDRKRXdNT0JfZWc4TURwdTUxLUkwZU13MTZ6b2pXSTdMclJ6UGpsamRiQW5wV0VTN2F6MlpFczJydDR5XzlTS093MGhGME11dEloa1hqclloTGJYNVItZHc?oc=5",
    "date": "2026-12-11T04:12:01+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ada4996a1f42",
-   "title": "Congreso emplaza a Keiko Fujimori y al Ministro de Salud por cambios que afectarán a pacientes con cáncer",
-   "excerpt": "",
-   "source": "Diario Altavoz",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZmJLT2VOMmFVMTNjWk1ZSFVJQ3haY1p6YWVySlFWSTM2NzNFU1pVMWF2VUttWEE2LTNtR1hidGNvSWpBSl9FVlByS1BYU3h6dF91WGdVMDNtWjVNVk9wSDdBWTVCSW9NTTBDdXhqSzNWdGdzWl9HLU9McENIWi1PVEl5NUEtVWpXMGJRRXpPdXhyNnFkRG1DUGJkb1RPLTNzUThWcUdHaWxXc0dUQlg2Nnl1V3d3N2VDUHc0VmEyanpGU25sa1M1UUpQR3lTa1k?oc=5",
-   "date": "2026-12-11T04:10:22+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e7fccdbd175f",
-   "title": "Keiko Fujimori recibe cartas credenciales de embajadores de Ecuador, Costa Rica, Canadá y México",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmU5R3psekxkbzlyZVkxN1JVcENhYlpvdWVwNkpGNXoxa3BfejhLakFQdWlIVHQ5dGNVeW96V1Z6ZGNZNHZtcURFYWU5V191c0hpVzhWLUF4SjA3Q1M4S01ZVm5NUXUtQThLaUdfakM1QUxyMHNRZ2F1TnNLMkFnRHZlU2xIZW41cGtod05fOVNuTzlSbkF6ODJfRXNVczNVTWg3WjgtYzlEV0VibnJ2T3d1djIyLXZFMGpIMldMTTBqeWQtMmxPdTJVR2YtTkpoWGfSAeYBQVVfeXFMT0J3bWlkZ1ZLbWxZWlIxQTgxUF80d244U3B6NlBoaGEtYzBtaEJWcTVOVm5PZzl5Z29xY09pZFc4dUxMcDhXeHIyVzZqaEk3RjdlVkFPMGV2ZG8wQkxpMGtDM09qNjNFM2dvZUNXLUxGSlpTdVdaMFZkV3ptay1sTlh2YWZ1NHgzdUZyTEIyTW9NencwQzBvTTJUWVVsLUlDeGF2U2V5aFNNTEpMOEZINWZ4bFRSY2oyMy1Bc2tnT0RDQ1pEM2hPTjBVREpDWnFNNmFzdlZKNkExMWxIaFBiSnMtbllxT2c?oc=5",
-   "date": "2026-12-11T04:02:03+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "52a4d95d10fc",
-   "title": "Keiko Fujimori acredita a embajadores de Ecuador, México, Canadá y Costa Rica",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcnVvdlh5alBsREIxZEcyNW5zQ1QySHgwSUw1MGIxN0xLd0J2ek5WbVUxZXAwUnNaN1NEUDFYcTMzZmFlZEM4VEZQWGNidXZyRmVNUG9yUzUzVEJRanF6aGxOUmMza1MzaU1zUHNDNEt5Y2Y4RjFrMjFHU21nUGp0UmhQVFowWDFHcWhzVlZRT1VWamhFR3lpbkNkRmplczZnTE1hc2V5am5HQjhYUEowa2ozNFdFaGdEY0NENlJ1SDZheEtobHZkZjFlSTctS0d4bi1mbmUydXNSeG5BUG9Eak1tMmN6MGMzN2E4eHRZb0RuX0RYVUNKMC0wUklNNEpVa3VsUUg3RUNURGM?oc=5",
-   "date": "2026-12-11T03:30:56+00:00",
    "state": "posando",
    "place": null,
    "next": null
