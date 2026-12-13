@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T14:55:03.700969+00:00",
+ "generated_at": "2026-12-13T15:16:44.644567+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Juliaca",
-   "lat": -15.5,
-   "lng": -70.133,
+   "name": "Puno",
+   "lat": -15.84,
+   "lng": -70.022,
    "abroad": false,
-   "city": "Juliaca"
+   "city": "Puno"
   },
-  "source": "DIARIO VIRAL",
-  "date": "2026-12-13T03:50:17+00:00"
+  "source": "Radio y tv Lider",
+  "date": "2026-12-13T15:06:09+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -221,6 +221,34 @@
  "agenda_minutes_7d": 485,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "a7ba29830995",
+   "title": "La presidenta Keiko Fujimori cierra el 2026 con 37 % de aprobación y 55 % de desaprobación",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeHBrM1lXUDhjc2JmdzNjZ0ROM3duaGlDVE5XUzNxcU1TeTNmSXUxLXNVb1dQS0p1TXc5VGxKN2NyZnNOQ0RrcjlLRVVkTmlUX3dESkVFQk1Jd1RBRkdVWm5oWDNPSXZmV19IUGJfWEotRmNacG5IczBWWUJfSkUxRmVPMWJEM0JEWmdrOWZSc3ZiUVU?oc=5",
+   "date": "2026-12-13T15:11:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "65e6bb85c29d",
+   "title": "KEIKO FUJIMORI ANUNCIA OBRAS EN PUNO: «LAS DIFERENCIASA POLÍTICAS NO NOS PUEDEN SEPARAR",
+   "excerpt": "",
+   "source": "Radio y tv Lider",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeEVTNXUwekk5WkpBYVlXaTYyUXpmOW9pdnpvc0hyVE1fUlBXS2RHMzBfT0wwVG1ONEhEdG96ZlVHbmJSUG5oOWV3SHVPVUZwWWliakhNdFM4R3FpOFNLQ3NFR09sY09vN2toa011dXVvam1qOVZHemhLVDVENFZYV3VmUzV0T1lOSmVQZ3dFUUVYODVRM1JTRHRDWVNmb0NoVzlCekgtZmFheVBKbVd3NUwwcXhJbU5UcHBta01uOHc?oc=5",
+   "date": "2026-12-13T15:06:09+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Puno",
+    "lat": -15.84,
+    "lng": -70.022,
+    "abroad": false,
+    "city": "Puno"
+   },
+   "next": null
+  },
   {
    "id": "db55e69e58ef",
    "title": "Presidenta Fujimori: “No hay diferencias políticas para obras importantes”",
@@ -819,7 +847,7 @@
    "title": "Presidenta Keiko Fujimori lideró una nueva sesión del Consejo de Ministros",
    "excerpt": "",
    "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1lKQmtYVDF4MjVOTVJaMUVUYUNldFFUSkdObjhNWm14VUIxdVFpdVFKcFdXNWpkTXZXRE9ZNFFUOXQ1N1hzNEJLLXZYX2lhNFZQZnNBdllqcUpNQnYzeXJpUENhb3FWekhvTnF0Ui1EeTdfdVphaEVFT1hBcmJhRWxiNXF3bE5naUtfVlhYdGNqLXhJQkZlN01oZFNydEhlTVU3MTF3Q1pQdDVkcTRoOFNXN24?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMG0tMHB2UUVPMnJhOFdSZVkyc1FMeE1PdzV0ZU53Q01YS0xDOExwenFNWWRlT2hvYUlXeG04ZF83Zkpwaml1WkdVamZmaEhOZXMzWi1nb3pJNTE2a0hKTXREMmw3cnh1MDFaa2duUVh1ZjRJaUU1RG1VMmNXVkNqaG5LR19tLVVJZ2psSmU0N0NvU2JYeXQ4R1FlbnczdExsNXIzcHdiVzZPU19Sc0FJ?oc=5",
    "date": "2026-12-11T22:53:00+00:00",
    "state": "posando",
    "place": null,
@@ -915,28 +943,6 @@
    "source": "MILENIO",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjhzelRXMS02WjZIZzJNTVgxczBIcW82c1MxUHJZYmk0bDhKLXAzQ3laMWRUM0U5Z2N4WEtKVXVCZ0hsZ1dhRWJ6YTU1NXVJODdkY1BKS25pZk1GbGdZUGk5VUpWMTltYnkyMzBNSWJ5UXYtbDdkM2dWTk0waUFYYUZwaVlMRkYzZHdVZHVRUkE3Yk1yWUpyQ0xyNmhjX3JQbGfSAaIBQVVfeXFMUEtLRE9mVWZHbWJIOGY5R3lNZHdtZnM1NkFjQ3BMUzhsYWlfSndFeXh3M0JmclcyUnRqekZsRFE5a2hGb0xQM0J5VDRFRnprZ2ZLd0UyUWZSREZ3b3F5VlhMRDZYektHb0g0RTV0ZzFwS1g2emcwbVlNcFdBNk81UDZpVFg2RWZ5QjFxMkd0MGU3RjQwTS1lLWFqbFY2aUxWVWd3?oc=5",
    "date": "2026-12-11T19:17:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "cc683d176089",
-   "title": "Fujimori tras incorporación de 24 aviones F-16: capacidad operativa de la FAP es indispensable",
-   "excerpt": "La presidenta de la República, Keiko Fujimori, anunció que su gobierno impulsa la modernización de la aviación de combate de la Fuerza Aérea del Perú (FAP), mediante un programa que…",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/keiko-fujimori-tras-incorporacion-de-24-aviones-f-16-capacidad-operativa-de-la-fap-es-indispensable-para-vigilar-y-proteger-nuestro-espacio-aereo-noticia/",
-   "date": "2026-12-11T19:16:56+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "bd556c02de1d",
-   "title": "Keiko Fujimori: \"Frente al",
-   "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jOFVvQVRHRk42WkM1cjBlbWdLS25sc1FNVnp6aFFDNl9waGszeGlTWmpQS0YyM2hKVWV4bGhIc1pUNDktQ0xIVHh3LVVMOVY1NnFjQ1N3ZU5CNkhndl85ajVOb2NEQnlZblhoU1ptMHgtQQ?oc=5",
-   "date": "2026-12-11T19:01:32+00:00",
    "state": "posando",
    "place": null,
    "next": null
