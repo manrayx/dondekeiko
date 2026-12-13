@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:54:44.682728+00:00",
+ "generated_at": "2026-12-13T04:37:03.320399+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Puno",
-   "lat": -15.84,
-   "lng": -70.022,
+   "name": "Juliaca",
+   "lat": -15.5,
+   "lng": -70.133,
    "abroad": false,
-   "city": "Puno"
+   "city": "Juliaca"
   },
-  "source": "Agencia Andina",
-  "date": "2026-12-13T01:46:00+00:00"
+  "source": "DIARIO VIRAL",
+  "date": "2026-12-13T03:26:03+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -254,6 +254,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "f913aa4fbe0f",
+   "title": "Presidenta Keiko Fujimori entregó “Palmas Magisteriales” a destacados maestros por su valioso aporte a la educación peruana",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPclFXamVLSUUwMWlFMmFhMnpDQ2ttLTdMRG12cGpjRW9KWUJ6WkdMdE9ibkZRbHdJcVlqSmVvSlVuQUFFNE1xakNlbDlLdmgzeTAyaERJX0NleXNTLUNfSUI0SzdOSzRIX3BmQ1ZaR0lXbmlNTWhpSzVjdndFNzBuRlZXV3F3NjJyUDlvVkw3YkwyamFHRjdYS1ZDUWhWY0pIdTFZazZtTkh6dFVkNll6eERTcVJHUDNaa01KajF5YXk2QzJHQlAtMlF0ZnhHam1zZlFaNzB6cEVJYXdKVWZObDdoNDJwYnItR2xoc2RWaVA?oc=5",
+   "date": "2026-12-13T04:20:48+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "43e3d3bd635e",
    "title": "Asesor de Keiko Fujimori hablaba en secreto con Fernando Cerimedo",
    "excerpt": "Confirmación. El amigo y consejero de la presidenta, el español Román Cendoya, fue grabado cuando coordinaba con el operador argentino Fernando Cerimedo poco después de la segunda vuelta. También participa…",
@@ -262,6 +273,23 @@
    "date": "2026-12-13T03:40:09+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "6e79ea4d3cff",
+   "title": "Keiko Fujimori llega a Juliaca entre protestas por víctimas de 2023",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQjAxOWs0RG9tbmxzOVlVc2dvQkhONHNRdzFNX21RWG91QnhYN0N6bE9WNVNZNE84M2JYcHFNNG4yZnpNQ1E2TVcxQ0FLQm5FNXFKWUlYQ1NNbkJVUXpReDJkM1lBM21CZndmTUg4Y3E2OVBtdlk4WHp3Zi0wRG4xallncVZfUU1QMlZGdWVfQWZxTUVBeF96SGVia1ZOOVBOSGJkUHk4bVhvdmhIbVE?oc=5",
+   "date": "2026-12-13T03:26:03+00:00",
+   "state": "triste",
+   "place": {
+    "name": "Juliaca",
+    "lat": -15.5,
+    "lng": -70.133,
+    "abroad": false,
+    "city": "Juliaca"
+   },
    "next": null
   },
   {
@@ -323,23 +351,6 @@
    "date": "2026-12-13T00:17:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "6e79ea4d3cff",
-   "title": "Keiko Fujimori llega a Juliaca entre protestas por víctimas de 2023",
-   "excerpt": "",
-   "source": "DIARIO VIRAL",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYXNkUGhEdF9XVEFFdzBmNkdNcXo0UDI5aHpFSjAzQUxENVQ0T2xwSlhFempqUWc1em9OQWUteE5YY291a2h5Uk1idjV1Z1A0VUxib1NjdHh0NkhIaGVRTVpxeXYyWUM3SGRMT01FRXNTdW9rMGdmQWR5emxMZUFlU0pvaTFDZzBZVmJsZW03b3VDb01TSVJobzRuV1ZlQUt3Rmc?oc=5",
-   "date": "2026-12-12T23:16:21+00:00",
-   "state": "triste",
-   "place": {
-    "name": "Juliaca",
-    "lat": -15.5,
-    "lng": -70.133,
-    "abroad": false,
-    "city": "Juliaca"
-   },
    "next": null
   },
   {
@@ -958,17 +969,6 @@
    "source": "Ideele Radio",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQX3kwalB3UFR5ckRlcGM1RXV5N3dJU3JlbDZQaTdMYWVYeUZ4Wl9oYlhkMVJvUFI2SWdEWEQ3ZlBWVmVvdlQ3X2hFWDJ4bFJtYkxXZWJQbnBMN0xaMnJvc2Q0TXFObjkyVVFRTHRINFJGUVpsX09xSkh3WFk0cTMtOFdkVEVYcVJUcHFvclNFeGJHcllxS3AzVGxpbVpRT2xzLVFGc1VSakJmZnpxN3VYMTl5VzhYOVRXVVdWRzluSEVPYmNLSU5aQXl1S0FzRkpFT0RvRDkya0J1ekpnN0p5M0x3d2JBS0I1eTEwYUFLWjgtX0E?oc=5",
    "date": "2026-12-11T18:48:30+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0195d6ec9a1c",
-   "title": "Keiko Fujimori: \"Frente al 'meganiño', el Perú necesita una megarespuesta\"",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOd0R1UWZ2cTdWRE5VbzcyU1VMVWRFaVRsRDY4aWFqdmFiaU5pWW1LcDNiY1RaVklQRENvbDk5Yk56OF9WX2laNktGZW53WmdaeC12MXVTZW9fNnl0eC0wd0hXcTNTTWd3RF8zZm9NUHdOUXRReHNTWmNHWW40bHZaVEFRZ1NwT0NabGlPQURPeUZNbE5RQzMtRDVKazhvbFppcV9EMFRHOE5YQS1CVEw2WmZqOFdwVHQwV1VfNkdsUzBTTUhjQ3RiVnMtcWNVbkJZNjdKUXhDck9HYjhWQTBEV3NoMlV5MXJlWnlTOC1zeGM?oc=5",
-   "date": "2026-12-11T18:42:46+00:00",
    "state": "posando",
    "place": null,
    "next": null
