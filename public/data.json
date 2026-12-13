@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:25:37.343228+00:00",
+ "generated_at": "2026-12-13T22:46:47.173946+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -288,6 +288,17 @@
    "next": null
   },
   {
+   "id": "817cba663e82",
+   "title": "Presidenta Fujimori designa nuevos jefes del Comando Conjunto de las Fuerzas Armadas y del Ejército",
+   "excerpt": "",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE91cU5UMko1RUc0QkJSVDB2aWk2SklsczFqb25GbW1aTE16bk0tNzR4dDA2SFMyaFVyaUJF?oc=5",
+   "date": "2026-12-13T20:57:46+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "3ee7ad006555",
    "title": "Presidenta Fujimori designa nuevas jefaturas del Comando Conjunto de las FF. AA. y del Ejército",
    "excerpt": "",
@@ -338,6 +349,17 @@
    "source": "Gestión",
    "url": "https://gestion.pe/peru/politica/gobierno-designa-al-nuevo-jefe-del-comando-conjunto-de-las-ffaa-quien-es-noticia/",
    "date": "2026-12-13T20:00:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "5862850a5e14",
+   "title": "Keiko Fujimori designa a Oswaldo Calle como jefe del CCFFA y a Julio Castañeda como comandante general del Ejército",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQa05wc1EyNFpQRUN2YXFzQmQwVTZGUWRJemd6OElDT0d2UWpnYzlCYzUwWE9qNDc0N0VLTU9zNXdFZ3IyZjRyX3VGYkFGWkFsbUFXdERzdllkdkU4ajVVOU9IeFoydW5nUXN4dTVXRkxHUU4zLVhrN2tMelZ2VlFmOUF5ODlZWmtGcTNvTkRZVXFxbDNXTjk5Sk9ESUs2VWw1WXdiMXN1YVJMcmZLYUxiZXZXRjJreFRnRjVTSjRPaEVrcHlUajFmSjFoQ1hqejVyTnRjNWJhNDJWTVMxRnYzSHJDVThXZw?oc=5",
+   "date": "2026-12-13T19:45:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -915,28 +937,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHV4THlkZXZfWU9wdHZmTU4xckVCMzZXaW5xLW81QnRBWkhfZ3MxOGszeTMyY2s4LVRzamFtVWtoY0VvVEdjMkM4Y2FrZWFqaGwyY0VEclRyT1hOeFVWVm5YTFNkLTFmQ1pCV3psSzNvTER2NkNmOUxJbWJFMzdTa3JuRVZQcnNRWVhqSzU3ZVI0UdIBpgFBVV95cUxPd0Q3Vm81a2IyTEtNSHYzcHU3dWFfaEpBeEpnQ0VkX2M5WERZdjdldjYtYU9XYnQ5QmRhdGtoa1k4bTVDWGlwcWUyTGh1d0g2TnRqWG1NSHctMlY1cFBmSWRjb0hZVFRTaUZYV2NfbDRHT1JQM1EwandtTUtTcVZfcnZ0bGd3VTZTVDIwSzdVLVNoMkR6VE1tVExQa3RYWTJtUW0zRmNR?oc=5",
    "date": "2026-12-12T12:00:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "fbf66d3620f2",
-   "title": "Presidenta Fujimori: “Frente al meganiño, el Perú necesita una megarespuesta”",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNGw0cXQwUGM4cE8zQi1hcTFoOElhTmdGbXdtMDJqOUZJRktRYTl4SnZmazFINVg2cHZoNldma3o4STkwZ0VRYjY5QmthS1lta05Da1FOUHBMb1dTbElVOHFodng4eGxUWG1WdTg1THgtVUY2QkhrbzBTSU52WHp4OFlQOFF4bnJibDJ3cnFjU1BIVVNYWG5id1FTVVlFeEZNcDhVV0hkSm5Xb0V4ZnJySmpB?oc=5",
-   "date": "2026-12-12T04:42:10+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "1774d06c5a39",
-   "title": "Presidenta Fujimori: “Modernizamos la FAP para enfrentar los desafíos del fenómeno El Niño”",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSTBrRjkySzlEMXU0bTVLdWFiTjhkZktpR2RGUzlFbXdMRmN0dk9nVHBjOXIzTDJFOGU1b2FxcVNXTEVnREdCOHV6UkgydlAzeWlaeHlYSGJyUXJ5UHNIVWFSTDd3TV9ZclMzcklJdXpiSjJYWk9MU1J5Zjd0Ym14LXI2aW43MjBxU2djOVduYzNfNWt3UE5VSUVXQnFTblRyOFd6U0N0Rlc1dllZeFMtTWVCQjlsaThN?oc=5",
-   "date": "2026-12-12T03:07:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
