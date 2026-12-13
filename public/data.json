@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T20:58:43.798951+00:00",
+ "generated_at": "2026-12-13T21:20:27.370599+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -222,12 +222,12 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
-   "id": "1cd21c244f9c",
-   "title": "Keiko Fujimori cierra el año 2026 con 37% de aprobación",
+   "id": "e10d9e5e1865",
+   "title": "Keiko Fujimori nombró a Oswaldo Calle Talledo como nuevo jefe del Comando Conjunto de las Fuerzas Armadas",
    "excerpt": "",
-   "source": "altavoz.pe",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNHJMZnNQTUExM0tOYTRZalVqZW9EdkVVbUY1Si1aNC00VkI2Zk9wZkJZLWFBcU8tTWxpWWJNdzZaeVdiTW5RbWhNejdMSEJSb24tWTdORDNhWmN4b1V1bzNkeFhCQ3BGRmdxeFJicXlLbE94c2JuRFRRN3BsN0hWZE9TYXdNNHI5NlRN?oc=5",
-   "date": "2026-12-13T20:08:57+00:00",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQel9FeXZTSjQ3OUctNmhmLTNvY1hBcUM3cUFIV1FPQ1VXT0NDck9xVUNFTHBuSWZXS3BsQ01JZGNudnNjdFU0WEE1WmRvS05ieFFMbU5iQkNleWZZSkRxQlRBWU41eExfYk9NMFRuak4zTVlRelMzSUNRWThnbUZwUHg1cGlTSFBEU3hVVFlWYlRuaFNzZ0ZyQ2htUUpDMmxMV2pLR2lSR3JLMENhZ3pBODY4ekxoYjB6Y2tFb21SQllieEtsRWlONHljcjV1NU9JNXY5em55czM1UXFsRFpVaUVCdno3MjdoZ0E?oc=5",
+   "date": "2026-12-13T21:10:23+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -238,7 +238,29 @@
    "excerpt": "La presidenta también nombró al general de división Julio Castañeda Zegarra como comandante general del Ejército. Ambos asumirán sus nuevos cargos el 1 de enero de 2027",
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/13/keiko-fujimori-designa-a-oswaldo-calle-como-jefe-del-comando-conjunto-de-las-fuerzas-armadas-cual-es-su-perfil/",
-   "date": "2026-12-13T20:02:42+00:00",
+   "date": "2026-12-13T20:58:40+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "3ee7ad006555",
+   "title": "Presidenta Fujimori designa nuevas jefaturas del Comando Conjunto de las FF. AA. y del Ejército",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHlEa0dsc2U4WEtLeW1LVHFPUENWQ2ZJRlYtbFhYaFZwVlV6U0hLNUN3dWdVYXAyQmRIQnFham45QUx6c3FETmdGY1JteTFOQVdZSVRWTm03ZXE2YnpmYkFjZ3JBT0JiWG1CRmU4S3FpUzFncEluNV9ZUXJac1prbzBnRDFraWZsZ2pBaU9ZVWpnWDFYN2VkNWlSLXlUV3ljVUtJLVE0V24wYW1ueW9jSkNPMG9MdTFob2RtZGdmQWw5QQ?oc=5",
+   "date": "2026-12-13T20:19:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "1cd21c244f9c",
+   "title": "Keiko Fujimori cierra el año 2026 con 37% de aprobación",
+   "excerpt": "",
+   "source": "altavoz.pe",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNHJMZnNQTUExM0tOYTRZalVqZW9EdkVVbUY1Si1aNC00VkI2Zk9wZkJZLWFBcU8tTWxpWWJNdzZaeVdiTW5RbWhNejdMSEJSb24tWTdORDNhWmN4b1V1bzNkeFhCQ3BGRmdxeFJicXlLbE94c2JuRFRRN3BsN0hWZE9TYXdNNHI5NlRN?oc=5",
+   "date": "2026-12-13T20:08:57+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -813,8 +835,8 @@
    "id": "f7382ecd020c",
    "title": "Keiko Fujimori critica trabas burocráticas del Estado desde inicio de su gestión: \"¡Nos ponían excusas por todo!\"",
    "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNnZTa1FlUWw0ZWV1SWxGYlRELU9ycnBHVnFITlowMFBKV0hncDdNZGc3LXg2RnF6TnJ3NlU1VHYya0NFZlI3ZUl4Ri02T3pXcTlkUWxLcjdzSVpsNktaTlUzUzBQMUI4WXhSNFZyb3BvSzRHVl8tNjhJOXRReW5MR25vbEV4RGJhU1UtQzJobUptMEJ5emh5a19Odkc4TTlIVk1YS3FVQXBOMWJYeTVoZHpMME5wb2hNZlB1OG9tLTNpemZmbDNyV01HMzI0VTRqaklmNS1iS2g?oc=5",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmY5TTJyVWg5bjg5bFZEUUlHMFlQQm1FVmp5WHQ0dW9NWVdWNjhldzdDUng2RGNBeklSLVVadG5ldmxseXM1azJSMkJxQzc4blpPdUF6TWRwUzl0TzdLVzBYXzNuRTJzaE0tOWFFSlNoYTJHdU9zQ08zcmhoVnU2a0Y1LXlSRmhUN2MxNEp1U3ZRNXcxMGVhMTVYN05OMlNRLWtlM0E1SHAzSWNSMWhfSjJUbDh1M1dKdHFUMmRrZkhpVmNZRDRjX1RPSFhLQUFpSktHemh6OUJRZw?oc=5",
    "date": "2026-12-12T14:47:00+00:00",
    "state": "posando",
    "place": null,
@@ -890,7 +912,7 @@
    "id": "717f1d0df9b4",
    "title": "Keiko Fujimori felicita a Gadi Eisenkot por asumir como primer ministro de Israel y plantea fortalecer la relación bilateral",
    "excerpt": "",
-   "source": "Expreso",
+   "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQQ1lZUU1zeUx4VUUxc1BBVVlGZGdhOV83WFBhTURsTXFPQW1NcnFrWXB4ODJvMkcxY1lja0tUSnNIRDlpb0NBeHBLRjByZkctNVdMdEJJMmQ4UHJBQzZOUVhIN0ZRR0RtOTlKWDVyenhqNFFxU0FDaE1PN0RoS1RPQXJMZmdDeWZKOW4zcTR3OHJjMFE0V0o0UXdjeGZMdWFvM2FVQUtTNlF2d3kyZFZNa0hzaEhwV2h5QU1ZSUNmTVowX3FiZ3ppSlVVZDNTZTNqNjN2bElJTXN1eWNUYzVETjRKZmZjcWoyMEtoN0FFZDl3U3VuUklMVmIybmlGSndmR2dyQzByLXh0anFKbktsenVla3F1MzhnamJabFpqS3ctbkxB?oc=5",
    "date": "2026-12-12T01:40:10+00:00",
    "state": "posando",
@@ -915,28 +937,6 @@
    "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNckxJMm9rTGdBZUQzd0tfbFJXakFLVXdhU0tqQzRyTFlwZktBNlhTSFFicWNRazlZcFZFVGRQdjJPNWNUT2RpWFJyWkljNE9lR2RtTVlqbHpVMjlWSkZxa21XckQ0WFk1SmlDVFE5anZkdERVVlZhMkE4dnVoQ0Z3LXdJeC1KVHpISzlwYzZJNXBiOUw0Z2wxY1VnU0t4OFd5NWkybGU5WC13TFdXTzJZNHZmMUVSNkJ1VEp1UmQ4VkxoUG9UVnhlSWRiemYzem9wY1ZqT0FuVFRBWlpfSnl0NmtlaWxHM1puVVUxUG9UN0hKM21vRmc?oc=5",
    "date": "2026-12-11T23:35:46+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8b07a06ac13e",
-   "title": "Joven chiclayana egresa como alférez y recibe la espada de honor de manos de la presidenta Fujimori",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSGFhbmFKZzd0SVFrQXREdE14eGtONGhiNlNrOXF0QjhSNEdvSTB0TzhxbVBvMlpQX1JmY3djQXZ0bFZBclJWSFZJdTdHdVBuZFltS1FreFNaYXBwOGlfcVR6RlBoWkpWWDltY2E3OXRqRFhON09CQlZtVFg0aTVyZVBOdThmZEFUby1WMHJtZEhjOUR2VDcwOEpUUWpXT1ZuOEt0UktGY3ZLb0pmRF85Nk5jMXByeXNsaUtMSUpCeGJGQ1FtN3hiY3pDd2xsRGZt?oc=5",
-   "date": "2026-12-11T23:22:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "09191b868160",
-   "title": "Keiko Fujimori saluda investidura de Gadi Eisenkot como primer ministro del Estado de Israel",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUtCYUhrQ0NsWXRiNW1HTzZLaVJFN0ZQV3lySXJzRlNEX0dZTkhLdXJLRUIzcTZRYkJzb0U2T3YxTTFJLU5nU0ZhU3M5SlNNa2lKUDZhdlVWTlVLem5XY1UzemdGVjRZdUkyLXRqcHp1a2IxeEF3N3prXzlqQ3lUMDBHOTVfb1lyWUZ1YmdWcWc?oc=5",
-   "date": "2026-12-11T23:19:24+00:00",
    "state": "posando",
    "place": null,
    "next": null
