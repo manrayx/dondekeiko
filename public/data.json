@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T02:50:25.761772+00:00",
+ "generated_at": "2026-12-13T03:11:26.458555+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -282,23 +282,6 @@
    "next": null
   },
   {
-   "id": "6e79ea4d3cff",
-   "title": "Keiko Fujimori llega a Juliaca entre protestas por víctimas de 2023",
-   "excerpt": "",
-   "source": "DIARIO VIRAL",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQmN5bDNjUDJja1Z2Ui1Mc0pNS1gxeEFwLW81VGdxWWNka2x2bVNyYjhDX3NOamFiTXJweVFiMmpoV0hiTERSd25PX2Q1dFZDQnotOTlHbzZIT2lUOS12SmFGUHBpRkxUQTVTY0tPdVlIa0RkYnNTcFVNbXFCcUVVZWFzTUNqSVBmV3BxRFpCZVI0NkJLUWxzY05rRElld2pkZmlXRTVlci10YmlsbVE?oc=5",
-   "date": "2026-12-13T01:27:58+00:00",
-   "state": "triste",
-   "place": {
-    "name": "Juliaca",
-    "lat": -15.5,
-    "lng": -70.133,
-    "abroad": false,
-    "city": "Juliaca"
-   },
-   "next": null
-  },
-  {
    "id": "7a4c926d5568",
    "title": "Puno: familiares de las víctimas en movilizaciones de 2022 y 2023 protestan ante la llegada de Keiko Fujimori a Juliaca",
    "excerpt": "",
@@ -318,6 +301,23 @@
    "date": "2026-12-13T00:17:00+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "6e79ea4d3cff",
+   "title": "Keiko Fujimori llega a Juliaca entre protestas por víctimas de 2023",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYXNkUGhEdF9XVEFFdzBmNkdNcXo0UDI5aHpFSjAzQUxENVQ0T2xwSlhFempqUWc1em9OQWUteE5YY291a2h5Uk1idjV1Z1A0VUxib1NjdHh0NkhIaGVRTVpxeXYyWUM3SGRMT01FRXNTdW9rMGdmQWR5emxMZUFlU0pvaTFDZzBZVmJsZW03b3VDb01TSVJobzRuV1ZlQUt3Rmc?oc=5",
+   "date": "2026-12-12T23:16:21+00:00",
+   "state": "triste",
+   "place": {
+    "name": "Juliaca",
+    "lat": -15.5,
+    "lng": -70.133,
+    "abroad": false,
+    "city": "Juliaca"
+   },
    "next": null
   },
   {
