@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:03:52.764712+00:00",
+ "generated_at": "2026-12-13T22:25:37.343228+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -110,9 +110,9 @@
   "transmitiendo": 0,
   "entrevista": 0,
   "celebrando": 0,
-  "molesta": 1,
+  "molesta": 2,
   "triste": 5,
-  "posando": 54
+  "posando": 53
  },
  "total_7d": 60,
  "silence": {
@@ -222,6 +222,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ec5e2dc4ae01",
+   "title": "Presidenta Keiko Fujimori realizó cambios de altos mandos de las Fuerzas Armadas",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOTQySTBVYVZ6S24wM0ZVNU9MWEZlZ01VeHBLWC1SVmVVdEt2clg3ZTAwVUFPaHVQX2RnZVNnbHJoWUJfczFHcDZiTTVOZVNSOVQ5S25UV2h1ZXBQM1dCVnRQVjdsZUxQaEdncEdnQ2lORkRlQkxPeW9EUzU5Q2NHM0pvX3p3dkdicXQxUldFQ3lsVHo4SzlXTDZjdVd1V1pGNmhBTjJHMUxES2djemJuUFNwdEtmcGJX?oc=5",
+   "date": "2026-12-13T22:03:43+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "a64e06d13b4c",
    "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
    "excerpt": "Keiko, con más ganas que el gabinete, respaldó denodadamente a su canciller Carlos Espá. Este se salvó de la censura gracias al calculado ausentismo de algunos diputados de la oposición.",
@@ -288,6 +299,17 @@
    "next": null
   },
   {
+   "id": "147d97b03de0",
+   "title": "Keiko Fujimori pierde 24 puntos de aprobación en Perú",
+   "excerpt": "",
+   "source": "La Radio del Sur",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdENQMFdZQUtKaHpUOGp2NUVIRFdvc1dXeW1fWENOYVBRWlFaNW56eVZVemk4YjNkSkVyUC1ocV9Xckh4cDVUTXZLYlZlNEFJbDB5TlRfSTNpMDJMQnM5QXlNQm4yQXZub1pCSFZHZXFNbmViMkJIMUtNVFZOS2ZUMUNiM2Z0a0ZUMjZqUWFLdzU?oc=5",
+   "date": "2026-12-13T20:15:58+00:00",
+   "state": "molesta",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "1cd21c244f9c",
    "title": "Keiko Fujimori cierra el año 2026 con 37% de aprobación",
    "excerpt": "",
@@ -316,6 +338,17 @@
    "source": "Gestión",
    "url": "https://gestion.pe/peru/politica/gobierno-designa-al-nuevo-jefe-del-comando-conjunto-de-las-ffaa-quien-es-noticia/",
    "date": "2026-12-13T20:00:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "d04b91ba5da1",
+   "title": "Keiko Fujimori nombra al Gral. Oswaldo Calle jefe del Comando Conjunto y al Gral. Julio Castañeda comandante general del Ejército",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUUQ2ZGRkQVhVQ2tJVG9JNi1Ya2w2UVhCcjAya3RUb012NEdWcVFCbDNVLU1ZV3FWSDBfcHV6YThZMEQ0cHJPRG1sNmVHY044MjVHNHh5VG1WZlFtZEd5TjVZdktnejZzd25qLVNOZTZ6NW9TOXNfbjZjWGlvbDZQTUk3aW5vN0FrUXVETHRpSXpsY3hVOU5VRldpSldpY05TdE1lZnlkRFhBRTZqQzNVNHFvdnjSAcgBQVVfeXFMTmZJWnlyVFRneElEVFRiSDZGdFp3V3dBYzFlaWkxQnllR1BTbDE3VUptNnlpdXU4OS1jVFBnSHhhaTQ3emhibXJKSDdwX19XbWFBTVhMd1NnQ0l1bXpmVmpwS21QNVBvWnk0VUdKTmUwVWc5MDI4dWozM3JUdmlIM2N3RUN5dWw5dTVHRkhJLXFFeTVKZGVRWlQyTzFMUi1ZWGw3UzFUZVhuVW1ORkNiWGR5QTM3REhoTmZEZUp5TDdOb05YZzBCSnI?oc=5",
+   "date": "2026-12-13T19:41:40+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -904,39 +937,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSTBrRjkySzlEMXU0bTVLdWFiTjhkZktpR2RGUzlFbXdMRmN0dk9nVHBjOXIzTDJFOGU1b2FxcVNXTEVnREdCOHV6UkgydlAzeWlaeHlYSGJyUXJ5UHNIVWFSTDd3TV9ZclMzcklJdXpiSjJYWk9MU1J5Zjd0Ym14LXI2aW43MjBxU2djOVduYzNfNWt3UE5VSUVXQnFTblRyOFd6U0N0Rlc1dllZeFMtTWVCQjlsaThN?oc=5",
    "date": "2026-12-12T03:07:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "90dfb5b5c34e",
-   "title": "Presidenta Fujimori saluda designación de Gadi Eisenkot como primer ministro del Estado de Israel",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLXA5QnJ4NjdvU09ycEtOZktQWEJzRVoxSjByNmJ6RXkyTmwzVXBvZUVpTEZ4MDV4Qmsxa2t5S1M1YURRQ3BtUEVEcmZJSHhqb0d2ZmhjX2s3aTFoNDRiWlN0NHFMWHR3RERJUlJsMkFfb2VxRlVsbDF2LTBycTIzVzM4cmN1Y2dtZGw3RjBqbFhHcVB4S1dBZ1lTNWNJMWU4bkdENFFDckdoZllBcW1vdG55U3hYRllrSnpIMGxId3VBLVJfN1ZTRURUUkI2QQ?oc=5",
-   "date": "2026-12-12T02:36:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "717f1d0df9b4",
-   "title": "Keiko Fujimori felicita a Gadi Eisenkot por asumir como primer ministro de Israel y plantea fortalecer la relación bilateral",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQQ1lZUU1zeUx4VUUxc1BBVVlGZGdhOV83WFBhTURsTXFPQW1NcnFrWXB4ODJvMkcxY1lja0tUSnNIRDlpb0NBeHBLRjByZkctNVdMdEJJMmQ4UHJBQzZOUVhIN0ZRR0RtOTlKWDVyenhqNFFxU0FDaE1PN0RoS1RPQXJMZmdDeWZKOW4zcTR3OHJjMFE0V0o0UXdjeGZMdWFvM2FVQUtTNlF2d3kyZFZNa0hzaEhwV2h5QU1ZSUNmTVowX3FiZ3ppSlVVZDNTZTNqNjN2bElJTXN1eWNUYzVETjRKZmZjcWoyMEtoN0FFZDl3U3VuUklMVmIybmlGSndmR2dyQzByLXh0anFKbktsenVla3F1MzhnamJabFpqS3ctbkxB?oc=5",
-   "date": "2026-12-12T01:40:10+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "49284b5f6f65",
-   "title": "PRESIDENTA KEIKO FUJIMORI ANUNCIA ADQUISICIÓN DE 24 AVIONES F-16 BLOCK 70 PARA MODERNIZAR LA FUERZA AÉREA DEL PERÚ",
-   "excerpt": "",
-   "source": "RCR Peru",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU2RxTmlzSnBWVnR1VVhudGdVQ3QycjV6MzRJeFFVdXRfRV9jMndsQTY3S05aMVlPZnFZZU1IQzZ0SkJmenN3aDNCalJ6RGY4LVhPempydDJ4LUVxYmdOUFRxbzBPbnp1Xzl1NzJDTUJhUU9YeFYzcndrb1V1a0JqREZMZzM2WGp3b3dSY3BaWWdWa1pNZXVvRWVZNWhnenhhT2ZLNWZSSkFCTUZxXzJCalBubW5PT2ZKUFNsMHdlaHRRb0RIWnVpalZWV3VBcEsteUdJNnRn?oc=5",
-   "date": "2026-12-12T00:20:20+00:00",
    "state": "posando",
    "place": null,
    "next": null
