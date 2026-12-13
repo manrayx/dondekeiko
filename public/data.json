@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:11:26.458555+00:00",
+ "generated_at": "2026-12-13T03:33:02.198345+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -260,6 +260,17 @@
    "source": "El Peruano",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVk04OW9zNERDYy0yNnljdUJxQjgzSjlRZVROc3ZsLWd0QUxQWVdKS19YSFNtSFVqOXVac090c0k4SzBzX2I0QWJOcFdlb2Z5S0J5dE1CdUtma2U4c21oeDhYd19TSVFOdWdWbG5SYU1PeHpvV1F3ZkpuWjZKRXZIeG03eDE0cS1WeHQ4WWpTaVBDemNBX1NBRGFZMmtOSng4TzBiYi01amRRblhIWFlZRm1nME90dUl6SjhvdENzOVNWNzlBMERqSzVFa0dTRWs?oc=5",
    "date": "2026-12-13T02:27:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "0001d8519b18",
+   "title": "Presidenta Fujimori lidera IV Etapa del Proyecto Integral de Agua y Alcantarillado de Juliaca",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3hiMVh2SWJBaGxvbGkzS3h4VmhxaWxTSUlXMERibTlHMDdEYjV0N08zeGtBRVY4NlN6ZS1xSDRLaGEzbEU4RUJtOW1WWVRCclppXzN0NjQzd1V5eVpKR2Z4aGVvTHpPTVc4SVA3SnhGcl9lc3pGLTZycXhsRy1XRDY3dzA1bWlvdUdGcjJsTnZCWTRaSTY0aV9UQ1FRVzN2bWs2eFFURGRRd3lnUTlkNg?oc=5",
+   "date": "2026-12-13T01:53:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -622,17 +633,6 @@
    "source": "AP Noticias",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmY5TTJyVWg5bjg5bFZEUUlHMFlQQm1FVmp5WHQ0dW9NWVdWNjhldzdDUng2RGNBeklSLVVadG5ldmxseXM1azJSMkJxQzc4blpPdUF6TWRwUzl0TzdLVzBYXzNuRTJzaE0tOWFFSlNoYTJHdU9zQ08zcmhoVnU2a0Y1LXlSRmhUN2MxNEp1U3ZRNXcxMGVhMTVYN05OMlNRLWtlM0E1SHAzSWNSMWhfSjJUbDh1M1dKdHFUMmRrZkhpVmNZRDRjX1RPSFhLQUFpSktHemh6OUJRZw?oc=5",
    "date": "2026-12-12T14:47:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0001d8519b18",
-   "title": "Presidenta Fujimori lidera IV Etapa del Proyecto Integral de Agua y Alcantarillado de Juliaca",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3hiMVh2SWJBaGxvbGkzS3h4VmhxaWxTSUlXMERibTlHMDdEYjV0N08zeGtBRVY4NlN6ZS1xSDRLaGEzbEU4RUJtOW1WWVRCclppXzN0NjQzd1V5eVpKR2Z4aGVvTHpPTVc4SVA3SnhGcl9lc3pGLTZycXhsRy1XRDY3dzA1bWlvdUdGcjJsTnZCWTRaSTY0aV9UQ1FRVzN2bWs2eFFURGRRd3lnUTlkNg?oc=5",
-   "date": "2026-12-12T14:39:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
