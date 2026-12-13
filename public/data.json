@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:46:02.206512+00:00",
+ "generated_at": "2026-12-13T18:06:58.742392+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -327,23 +327,6 @@
    "next": null
   },
   {
-   "id": "6e79ea4d3cff",
-   "title": "Keiko Fujimori llega a Juliaca entre protestas por víctimas de 2023",
-   "excerpt": "",
-   "source": "DIARIO VIRAL",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1IzZjZqVnpWc3F6MndmMzZ0a3NIdGxacHpGVVV4OG1HVHZxQnNPaE8xYS1SQnZGb3hzMnJORU5nYmY3S2FvN0JUbHhlX1NzU0I0MzBJc3d4TUlGalFTNEJkOWR1VVdnYzBvakxYbG9TV3JWNW9NTXM3NEhrQnJQalZmVnl5aExPOHdxUnJ6TzQyNzJacTRIb3FESXpSREtKZllTV1FKRlhxbEky?oc=5",
-   "date": "2026-12-13T03:50:17+00:00",
-   "state": "triste",
-   "place": {
-    "name": "Juliaca",
-    "lat": -15.5,
-    "lng": -70.133,
-    "abroad": false,
-    "city": "Juliaca"
-   },
-   "next": null
-  },
-  {
    "id": "43e3d3bd635e",
    "title": "Asesor de Keiko Fujimori hablaba en secreto con Fernando Cerimedo",
    "excerpt": "Confirmación. El amigo y consejero de la presidenta, el español Román Cendoya, fue grabado cuando coordinaba con el operador argentino Fernando Cerimedo poco después de la segunda vuelta. También participa…",
@@ -422,6 +405,23 @@
    "source": "Diario EP",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm9DVWV0VmtvU3hpRXhPMTVaQUMtMlVtUkZjUmN3dml6ck5HeVI0eHR1LUEwVjY5cmY3RGVFcURoZ2NNUUdVTjFoZWplcmJaZllOYWhjRFJHN3NRc0R6ek85LXhGLXlra2lwbVU2TWR1d21FUFVhU0NIOXNQYnIyYk52Zl9kN3FXWm8xTWg3V3hDWnhWOUFCT0hSd0c?oc=5",
    "date": "2026-12-12T23:25:33+00:00",
+   "state": "triste",
+   "place": {
+    "name": "Juliaca",
+    "lat": -15.5,
+    "lng": -70.133,
+    "abroad": false,
+    "city": "Juliaca"
+   },
+   "next": null
+  },
+  {
+   "id": "6e79ea4d3cff",
+   "title": "Keiko Fujimori llega a Juliaca entre protestas por víctimas de 2023",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYXNkUGhEdF9XVEFFdzBmNkdNcXo0UDI5aHpFSjAzQUxENVQ0T2xwSlhFempqUWc1em9OQWUteE5YY291a2h5Uk1idjV1Z1A0VUxib1NjdHh0NkhIaGVRTVpxeXYyWUM3SGRMT01FRXNTdW9rMGdmQWR5emxMZUFlU0pvaTFDZzBZVmJsZW03b3VDb01TSVJobzRuV1ZlQUt3Rmc?oc=5",
+   "date": "2026-12-12T23:16:21+00:00",
    "state": "triste",
    "place": {
     "name": "Juliaca",
