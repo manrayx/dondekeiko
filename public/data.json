@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:37:03.320399+00:00",
+ "generated_at": "2026-12-13T04:58:35.694908+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Juliaca"
   },
   "source": "DIARIO VIRAL",
-  "date": "2026-12-13T03:26:03+00:00"
+  "date": "2026-12-13T03:50:17+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -265,23 +265,12 @@
    "next": null
   },
   {
-   "id": "43e3d3bd635e",
-   "title": "Asesor de Keiko Fujimori hablaba en secreto con Fernando Cerimedo",
-   "excerpt": "Confirmación. El amigo y consejero de la presidenta, el español Román Cendoya, fue grabado cuando coordinaba con el operador argentino Fernando Cerimedo poco después de la segunda vuelta. También participa…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/12/asesor-de-keiko-fujimori-hablaba-en-secreto-con-fernando-cerimedo-roman-cendoya-fuerza-popular-hnews-443976",
-   "date": "2026-12-13T03:40:09+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "6e79ea4d3cff",
    "title": "Keiko Fujimori llega a Juliaca entre protestas por víctimas de 2023",
    "excerpt": "",
    "source": "DIARIO VIRAL",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQjAxOWs0RG9tbmxzOVlVc2dvQkhONHNRdzFNX21RWG91QnhYN0N6bE9WNVNZNE84M2JYcHFNNG4yZnpNQ1E2TVcxQ0FLQm5FNXFKWUlYQ1NNbkJVUXpReDJkM1lBM21CZndmTUg4Y3E2OVBtdlk4WHp3Zi0wRG4xallncVZfUU1QMlZGdWVfQWZxTUVBeF96SGVia1ZOOVBOSGJkUHk4bVhvdmhIbVE?oc=5",
-   "date": "2026-12-13T03:26:03+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1IzZjZqVnpWc3F6MndmMzZ0a3NIdGxacHpGVVV4OG1HVHZxQnNPaE8xYS1SQnZGb3hzMnJORU5nYmY3S2FvN0JUbHhlX1NzU0I0MzBJc3d4TUlGalFTNEJkOWR1VVdnYzBvakxYbG9TV3JWNW9NTXM3NEhrQnJQalZmVnl5aExPOHdxUnJ6TzQyNzJacTRIb3FESXpSREtKZllTV1FKRlhxbEky?oc=5",
+   "date": "2026-12-13T03:50:17+00:00",
    "state": "triste",
    "place": {
     "name": "Juliaca",
@@ -290,6 +279,17 @@
     "abroad": false,
     "city": "Juliaca"
    },
+   "next": null
+  },
+  {
+   "id": "43e3d3bd635e",
+   "title": "Asesor de Keiko Fujimori hablaba en secreto con Fernando Cerimedo",
+   "excerpt": "Confirmación. El amigo y consejero de la presidenta, el español Román Cendoya, fue grabado cuando coordinaba con el operador argentino Fernando Cerimedo poco después de la segunda vuelta. También participa…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/12/asesor-de-keiko-fujimori-hablaba-en-secreto-con-fernando-cerimedo-roman-cendoya-fuerza-popular-hnews-443976",
+   "date": "2026-12-13T03:40:09+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
