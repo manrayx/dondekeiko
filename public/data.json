@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:20:27.370599+00:00",
+ "generated_at": "2026-12-13T21:42:01.290845+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -110,9 +110,9 @@
   "transmitiendo": 0,
   "entrevista": 0,
   "celebrando": 0,
-  "molesta": 0,
+  "molesta": 1,
   "triste": 5,
-  "posando": 55
+  "posando": 54
  },
  "total_7d": 60,
  "silence": {
@@ -221,6 +221,17 @@
  "agenda_minutes_7d": 485,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "2f10baf8959d",
+   "title": "Keiko Fujimori pierde 23 puntos de apoyo en cuatro meses y afronta 2027 con el rechazo del 55% de los peruanos",
+   "excerpt": "",
+   "source": "América Económica",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOEM2cnJMSHdxRkxqUGdQUTZGNm0yTjR1YzNqRGFkQ0lJVDBXNkZROTU1WHY4SlVObXpCMFJxTHF1OHRvZ3hNZWw5aGcxaG82TWZZSEdyM3d1NVlLSEEtRDhSV3p6c3pSUHBfNHBPaTdOZ2RseTJRT1FfX2hkVGhzYkVsR2dlYkIyaDI3dUxadFZTNVJHT05SZWswZ0s1NHc2TTJiUUtEZUdMWlJYa3BYLVNmQW81U1FrRzdqZXhjLTVNdE1kOUlKNUhMUV9CRWlHWUlFOG1fTGp3czN1bmZ0OTJSZmJQUnVyZHpSLdIB8gFBVV95cUxQMGpjejBwLWhuNko1S0hOUUY1RHdrUWxGelE3SXV2dnZ2M3JzTEpadnpzdXdaTjNSX2VieXRPNzBycldabjAyQlBkcFJSVnllZ2ZZNjdTRERNYU1xLTJsMTZ3bEduRmxYdlVURlZjWDFiMW8zWTYtZTRJUGlTMGlfMmVadTI0bHRybnhsdnhMaGhsSFR0NW9TSVNheHo5VFhwWVYxd29BSmNqZnN1VC1NMnZERE1MTFFkOXpmLTFtY3VLM1JXbFV3ak5jM2RWMG0yVGp6LWxCRjB3TVMtRG1JUkU2Mmk3ZlNqQ2YxdDBsSEdMQQ?oc=5",
+   "date": "2026-12-13T21:28:44+00:00",
+   "state": "molesta",
+   "place": null,
+   "next": null
+  },
   {
    "id": "e10d9e5e1865",
    "title": "Keiko Fujimori nombró a Oswaldo Calle Talledo como nuevo jefe del Comando Conjunto de las Fuerzas Armadas",
@@ -335,7 +346,7 @@
    "id": "5ce2e7c370bc",
    "title": "Keiko Fujimori cierra el 2026 con 37 % de aprobación y 55 % de rechazo, según Datum",
    "excerpt": "",
-   "source": "Expreso",
+   "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNY3hHcmVOS25mdFdfMUdYWmtLZUgxWDlxVTBtRWZmdDNObTVmcTRqemNsc2ZrMnA2cnhMdjRyQU5GWmF5YnE0T3RWblZTMHBzVXNSa0xzOGFIdkk4bU41S091d3drSDNqOVhoZm5lMDJpeXVPdWgwNWEwMkhOSUdXb3piYVJ0ZFB6TThxVFJTcDRvUHZieXpqc3FxM2NqUktiZHFOaWlndFBTeThkM2tNcjkxNDJWRXcxZDlmU1lBanYwc2Y5Z0JHWUdGOUgwZGhjOUNBT0xhbWYwOXpMZFNYMWw5RDgtdmNkeHZFRE15UFl3SmN2d3FZY2h0aw?oc=5",
    "date": "2026-12-13T16:09:41+00:00",
    "state": "posando",
@@ -926,17 +937,6 @@
    "source": "RCR Peru",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU2RxTmlzSnBWVnR1VVhudGdVQ3QycjV6MzRJeFFVdXRfRV9jMndsQTY3S05aMVlPZnFZZU1IQzZ0SkJmenN3aDNCalJ6RGY4LVhPempydDJ4LUVxYmdOUFRxbzBPbnp1Xzl1NzJDTUJhUU9YeFYzcndrb1V1a0JqREZMZzM2WGp3b3dSY3BaWWdWa1pNZXVvRWVZNWhnenhhT2ZLNWZSSkFCTUZxXzJCalBubW5PT2ZKUFNsMHdlaHRRb0RIWnVpalZWV3VBcEsteUdJNnRn?oc=5",
    "date": "2026-12-12T00:20:20+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3b1d54e7bc81",
-   "title": "Keiko Fujimori encabeza Consejo de Ministros: Gabinete evalúa medidas frente al fenómeno El Niño",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNckxJMm9rTGdBZUQzd0tfbFJXakFLVXdhU0tqQzRyTFlwZktBNlhTSFFicWNRazlZcFZFVGRQdjJPNWNUT2RpWFJyWkljNE9lR2RtTVlqbHpVMjlWSkZxa21XckQ0WFk1SmlDVFE5anZkdERVVlZhMkE4dnVoQ0Z3LXdJeC1KVHpISzlwYzZJNXBiOUw0Z2wxY1VnU0t4OFd5NWkybGU5WC13TFdXTzJZNHZmMUVSNkJ1VEp1UmQ4VkxoUG9UVnhlSWRiemYzem9wY1ZqT0FuVFRBWlpfSnl0NmtlaWxHM1puVVUxUG9UN0hKM21vRmc?oc=5",
-   "date": "2026-12-11T23:35:46+00:00",
    "state": "posando",
    "place": null,
    "next": null
