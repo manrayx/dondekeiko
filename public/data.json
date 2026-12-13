@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T05:41:14.487941+00:00",
+ "generated_at": "2026-12-13T06:02:57.897791+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Juliaca"
   },
   "source": "DIARIO VIRAL",
-  "date": "2026-12-13T03:24:47+00:00"
+  "date": "2026-12-13T03:50:17+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -233,23 +233,12 @@
    "next": null
   },
   {
-   "id": "43e3d3bd635e",
-   "title": "Asesor de Keiko Fujimori hablaba en secreto con Fernando Cerimedo",
-   "excerpt": "Confirmación. El amigo y consejero de la presidenta, el español Román Cendoya, fue grabado cuando coordinaba con el operador argentino Fernando Cerimedo poco después de la segunda vuelta. También participa…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/12/asesor-de-keiko-fujimori-hablaba-en-secreto-con-fernando-cerimedo-roman-cendoya-fuerza-popular-hnews-443976",
-   "date": "2026-12-13T03:40:09+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "6e79ea4d3cff",
    "title": "Keiko Fujimori llega a Juliaca entre protestas por víctimas de 2023",
    "excerpt": "",
    "source": "DIARIO VIRAL",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObllIVllqTER4NHJ0eDU3TTdPYndLTHBhSEZJdlNlSUZzRk1UUG4xbS1nRE5mZTdMQU9CbFY5UXlqRW5ETFk1N1lFQTV4VmxnQlBVeGdrOXhUVUt3S2FKbWpMb292dnN3UjJfLUpXUDl3V0gtZjRMYkJnT3pQQXIxd3FLWkROV0FBR19LUXpueFEyU1FoZ2lUZ281OUJ5ZW9mcjZYUXZWWFk?oc=5",
-   "date": "2026-12-13T03:24:47+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1IzZjZqVnpWc3F6MndmMzZ0a3NIdGxacHpGVVV4OG1HVHZxQnNPaE8xYS1SQnZGb3hzMnJORU5nYmY3S2FvN0JUbHhlX1NzU0I0MzBJc3d4TUlGalFTNEJkOWR1VVdnYzBvakxYbG9TV3JWNW9NTXM3NEhrQnJQalZmVnl5aExPOHdxUnJ6TzQyNzJacTRIb3FESXpSREtKZllTV1FKRlhxbEky?oc=5",
+   "date": "2026-12-13T03:50:17+00:00",
    "state": "triste",
    "place": {
     "name": "Juliaca",
@@ -258,6 +247,17 @@
     "abroad": false,
     "city": "Juliaca"
    },
+   "next": null
+  },
+  {
+   "id": "43e3d3bd635e",
+   "title": "Asesor de Keiko Fujimori hablaba en secreto con Fernando Cerimedo",
+   "excerpt": "Confirmación. El amigo y consejero de la presidenta, el español Román Cendoya, fue grabado cuando coordinaba con el operador argentino Fernando Cerimedo poco después de la segunda vuelta. También participa…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/12/asesor-de-keiko-fujimori-hablaba-en-secreto-con-fernando-cerimedo-roman-cendoya-fuerza-popular-hnews-443976",
+   "date": "2026-12-13T03:40:09+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -277,6 +277,17 @@
    "excerpt": "",
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3hiMVh2SWJBaGxvbGkzS3h4VmhxaWxTSUlXMERibTlHMDdEYjV0N08zeGtBRVY4NlN6ZS1xSDRLaGEzbEU4RUJtOW1WWVRCclppXzN0NjQzd1V5eVpKR2Z4aGVvTHpPTVc4SVA3SnhGcl9lc3pGLTZycXhsRy1XRDY3dzA1bWlvdUdGcjJsTnZCWTRaSTY0aV9UQ1FRVzN2bWs2eFFURGRRd3lnUTlkNg?oc=5",
+   "date": "2026-12-13T01:53:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "5c17c57a16da",
+   "title": "Presidenta Keiko Fujimori: “No hay diferencias políticas para obras importantes”",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmtSeWZEWl9IdS1pWURpRnNxcnVXMnhMOXdoMzlMQ003WF9zOFVBZm84aXRnVzF0S0ZxRkptM1Q3dC1BWnZidzY1X3ZlaU10LUlrU293cktMelc5YXBzR2JYMWUxLVQtYW5VeC1yRVlPcWtreU5KQWtKTEVjN2hUX01QYXR3NXhCcmx4TU1LaXlDLXFjX085UzZSanVYVkJWSjJSN0RpcGdvMmdpLXNxdEdzcHN1S2tuanhCZ3ln?oc=5",
    "date": "2026-12-13T01:53:00+00:00",
    "state": "posando",
    "place": null,
@@ -306,17 +317,6 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVXljVkEzUDQ1dzE0QWZDbFFEOW9vMmJUNDQ0Mm9Demp1UVZGLUhWX01MSGRYNmlueFpMUF93UE5FeExXX3JBSTg4d3B1M0gzZVlDcGVxVDI0OE16dzlSTVpUb3lFUUx6b041NzJRZkZmMnNOX0NnZ01pdlJja0h6LXY2c0FSQ1l5c1JiWW9xUElrR3BMWUszcnpra3JkRGgzbUhseWtpa0ZPNHAzeWhNVzFQTVZQdjlRYmNQeXlDOGZ4bzhqWHVIVUU1OVlaSmNXMDdveHZ4a0RWUV9rRkhsR1NlOXR2Z3FQVUNsc2pycnQ?oc=5",
    "date": "2026-12-13T01:00:42+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "5c17c57a16da",
-   "title": "Presidenta Keiko Fujimori: “No hay diferencias políticas para obras importantes”",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmtSeWZEWl9IdS1pWURpRnNxcnVXMnhMOXdoMzlMQ003WF9zOFVBZm84aXRnVzF0S0ZxRkptM1Q3dC1BWnZidzY1X3ZlaU10LUlrU293cktMelc5YXBzR2JYMWUxLVQtYW5VeC1yRVlPcWtreU5KQWtKTEVjN2hUX01QYXR3NXhCcmx4TU1LaXlDLXFjX085UzZSanVYVkJWSjJSN0RpcGdvMmdpLXNxdEdzcHN1S2tuanhCZ3ln?oc=5",
-   "date": "2026-12-13T00:17:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
