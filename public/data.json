@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:24:40.163180+00:00",
+ "generated_at": "2026-12-13T17:46:02.206512+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -221,6 +221,17 @@
  "agenda_minutes_7d": 485,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-13T17:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "d23cf789be9c",
    "title": "Nuevo audio revela que asesor de Keiko Fujimori coordinaba en secreto con Fernando Cerimedo",
@@ -932,17 +943,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdWJoaXZIeHJuTXh6akFhQmIyTXFUSHdHUzZES0ZHUEx4aWRYZEEwWDJBSFE3YzVuS2VzMnBKdmsyZFJuQnptSHk2X0hDVnZsd3ByeDR6VjdUTXZ4Vi1ocENzWmxhcmNqaF9EbXBqbFQ2QS1yUWFJUDVpQlk4d0JZUWhXVDJLQ0pPMVVRMkhDVzJndlM5UXJqNzU0dXRtak9XN3I4MW5VaGVqdy15ZkRKOFNqQjROcHh4LThwQVlpeFpwSXctNmVtZNIB3AFBVV95cUxQTk1GMENBWExvUklPZjQ5QmowOF9OMWVFUXI0NzBEdW1kelRaUGdqSWtiUzN2aVhGNEc0SEZqZ1R5Ry1OSlUyOWxkVGl4NTB1QXRQQUxNUGlra0l3RWViQmdCT0tBVXNJMVdvdVZGOV9Hd2hDMVNvcWV5alo0N1VNaFI4WTB5eU9GZ0M3My1sYXhBclQwcHJyOEswSG1lZFp3Sndpa1JyVVM1WTBnc2NXVm9EOUFOdHByWS13SFROU2ItbUxibVlaRG0zTDB4eWlKbEdXVGI5TWQ2eG9r?oc=5",
    "date": "2026-12-11T20:45:20+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f0d20f3b635a",
-   "title": "Keiko Fujimori: “Frente a este meganiño, el Perú necesita una mega respuesta”",
-   "excerpt": "",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/actualidad/keiko-fujimori-frente-a-este-meganino-el-peru-necesita-una-mega-respuesta-ultimas-noticia/",
-   "date": "2026-12-11T20:14:21+00:00",
    "state": "posando",
    "place": null,
    "next": null
