@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:39:48.789960+00:00",
+ "generated_at": "2026-12-14T22:01:25.606864+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Palacio de Gobierno",
+   "name": "Congreso",
    "city": null,
-   "lat": -12.04491,
-   "lng": -77.0298,
+   "lat": -12.04814,
+   "lng": -77.02636,
    "abroad": false
   },
-  "source": "DIARIO VIRAL",
-  "date": "2026-12-14T17:15:58+00:00"
+  "source": "La República",
+  "date": "2026-12-14T21:57:19+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -286,6 +286,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "e46e1badeb18",
+   "title": "Gobierno de Keiko Fujimori tiene mayor control de la Cámara de Diputados",
+   "excerpt": "Expertos analizan que el Gobierno de Fujimori tiene un mayor control en el Congreso debido a la división de la oposición al momento de votar la censura del canciller. Desde…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/14/gobierno-de-keiko-fujimori-tiene-mayor-control-de-la-camara-de-diputados-hnews-780654",
+   "date": "2026-12-14T21:57:19+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Congreso",
+    "city": null,
+    "lat": -12.04814,
+    "lng": -77.02636,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
+   "id": "7a71697d2537",
+   "title": "Habilitarán paso fronterizo en zona amazónica entre Bolivia y Perú, anuncia: Rodrigo Paz",
+   "excerpt": "Habilitarán paso fronterizo en zona amazónica entre Bolivia y Perú, anuncia: Rodrigo Paz. Presidenta Keiko Fujimori se reunirá con su homólogo boliviano Rodrigo Paz.",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/politica/habilitaran-paso-fronterizo-en-zona-amazonica-entre-bolivia-y-peru-anuncia-rodrigo-paz-noticia/",
+   "date": "2026-12-14T21:41:26+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "457c55176afb",
    "title": "Senadora exige esclarecer proceso electoral tras aparición de audios de Cerimedo sobre triunfo de Keiko Fujimori",
    "excerpt": "La senadora Mirtha Vásquez pide investigar los audios y asegura que en la Cámara de Diputados no hay una oposición verdadera que cuestione al Gobierno.",
@@ -463,6 +491,17 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNamJLaHJSYk03eDUxcWo4SWZfRW1IYnN2bzFIc2w1UFNVOXJqRm1wRXB0UHJyZ3BjTlJ2cEoxRGtOTU9kNEw4bW5LS3EwVTlTQ2Z1SjNkSmJ5aHUxMUlQYXdjcXlJMWtOWTFTLWtWei1naERrNTJvQzVqLTJaeFRjd3BIeWwwSnRJLTJLZVk3NGMtc1hxM3htTDU0dENNSUYxcGRQYk5DTDJ3SDA2cmo3d2hXRGIxLU1SbHczQk5kM0M2eFRKdU5pMm9CU3pSRTVCX0dz0gHnAUFVX3lxTE9PSGVRMzNteEdFTEVZenByT1FwR3poVHd6Y0xiUllqaWcydUtOSWJWUUVkcmVraVdGU01XZHpVa0QzcVpNVVR4OXFQWXpkd2c3bG1GS3oydklvUmxBMEpHQkZIenYwRll6WTJ6VUlQVHE0ZUZ1RnpWVEd1dVo2TDRKZDlDeU96RlJETTUxZFhpQjcyOXJMck90aEVvWGlYLTlwcGFrWHF0emxDSEd0aGV1dlJUMldoZ0hUU0dFQ21mUzhBaXVNbmxxQ0JqbXd1elFhZXZjMXQ1RnBWU21BRnEzYnhaSlBjMA?oc=5",
    "date": "2026-12-14T16:05:50+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "76b8644410f8",
+   "title": "Keiko Fujimori encabezará partida del B.A.P. Carrasco a la Antártida por 94 días",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVWdoTHZOdXdHbkcwTjdYVDBBM1RNRnQzYnpkRUR4UkhmZ21LV0hOVGRqTlhNX3pEVzhCNFVaTC14X2NRdHl2cTF5eTRTeXhwS0FlbGl3YnFxQ0tEeFZPUDdqRm9RazQzanFVazBCQmVsbmluVzhPMmhWQkowMFA0V002Tng3NUJxa2RYbHdvVVBWMHk1VU1lY2g3QnJlbm91UkdOLU5Ub3ZrRzVmWnBOZ0RBc3lRME54ak9JVC12c1psQkVqMFhSWDVveGlNQ0Fzd1Y3WGtfWXlJeDV2cjBRaEthTGk2TTU1cU5vTnc3Wlc3YWZ0OXd2QXBNdjJZLWc?oc=5",
+   "date": "2026-12-14T15:48:23+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -932,45 +971,6 @@
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeHBrM1lXUDhjc2JmdzNjZ0ROM3duaGlDVE5XUzNxcU1TeTNmSXUxLXNVb1dQS0p1TXc5VGxKN2NyZnNOQ0RrcjlLRVVkTmlUX3dESkVFQk1Jd1RBRkdVWm5oWDNPSXZmV19IUGJfWEotRmNacG5IczBWWUJfSkUxRmVPMWJEM0JEWmdrOWZSc3ZiUVU?oc=5",
    "date": "2026-12-13T15:14:24+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "642bd0dc4cfe",
-   "title": "Presidentes Keiko Fujimori y Rodrigo Paz lideran...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdVlHUUM5V0JjVWp0T2kzRTBId0tJQ2wxMHltS0NLd3lGYU4tNzh6NEpyVU15Q1RfcGY1VW9iSkZvbDVlMDc4R2tpbDZQUF96NVRDU3BwdHFSX0VqYklyVW5PcXZtZ3dBc1ZrRlo4Q3VPc2UtTUg0amxnblZvYUdBbVFfMEpYMVlTZmFhcjJKTEp2ZFVUNWZIM2xrOWstYW9vQVlQR05ad1pYYXZGNnJycl8tdGd1NXFOOVNNbFdfYkxweXPSAcgBQVVfeXFMUHRCT3EyNlpIUV8xQ01kSUpESm5qaXdmX3FCaml0c2lRYnM0QU8wRVN6aGF5TWRpdmhBR1B5aGJ3Y2Y1MTAtczltdVVCSk9fSWtHWERYbmpSZlUwZ3JVWkVrbjlTalB5NGFyV0RTcDZ2V2NrNFpval9RRzJrLWV4UkZZLVBSSF82V21ONVpKR083amkyUFBPSFRZYVh3bG1sM2hnV25LX0FJRjFwQnFtd1c0QmlCQUlwSS1JRFdhZk9sODZ0ak9qeE4?oc=5",
-   "date": "2026-12-13T15:08:40+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "65e6bb85c29d",
-   "title": "KEIKO FUJIMORI ANUNCIA OBRAS EN PUNO: «LAS DIFERENCIASA POLÍTICAS NO NOS PUEDEN SEPARAR",
-   "excerpt": "",
-   "source": "Radio y tv Lider",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeEVTNXUwekk5WkpBYVlXaTYyUXpmOW9pdnpvc0hyVE1fUlBXS2RHMzBfT0wwVG1ONEhEdG96ZlVHbmJSUG5oOWV3SHVPVUZwWWliakhNdFM4R3FpOFNLQ3NFR09sY09vN2toa011dXVvam1qOVZHemhLVDVENFZYV3VmUzV0T1lOSmVQZ3dFUUVYODVRM1JTRHRDWVNmb0NoVzlCekgtZmFheVBKbVd3NUwwcXhJbU5UcHBta01uOHc?oc=5",
-   "date": "2026-12-13T15:06:09+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Puno",
-    "lat": -15.84,
-    "lng": -70.022,
-    "abroad": false,
-    "city": "Puno"
-   },
-   "next": null
-  },
-  {
-   "id": "db55e69e58ef",
-   "title": "Presidenta Fujimori: “No hay diferencias políticas para obras importantes”",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdVNJODFjNHd2MG1hb2NhS0VtODl4aHY4d0pLWV9tMjBkRUxfQl9Dd3NNdkFPQlNRZXFkSnpfR0dycmlFcGpPSjVVcXp5ek1wLW9BLWY2MXQ0Rlk5RkYtSHg5UXJFMi00ZmtSVWVTZGlyXy1EQkF4VS10azQ4NXNMTkJlVjE0eGE3UVN3My0wd2dNZDFvNjdoVTgyV0pLUmtVN0VBU180Z2xEa3g3dTFR?oc=5",
-   "date": "2026-12-13T07:10:49+00:00",
    "state": "posando",
    "place": null,
    "next": null
