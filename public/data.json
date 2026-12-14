@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T03:05:09.693915+00:00",
+ "generated_at": "2026-12-14T03:26:29.044426+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Puno",
-   "lat": -15.84,
-   "lng": -70.022,
-   "abroad": false,
-   "city": "Puno"
+   "name": "Palacio de Gobierno",
+   "city": null,
+   "lat": -12.04491,
+   "lng": -77.0298,
+   "abroad": false
   },
-  "source": "Radio y tv Lider",
-  "date": "2026-12-13T15:06:09+00:00"
+  "source": "La República",
+  "date": "2026-12-14T03:12:58+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -222,12 +222,40 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "7d7d2c4f93e0",
+   "title": "Asesor de imagen de Keiko Fujimori trabajó casi tres meses en Palacio sin contrato",
+   "excerpt": "Héctor Flores León, fundador de una empresa que recibió S/2,8 millones de Fuerza Popular, acompañó a la presidenta en actividades oficiales y viajó en cinco comitivas presidenciales antes de obtener…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/13/keiko-fujimori-asesor-de-imagen-de-la-presidenta-trabajo-casi-tres-meses-en-palacio-sin-contrato-hnews-150969",
+   "date": "2026-12-14T03:12:58+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
    "id": "ddb081b9a2fd",
    "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
    "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
    "date": "2026-12-14T02:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ec5e2dc4ae01",
+   "title": "Presidenta Keiko Fujimori realizó cambios de altos mandos de las Fuerzas Armadas",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcHZfZV8wV1F5RS1YQzJCZHJfTEJHS01hV01lM0hXTTIyblFVNUZfNjIwUi1pR2dHTWxpNXcwVXd4elplUzVqQnljVG93dDNNOFBNUkhnQUlCb3ZyWWxaSGFtMVU0ZGJ2RGhTeXVVYUNPYS0yMThpT3RUQVM2aUlCV1paZUgxc2V5M0pEblNDN0dWVmlWQWlsdjRBQmU5ZHFjUzN4cnZTWXY0VnJCeXY2UVlaWFNxVG02YUZkc1BPRU9idUZyZ1VN?oc=5",
+   "date": "2026-12-14T02:00:56+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -272,17 +300,6 @@
    "source": "Gestión",
    "url": "https://gestion.pe/peru/politica/gobierno-designa-al-nuevo-jefe-del-comando-conjunto-de-las-ffaa-quien-es-noticia/",
    "date": "2026-12-13T23:15:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ec5e2dc4ae01",
-   "title": "Presidenta Keiko Fujimori realizó cambios de altos mandos de las Fuerzas Armadas",
-   "excerpt": "",
-   "source": "DIARIO VIRAL",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOTQySTBVYVZ6S24wM0ZVNU9MWEZlZ01VeHBLWC1SVmVVdEt2clg3ZTAwVUFPaHVQX2RnZVNnbHJoWUJfczFHcDZiTTVOZVNSOVQ5S25UV2h1ZXBQM1dCVnRQVjdsZUxQaEdncEdnQ2lORkRlQkxPeW9EUzU5Q2NHM0pvX3p3dkdicXQxUldFQ3lsVHo4SzlXTDZjdVd1V1pGNmhBTjJHMUxES2djemJuUFNwdEtmcGJX?oc=5",
-   "date": "2026-12-13T22:03:43+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -335,9 +352,9 @@
    "id": "e10d9e5e1865",
    "title": "Keiko Fujimori nombró a Oswaldo Calle Talledo como nuevo jefe del Comando Conjunto de las Fuerzas Armadas",
    "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb0txV18zZ0UwOGwtVVhfV3hYWXdHNVkwUU85Vm1uM2ZzQWtiSm05RWllME5NTHlLUDlxQk5IT2F0SS1hV0JtN3NjZlhqRlYzME9WTDVrSy1oNFRteU9KM1pNSlRIY3RyOFEya3RIV1dNTjVqdGhvWHFkbG5FQzFwdVl2S2R0RkNrd0x6MEdzZXFSekdxRjBiTU10YnlZdlJ6SjZGSVlMU0YxSWt1YTRvVGJJTXBkMG9iYnd2cXhhdUxLNm1YVWNXNjVjNzN1TklJMFRkNlRlczlKZkdUcXc?oc=5",
-   "date": "2026-12-13T21:21:57+00:00",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQel9FeXZTSjQ3OUctNmhmLTNvY1hBcUM3cUFIV1FPQ1VXT0NDck9xVUNFTHBuSWZXS3BsQ01JZGNudnNjdFU0WEE1WmRvS05ieFFMbU5iQkNleWZZSkRxQlRBWU41eExfYk9NMFRuak4zTVlRelMzSUNRWThnbUZwUHg1cGlTSFBEU3hVVFlWYlRuaFNzZ0ZyQ2htUUpDMmxMV2pLR2lSR3JLMENhZ3pBODY4ekxoYjB6Y2tFb21SQllieEtsRWlONHljcjV1NU9JNXY5em55czM1UXFsRFpVaUVCdno3MjdoZ0E?oc=5",
+   "date": "2026-12-13T21:10:23+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -644,7 +661,7 @@
    "id": "7a4c926d5568",
    "title": "Puno: familiares de las víctimas en movilizaciones de 2022 y 2023 protestan ante la llegada de Keiko Fujimori a Juliaca",
    "excerpt": "",
-   "source": "RPP Noticias",
+   "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVXljVkEzUDQ1dzE0QWZDbFFEOW9vMmJUNDQ0Mm9Demp1UVZGLUhWX01MSGRYNmlueFpMUF93UE5FeExXX3JBSTg4d3B1M0gzZVlDcGVxVDI0OE16dzlSTVpUb3lFUUx6b041NzJRZkZmMnNOX0NnZ01pdlJja0h6LXY2c0FSQ1l5c1JiWW9xUElrR3BMWUszcnpra3JkRGgzbUhseWtpa0ZPNHAzeWhNVzFQTVZQdjlRYmNQeXlDOGZ4bzhqWHVIVUU1OVlaSmNXMDdveHZ4a0RWUV9rRkhsR1NlOXR2Z3FQVUNsc2pycnQ?oc=5",
    "date": "2026-12-13T01:00:42+00:00",
    "state": "posando",
@@ -926,17 +943,6 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajdDdmVxaXZ6OVA5S1JZdkN0dGhRcWFDMVpHZHJOUTBqNlVYYUZoaVhvMlYzbTJtYnoxa0ZnNXM3SkkzY0JmNDdtUFBwLXozUFJNd29wdDV3RThTVEhRc3pYSFBjaXFaeEZJOXJ5OVlkWEJBUm82dGFnU0xLWC1oYm5WcG5NQnlYTlJpRVVLMUsxZEtpRkFPTWlURQ?oc=5",
    "date": "2026-12-12T16:31:07+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "90de18f46e53",
-   "title": "Keiko Fujimori: “Acá no hay diferencias políticas para esas obras importantes”",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX1Q1ZWlaaXYwTEtHNHJQMXVvOGFoenVlV0RRc0tOR294VE1HNl95U0hwb3I4YmZ1RFE2VE9IdGRqUENDNHhzZEZ3UHVGdWNMNmZkQVZpY2xPWXE1ZmlwVUZsTXd6RzZMeFJzTjYxWWNOWjJQb0RsZU1uSTdlaGZCcG54LXpOVExfR1BXVHRnazlVVkJpcGVLcmtfVFJFZ2pwbjMwNFpNRkpWMDBRWDVTdjJ0c2Y?oc=5",
-   "date": "2026-12-12T16:00:29+00:00",
    "state": "posando",
    "place": null,
    "next": null
