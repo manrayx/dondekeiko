@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:09:37.742686+00:00",
+ "generated_at": "2026-12-14T14:30:58.100105+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -122,6 +122,22 @@
  },
  "agenda": [
   {
+   "start": "2026-12-14T08:40:00-05:00",
+   "end": "2026-12-14T09:13:00-05:00",
+   "minutes": 33,
+   "subject": "Ceremonia de graduación de los alféreces de fragata de la Escuela Naval del Perú.",
+   "lugar": "Escuela Naval del Perú, La Punta, Callao",
+   "state": "posando",
+   "place": {
+    "name": "Escuela Naval del Perú",
+    "full": "Escuela Naval del Perú, La Punta, Callao",
+    "city": "Callao",
+    "lat": -12.07237,
+    "lng": -77.16799,
+    "abroad": false
+   }
+  },
+  {
    "start": "2026-12-12T09:10:00-05:00",
    "end": "2026-12-12T10:37:00-05:00",
    "minutes": 87,
@@ -218,9 +234,31 @@
    }
   }
  ],
- "agenda_minutes_7d": 485,
+ "agenda_minutes_7d": 518,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "f7217439d6cd",
+   "title": "Keiko Fujimori designa a Oswaldo Calle como jefe del Comando Conjunto de las Fuerzas Armadas: ¿cuál es su perfil?",
+   "excerpt": "La presidenta también nombró al general de división Julio Castañeda Zegarra como comandante general del Ejército. Ambos asumirán sus nuevos cargos el 1 de enero de 2027",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/13/keiko-fujimori-designa-a-oswaldo-calle-como-jefe-del-comando-conjunto-de-las-fuerzas-armadas-cual-es-su-perfil/",
+   "date": "2026-12-14T14:21:25+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "8f8f6761e0ea",
+   "title": "Presidenta Fujimori: Aquí está el Gobierno más unido que nunca con sus Fuerzas Armadas",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3hwTE11anNuYnN3VE9jR1o3X21hb2tFeEdvdXljb1V2STFUREZQOFhUSlNTR3c1OEhsQUw0c3B0aF9PMUdubE9UZy11Y1Q4SE90SXR4ODFJdEsybzdwLWVSSGVGbGpEWXhuWkNSQXJieGJ2dUFBWTQ0Nk1YMGZGbXZfVFU3c19WVjVnRXVQMndxTlFFMmtQOVJ0aDZlQ05ic1ZrN2cydjZIRnZDaS1CUkZvWTRTdjA2VUFKaENn?oc=5",
+   "date": "2026-12-14T14:10:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "a6696825a255",
    "title": "Presidenta Keiko Fujimori liderará zarpe del B.A.P. Carrasco hacia la Antártida",
@@ -276,7 +314,7 @@
    "title": "Diputada Dina Hancco exige a presidenta Keiko Fujimori obras para Puno: “Nuestra región está abandonada”",
    "excerpt": "",
    "source": "La Decana Radio Juliaca",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2c0RTQ0S2kwY0VacjluT3JXQVVxZzdpV2IxWUpGRHBkTVFwMlJlRFM0R1lETk9DcVVIaHAxWGI1VzZsSUp6TDRwYXl1VXRyaVhpT3dDNjFyZnhEYjBoMGliVlJjQW4wN0dvMzlwb2h4M3FtSE9BM0Z0RnpKNV9YdndUR3pyU2I5UTZWSlhTMFBmdmNMQk5iS0VYZmdydVdhRldvNmhrTDE1UElTWXh3ZTUtZGJvdUJlb3h5enJBLTR5bXIzZWpIWlNxb1RPYlFxSEk5ZEMyaFZSQ1k?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnNuZjBoR1V5Q09US3NoTktyM2pGZC1KaHphYzFyS2FOVlBIUzA3RFVtWHJ6akNNaXRKc01QQkZ5a29heHhDZF9SYk4yT3NRNFVrTmVURmdBNGpyZ2pWa2JZUWF3U2ExRjlwbl9UZ2wxWk5Sak9uRWR5UGpoX254QkZMRTJYZ3JpVFU5MTBoSDlWaktKM181X0lfeERaRjNSR1NxUXlIMFU2Zk1PeXhHU2syZjJ2bDlTMWdmRFRrb0xrZF9CMzdBTnk0QUVKczJEWVUtNHRKbmJqZlZsOUEySS1zNHk?oc=5",
    "date": "2026-12-14T04:58:00+00:00",
    "state": "posando",
    "place": null,
@@ -477,17 +515,6 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQel9FeXZTSjQ3OUctNmhmLTNvY1hBcUM3cUFIV1FPQ1VXT0NDck9xVUNFTHBuSWZXS3BsQ01JZGNudnNjdFU0WEE1WmRvS05ieFFMbU5iQkNleWZZSkRxQlRBWU41eExfYk9NMFRuak4zTVlRelMzSUNRWThnbUZwUHg1cGlTSFBEU3hVVFlWYlRuaFNzZ0ZyQ2htUUpDMmxMV2pLR2lSR3JLMENhZ3pBODY4ekxoYjB6Y2tFb21SQllieEtsRWlONHljcjV1NU9JNXY5em55czM1UXFsRFpVaUVCdno3MjdoZ0E?oc=5",
    "date": "2026-12-13T21:10:23+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f7217439d6cd",
-   "title": "Keiko Fujimori designa a Oswaldo Calle como jefe del Comando Conjunto de las Fuerzas Armadas: ¿cuál es su perfil?",
-   "excerpt": "La presidenta también nombró al general de división Julio Castañeda Zegarra como comandante general del Ejército. Ambos asumirán sus nuevos cargos el 1 de enero de 2027",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/13/keiko-fujimori-designa-a-oswaldo-calle-como-jefe-del-comando-conjunto-de-las-fuerzas-armadas-cual-es-su-perfil/",
-   "date": "2026-12-13T20:58:40+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -900,7 +927,7 @@
    "id": "b3aecd9249cb",
    "title": "Presidenta Fujimori anuncia crédito del BID de US$10,000 millones para el Perú",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWR1NEgwRXRtV0N5ZWg2WmVIZlUyUXkwRjdidTJqM2xORmhoSzFaNHFnQU04SDBwU0ROeWhCcmIwY2FkTG1WRkRCNlhaRkpQTHN5eVVYb1dVc2N0OUx5R3E5ZjVXa0NiU1ZlelNORFRuT3hKYmYwZHBfS1JEUnFzcmwtYmkzN3hwV2FiV3d1cFRqRTFOcEhMTE9meEs?oc=5",
    "date": "2026-12-12T19:42:49+00:00",
    "state": "posando",
@@ -916,23 +943,6 @@
    "date": "2026-12-12T19:39:09+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "fe17a6ca6e0a",
-   "title": "Keiko Fujimori en Puno: “No hay diferencias políticas para obras importantes”",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWnV3VzhiVkdxd0VXWUZidzh2MkJTYXE5LTJxR2d0X1NSR0VaY05kTHV6d055dmNEczdkM25OTzdOcGRaMHZDY2NjaDBoMVVOM2V1TE14VF9PTFU3eWctLU1EbWtDS0xxWHd6RU1qQXJsdjBlS1FJSC1TRDJqdlBYa2NYQ1JEZU5aVWdWV0tReUhZQ3pvUjMxMDUxMEV5ZXRQcF9YTUJZeEVzVG9QdHMzR040ZHFBaTlQT3pPWWFPU2tmQkRJTmkyTHhIWTlka2pWQzZPZUNqaHlXYzRLTzVkZnduOF9oS21HbzNuZ19BcTlnSHlzVkkzWDN0S1d0UTRqaWtv?oc=5",
-   "date": "2026-12-12T18:40:37+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Puno",
-    "lat": -15.84,
-    "lng": -70.022,
-    "abroad": false,
-    "city": "Puno"
-   },
    "next": null
   }
  ],
@@ -1132,6 +1142,10 @@
    -77.02953
   ],
   "ciudad de juliaca, provincia de san roman, region puno, peru": null,
-  "ciudad de juliaca, region puno, peru": null
+  "ciudad de juliaca, region puno, peru": null,
+  "escuela naval del peru, la punta, callao, peru": [
+   -12.07237,
+   -77.16799
+  ]
  }
 }
