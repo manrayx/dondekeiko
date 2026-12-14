@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T03:26:29.044426+00:00",
+ "generated_at": "2026-12-14T03:47:36.921734+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -239,23 +239,23 @@
    "next": null
   },
   {
+   "id": "6bad3b1d8a86",
+   "title": "Datum: Un 37% aprueba a Keiko Fujimori y sube el pesimismo",
+   "excerpt": "",
+   "source": "América TV",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWtCbjhfQWhnRlFaWk1yblFOaE80eHQ4ekpIa245NE9GLV9taGRkSVUwV0VhdnFkbnc5TklzaVVFQkFXZGhSNEtzVWU5SzBuNmV6VTdNOGR0aEh2OGpZVnRwLTJoQjFxdFFJU3BmNWxiVVZkOThpeTVINFZVTEJXSkdndU05LUIzbXNFLWNtdFA4MUZBRDBMWnFmcVVCeWJGNG1xUVdCOE9mbGFJYUFj0gG0AUFVX3lxTE1uS1JncF9mZk1Sd0tpd2lDZjdQQ0dNUDAzRjRZTWZlOHFwMnU3SlZtUDJCQ1ZnM0Fmb2RHUFVoRm0xSDRmTmVSYmlES2pOTDJ6N1hQTlYyeHdqMGxic3p3aEVxSDQ0LWFfQ0dCM1VvTzc2RVJwekdGVkloWDBJNGZSbnRHUEs0T1VoTDFOYi1pX3pxeG84dmpPSWd2a01OSEtJczNkdDRPNTNrZ25Dbk84YVdsVg?oc=5",
+   "date": "2026-12-14T03:08:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ddb081b9a2fd",
    "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
    "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
    "date": "2026-12-14T02:28:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ec5e2dc4ae01",
-   "title": "Presidenta Keiko Fujimori realizó cambios de altos mandos de las Fuerzas Armadas",
-   "excerpt": "",
-   "source": "DIARIO VIRAL",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcHZfZV8wV1F5RS1YQzJCZHJfTEJHS01hV01lM0hXTTIyblFVNUZfNjIwUi1pR2dHTWxpNXcwVXd4elplUzVqQnljVG93dDNNOFBNUkhnQUlCb3ZyWWxaSGFtMVU0ZGJ2RGhTeXVVYUNPYS0yMThpT3RUQVM2aUlCV1paZUgxc2V5M0pEblNDN0dWVmlWQWlsdjRBQmU5ZHFjUzN4cnZTWXY0VnJCeXY2UVlaWFNxVG02YUZkc1BPRU9idUZyZ1VN?oc=5",
-   "date": "2026-12-14T02:00:56+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -300,6 +300,17 @@
    "source": "Gestión",
    "url": "https://gestion.pe/peru/politica/gobierno-designa-al-nuevo-jefe-del-comando-conjunto-de-las-ffaa-quien-es-noticia/",
    "date": "2026-12-13T23:15:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ec5e2dc4ae01",
+   "title": "Presidenta Keiko Fujimori realizó cambios de altos mandos de las Fuerzas Armadas",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOTQySTBVYVZ6S24wM0ZVNU9MWEZlZ01VeHBLWC1SVmVVdEt2clg3ZTAwVUFPaHVQX2RnZVNnbHJoWUJfczFHcDZiTTVOZVNSOVQ5S25UV2h1ZXBQM1dCVnRQVjdsZUxQaEdncEdnQ2lORkRlQkxPeW9EUzU5Q2NHM0pvX3p3dkdicXQxUldFQ3lsVHo4SzlXTDZjdVd1V1pGNmhBTjJHMUxES2djemJuUFNwdEtmcGJX?oc=5",
+   "date": "2026-12-13T22:03:43+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -934,17 +945,6 @@
     "abroad": false,
     "city": "Juliaca"
    },
-   "next": null
-  },
-  {
-   "id": "aa8b40f9d085",
-   "title": "Keiko Fujimori resalta dureza del fenómeno de El Niño: \"Frente al 'meganiño', el Perú necesita una megarespuesta\"",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajdDdmVxaXZ6OVA5S1JZdkN0dGhRcWFDMVpHZHJOUTBqNlVYYUZoaVhvMlYzbTJtYnoxa0ZnNXM3SkkzY0JmNDdtUFBwLXozUFJNd29wdDV3RThTVEhRc3pYSFBjaXFaeEZJOXJ5OVlkWEJBUm82dGFnU0xLWC1oYm5WcG5NQnlYTlJpRVVLMUsxZEtpRkFPTWlURQ?oc=5",
-   "date": "2026-12-12T16:31:07+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
