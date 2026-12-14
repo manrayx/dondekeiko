@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T04:51:22.300182+00:00",
+ "generated_at": "2026-12-14T05:12:56.494160+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "lng": -77.0298,
    "abroad": false
   },
-  "source": "La República",
-  "date": "2026-12-14T03:12:58+00:00"
+  "source": "Diario Correo",
+  "date": "2026-12-14T04:11:27+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -222,6 +222,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "5bf10d64471d",
+   "title": "Diputada Dina Hancco exige a presidenta Keiko Fujimori obras para Puno: “Nuestra región está abandonada”",
+   "excerpt": "",
+   "source": "La Decana Radio Juliaca",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2c0RTQ0S2kwY0VacjluT3JXQVVxZzdpV2IxWUpGRHBkTVFwMlJlRFM0R1lETk9DcVVIaHAxWGI1VzZsSUp6TDRwYXl1VXRyaVhpT3dDNjFyZnhEYjBoMGliVlJjQW4wN0dvMzlwb2h4M3FtSE9BM0Z0RnpKNV9YdndUR3pyU2I5UTZWSlhTMFBmdmNMQk5iS0VYZmdydVdhRldvNmhrTDE1UElTWXh3ZTUtZGJvdUJlb3h5enJBLTR5bXIzZWpIWlNxb1RPYlFxSEk5ZEMyaFZSQ1k?oc=5",
+   "date": "2026-12-14T04:58:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f1d7884d8e0d",
+   "title": "Keiko Fujimori: revelan que proveedor de Fuerza Popular habría trabajado para la presidenta sin cargo o contrato formal",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRUtsalpteWdXeGtxTFJtbUVIZHZxSE0yLXUyMkE4QlVCVnB5Q2dyTE5sVWx6RnVnWjNaTE5NWHFiRng1RkQ3dWkteFd6SEU4M1drZ0xRQ0F2TFBHSjh1LURNeWxlckRfNTFBMnhjaHNVeS1SeWVoYUN0YTMwRGFJNzhJRnpzRTczbTBHTTlwRGpTb04wMDk4ZFJIWUUtT1kwUHI5RkwtX3dyaFZndG53bi1JNnhTZ2VRYlNnaVRvdTdTME5GNkJmd0swVlZYTXM2Y0tIVXFERExZR2Y0QTFQYkE2RzZRYjFUeFdUTWtzVk1iZTJSbHVnMEJKQQ?oc=5",
+   "date": "2026-12-14T04:49:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "1748cc3fc19c",
    "title": "Alcalde de Juliaca entrega llaves de la ciudad a Keiko Fujimori,…",
    "excerpt": "",
@@ -233,14 +255,20 @@
    "next": null
   },
   {
-   "id": "ec5e2dc4ae01",
-   "title": "Presidenta Keiko Fujimori realizó cambios de altos mandos de las Fuerzas Armadas",
+   "id": "36bbb18a01ce",
+   "title": "De proveedor de Fuerza Popular a operador en Palacio: las actividades de Héctor Flores junto a Keiko",
    "excerpt": "",
-   "source": "DIARIO VIRAL",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZGo0Y3NJWTk2NkhoeXFILThxb3RsWXhXQU5mM2dSajRNakg2UnY0ZlJkb3RFRFdaUEZON25NT3Awa3hjcUpYc0RNTVpudzFyS09HMFhXblNrSnRZRW1GUVJMVEl2Ny1NelRoM0lIbkQ3NWNROWk1YkVYbHRjY1BmZlFLT1dXX1ZuNU94YjlpQ3NyRER3R1hzZ3JIbDBGeW1nRDQxRmYxRmhCazRxX3dBdGZlemFnU0t5czZ5YlhLZF9uMFY2endSX0toYko0Zw?oc=5",
-   "date": "2026-12-14T04:05:40+00:00",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ3VjbkVCR0FwLVFkQnN1Q1E1X2xOMXJtZzUybzVZaGtCSWk5NUZPa2EyMzNXeUswUmxUZE1ERWlWeFpqUjVhZUE4QzJQdXdqU3pFS28zUGtKWjNtUEVMUUJHTHljUm1adTdSSzlzOXJQMWp4Y3VEdzc4XzdZQmJrcHNnN25SY040VG5RTElCZHJxeGpYa3RVLWtRd2VvUTNuVExsNGVHcHNOVVJIem50YnlEZHVrRmstalFRUlpybnpuWWxHQjFTamJqNXExa214elczTVBuYUs?oc=5",
+   "date": "2026-12-14T04:11:27+00:00",
    "state": "posando",
-   "place": null,
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
    "next": null
   },
   {
@@ -333,6 +361,17 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZkFGcDN1ck5YQ2VhSTQ5cS1lVjRVd2JhR2FhNURUaVFWYkFCeXJZWjdhVHhPR2VVYzd6aGRQVlp5R25oY1podGZrWl9hRHFTMHlwcEMtcF95M0g1LWhpalMwNnZ0V1Z3eUFNZk54MlBHMjYxOWVnS3NtNEFIcTV2TUhEMFJxOWR6bzhqdVFEa1VfUQ?oc=5",
    "date": "2026-12-13T23:46:26+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ec5e2dc4ae01",
+   "title": "Presidenta Keiko Fujimori realizó cambios de altos mandos de las Fuerzas Armadas",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOTQySTBVYVZ6S24wM0ZVNU9MWEZlZ01VeHBLWC1SVmVVdEt2clg3ZTAwVUFPaHVQX2RnZVNnbHJoWUJfczFHcDZiTTVOZVNSOVQ5S25UV2h1ZXBQM1dCVnRQVjdsZUxQaEdncEdnQ2lORkRlQkxPeW9EUzU5Q2NHM0pvX3p3dkdicXQxUldFQ3lsVHo4SzlXTDZjdVd1V1pGNmhBTjJHMUxES2djemJuUFNwdEtmcGJX?oc=5",
+   "date": "2026-12-13T22:03:43+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -888,57 +927,6 @@
    "date": "2026-12-12T16:52:02+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "cdde797e9486",
-   "title": "Keiko Fujimori destaca unidad política durante lanzamiento de obra de agua y alcantarillado en Juliaca",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNDREUnNfZDFVTGQ1cFpTRmpKSnpUdUhRMFgwS0p4bXBZUTQzY05EY3dETlkwS2xnSEltemg4QVMtRGlhbGRxYXZUYmZSdV9kNXpNSUxTYkxwRzFaSUFXekV2VC00djVnWWJUM3dYVkRpRnFoWXBSZkhaVEpBWmUxWkJPUTh2UFUySmVzQ3l5eGhkdG84TVJpVVI2M0xEeERGWXd4b1VzQk44NjVCUTRVR3FTZjZ3Mk9zcHlnQ0ZfTUc0SWZOMkhGRTM4N0hnMVBKZGFzSzB1VHUwR2hv0gHwAUFVX3lxTFBDbHJONHl3RWExRDlVUW1tWVhrNmFCcVExX0hHdUpvbmlVYXdLUi1sT19OLWRQRjNMa1Z0amhhYUh6Z29BYy1sQ0dlYkJSTF9yYmlZTzZOVjBCWU5ZVXhCNzJVZEdMLU5ESVNZdFJ1SDF6dUVhQlFXLWF4bFViTjd6NGQ0bklIdkdOZUhPSi1Lamh4TjQtRGFoVWM1UVhENFJ5bmltYVVyNWVHUGhhcFJRY0UxLThvOVdkTXFob0lVMHlhd1JnWTl0NzRuaWg4ZVJSVy1CNDBYVXVjaDN0Q1FJZE9qYlNwdERHSHB3NEp0ag?oc=5",
-   "date": "2026-12-12T16:50:56+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Juliaca",
-    "lat": -15.5,
-    "lng": -70.133,
-    "abroad": false,
-    "city": "Juliaca"
-   },
-   "next": null
-  },
-  {
-   "id": "57430f086989",
-   "title": "Keiko Fujimori en Puno: “No hay diferencias políticas para obras importantes, todos estamos acá unidos”",
-   "excerpt": "La presidenta de la República, Keiko Fujimori, encabezó el lanzamiento de la cuarta etapa del Proyecto Integral de Agua y Alcantarillado en el distrito de Juliaca, Puno. Durante la actividad…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/actualidad/keiko-fujimori-en-puno-no-hay-diferencias-politicas-para-obras-importantes-todos-estamos-aca-unidos-ultimas-noticia/",
-   "date": "2026-12-12T16:48:59+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Puno",
-    "lat": -15.84,
-    "lng": -70.022,
-    "abroad": false,
-    "city": "Puno"
-   },
-   "next": null
-  },
-  {
-   "id": "8a89202ebe80",
-   "title": "Gobernador de Piura ante pedido de Roxana Rocha para que se le declare persona no grata: “Viniendo del Congreso, sería un honor”",
-   "excerpt": "El gobernador cuestionó al Gobierno de Keiko Fujimori por no brindar presupuestos de emergencia. También reconoció fallas en las obras de descolmatación durante su gestión en Piura.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/11/gobernador-de-piura-ante-pedido-de-roxana-rocha-para-que-se-le-declare-persona-no-grata-viniendo-del-congreso-seria-un-honor-hnews-963490",
-   "date": "2026-12-12T16:44:45+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
    "next": null
   }
  ],
