@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:01:40.234381+00:00",
+ "generated_at": "2026-12-14T17:23:15.388829+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "lng": -77.0298,
    "abroad": false
   },
-  "source": "Expreso",
-  "date": "2026-12-14T12:41:04+00:00"
+  "source": "DIARIO VIRAL",
+  "date": "2026-12-14T17:16:40+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -270,6 +270,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "6fcd2e7d2f30",
+   "title": "Keiko Fujimori tuvo asesor de imagen sin contrato en Palacio",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdklqS2kzOW1xdFlVRkk4RC1YVmp6bGxjVGZ4NG5vV2k0YklJYVk0ZEtlbXA5eWh5SXNlTWhnbDBadmV4THJGajRBR3dnLTV5SUZOT0VFQlBzTmtRTzFLVjhtTWtSVjY3ZlUxZHhDdVRnU0RQaWd6dV8zU3FFMWFyWTZDTDltMTRQRGZDeUpkRUVHNUJkdVJCTjA1VnR0VjQ?oc=5",
+   "date": "2026-12-14T17:16:40+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
    "id": "bb11947f6612",
    "title": "Presidenta Keiko Fujimori lidera zarpe del B.A.P. Carrasco hacia la Antártida",
    "excerpt": "",
@@ -298,6 +315,17 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNamJLaHJSYk03eDUxcWo4SWZfRW1IYnN2bzFIc2w1UFNVOXJqRm1wRXB0UHJyZ3BjTlJ2cEoxRGtOTU9kNEw4bW5LS3EwVTlTQ2Z1SjNkSmJ5aHUxMUlQYXdjcXlJMWtOWTFTLWtWei1naERrNTJvQzVqLTJaeFRjd3BIeWwwSnRJLTJLZVk3NGMtc1hxM3htTDU0dENNSUYxcGRQYk5DTDJ3SDA2cmo3d2hXRGIxLU1SbHczQk5kM0M2eFRKdU5pMm9CU3pSRTVCX0dz0gHnAUFVX3lxTE9PSGVRMzNteEdFTEVZenByT1FwR3poVHd6Y0xiUllqaWcydUtOSWJWUUVkcmVraVdGU01XZHpVa0QzcVpNVVR4OXFQWXpkd2c3bG1GS3oydklvUmxBMEpHQkZIenYwRll6WTJ6VUlQVHE0ZUZ1RnpWVEd1dVo2TDRKZDlDeU96RlJETTUxZFhpQjcyOXJMck90aEVvWGlYLTlwcGFrWHF0emxDSEd0aGV1dlJUMldoZ0hUU0dFQ21mUzhBaXVNbmxxQ0JqbXd1elFhZXZjMXQ1RnBWU21BRnEzYnhaSlBjMA?oc=5",
    "date": "2026-12-14T16:05:50+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "a6696825a255",
+   "title": "Presidenta Keiko Fujimori liderará zarpe del B.A.P. Carrasco hacia la Antártida",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmJ3SGc2TG54RUxieGJLaXd6My02aTJmVmsxU3hxXzZNeVdfRi1WbXJwRU5Vc0NSSFQ2U2J4MFNFWnBUVWg5MGtGeXBXYzllVnFlWURvUWZSb0x6dVhzWEJWblFadDFBMW85dE5Zd3htUC0tU3EzSm42d0dPZDlLc1JMaUFZd0tMNFktTW9mbzBFMTQzYVJVYll0Q1kwd0JoazFZblJRM18tZGpVNHF2WXd0c0lFYUhTZDNaNQ?oc=5",
+   "date": "2026-12-14T15:11:58+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -353,17 +381,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3hwTE11anNuYnN3VE9jR1o3X21hb2tFeEdvdXljb1V2STFUREZQOFhUSlNTR3c1OEhsQUw0c3B0aF9PMUdubE9UZy11Y1Q4SE90SXR4ODFJdEsybzdwLWVSSGVGbGpEWXhuWkNSQXJieGJ2dUFBWTQ0Nk1YMGZGbXZfVFU3c19WVjVnRXVQMndxTlFFMmtQOVJ0aDZlQ05ic1ZrN2cydjZIRnZDaS1CUkZvWTRTdjA2VUFKaENn?oc=5",
    "date": "2026-12-14T14:10:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a6696825a255",
-   "title": "Presidenta Keiko Fujimori liderará zarpe del B.A.P. Carrasco hacia la Antártida",
-   "excerpt": "",
-   "source": "notiecuador",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMU1GRGVXeExVOWgzX1FxYXBTOFpFak55SU50REFoanBkV2k2REZpeE9EZ1pLNFUxWW1XWVdUeERxSTRvUWZBQnk3Z2hJZE9GaWNqdEpMVW9HVDR5NjdkV193RE9xMDgwb05wTFZuWWNQVnBQbko3MFJOYnhrX21BcEFEbnVNWmpzdEYzV1lFTU9Za0p2cFVCS3R5U05PbFBQeFhjTU4wZjcyeS14Z1dzbERya0xfQ1NwVGtPczlUYTNUNFNWUHJQTA?oc=5",
-   "date": "2026-12-14T13:11:22+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -957,17 +974,6 @@
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRXdFWWVrb2tIeTNLamNWUWc1VkJJVG9DQ2c0VV81cVlTbmZSVXVLUDBlVHJncE5GQzhvamgxd2c5Vmp6cWNRRnM1eG4xQkpXMkR5Q3BVZHM1UGVjX2xnUE5Fd1BRVUpENkZ2WF9fV3k1MHR0dndub0pSbVBhWEdnekdOYUdYbjdHWElmTmduOXNGMkVyaVdfdHhwVjk2TzI1WHRxR0V5UmFsNnBLNnZjaTNySjVoOHZqZHBjMm50SUVlVVE3OTh5LUtCSDdfUXI2blNpMjZmTnQtaFEtT1hNUDhURXE?oc=5",
    "date": "2026-12-12T22:23:51+00:00",
    "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8ee94b474cfc",
-   "title": "Keiko Fujimori: No hay diferencias políticas cuando se trata de proyectos en beneficio de la población",
-   "excerpt": "",
-   "source": "Diario Sin Fronteras",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSmk3dkpvMUxiUUpEdTJtem1UNEt6OTRLWFlIaG5YQ0xCT3p5R3ZGcFhSaWVwZ2JsVFhNZUZxLTNRazRQX2tlTWdIRFJLQUljMTdILVMxd0NPNTE1emtrdzlsVVdoajhMcThSWlpDV2NUYmY5R3BPNDRBWTc1c2dfN19QZVI2b1hmZHkwd1lhZkFKWk42UVN4dFZ4Rnc3ZmFuc01tTWI5N1RnakZxbmhzLWNjVXpJTHJZLUpkY1M1T0lPSktSelN2U3Z4V1hkSUNpeXhOMDhxeHVwY0hMMG96NNIB5gFBVV95cUxPUk9QV3dkdzJneEV2WHJaOVhNcGlsbHNwdGRySXdfZGx4b3ZiN1g0SU5xOFdlYUlLNzZzWVBHeW5idFVTVXJFN25QX2NVWVN0Q2JXX3pnZGVQdnlBajVBY0w5RWgwX0tIeDZPNmN2QUFmaFpXdVpYZ2lpYmR0LWRCenJOWXdrNjZwSnlnY1R4RUtiRFFhd3AzdlVRVmk3Zm1NcTlQMzJJT0dFeUVjWk1fR2ZTZEJQMVpIcG5hSTJiMWxCeDNrY2NnQVAwTnRpRmNNT2xQZU1uTkhNUktWZzNLNDNQZ3A2QQ?oc=5",
-   "date": "2026-12-12T22:03:05+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   }
