@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:18:38.096910+00:00",
+ "generated_at": "2026-12-14T11:39:54.542057+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -222,11 +222,22 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-14T11:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "5bf10d64471d",
    "title": "Diputada Dina Hancco exige a presidenta Keiko Fujimori obras para Puno: “Nuestra región está abandonada”",
    "excerpt": "",
    "source": "La Decana Radio Juliaca",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2c0RTQ0S2kwY0VacjluT3JXQVVxZzdpV2IxWUpGRHBkTVFwMlJlRFM0R1lETk9DcVVIaHAxWGI1VzZsSUp6TDRwYXl1VXRyaVhpT3dDNjFyZnhEYjBoMGliVlJjQW4wN0dvMzlwb2h4M3FtSE9BM0Z0RnpKNV9YdndUR3pyU2I5UTZWSlhTMFBmdmNMQk5iS0VYZmdydVdhRldvNmhrTDE1UElTWXh3ZTUtZGJvdUJlb3h5enJBLTR5bXIzZWpIWlNxb1RPYlFxSEk5ZEMyaFZSQ1k?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnNuZjBoR1V5Q09US3NoTktyM2pGZC1KaHphYzFyS2FOVlBIUzA3RFVtWHJ6akNNaXRKc01QQkZ5a29heHhDZF9SYk4yT3NRNFVrTmVURmdBNGpyZ2pWa2JZUWF3U2ExRjlwbl9UZ2wxWk5Sak9uRWR5UGpoX254QkZMRTJYZ3JpVFU5MTBoSDlWaktKM181X0lfeERaRjNSR1NxUXlIMFU2Zk1PeXhHU2syZjJ2bDlTMWdmRFRrb0xrZF9CMzdBTnk0QUVKczJEWVUtNHRKbmJqZlZsOUEySS1zNHk?oc=5",
    "date": "2026-12-14T04:58:00+00:00",
    "state": "posando",
    "place": null,
@@ -328,17 +339,6 @@
    "source": "Diario Altavoz",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd3NmbXp3VjdvQUFJSU1rdDQ2cmNLczYyM1UyU0FEVnRpUTJ0TnhtMFZLUHBpN3dKSU5wU3ZRNUxnVkUzV2x5dG1IWXBOSGVkUjVrdFNodlFKZGwxWHUtWktEVnVMZ29kdGhfYU9rVjlJTWVmbUZrcGpxdm16T1VOREx3b0NnRGo0RXMyZlI3cTBtLVFySi1wVjBNMGxIaUlrSmp0UEVJZzN3LXUzMTJlSnJRRnlMMmtpWEJzNmVHdlJTZ0JNaF9Mb2VBSi11bHJlWkVZd1A3MmlNVmtneEJLZ0UxdnJHZw?oc=5",
    "date": "2026-12-14T02:29:09+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-14T02:28:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
