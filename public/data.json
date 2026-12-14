@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:14:25.878823+00:00",
+ "generated_at": "2026-12-14T15:35:58.351749+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,7 +102,7 @@
    "lng": -77.0298,
    "abroad": false
   },
-  "source": "Diario Expreso",
+  "source": "Expreso",
   "date": "2026-12-14T12:41:04+00:00"
  },
  "next": null,
@@ -111,8 +111,8 @@
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 2,
-  "triste": 5,
-  "posando": 52
+  "triste": 4,
+  "posando": 53
  },
  "total_7d": 60,
  "silence": {
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-14T09:43:00-05:00",
+   "end": "2026-12-14T10:10:00-05:00",
+   "minutes": 27,
+   "subject": "Ceremonia de graduación 2026 de la Escuela Nacional de Marina Mercante \"Almirante Miguel Grau\".",
+   "lugar": "Escuela Nacional de Marina Mercante \"Almirante Miguel Grau\", Chucuito, Callao",
+   "state": "posando",
+   "place": {
+    "name": "Escuela Nacional de Marina Mercante \"Almirante Miguel Grau\"",
+    "full": "Escuela Nacional de Marina Mercante \"Almirante Miguel Grau\", Chucuito, Callao",
+    "city": "Callao",
+    "lat": -12.06591,
+    "lng": -77.15097,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-14T08:40:00-05:00",
    "end": "2026-12-14T09:13:00-05:00",
@@ -234,7 +250,7 @@
    }
   }
  ],
- "agenda_minutes_7d": 518,
+ "agenda_minutes_7d": 545,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -251,6 +267,17 @@
   {
    "id": "cbb5b51250a8",
    "title": "Keiko Fujimori: “Aquí está el Gobierno más unido que nunca con sus FF.AA., sin dudas, con convicción y firmeza”",
+   "excerpt": "La presidenta de la República, Keiko Fujimori, afirmó que su Gobierno mantiene una estrecha coordinación con las Fuerzas Armadas para enfrentar las amenazas a la seguridad nacional, entre ellas el…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-aqui-esta-el-gobierno-mas-unido-que-nunca-con-sus-ffaa-sin-dudas-sin-miedos-con-conviccion-y-firmeza-ultimas-noticia/",
+   "date": "2026-12-14T14:34:02+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "df3b9baa752d",
+   "title": "Keiko Fujimori: “Aquí está el Gobierno más unido que nunca con sus FF.AA, trabajando mano a mano por todos los peruanos, con convicción y firmeza”",
    "excerpt": "La presidenta de la República, Keiko Fujimori, afirmó que su Gobierno mantiene una estrecha coordinación con las Fuerzas Armadas para enfrentar las amenazas a la seguridad nacional, entre ellas el…",
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-aqui-esta-el-gobierno-mas-unido-que-nunca-con-sus-ffaa-sin-dudas-sin-miedos-con-conviccion-y-firmeza-ultimas-noticia/",
@@ -296,7 +323,7 @@
    "id": "4a83fb4f7010",
    "title": "Keiko Fujimori: proveedor de Fuerza Popular habría asesorado su imagen sin contrato en Palacio",
    "excerpt": "",
-   "source": "Diario Expreso",
+   "source": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTW9LWG9ObmE5RGl5enFqWDZVbUxJX2dfNVBaMTdEeDNCYm5uVVhwMjNDMndna2Q2SmxCNFZFRjBuUUkxaTVQZnhTbERQUEFHVjB5XzVxbzRVN3JCdkRhbTFSTE10ck4xZFJKVm5MT0RWVVVFSDkyc0tIUU9keW9YcGlGWEkxcmstekUxQy01Zk9HNnpBRnhJbDJ5N1NkbnpoMFc2eXJ4cnRxZnB2WWtvUVRLR0pabkk5QjV1MUhRWWozOHE4c2x3eTE1RGZPbHBDam9YZlZ6cHhqMlJqaVYxVzZmU0tNRG5rRFV4SURpWFdDUzc4OTFQdQ?oc=5",
    "date": "2026-12-14T12:41:04+00:00",
    "state": "posando",
@@ -933,17 +960,6 @@
    "state": "triste",
    "place": null,
    "next": null
-  },
-  {
-   "id": "4c767def6f56",
-   "title": "Keiko Fujimori arriba a Juliaca y desata protestas contra su presencia | hnews | Política",
-   "excerpt": "",
-   "source": "La República",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYm9xUUFlbWpQMy1aSTdpR1VDaDlUZFRNbDhyUDJVZ3pyTVVENXhIS1k5WFZ3bDZycjFTVHlGeW1WdUZDQlNnX3ZaNEdMME1IYmk5ZF9IWjQ0VVdwNEZINVN4Uy1CWmxrb0oxU0k3Q3daOFl5ejhqcUE5ZjZHSjBzcFZWeDFLZlRwdlpSVjVpSmJiT3NPc0FldEJlSm0wZ2F1WkF3VWlsaUg1Y1hIZmJpT3JNNmhqODd5UXJkaTNhbklpQ0Nf?oc=5",
-   "date": "2026-12-12T20:03:38+00:00",
-   "state": "triste",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1146,6 +1162,10 @@
   "escuela naval del peru, la punta, callao, peru": [
    -12.07237,
    -77.16799
+  ],
+  "escuela nacional de marina mercante \"almirante miguel grau\", chucuito, callao, peru": [
+   -12.06591,
+   -77.15097
   ]
  }
 }
