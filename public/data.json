@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:36:09.374101+00:00",
+ "generated_at": "2026-12-14T20:57:30.150378+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -286,12 +286,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "457c55176afb",
+   "title": "Senadora exige esclarecer proceso electoral tras aparición de audios de Cerimedo sobre triunfo de Keiko Fujimori",
+   "excerpt": "La senadora Mirtha Vásquez pide investigar los audios y asegura que en la Cámara de Diputados no hay una oposición verdadera que cuestione al Gobierno.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/14/senadora-exige-esclarecer-proceso-electoral-tras-aparicion-de-audios-de-cerimedo-sobre-triunfo-de-keiko-fujimori-hnews-393498",
+   "date": "2026-12-14T20:54:19+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ddb081b9a2fd",
    "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
    "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
    "date": "2026-12-14T20:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "9fbb436d7f7e",
+   "title": "Presidenta Fujimori: El Perú vive una etapa de dinamismo comercial y portuario excepcional",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUXk3eVN5ZnFjbkxiOExFaEh3dDdRZjNVcFBCVFVwdVhoVnBnejQ4Z1hRN0JrT0cwb0pBUW1SNnpiNXkxTVZ2eFRjS182R0ktdVlUcWZFTlBRXzl5RjlOemRhZFFrZDk1MXR6aDd5X3hwRHZLTVFWWWtHSVloejFrZHY5TWs2YTEtOE1TcHR0SlFfYkphRElTLXQ5azNjM3JjSzMxSUQ0VC1IdXNVakhKWkpDZUlaeWswMmhfRV96MnNfNzZnM0piZG5B?oc=5",
+   "date": "2026-12-14T20:15:18+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -949,28 +971,6 @@
    "source": "www.razonysaber.com",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTHp1c1pYLWZQWHN0TldZMXIwVWd6VGtieVZ6Z0pQMHRLOFA3VC1GaUVDRGNoUk1SOUluamRoQnpHUDgxaFBjR1M3Z0ttcDRBNnkyWGtCS044QWRjNjNLdmVNTmF4eFdUOUNva1ZGMVA4dmZ1eFYzZ1JYZUpDQTRKWWRaM0FVbmRFU2Q4d2RXWklGUQ?oc=5",
    "date": "2026-12-13T04:21:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f913aa4fbe0f",
-   "title": "Presidenta Keiko Fujimori entregó “Palmas Magisteriales” a destacados maestros por su valioso aporte a la educación peruana",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPclFXamVLSUUwMWlFMmFhMnpDQ2ttLTdMRG12cGpjRW9KWUJ6WkdMdE9ibkZRbHdJcVlqSmVvSlVuQUFFNE1xakNlbDlLdmgzeTAyaERJX0NleXNTLUNfSUI0SzdOSzRIX3BmQ1ZaR0lXbmlNTWhpSzVjdndFNzBuRlZXV3F3NjJyUDlvVkw3YkwyamFHRjdYS1ZDUWhWY0pIdTFZazZtTkh6dFVkNll6eERTcVJHUDNaa01KajF5YXk2QzJHQlAtMlF0ZnhHam1zZlFaNzB6cEVJYXdKVWZObDdoNDJwYnItR2xoc2RWaVA?oc=5",
-   "date": "2026-12-13T04:20:48+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "9a4a49499eac",
-   "title": "Presidenta Fujimori visitó terreno donde construirán planta de tratamiento de agua potable de Puno",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVk04OW9zNERDYy0yNnljdUJxQjgzSjlRZVROc3ZsLWd0QUxQWVdKS19YSFNtSFVqOXVac090c0k4SzBzX2I0QWJOcFdlb2Z5S0J5dE1CdUtma2U4c21oeDhYd19TSVFOdWdWbG5SYU1PeHpvV1F3ZkpuWjZKRXZIeG03eDE0cS1WeHQ4WWpTaVBDemNBX1NBRGFZMmtOSng4TzBiYi01amRRblhIWFlZRm1nME90dUl6SjhvdENzOVNWNzlBMERqSzVFa0dTRWs?oc=5",
-   "date": "2026-12-13T02:27:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
