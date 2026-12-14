@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:05:48.282858+00:00",
+ "generated_at": "2026-12-14T13:27:11.528714+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -221,6 +221,17 @@
  "agenda_minutes_7d": 485,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "a6696825a255",
+   "title": "Presidenta Keiko Fujimori liderará zarpe del B.A.P. Carrasco hacia la Antártida",
+   "excerpt": "",
+   "source": "notiecuador",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMU1GRGVXeExVOWgzX1FxYXBTOFpFak55SU50REFoanBkV2k2REZpeE9EZ1pLNFUxWW1XWVdUeERxSTRvUWZBQnk3Z2hJZE9GaWNqdEpMVW9HVDR5NjdkV193RE9xMDgwb05wTFZuWWNQVnBQbko3MFJOYnhrX21BcEFEbnVNWmpzdEYzV1lFTU9Za0p2cFVCS3R5U05PbFBQeFhjTU4wZjcyeS14Z1dzbERya0xfQ1NwVGtPczlUYTNUNFNWUHJQTA?oc=5",
+   "date": "2026-12-14T13:11:22+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "4a83fb4f7010",
    "title": "Keiko Fujimori: proveedor de Fuerza Popular habría asesorado su imagen sin contrato en Palacio",
@@ -922,17 +933,6 @@
     "abroad": false,
     "city": "Puno"
    },
-   "next": null
-  },
-  {
-   "id": "9957ce94bd77",
-   "title": "Keiko Fujimori anuncia financiamiento del BID por US$10 mil millones para proyectos públicos y privados",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUm1LY3JWOFVVbFBMVUlTUWxTTkphdTg3T1k2Q1pDalhMMDd4TE84bGFId2VLeDV4Ry1LbFJYTElsYlBkbFlZakdUbVVpemhmS2lvSUVxZ01NR0hsc0hDalVCTllVMVBXVTljM0pUS0d2QTBNRnlpeHh4cDNFakxJZW9QNzY5dkQtTTJTTWpBM08wcTBFQnRFWHNhenZSLWFfWWFaOVpUS3ZQdVVnalcxYnE1LTVzOF9TMGUwYTdfVk53RlhtMF9yVEVjc1NBTGhJQzU1MmJvamh6U0x3N2s2WUpmNUp5ZkdHMXVpVTE5WXd5bm8xNjJhdFd0dW02SXNwTnJnLS1YR2EwOTU0eVBIUQ?oc=5",
-   "date": "2026-12-12T17:24:31+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
