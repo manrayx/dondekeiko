@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T16:40:17.783131+00:00",
+ "generated_at": "2026-12-14T17:01:40.234381+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-14T11:02:00-05:00",
+   "end": "2026-12-14T11:57:00-05:00",
+   "minutes": 55,
+   "subject": "Lidera ceremonia de zarpe del BAP Carrasco - Trigésima Tercera Campaña Científica del Perú a la Antártida – Antar XXXIII.",
+   "lugar": "Base Naval, Callao",
+   "state": "posando",
+   "place": {
+    "name": "Base Naval",
+    "full": "Base Naval, Callao",
+    "city": "Callao",
+    "lat": -12.03303,
+    "lng": -77.13791,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-14T09:43:00-05:00",
    "end": "2026-12-14T10:10:00-05:00",
@@ -250,7 +266,7 @@
    }
   }
  ],
- "agenda_minutes_7d": 545,
+ "agenda_minutes_7d": 600,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -265,23 +281,23 @@
    "next": null
   },
   {
+   "id": "5fdff0539c17",
+   "title": "Califican de traidores a Vladimir Soncco y Dina Ancco que recibieron a Keiko Fujimori",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRm1MUTJvS00xNTFZTmhSbjRFeklLWWlPc0QzdkE2STkxYnJEeFloWW55WGZPd21STUM5QlJrQjNPRGxKdDRaMENpWHJHWVN1aWllbVQtcUxpR29ZODJzUXViTjQ3cGlFYzZlVjhKcThLZi1uM2JQVjdEUlZyMGhuR3h0d1ptbjlrT0txbU9kRXF5NUVJRjctNDNNOF8xdktmRi15TUpjSFNUSFpoMy1kc213?oc=5",
+   "date": "2026-12-14T16:11:09+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "c45479ee99e6",
    "title": "Keiko Fujimori destaca potencial del Perú para convertirse en un centro logístico de Sudamérica",
    "excerpt": "",
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNamJLaHJSYk03eDUxcWo4SWZfRW1IYnN2bzFIc2w1UFNVOXJqRm1wRXB0UHJyZ3BjTlJ2cEoxRGtOTU9kNEw4bW5LS3EwVTlTQ2Z1SjNkSmJ5aHUxMUlQYXdjcXlJMWtOWTFTLWtWei1naERrNTJvQzVqLTJaeFRjd3BIeWwwSnRJLTJLZVk3NGMtc1hxM3htTDU0dENNSUYxcGRQYk5DTDJ3SDA2cmo3d2hXRGIxLU1SbHczQk5kM0M2eFRKdU5pMm9CU3pSRTVCX0dz0gHnAUFVX3lxTE9PSGVRMzNteEdFTEVZenByT1FwR3poVHd6Y0xiUllqaWcydUtOSWJWUUVkcmVraVdGU01XZHpVa0QzcVpNVVR4OXFQWXpkd2c3bG1GS3oydklvUmxBMEpHQkZIenYwRll6WTJ6VUlQVHE0ZUZ1RnpWVEd1dVo2TDRKZDlDeU96RlJETTUxZFhpQjcyOXJMck90aEVvWGlYLTlwcGFrWHF0emxDSEd0aGV1dlJUMldoZ0hUU0dFQ21mUzhBaXVNbmxxQ0JqbXd1elFhZXZjMXQ1RnBWU21BRnEzYnhaSlBjMA?oc=5",
    "date": "2026-12-14T16:05:50+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "5fdff0539c17",
-   "title": "Califican de traidores a Vladimir Soncco y Dina Ancco que recibieron a Keiko Fujimori",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRm1MUTJvS00xNTFZTmhSbjRFeklLWWlPc0QzdkE2STkxYnJEeFloWW55WGZPd21STUM5QlJrQjNPRGxKdDRaMENpWHJHWVN1aWllbVQtcUxpR29ZODJzUXViTjQ3cGlFYzZlVjhKcThLZi1uM2JQVjdEUlZyMGhuR3h0d1ptbjlrT0txbU9kRXF5NUVJRjctNDNNOF8xdktmRi15TUpjSFNUSFpoMy1kc213?oc=5",
-   "date": "2026-12-14T16:01:16+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1160,6 +1176,10 @@
   "escuela nacional de marina mercante \"almirante miguel grau\", chucuito, callao, peru": [
    -12.06591,
    -77.15097
+  ],
+  "base naval, callao, peru": [
+   -12.03303,
+   -77.13791
   ]
  }
 }
