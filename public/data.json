@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T01:17:49.619298+00:00",
+ "generated_at": "2026-12-14T02:00:59.592784+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -221,6 +221,17 @@
  "agenda_minutes_7d": 485,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "dbd785b6fb9f",
+   "title": "Román Cendoya: “Yo sabía quién era Fernando Cerimedo”",
+   "excerpt": "En primera persona. El consejero y amigo personal de la mandataria Keiko Fujimori explica por qué aparece en un audio conversando con el operador argentino Cerimedo sobre los resultados de…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/13/roman-cendoya-yo-sabia-quien-era-fernando-cerimedo-keiko-fujimori-fuerza-popular-hnews-1251237",
+   "date": "2026-12-14T01:43:27+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "2626d7fe7d81",
    "title": "Keiko Fujimori designa a los nuevos jefes del Comando Conjunto y del Ejército peruano",
@@ -922,17 +933,6 @@
   {
    "id": "90de18f46e53",
    "title": "Keiko Fujimori: “Acá no hay diferencias políticas para esas obras importantes”",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX1Q1ZWlaaXYwTEtHNHJQMXVvOGFoenVlV0RRc0tOR294VE1HNl95U0hwb3I4YmZ1RFE2VE9IdGRqUENDNHhzZEZ3UHVGdWNMNmZkQVZpY2xPWXE1ZmlwVUZsTXd6RzZMeFJzTjYxWWNOWjJQb0RsZU1uSTdlaGZCcG54LXpOVExfR1BXVHRnazlVVkJpcGVLcmtfVFJFZ2pwbjMwNFpNRkpWMDBRWDVTdjJ0c2Y?oc=5",
-   "date": "2026-12-12T16:00:29+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ef1c5f5417ab",
-   "title": "Keiko Fujimori: “Cuando se trata de obras importantes, no hay diferencias políticas”",
    "excerpt": "",
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX1Q1ZWlaaXYwTEtHNHJQMXVvOGFoenVlV0RRc0tOR294VE1HNl95U0hwb3I4YmZ1RFE2VE9IdGRqUENDNHhzZEZ3UHVGdWNMNmZkQVZpY2xPWXE1ZmlwVUZsTXd6RzZMeFJzTjYxWWNOWjJQb0RsZU1uSTdlaGZCcG54LXpOVExfR1BXVHRnazlVVkJpcGVLcmtfVFJFZ2pwbjMwNFpNRkpWMDBRWDVTdjJ0c2Y?oc=5",
