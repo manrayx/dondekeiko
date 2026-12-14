@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T12:22:40.018219+00:00",
+ "generated_at": "2026-12-14T12:43:59.837148+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "lng": -77.0298,
    "abroad": false
   },
-  "source": "Diario Correo",
-  "date": "2026-12-14T04:11:27+00:00"
+  "source": "Diario Expreso",
+  "date": "2026-12-14T12:41:04+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -222,6 +222,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "4a83fb4f7010",
+   "title": "Keiko Fujimori: proveedor de Fuerza Popular habría asesorado su imagen sin contrato en Palacio",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTW9LWG9ObmE5RGl5enFqWDZVbUxJX2dfNVBaMTdEeDNCYm5uVVhwMjNDMndna2Q2SmxCNFZFRjBuUUkxaTVQZnhTbERQUEFHVjB5XzVxbzRVN3JCdkRhbTFSTE10ck4xZFJKVm5MT0RWVVVFSDkyc0tIUU9keW9YcGlGWEkxcmstekUxQy01Zk9HNnpBRnhJbDJ5N1NkbnpoMFc2eXJ4cnRxZnB2WWtvUVRLR0pabkk5QjV1MUhRWWozOHE4c2x3eTE1RGZPbHBDam9YZlZ6cHhqMlJqaVYxVzZmU0tNRG5rRFV4SURpWFdDUzc4OTFQdQ?oc=5",
+   "date": "2026-12-14T12:41:04+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
    "id": "ddb081b9a2fd",
    "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
    "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
@@ -237,7 +254,7 @@
    "title": "Diputada Dina Hancco exige a presidenta Keiko Fujimori obras para Puno: “Nuestra región está abandonada”",
    "excerpt": "",
    "source": "La Decana Radio Juliaca",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2c0RTQ0S2kwY0VacjluT3JXQVVxZzdpV2IxWUpGRHBkTVFwMlJlRFM0R1lETk9DcVVIaHAxWGI1VzZsSUp6TDRwYXl1VXRyaVhpT3dDNjFyZnhEYjBoMGliVlJjQW4wN0dvMzlwb2h4M3FtSE9BM0Z0RnpKNV9YdndUR3pyU2I5UTZWSlhTMFBmdmNMQk5iS0VYZmdydVdhRldvNmhrTDE1UElTWXh3ZTUtZGJvdUJlb3h5enJBLTR5bXIzZWpIWlNxb1RPYlFxSEk5ZEMyaFZSQ1k?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnNuZjBoR1V5Q09US3NoTktyM2pGZC1KaHphYzFyS2FOVlBIUzA3RFVtWHJ6akNNaXRKc01QQkZ5a29heHhDZF9SYk4yT3NRNFVrTmVURmdBNGpyZ2pWa2JZUWF3U2ExRjlwbl9UZ2wxWk5Sak9uRWR5UGpoX254QkZMRTJYZ3JpVFU5MTBoSDlWaktKM181X0lfeERaRjNSR1NxUXlIMFU2Zk1PeXhHU2syZjJ2bDlTMWdmRFRrb0xrZF9CMzdBTnk0QUVKczJEWVUtNHRKbmJqZlZsOUEySS1zNHk?oc=5",
    "date": "2026-12-14T04:58:00+00:00",
    "state": "posando",
    "place": null,
@@ -797,6 +814,17 @@
    "next": null
   },
   {
+   "id": "8ee94b474cfc",
+   "title": "Keiko Fujimori: No hay diferencias políticas cuando se trata de proyectos en beneficio de la población",
+   "excerpt": "",
+   "source": "Diario Sin Fronteras",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSmk3dkpvMUxiUUpEdTJtem1UNEt6OTRLWFlIaG5YQ0xCT3p5R3ZGcFhSaWVwZ2JsVFhNZUZxLTNRazRQX2tlTWdIRFJLQUljMTdILVMxd0NPNTE1emtrdzlsVVdoajhMcThSWlpDV2NUYmY5R3BPNDRBWTc1c2dfN19QZVI2b1hmZHkwd1lhZkFKWk42UVN4dFZ4Rnc3ZmFuc01tTWI5N1RnakZxbmhzLWNjVXpJTHJZLUpkY1M1T0lPSktSelN2U3Z4V1hkSUNpeXhOMDhxeHVwY0hMMG96NNIB5gFBVV95cUxPUk9QV3dkdzJneEV2WHJaOVhNcGlsbHNwdGRySXdfZGx4b3ZiN1g0SU5xOFdlYUlLNzZzWVBHeW5idFVTVXJFN25QX2NVWVN0Q2JXX3pnZGVQdnlBajVBY0w5RWgwX0tIeDZPNmN2QUFmaFpXdVpYZ2lpYmR0LWRCenJOWXdrNjZwSnlnY1R4RUtiRFFhd3AzdlVRVmk3Zm1NcTlQMzJJT0dFeUVjWk1fR2ZTZEJQMVpIcG5hSTJiMWxCeDNrY2NnQVAwTnRpRmNNT2xQZU1uTkhNUktWZzNLNDNQZ3A2QQ?oc=5",
+   "date": "2026-12-12T22:03:05+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "3d1df12a7d43",
    "title": "Familiares de víctimas del 9 de enero protestan ante llegada de Keiko Fujimori en Juliaca",
    "excerpt": "",
@@ -903,28 +931,6 @@
    "source": "elciudadano.com",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRHhtVE9jNjZKMUlaQ3RGZjNYbHNtd3dkQnR2Qm5WczlDUER2NEQxZFVFRmxkVFQ1Z1VJekVQemRZMWFHQ09FSFM1ZVQtaE1oNU8xMmtoRS1JM3dad0NneWxDSjlFMmtzVm1Qclp3RUxHOUh0R0J5YXlqQ01fNVh0SDM1NXBQX29NRVRiOTdfeFdmdF9iaU9maUljMjVzYjQ?oc=5",
    "date": "2026-12-12T17:17:58+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b9870b11c9da",
-   "title": "Keiko Fujimori: No hay diferencias políticas...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRG1GbGM4akJaVTFTODUxTWNZTy1Yc2tCeGN0dHpCaGZuUzZSdWE5VzVaMDlXdjRmTEg4bjc1cUphMXZwRTVYaEF3RFJnQWdicEZXMG4wOGliSTZFbWw1VmhkV01xTGRIS0IyMlpSNlVzRF9qVTh5MVppZC0wWDhRT01MYjBCd1VrTWdvODNldGJwY2l6blNPQkJDR1B1bnV1OHkxTFdQcFhHeXRraEdGaFV30gGyAUFVX3lxTFBsbEdLQ3E5UndHbFlVdnREbHlPVlNNNE5Nb1pBU2FOM192YjRjcGVSV1hPeWFMdk1wUnE1MEVvSU8xVVNaY201LVhRX3dEZS1mbHdjdVRBSGJLdlpSUkkwU2R0RHJxb3NKNnEyWjdCNmY3dUdQNkpsMG9SUWxxay1XcU5yQ1hGZ3RLWVZnLVhrNjBQQ3RpaWMzZVFRckxtbmk1LXFkSVNhMTlJZVRoQjIyYXc?oc=5",
-   "date": "2026-12-12T17:05:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "fc62e66456a6",
-   "title": "Piura bajo el agua mientras gobierno de Keiko Fujimori y gobernador se echan mutuamente la culpa (VIDEO)",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONnM4dnNXczQ2bHZ4bE9sS0g4Ym5iMXB6MUtKYkJib3BBMDdCdktzTS1qMkNERUxTQ2VEbS0tRW9JMHFJcmswVzdPbXJrMS1ZRUxXRE15N2M3Y3ZzRUFWUk9sZmhtclZIVTVQYjhoZkwxdzhPLXpQV1NLT3lEV2JQQjI1ekJkNkJGZGRrUzgtcGRJSXJLdjVfVG5mYjNUUFhEWGI3QUF1eW81TzR0LTk4aURuWlh0bWdodERzNnFCc0pOc1FGTWxWSQ?oc=5",
-   "date": "2026-12-12T16:52:02+00:00",
    "state": "posando",
    "place": null,
    "next": null
