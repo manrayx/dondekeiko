@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:57:19.086459+00:00",
+ "generated_at": "2026-12-14T16:18:52.889364+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 2,
-  "triste": 4,
-  "posando": 53
+  "triste": 3,
+  "posando": 54
  },
  "total_7d": 60,
  "silence": {
@@ -253,6 +253,28 @@
  "agenda_minutes_7d": 545,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "bb11947f6612",
+   "title": "Presidenta Keiko Fujimori lidera zarpe del B.A.P. Carrasco hacia la Antártida",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa3VmSF9iUTNNUGRoMUxRMy1JSmF2RG9LZmstcVBWQ3M0dHpuMWVPejdmZVY4RVJFN1RRSGw2bENna1dCZUN4Qml6MGV1Q1V6cklyVjlXa0Rhc09xbzN2LXYxdER5QjFmVERhN0U5eHowQ3I0LVZ6MUsxcnFfYmRyRHVDWGVMekF0NmR4RmtTaTRqS0RjY0gtVEc5dENwcFREcFg0aXZYcmtSSkZWZVRGMUk2Nm4zLS1nb0E?oc=5",
+   "date": "2026-12-14T16:14:11+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "5fdff0539c17",
+   "title": "Califican de traidores a Vladimir Soncco y Dina Ancco que recibieron a Keiko Fujimori",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRm1MUTJvS00xNTFZTmhSbjRFeklLWWlPc0QzdkE2STkxYnJEeFloWW55WGZPd21STUM5QlJrQjNPRGxKdDRaMENpWHJHWVN1aWllbVQtcUxpR29ZODJzUXViTjQ3cGlFYzZlVjhKcThLZi1uM2JQVjdEUlZyMGhuR3h0d1ptbjlrT0txbU9kRXF5NUVJRjctNDNNOF8xdktmRi15TUpjSFNUSFpoMy1kc213?oc=5",
+   "date": "2026-12-14T16:01:16+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "0b98c47e14de",
    "title": "Keiko Fujimori: “Aquí está el Gobierno más unido que nunca con sus FFAA, sin miedos, con convicción y firmeza”",
@@ -937,28 +959,6 @@
     "abroad": false,
     "city": "Juliaca"
    },
-   "next": null
-  },
-  {
-   "id": "89fa6c6e88b5",
-   "title": "Keiko Fujimori pide dejar de lado diferencias políticas para impulsar obras en beneficio de la población",
-   "excerpt": "",
-   "source": "La Razón",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFJtWVpGeC1OeXFyTHJCZzFpbUgyQUlLZG9pRGR2bExHOWdGbVg0MTVuSjBiTndsUVdYdERGWGtUbTNYZDdsX0VJbFBoVXBzOHg5VXFJM3hpeGdfZHpsdE9Gc1BiN0RpODJRN3FJWEVnS3F6TEhCQWxzSS1lZ1dXUFc5R1NUR014bkY1MnVJQW5MSHpNc0xZVDFnZUQ4ZU1nNDZ6S1VUV2ljTmNjZUJ0RWdvQ3VhbmlmLXhqc281RG5kUQ?oc=5",
-   "date": "2026-12-12T20:03:50+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ef8c1f436331",
-   "title": "Keiko Fujimori arriba a Juliaca y desata protestas contra su presencia",
-   "excerpt": "La mandataria arribó a la ciudad calcetera para colocar la primera piedra de un proyecto integral de agua. Apenas se confirmó su llegada, se desataron protestas en los exteriores del…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/12/keiko-fujimori-arriba-a-juliaca-y-desata-protestas-contra-su-presencia-hnews-472824",
-   "date": "2026-12-12T20:03:39+00:00",
-   "state": "triste",
-   "place": null,
    "next": null
   }
  ],
