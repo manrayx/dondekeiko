@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:00:59.592784+00:00",
+ "generated_at": "2026-12-14T02:43:44.309054+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -221,6 +221,17 @@
  "agenda_minutes_7d": 485,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-14T02:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "dbd785b6fb9f",
    "title": "Román Cendoya: “Yo sabía quién era Fernando Cerimedo”",
@@ -448,17 +459,6 @@
    "source": "El Dia.com.do",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZGFrTTlyeDJYSEF2bkZBVWZDZjhPek1CakE0WXZaeVFMVE1qblBfZmgtN0loRmZzRDlqTkoyMjI2SFZiTzRHalhycllaUjl3Um9MU1U4VTJaeUQ1WjNqYS1qcUVVVnBpRkc1SGdqQWtYSHVyZm1nejVNYUhRQmpWS0JGbFZxdFZkVnNlbnhGM0VfejVuT0hwbDVBN19nYzVKYmxqcDNlVGswQ00?oc=5",
    "date": "2026-12-13T19:06:04+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-13T17:28:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -783,7 +783,7 @@
    "id": "fe17a6ca6e0a",
    "title": "Keiko Fujimori en Puno: “No hay diferencias políticas para obras importantes”",
    "excerpt": "",
-   "source": "Expreso",
+   "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWnV3VzhiVkdxd0VXWUZidzh2MkJTYXE5LTJxR2d0X1NSR0VaY05kTHV6d055dmNEczdkM25OTzdOcGRaMHZDY2NjaDBoMVVOM2V1TE14VF9PTFU3eWctLU1EbWtDS0xxWHd6RU1qQXJsdjBlS1FJSC1TRDJqdlBYa2NYQ1JEZU5aVWdWV0tReUhZQ3pvUjMxMDUxMEV5ZXRQcF9YTUJZeEVzVG9QdHMzR040ZHFBaTlQT3pPWWFPU2tmQkRJTmkyTHhIWTlka2pWQzZPZUNqaHlXYzRLTzVkZnduOF9oS21HbzNuZ19BcTlnSHlzVkkzWDN0S1d0UTRqaWtv?oc=5",
    "date": "2026-12-12T18:40:37+00:00",
    "state": "posando",
