@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:15:54.218616+00:00",
+ "generated_at": "2026-12-15T01:59:20.638921+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -397,6 +397,23 @@
     "city": null,
     "lat": -12.04814,
     "lng": -77.02636,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
+   "id": "679cd9ef4fca",
+   "title": "¿Quién es Héctor Flores, que visita Palacio y viaja con Keiko en aeronaves militares?",
+   "excerpt": "",
+   "source": "Crónica Viva",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXl0SVF1a1RTV0V3M1lRUHpLOHdTM2dYQTd2d2xHbFdhc3pLeGczM21pd0hpZGdEejRHV1RpNGtPRW1kUTBWdWJiLV9pUnNteHhlTV9Ma3NILW1JODBOSmdMZ2ctSlA0UkNVdTJtTXdaMm9RWlI2Ujc4czNQNnpTcnEzTjNCVVRPdmZTcHN0NFBNUlpHVXRwYVdyTQ?oc=5",
+   "date": "2026-12-14T21:44:12+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
     "abroad": false
    },
    "next": null
@@ -960,17 +977,6 @@
    "source": "Diario Altavoz",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNHJMZnNQTUExM0tOYTRZalVqZW9EdkVVbUY1Si1aNC00VkI2Zk9wZkJZLWFBcU8tTWxpWWJNdzZaeVdiTW5RbWhNejdMSEJSb24tWTdORDNhWmN4b1V1bzNkeFhCQ3BGRmdxeFJicXlLbE94c2JuRFRRN3BsN0hWZE9TYXdNNHI5NlRN?oc=5",
    "date": "2026-12-13T20:08:57+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "eb74094d8581",
-   "title": "Keiko Fujimori designa al general Oswaldo Calle como jefe del CCFFAA y al general Julio César Castañeda como comandante general del Ejército",
-   "excerpt": "La presidenta de la República, Keiko Fujimori, designó al general de división Oswaldo Martín Calle Talledo como nuevo jefe del Comando Conjunto de las Fuerzas Armadas (CCFFAA). Asimismo, nombró al…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-designa-al-general-oswaldo-calle-como-jefe-del-ccffaa-y-al-general-julio-cesar-castaneda-como-comandante-general-del-ejercito-ultimas-noticia/",
-   "date": "2026-12-13T20:02:13+00:00",
    "state": "posando",
    "place": null,
    "next": null
