@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:06:04.946683+00:00",
+ "generated_at": "2026-12-15T13:27:36.835908+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -270,6 +270,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "7525087fb9c0",
+   "title": "Traslado de feriados en camino al Congreso: PCM aprobó proyecto de ley para optimizar jornadas laborales",
+   "excerpt": "En los próximos días el gobierno de Keiko Fujimori finalmente propondrá al Congreso formalmente que los feriados que caigan entre semana se muevan a los lunes",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/15/traslado-de-feriados-en-camino-al-congreso-pcm-aprobo-proyecto-de-ley-para-optimizar-jornadas-laborales/",
+   "date": "2026-12-15T13:06:17+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "f92e1f8b0187",
    "title": "Enrique Valderrama La aprobación de Keiko Fujimori",
    "excerpt": "",
@@ -434,7 +445,7 @@
    "title": "Ángel Yucra cuestiona visita de Keiko Fujimori a Juliaca y pone en duda cumplimiento de promesas sobre el PIA",
    "excerpt": "",
    "source": "La Decana Radio Juliaca",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObWwwXzREMU1vZ3ZNMVRpSEptbXAyWERidjVkTEQ1a3ZIODVibU1fbjVlZTBScldrMlR4b3Y1RzdnblZLZXIwTmJwY29PT1cwMURkMTZpazhvdnRfODZseEc3dXNycm96M2IzdC1HZVJuVHp6aVBuVzRTMzlqcVZxdEFHMGtsQWYtQkNwYVJJSktUZnJ0UGtwR1pfZmhMLWFidVplSTdrazhmMGk1dEQ2emJvZDN2X0tCNXRZZVVkR29VMHE5YTlCUVlvMUhXYzlRazlwRGtBUFNaU0h2S0xhT1ptZkE2VUVjNWNSV1ktaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdHFZUGhvaU8wbFhkMk5Db1VfUHBoTkN5VTFyNHozMWpXN1M5RUI2ZWdUT2RJVG0yaGJVTGwxMzh5NTZ3M1MyMldGeVZ1MU9tLUFMOHRkZjFkazJnNUJkd1VPejZyb2RfZGs0TlUzeTRCM3dOWnlDY21Dam1lNU5GTTZlM25TNnRkRFJ1emlnd213UVVtS19uRTYtZTdOVGxOVGliaXNnTUJxTWFiNlhjaXJOdUN0Z1hUQWpmOVF3ZXZQN2xtX2ZxUWE2OHp0NFJOU3BQVnRoTVVrS1VZVzJ1T0lXVGpUdw?oc=5",
    "date": "2026-12-15T02:00:00+00:00",
    "state": "triste",
    "place": null,
@@ -950,17 +961,6 @@
    "source": "DIARIO VIRAL",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOTQySTBVYVZ6S24wM0ZVNU9MWEZlZ01VeHBLWC1SVmVVdEt2clg3ZTAwVUFPaHVQX2RnZVNnbHJoWUJfczFHcDZiTTVOZVNSOVQ5S25UV2h1ZXBQM1dCVnRQVjdsZUxQaEdncEdnQ2lORkRlQkxPeW9EUzU5Q2NHM0pvX3p3dkdicXQxUldFQ3lsVHo4SzlXTDZjdVd1V1pGNmhBTjJHMUxES2djemJuUFNwdEtmcGJX?oc=5",
    "date": "2026-12-13T22:03:43+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a64e06d13b4c",
-   "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
-   "excerpt": "Keiko, con más ganas que el gabinete, respaldó denodadamente a su canciller Carlos Espá. Este se salvó de la censura gracias al calculado ausentismo de algunos diputados de la oposición.",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
-   "date": "2026-12-13T21:45:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
