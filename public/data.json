@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:55:52.677097+00:00",
+ "generated_at": "2026-12-15T06:16:59.407097+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -110,9 +110,9 @@
   "transmitiendo": 0,
   "entrevista": 1,
   "celebrando": 0,
-  "molesta": 1,
+  "molesta": 0,
   "triste": 1,
-  "posando": 57
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -307,7 +307,7 @@
    "title": "Moisés Chipana pide que visita de Keiko Fujimori no quede en…",
    "excerpt": "",
    "source": "La Decana Radio Juliaca",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaTM4NGV0b1VGemowaG1Fc3VOX2ZwckRzUHZLSlQ3Q1cyWHZOSEQxQlUyRHhoLXJVYWhuTmpIU2N3ekNXYTRMaF9PU0dwU1RtVkFmSWQ1Nk04SnkyYXB2RDlRTTFSZmVWc1VMR1ByMXZKcl9QOHRSS1pneTNJZVp1NE5JYVdqUUFoRHVMdDVYeHlob3V6X1RXSlU5RkpYQWtNdVBLZzd0MFM0VmxwdkN3R2lxMk5ucWwtVU5WMnBVekFvVkJTM1VJUlVZZ1hOcVp6aHg2NnJEWEhiWm1yTjlYT1pLMUE3RGFs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQblRacTlUeEhRN3dlMkhrRWZYYjFYeVNtbjhfWmdrOTIwbGJNVTNVQVR3dUQtVi1QU1htakh3d2wxN0NKTTJhY00wMnN1T2lndUhYcTdmQW5rS2h6TEozSVlrYmpyT2hjZDFIRnlkQkZyQVJvQVA0bDd1S2E3dG5rZEdZa0luREttU1VmMHp0OFhJYnRNX0lKVzFncDZ6WjZZdUxmMlp0V1N1VTRTOTZWdThoeDQ0QnNoblhtVE15ekVELVpLQWZYUDZFYWtmbUdWSXk4dl9fRnRvem1QVE5VTVlaaUluVk1ONjU2Z1VvcTNoUQ?oc=5",
    "date": "2026-12-15T02:56:00+00:00",
    "state": "posando",
    "place": null,
@@ -449,7 +449,7 @@
    "id": "eaf8e59f6a23",
    "title": "Rodrigo Paz anunció que se reunirá con Keiko Fujimori para habilitar un paso fronterizo en la Amazonía",
    "excerpt": "",
-   "source": "RPP",
+   "source": "RPP Noticias",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdDJibHUwTU5TazlROGlsQS1vRl9wc2NCM1N5NGVlM0NpNlhxcVpnVFptYlp1MVczUU5qR1VGLTFtMnB6eHlBSGJQR2JSZkhWeVlaQmRmVGJGY2FULTVMTGVLV1pUcHdhWEsxSExRY0J5ZEExOHhMaHg2TVhKMm1COUdNSHVxRTgwY2d6RWNxLU1DSWNTMmxHeEtqSUhtYkFsdFdobG5HRFBLVWpRNnBxcTExRjREOHFRdS1EZWlTSDFNRDlKdmdmNzJCUl8yOUcxMjJHMEF2Y3BIZnJWZ3NmeG5PdHo?oc=5",
    "date": "2026-12-14T22:03:14+00:00",
    "state": "posando",
@@ -767,23 +767,23 @@
    "next": null
   },
   {
+   "id": "f1d7884d8e0d",
+   "title": "Keiko Fujimori: revelan que proveedor de Fuerza Popular habría trabajado para la presidenta sin cargo o contrato formal",
+   "excerpt": "",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQclhiSUVYTVd4Y0g5bmlteWJjRHY5NHFqaXBETElYelY3U3ByaFpENFplaUNkZ3M2R25EZk95VWI5eS1ZRTNNMWo4OXJEb3cyell1bFJ6SWttMkhPYktmWDBKaGI0dVNEbzJ6dF8zRGFtUzJETEY1bUpyVEZsX3pQVm9UUG5GeTBkQ1RPOTA3SHA1ZjJmenhLcGFFdUNYMFJtMUZVVFBEZC1Sc05ZMVpOaFhRU2x2dnR1V0Rhei1kLTRqS1Q3UG9MV0VpeHNoM1RlOThENmlSelAwQWJuZjcwbGQ5LTZZdWZ1QkxaVlhYTQ?oc=5",
+   "date": "2026-12-14T05:01:40+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "5bf10d64471d",
    "title": "Diputada Dina Hancco exige a presidenta Keiko Fujimori obras para Puno: “Nuestra región está abandonada”",
    "excerpt": "",
    "source": "La Decana Radio Juliaca",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnNuZjBoR1V5Q09US3NoTktyM2pGZC1KaHphYzFyS2FOVlBIUzA3RFVtWHJ6akNNaXRKc01QQkZ5a29heHhDZF9SYk4yT3NRNFVrTmVURmdBNGpyZ2pWa2JZUWF3U2ExRjlwbl9UZ2wxWk5Sak9uRWR5UGpoX254QkZMRTJYZ3JpVFU5MTBoSDlWaktKM181X0lfeERaRjNSR1NxUXlIMFU2Zk1PeXhHU2syZjJ2bDlTMWdmRFRrb0xrZF9CMzdBTnk0QUVKczJEWVUtNHRKbmJqZlZsOUEySS1zNHk?oc=5",
    "date": "2026-12-14T04:58:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f1d7884d8e0d",
-   "title": "Keiko Fujimori: revelan que proveedor de Fuerza Popular habría trabajado para la presidenta sin cargo o contrato formal",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRUtsalpteWdXeGtxTFJtbUVIZHZxSE0yLXUyMkE4QlVCVnB5Q2dyTE5sVWx6RnVnWjNaTE5NWHFiRng1RkQ3dWkteFd6SEU4M1drZ0xRQ0F2TFBHSjh1LURNeWxlckRfNTFBMnhjaHNVeS1SeWVoYUN0YTMwRGFJNzhJRnpzRTczbTBHTTlwRGpTb04wMDk4ZFJIWUUtT1kwUHI5RkwtX3dyaFZndG53bi1JNnhTZ2VRYlNnaVRvdTdTME5GNkJmd0swVlZYTXM2Y0tIVXFERExZR2Y0QTFQYkE2RzZRYjFUeFdUTWtzVk1iZTJSbHVnMEJKQQ?oc=5",
-   "date": "2026-12-14T04:49:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -955,13 +955,13 @@
    "next": null
   },
   {
-   "id": "2f10baf8959d",
-   "title": "Keiko Fujimori pierde 23 puntos de apoyo en cuatro meses y afronta 2027 con el rechazo del 55% de los peruanos",
+   "id": "e10d9e5e1865",
+   "title": "Keiko Fujimori nombró a Oswaldo Calle Talledo como nuevo jefe del Comando Conjunto de las Fuerzas Armadas",
    "excerpt": "",
-   "source": "América Económica",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOEM2cnJMSHdxRkxqUGdQUTZGNm0yTjR1YzNqRGFkQ0lJVDBXNkZROTU1WHY4SlVObXpCMFJxTHF1OHRvZ3hNZWw5aGcxaG82TWZZSEdyM3d1NVlLSEEtRDhSV3p6c3pSUHBfNHBPaTdOZ2RseTJRT1FfX2hkVGhzYkVsR2dlYkIyaDI3dUxadFZTNVJHT05SZWswZ0s1NHc2TTJiUUtEZUdMWlJYa3BYLVNmQW81U1FrRzdqZXhjLTVNdE1kOUlKNUhMUV9CRWlHWUlFOG1fTGp3czN1bmZ0OTJSZmJQUnVyZHpSLdIB8gFBVV95cUxQMGpjejBwLWhuNko1S0hOUUY1RHdrUWxGelE3SXV2dnZ2M3JzTEpadnpzdXdaTjNSX2VieXRPNzBycldabjAyQlBkcFJSVnllZ2ZZNjdTRERNYU1xLTJsMTZ3bEduRmxYdlVURlZjWDFiMW8zWTYtZTRJUGlTMGlfMmVadTI0bHRybnhsdnhMaGhsSFR0NW9TSVNheHo5VFhwWVYxd29BSmNqZnN1VC1NMnZERE1MTFFkOXpmLTFtY3VLM1JXbFV3ak5jM2RWMG0yVGp6LWxCRjB3TVMtRG1JUkU2Mmk3ZlNqQ2YxdDBsSEdMQQ?oc=5",
-   "date": "2026-12-13T21:28:44+00:00",
-   "state": "molesta",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb0txV18zZ0UwOGwtVVhfV3hYWXdHNVkwUU85Vm1uM2ZzQWtiSm05RWllME5NTHlLUDlxQk5IT2F0SS1hV0JtN3NjZlhqRlYzME9WTDVrSy1oNFRteU9KM1pNSlRIY3RyOFEya3RIV1dNTjVqdGhvWHFkbG5FQzFwdVl2S2R0RkNrd0x6MEdzZXFSekdxRjBiTU10YnlZdlJ6SjZGSVlMU0YxSWt1YTRvVGJJTXBkMG9iYnd2cXhhdUxLNm1YVWNXNjVjNzN1TklJMFRkNlRlczlKZkdUcXc?oc=5",
+   "date": "2026-12-13T21:41:40+00:00",
+   "state": "posando",
    "place": null,
    "next": null
   }
