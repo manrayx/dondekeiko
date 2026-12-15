@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:03:35.765885+00:00",
+ "generated_at": "2026-12-15T17:24:52.952475+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -287,6 +287,17 @@
    "next": null
   },
   {
+   "id": "96dac62a47fc",
+   "title": "Presidenta Keiko Fujimori encabeza ceremonia de graduación de 252 nuevos oficiales del Ejército",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPREU3SzVIMWNzMXdFY2NSYW44eERIQ3ZwRUw1aEQtNTlTYTdSWWZ4cFRBOXdzV3k5Z1RBZUVRLVlNODZrUVdCVHplUE1ON0hRdV9YZTdHNFRtRlpIYmlkWC1TdXctN21WUlF5QktOYmMzX2JKV3hZUDNLRk9EM2F1cjVQczY3OTV5Z2ppbDBMTG9oZ1pOUDRuMEhpZDhfYjNSdDlDQU9jcWpCNTZ0UXdsX250Rnc5WjBTcEdfRTI2MHRlTGs1SjhybGo3Yw?oc=5",
+   "date": "2026-12-15T16:42:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "7b4de007b7bb",
    "title": "Déficit hídrico amenaza a 19 regiones del Perú: gobierno declara estado de emergencia por 60 días",
    "excerpt": "La disposición, firmada por la presidenta Keiko Fujimori, activa intervenciones de prevención, atención y recuperación ante la posible escasez de agua durante las lluvias de 2026-2027 en las áreas incluidas",
@@ -304,6 +315,17 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNXhlcHoxVm9PcEwwS01MT0hzcVhmczQwaFRoUW0zdU5IZVFiSC1jczhmY1BfOVlYN205bEN6YlJOa0N2dVRVa0g2YUVJdTB2Q0g3aXpZVEJLNlpHLXNYNnRMZ1NZSE9ib1I1NE1lNkZJazZNNFFnZlJhcjhQdlN6MV80cHpnMEYxYXJ1eWpUN1VQdWh1VnVHajROTWdZY1hvN1RQY3RPcHlKQ1pWbklKd211c2g2N2lrWmlHd1RsQl9OUQ?oc=5",
    "date": "2026-12-15T15:44:36+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "0134cafefc19",
+   "title": "Audio revela conversación entre asesor de Keiko Fujimori y Fernando Cerimedo sobre posibles coordinaciones electorales",
+   "excerpt": "",
+   "source": "Cutivalú Piura",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzFWWTJxS0s5aDNwMVVCcFFhbFlNWXBrM3hLWFZiRXlOSVZXSnJWanRHbVM0UjFSZ1hQMDZTV3pwM256WjV5TU52REx3Uno5b0N0UXNBTlBBTndYVEdzaHFTc2hJcXRTY2dkVmM2cTRlMTk3bzRvcEc4bXg1UDUxNDVLbW8teEpHa0Rya1VvdFJZbEFKUjljR0ZUalZ0Rzllcng1SVg0aXZsTG1wcmhLWklGdTlzUVdtMWFVa3FkbFNPYUNscldpb29IX0QxY1pOYVU4UXpHdTdmQUk?oc=5",
+   "date": "2026-12-15T15:08:42+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -933,34 +955,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ3VjbkVCR0FwLVFkQnN1Q1E1X2xOMXJtZzUybzVZaGtCSWk5NUZPa2EyMzNXeUswUmxUZE1ERWlWeFpqUjVhZUE4QzJQdXdqU3pFS28zUGtKWjNtUEVMUUJHTHljUm1adTdSSzlzOXJQMWp4Y3VEdzc4XzdZQmJrcHNnN25SY040VG5RTElCZHJxeGpYa3RVLWtRd2VvUTNuVExsNGVHcHNOVVJIem50YnlEZHVrRmstalFRUlpybnpuWWxHQjFTamJqNXExa214elczTVBuYUs?oc=5",
    "date": "2026-12-14T04:11:27+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
-   "next": null
-  },
-  {
-   "id": "0dcf50f6c313",
-   "title": "Gobierno designa al nuevo jefe del Comando Conjunto de las FF.AA. ¿quién es?",
-   "excerpt": "La presidenta de la República, Keiko Fujimori, designó al general de división Oswaldo Martín Calle Talledo como nuevo jefe del Comando Conjunto de las Fuerzas Armadas.",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/politica/gobierno-designa-al-nuevo-jefe-del-comando-conjunto-de-las-ffaa-quien-es-noticia/",
-   "date": "2026-12-14T04:00:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7d7d2c4f93e0",
-   "title": "Asesor de imagen de Keiko Fujimori trabajó casi tres meses en Palacio sin contrato",
-   "excerpt": "Héctor Flores León, fundador de una empresa que recibió S/2,8 millones de Fuerza Popular, acompañó a la presidenta en actividades oficiales y viajó en cinco comitivas presidenciales antes de obtener…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/13/keiko-fujimori-asesor-de-imagen-de-la-presidenta-trabajo-casi-tres-meses-en-palacio-sin-contrato-hnews-150969",
-   "date": "2026-12-14T03:12:58+00:00",
    "state": "posando",
    "place": {
     "name": "Palacio de Gobierno",
