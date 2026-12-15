@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:57:02.814625+00:00",
+ "generated_at": "2026-12-15T11:18:21.461596+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "abroad": false
   },
   "source": "La República",
-  "date": "2026-12-14T21:57:19+00:00"
+  "date": "2026-12-15T10:57:38+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -270,6 +270,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "e46e1badeb18",
+   "title": "Gobierno de Keiko Fujimori tiene mayor control de la Cámara de Diputados",
+   "excerpt": "Expertos analizan que el Gobierno de Fujimori tiene un mayor control en el Congreso debido a la división de la oposición al momento de votar la censura del canciller. Desde…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/14/gobierno-de-keiko-fujimori-tiene-mayor-control-de-la-camara-de-diputados-hnews-780654",
+   "date": "2026-12-15T10:57:38+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Congreso",
+    "city": null,
+    "lat": -12.04814,
+    "lng": -77.02636,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
    "id": "457c55176afb",
    "title": "Senadora exige esclarecer proceso electoral tras aparición de audios de Cerimedo sobre triunfo de Keiko Fujimori",
    "excerpt": "La senadora Mirtha Vásquez pide investigar los audios y asegura que en la Cámara de Diputados no hay una oposición verdadera que cuestione al Gobierno.",
@@ -395,7 +412,7 @@
    "title": "Ángel Yucra cuestiona visita de Keiko Fujimori a Juliaca y pone en duda cumplimiento de promesas sobre el PIA",
    "excerpt": "",
    "source": "La Decana Radio Juliaca",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObWwwXzREMU1vZ3ZNMVRpSEptbXAyWERidjVkTEQ1a3ZIODVibU1fbjVlZTBScldrMlR4b3Y1RzdnblZLZXIwTmJwY29PT1cwMURkMTZpazhvdnRfODZseEc3dXNycm96M2IzdC1HZVJuVHp6aVBuVzRTMzlqcVZxdEFHMGtsQWYtQkNwYVJJSktUZnJ0UGtwR1pfZmhMLWFidVplSTdrazhmMGk1dEQ2emJvZDN2X0tCNXRZZVVkR29VMHE5YTlCUVlvMUhXYzlRazlwRGtBUFNaU0h2S0xhT1ptZkE2VUVjNWNSV1ktaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdHFZUGhvaU8wbFhkMk5Db1VfUHBoTkN5VTFyNHozMWpXN1M5RUI2ZWdUT2RJVG0yaGJVTGwxMzh5NTZ3M1MyMldGeVZ1MU9tLUFMOHRkZjFkazJnNUJkd1VPejZyb2RfZGs0TlUzeTRCM3dOWnlDY21Dam1lNU5GTTZlM25TNnRkRFJ1emlnd213UVVtS19uRTYtZTdOVGxOVGliaXNnTUJxTWFiNlhjaXJOdUN0Z1hUQWpmOVF3ZXZQN2xtX2ZxUWE2OHp0NFJOU3BQVnRoTVVrS1VZVzJ1T0lXVGpUdw?oc=5",
    "date": "2026-12-15T02:00:00+00:00",
    "state": "triste",
    "place": null,
@@ -487,23 +504,6 @@
    "date": "2026-12-14T22:03:14+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "e46e1badeb18",
-   "title": "Gobierno de Keiko Fujimori tiene mayor control de la Cámara de Diputados",
-   "excerpt": "Expertos analizan que el Gobierno de Fujimori tiene un mayor control en el Congreso debido a la división de la oposición al momento de votar la censura del canciller. Desde…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/14/gobierno-de-keiko-fujimori-tiene-mayor-control-de-la-camara-de-diputados-hnews-780654",
-   "date": "2026-12-14T21:57:19+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Congreso",
-    "city": null,
-    "lat": -12.04814,
-    "lng": -77.02636,
-    "abroad": false
-   },
    "next": null
   },
   {
