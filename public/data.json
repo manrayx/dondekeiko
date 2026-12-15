@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:49:53.571364+00:00",
+ "generated_at": "2026-12-15T19:11:39.695912+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,8 +107,8 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 0,
-  "entrevista": 1,
+  "transmitiendo": 1,
+  "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
@@ -285,6 +285,28 @@
  "agenda_minutes_7d": 649,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "c8f7dfb3b429",
+   "title": "Diputada Dina Hancco anuncia el fallecimiento de su hija en redes sociales: Keiko Fujimori le envió sus condolencias",
+   "excerpt": "La representante de Puno pidió oraciones para su familia y describió la pérdida como inmensa en una publicación donde despidió a la joven y aseguró que la recordará siempre con…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/15/diputada-dina-hancco-anuncia-el-fallecimiento-de-su-hija-en-redes-sociales-keiko-fujimori-le-envio-sus-condolencias/",
+   "date": "2026-12-15T18:56:33+00:00",
+   "state": "transmitiendo",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "5262f1623b60",
+   "title": "Keiko Fujimori: El Ejército \"tendrá el rol protagónico en la lucha contra la delincuencia\"",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYnprRWdnTFVEMVFHWTkyUGptYjZLQ1kxYjhEM0U5V1A1aFV2M0xUbFlMQWhaTkRad0V0T1pVOXFFb3FYQTA2VFlPRVJZcXJJUmtpSV8ySS1fWVhua21fazNJN25LMjc0Z01OVG9jeE5kUWpWYzRBdEtLVzVnR05DT2ZDbHl3TUh0c2FlMDNBU04taUc3VUIzanZoc0ZmWXpHd0ZEN3paN2lNcm91UDZoelRxUzBESGZxNkZ2d1QydkY3akQxb2pIeXM4SkVTeVE?oc=5",
+   "date": "2026-12-15T18:50:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "b82061b39ade",
    "title": "Gobierno confirma los seis feriados que moverán a lunes en 2027, en proyecto de ley enviado al Congreso",
@@ -951,28 +973,6 @@
     "lng": -77.0298,
     "abroad": false
    },
-   "next": null
-  },
-  {
-   "id": "c8077790a156",
-   "title": "Carlos Gálvez, en entrevista con Expreso, exige desbloqueo de carreteras: “Keiko Fujimori debe imponer la ley ante mineros ilegales”",
-   "excerpt": "",
-   "source": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQRkF4MnFiV0Z4T1JuWU1nd3h0RGxaRGcybmVmSFhfUG1uVXFoM2dxYUxaZ1l2MXExZXdvbm1FWGpnbldmendROXQ5WWQ3V3RkRlE3dTJSSHZsanJsc1Vmc1ZZclJFVjkwZkdxVnJGM0x3U0huSzZsTjEyN1U4Tlc4TTA3TkJjeVIxTXJjNHA2VTBuOG91d3NoRGJheGt0NXRTbTg1WUdrYjV5Umo1RFlYWld2TzA5M3oxWndHdjlOb1pyY3I1aUdjMk40NFBSN1BScE93LV82VloyeTJBRnFOUVNTWnBmSGNRYUtjZk4xNWdLc2JoOGlZYkJjaVFEQkd0QkNrdDEyT215NXYzNzlJ?oc=5",
-   "date": "2026-12-14T11:15:50+00:00",
-   "state": "entrevista",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "817cba663e82",
-   "title": "Presidenta Fujimori designa nuevos jefes del Comando Conjunto de las Fuerzas Armadas y del Ejército",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVGlpRE1Rb253a2ZXZldRQmJoNzV3eTRoZzJfLVlXM3BGRXBjTV91SXdRRU9EZmhQYld6VG13SU9wQklnYjd6ZTRMSTUyVkpkVU4tTl9tNE5NanN3SVBqTFZyN2lmdTc4UnhPaUtRb3BGRVdLZEh6OTJnaEVYdEJwMGprd2k1M0FqWTk3ZmNITG53QjhfUmJ6ajMxcEtDNnRTelFXdVdYTXFuel96VE4ybVU3VGpoeUhiZVNyYVIxVnVrYTJtMWNBdjNnSklhVHlhRXUzLQ?oc=5",
-   "date": "2026-12-14T10:04:58+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
