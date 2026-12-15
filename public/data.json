@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:11:39.695912+00:00",
+ "generated_at": "2026-12-15T19:33:30.988847+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -286,6 +286,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "7b4de007b7bb",
+   "title": "Déficit hídrico amenaza a 19 regiones del Perú: gobierno declara estado de emergencia por 60 días",
+   "excerpt": "La disposición, firmada por la presidenta Keiko Fujimori, activa intervenciones de prevención, atención y recuperación ante la posible escasez de agua durante las lluvias de 2026-2027 en las áreas incluidas",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/15/deficit-hidrico-amenaza-a-19-regiones-del-peru-gobierno-declara-estado-de-emergencia-por-60-dias/",
+   "date": "2026-12-15T19:30:03+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "c8f7dfb3b429",
    "title": "Diputada Dina Hancco anuncia el fallecimiento de su hija en redes sociales: Keiko Fujimori le envió sus condolencias",
    "excerpt": "La representante de Puno pidió oraciones para su familia y describió la pérdida como inmensa en una publicación donde despidió a la joven y aseguró que la recordará siempre con…",
@@ -375,17 +386,6 @@
    "source": "El Peruano",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPREU3SzVIMWNzMXdFY2NSYW44eERIQ3ZwRUw1aEQtNTlTYTdSWWZ4cFRBOXdzV3k5Z1RBZUVRLVlNODZrUVdCVHplUE1ON0hRdV9YZTdHNFRtRlpIYmlkWC1TdXctN21WUlF5QktOYmMzX2JKV3hZUDNLRk9EM2F1cjVQczY3OTV5Z2ppbDBMTG9oZ1pOUDRuMEhpZDhfYjNSdDlDQU9jcWpCNTZ0UXdsX250Rnc5WjBTcEdfRTI2MHRlTGs1SjhybGo3Yw?oc=5",
    "date": "2026-12-15T16:42:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7b4de007b7bb",
-   "title": "Déficit hídrico amenaza a 19 regiones del Perú: gobierno declara estado de emergencia por 60 días",
-   "excerpt": "La disposición, firmada por la presidenta Keiko Fujimori, activa intervenciones de prevención, atención y recuperación ante la posible escasez de agua durante las lluvias de 2026-2027 en las áreas incluidas",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/15/deficit-hidrico-amenaza-a-19-regiones-del-peru-gobierno-declara-estado-de-emergencia-por-60-dias/",
-   "date": "2026-12-15T16:40:10+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -599,7 +599,7 @@
    "title": "Ángel Yucra cuestiona visita de Keiko Fujimori a Juliaca y pone en duda cumplimiento de promesas sobre el PIA",
    "excerpt": "",
    "source": "La Decana Radio Juliaca",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObWwwXzREMU1vZ3ZNMVRpSEptbXAyWERidjVkTEQ1a3ZIODVibU1fbjVlZTBScldrMlR4b3Y1RzdnblZLZXIwTmJwY29PT1cwMURkMTZpazhvdnRfODZseEc3dXNycm96M2IzdC1HZVJuVHp6aVBuVzRTMzlqcVZxdEFHMGtsQWYtQkNwYVJJSktUZnJ0UGtwR1pfZmhMLWFidVplSTdrazhmMGk1dEQ2emJvZDN2X0tCNXRZZVVkR29VMHE5YTlCUVlvMUhXYzlRazlwRGtBUFNaU0h2S0xhT1ptZkE2VUVjNWNSV1ktaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdHFZUGhvaU8wbFhkMk5Db1VfUHBoTkN5VTFyNHozMWpXN1M5RUI2ZWdUT2RJVG0yaGJVTGwxMzh5NTZ3M1MyMldGeVZ1MU9tLUFMOHRkZjFkazJnNUJkd1VPejZyb2RfZGs0TlUzeTRCM3dOWnlDY21Dam1lNU5GTTZlM25TNnRkRFJ1emlnd213UVVtS19uRTYtZTdOVGxOVGliaXNnTUJxTWFiNlhjaXJOdUN0Z1hUQWpmOVF3ZXZQN2xtX2ZxUWE2OHp0NFJOU3BQVnRoTVVrS1VZVzJ1T0lXVGpUdw?oc=5",
    "date": "2026-12-15T02:00:00+00:00",
    "state": "triste",
    "place": null,
