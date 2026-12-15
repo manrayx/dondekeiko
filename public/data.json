@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:16:54.483456+00:00",
+ "generated_at": "2026-12-15T20:38:38.706277+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Escuela Militar de Chorrillos",
-   "city": null,
-   "lat": -12.16507,
-   "lng": -77.01414,
-   "abroad": false
+   "name": "Piura",
+   "lat": -5.194,
+   "lng": -80.632,
+   "abroad": false,
+   "city": "Piura"
   },
-  "source": "El Peruano",
-  "date": "2026-12-15T16:42:00+00:00"
+  "source": "Infobae Perú",
+  "date": "2026-12-15T20:34:40+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -285,6 +285,23 @@
  "agenda_minutes_7d": 649,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "6305e9dddcb5",
+   "title": "Keiko Fujimori: “El soldado volverá a ser el mejor amigo del pueblo y, duela a quien le duela, tendrá rol protagónico (contra el crimen)”",
+   "excerpt": "La mandataria anunció que su Gobierno reforzará la modernización del Ejército y destacó la intervención de militares ante las inundaciones en Piura, en medio de un episodio extraordinario de El…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/15/keiko-fujimori-el-soldado-volvera-a-ser-el-mejor-amigo-del-pueblo-y-duela-a-quien-le-duela-tendra-rol-protagonico-contra-el-crimen/",
+   "date": "2026-12-15T20:34:40+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
+   "next": null
+  },
   {
    "id": "7b4de007b7bb",
    "title": "Déficit hídrico amenaza a 19 regiones del Perú: gobierno declara estado de emergencia por 60 días",
@@ -588,7 +605,7 @@
    "title": "Ángel Yucra cuestiona visita de Keiko Fujimori a Juliaca y pone en duda cumplimiento de promesas sobre el PIA",
    "excerpt": "",
    "source": "La Decana Radio Juliaca",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdHFZUGhvaU8wbFhkMk5Db1VfUHBoTkN5VTFyNHozMWpXN1M5RUI2ZWdUT2RJVG0yaGJVTGwxMzh5NTZ3M1MyMldGeVZ1MU9tLUFMOHRkZjFkazJnNUJkd1VPejZyb2RfZGs0TlUzeTRCM3dOWnlDY21Dam1lNU5GTTZlM25TNnRkRFJ1emlnd213UVVtS19uRTYtZTdOVGxOVGliaXNnTUJxTWFiNlhjaXJOdUN0Z1hUQWpmOVF3ZXZQN2xtX2ZxUWE2OHp0NFJOU3BQVnRoTVVrS1VZVzJ1T0lXVGpUdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObWwwXzREMU1vZ3ZNMVRpSEptbXAyWERidjVkTEQ1a3ZIODVibU1fbjVlZTBScldrMlR4b3Y1RzdnblZLZXIwTmJwY29PT1cwMURkMTZpazhvdnRfODZseEc3dXNycm96M2IzdC1HZVJuVHp6aVBuVzRTMzlqcVZxdEFHMGtsQWYtQkNwYVJJSktUZnJ0UGtwR1pfZmhMLWFidVplSTdrazhmMGk1dEQ2emJvZDN2X0tCNXRZZVVkR29VMHE5YTlCUVlvMUhXYzlRazlwRGtBUFNaU0h2S0xhT1ptZkE2VUVjNWNSV1ktaw?oc=5",
    "date": "2026-12-15T02:00:00+00:00",
    "state": "triste",
    "place": null,
@@ -954,17 +971,6 @@
    "source": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQemJFdVl5NkVHNTBlRTlaWTM2UXdtekJSbklaT0w5d2RyNFB1THpEQm5CR2xEbVZySGh6UXYxam9FZUtOT25kQ3Q0WThRbTQ0RUFqWmNYeVo1WldBbUZDdUk5U25FYjIwQ3hKeHNzUllkUHhDZmZYd0NUWU5INm4yYjRISlJick42REY2bWtDOXJXdWRWWTRjM0RyRm05azZxOUwwRVVycHpBcW5GWHdBdGFFYmhKVVlBUXkxakh0U2ktSlh2aUNxalB0SWxuaUFKYVlhcFVuWVdUX3RLZHI4d1Z4d0JCUdIBgAJBVV95cUxPdlA5QUVIMFlDakVvRDNDdmRZVUJwX1dnUHFyUWxKbUdTQXhwTkRMN2MtcGE1TF9OeTVBeEZyT1BOWWxnQk1KcEpvWDZCV19UNW04aVZKUDdQcEotMFhsYUJsNTZ1NHU1SmgyN1Fqa21sVmNYZVAwSGdYMGR0Z3V3RHQtOTNCMXltYk45VlJIMnZhcUVNam1uM24wS3RTQ2wzLUV5eTRaamtkS0tlSWoxeVo0MVI4Vm1FeW9rMHZvd2p4cmJsWHFBOWxPeW9oeVdUWnJGYmxDZzctaWpJbFNVNWhCcmNGS2VhNGM5NmF1ODlmb2dGeGpxdm5lNVJLZ2gz?oc=5",
    "date": "2026-12-14T14:21:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a6696825a255",
-   "title": "Presidenta Keiko Fujimori liderará zarpe del B.A.P. Carrasco hacia la Antártida",
-   "excerpt": "",
-   "source": "notiecuador",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMU1GRGVXeExVOWgzX1FxYXBTOFpFak55SU50REFoanBkV2k2REZpeE9EZ1pLNFUxWW1XWVdUeERxSTRvUWZBQnk3Z2hJZE9GaWNqdEpMVW9HVDR5NjdkV193RE9xMDgwb05wTFZuWWNQVnBQbko3MFJOYnhrX21BcEFEbnVNWmpzdEYzV1lFTU9Za0p2cFVCS3R5U05PbFBQeFhjTU4wZjcyeS14Z1dzbERya0xfQ1NwVGtPczlUYTNUNFNWUHJQTA?oc=5",
-   "date": "2026-12-14T13:11:22+00:00",
    "state": "posando",
    "place": null,
    "next": null
