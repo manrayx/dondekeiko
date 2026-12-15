@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:22:48.096125+00:00",
+ "generated_at": "2026-12-15T12:44:43.173870+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -110,9 +110,9 @@
   "transmitiendo": 0,
   "entrevista": 1,
   "celebrando": 0,
-  "molesta": 1,
+  "molesta": 0,
   "triste": 1,
-  "posando": 57
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -270,6 +270,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "f92e1f8b0187",
+   "title": "Enrique Valderrama La aprobación de Keiko Fujimori",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMzZEZE5jOTdBOF9JcTR4eW5RR3ZFZExxU0JKZWZkdWVQTEduTkZ6cm1qRmhMX01ra3dLUzNHMWJYNzZWeXdHN0hHVWVNdm1GZUU5OVJURjZLdlM4X0dHWDlPdkZUVXdPOS1EcFhrcWVGa0RTUERTa1JQYlVtM3B1dGoyY9IBiAFBVV95cUxNT0RWOVdMckM5QWU4blJYZDUtcjg2dVo2c01VQjNDLVVsLTBUVkl1d1JEUjFlLVFGYl9MZ1VEOXFYSGFxSU1ERHZ4THkxRFpoMmpiMVBfVHhWcmZQN1djUzVsTGJTckpEc2JjUDNQOGZmbEs0bXNvQjdCTGV5QmVyU3ZSTUU0Nmtp?oc=5",
+   "date": "2026-12-15T12:20:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e46e1badeb18",
    "title": "Gobierno de Keiko Fujimori tiene mayor control de la Cámara de Diputados",
    "excerpt": "Expertos analizan que el Gobierno de Fujimori tiene un mayor control en el Congreso debido a la división de la oposición al momento de votar la censura del canciller. Desde…",
@@ -403,6 +414,17 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3hwTE11anNuYnN3VE9jR1o3X21hb2tFeEdvdXljb1V2STFUREZQOFhUSlNTR3c1OEhsQUw0c3B0aF9PMUdubE9UZy11Y1Q4SE90SXR4ODFJdEsybzdwLWVSSGVGbGpEWXhuWkNSQXJieGJ2dUFBWTQ0Nk1YMGZGbXZfVFU3c19WVjVnRXVQMndxTlFFMmtQOVJ0aDZlQ05ic1ZrN2cydjZIRnZDaS1CUkZvWTRTdjA2VUFKaENn?oc=5",
    "date": "2026-12-15T02:12:44+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "9f6c31c76d8b",
+   "title": "Presidenta Fujimori: B.A.P. Chimbote y B.A.P. Talara fortalecerán la capacidad de respuesta de la Marina ante “El Niño”",
+   "excerpt": "",
+   "source": "Chimbote en Línea",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdnZ2VUh0SUZBNnBUVGFieXhxRHJSZEQxaHhzSnhfelVwaDNfeG5EVGRJblFzUGRRUXZRYTE1VWhGSFlKRGloQVpFSnFlUEhrejM5M0RMUUUwcWtKMWZNVlZzSGVpUERpV0ViRVNjMXprZlZPZ0Ffa1gwb0dZc2ljREJTRFZScWF4NGJ4WUxzazRHUVB4RVFDb055MlYwUEVlNl8xOW5OQldlMkdEV2NRVmJwZEgxMnRKSWNDeDRLeTFjOThaLXBOS0xUcTVud2JMRXhvOE5GZUhYNmRxbTd6LXZ5VURjcWw5SmhxdXFJbjlKY1RaMFpNaVRR?oc=5",
+   "date": "2026-12-15T02:12:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -940,28 +962,6 @@
    "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
    "date": "2026-12-13T21:45:00+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "43e3d3bd635e",
-   "title": "Asesor de Keiko Fujimori hablaba en secreto con Fernando Cerimedo",
-   "excerpt": "Confirmación. El amigo y consejero de la presidenta, el español Román Cendoya, fue grabado cuando coordinaba con el operador argentino Fernando Cerimedo poco después de la segunda vuelta. También participa…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/12/asesor-de-keiko-fujimori-hablaba-en-secreto-con-fernando-cerimedo-roman-cendoya-fuerza-popular-hnews-443976",
-   "date": "2026-12-13T21:43:58+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2f10baf8959d",
-   "title": "Keiko Fujimori pierde 23 puntos de apoyo en cuatro meses y afronta 2027 con el rechazo del 55% de los peruanos",
-   "excerpt": "",
-   "source": "América Económica",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOEM2cnJMSHdxRkxqUGdQUTZGNm0yTjR1YzNqRGFkQ0lJVDBXNkZROTU1WHY4SlVObXpCMFJxTHF1OHRvZ3hNZWw5aGcxaG82TWZZSEdyM3d1NVlLSEEtRDhSV3p6c3pSUHBfNHBPaTdOZ2RseTJRT1FfX2hkVGhzYkVsR2dlYkIyaDI3dUxadFZTNVJHT05SZWswZ0s1NHc2TTJiUUtEZUdMWlJYa3BYLVNmQW81U1FrRzdqZXhjLTVNdE1kOUlKNUhMUV9CRWlHWUlFOG1fTGp3czN1bmZ0OTJSZmJQUnVyZHpSLdIB8gFBVV95cUxQMGpjejBwLWhuNko1S0hOUUY1RHdrUWxGelE3SXV2dnZ2M3JzTEpadnpzdXdaTjNSX2VieXRPNzBycldabjAyQlBkcFJSVnllZ2ZZNjdTRERNYU1xLTJsMTZ3bEduRmxYdlVURlZjWDFiMW8zWTYtZTRJUGlTMGlfMmVadTI0bHRybnhsdnhMaGhsSFR0NW9TSVNheHo5VFhwWVYxd29BSmNqZnN1VC1NMnZERE1MTFFkOXpmLTFtY3VLM1JXbFV3ak5jM2RWMG0yVGp6LWxCRjB3TVMtRG1JUkU2Mmk3ZlNqQ2YxdDBsSEdMQQ?oc=5",
-   "date": "2026-12-13T21:28:44+00:00",
-   "state": "molesta",
    "place": null,
    "next": null
   }
