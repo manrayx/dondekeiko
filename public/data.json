@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:33:30.988847+00:00",
+ "generated_at": "2026-12-15T19:55:20.415364+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -336,6 +336,17 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFcxaWZpdnAzQ2VGX2M1NHEzcGpEOUZMME02TWZBS290UWhCZDJLc19VTzdNNzdHNlVXSGU5cXc0TDZ5X3R3d2lvS2xrQkhrcXk3LU9QMnYzX29yUE1fQmRLMEItcElXeWctUk05Yk5QUzBtS28yRHYwbG0wR2FQN2hGbUhlcUI2a2NreDkxaFduUGV6QWs0dkQ2YnVfOHVOMWRHNDJCZDZwc0hFWk5JNHk0Ny15ZHpBOXQzTFNzcw?oc=5",
    "date": "2026-12-15T18:43:44+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "7d3a03ab1a3e",
+   "title": "Presidenta Fujimori: “Tengo la firme determinación de fortalecer nuestro Ejército”",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcl9IVzlWT3RScU85MHNsVnVGb0ozcEV1QXppVmdsY3hQM01hcVcyNVdIdV9ZaTZNcVdpWjhESEwtd2E3b2dKb29yWFpOLTlBWTN3QXh1dXlxRG1sS0NPeHBoaUQ2S1pucjZXZXVEU212ZjVxc0hUS1p6UGIzVURWbzlHN1R2TEJZd1UwWlRkbVJ4TU84Sk0wa3ExdmVhUGJpTmhMdTFFWkVGanoteXI3ZlNiRlFlOXBJcVRmZFpmajE?oc=5",
+   "date": "2026-12-15T18:24:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -956,23 +967,6 @@
    "date": "2026-12-14T13:11:22+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "4a83fb4f7010",
-   "title": "Keiko Fujimori: proveedor de Fuerza Popular habría asesorado su imagen sin contrato en Palacio",
-   "excerpt": "",
-   "source": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTW9LWG9ObmE5RGl5enFqWDZVbUxJX2dfNVBaMTdEeDNCYm5uVVhwMjNDMndna2Q2SmxCNFZFRjBuUUkxaTVQZnhTbERQUEFHVjB5XzVxbzRVN3JCdkRhbTFSTE10ck4xZFJKVm5MT0RWVVVFSDkyc0tIUU9keW9YcGlGWEkxcmstekUxQy01Zk9HNnpBRnhJbDJ5N1NkbnpoMFc2eXJ4cnRxZnB2WWtvUVRLR0pabkk5QjV1MUhRWWozOHE4c2x3eTE1RGZPbHBDam9YZlZ6cHhqMlJqaVYxVzZmU0tNRG5rRFV4SURpWFdDUzc4OTFQdQ?oc=5",
-   "date": "2026-12-14T12:41:04+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
    "next": null
   }
  ],
