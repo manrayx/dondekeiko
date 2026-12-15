@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T00:32:45.887991+00:00",
+ "generated_at": "2026-12-15T00:54:32.863352+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -286,6 +286,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "7a71697d2537",
+   "title": "Habilitarán paso fronterizo en zona amazónica entre Bolivia y Perú, anuncia: Rodrigo Paz",
+   "excerpt": "Habilitarán paso fronterizo en zona amazónica entre Bolivia y Perú, anuncia: Rodrigo Paz. Presidenta Keiko Fujimori se reunirá con su homólogo boliviano Rodrigo Paz.",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/politica/habilitaran-paso-fronterizo-en-zona-amazonica-entre-bolivia-y-peru-anuncia-rodrigo-paz-noticia/",
+   "date": "2026-12-15T00:45:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "3664ae031d9f",
    "title": "Keiko Fujimori apunta a que Perú se convierta en el hub logístico de Sudamérica",
    "excerpt": "La presidenta de la República, Keiko Fujimori, afirmó que el Perú vive una etapa excepcional de dinamismo comercial y portuario. En ese contexto, señaló que el país busca consolidarse como…",
@@ -355,17 +366,6 @@
     "lng": -77.02636,
     "abroad": false
    },
-   "next": null
-  },
-  {
-   "id": "7a71697d2537",
-   "title": "Habilitarán paso fronterizo en zona amazónica entre Bolivia y Perú, anuncia: Rodrigo Paz",
-   "excerpt": "Habilitarán paso fronterizo en zona amazónica entre Bolivia y Perú, anuncia: Rodrigo Paz. Presidenta Keiko Fujimori se reunirá con su homólogo boliviano Rodrigo Paz.",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/politica/habilitaran-paso-fronterizo-en-zona-amazonica-entre-bolivia-y-peru-anuncia-rodrigo-paz-noticia/",
-   "date": "2026-12-14T21:41:26+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
