@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:06:33.350826+00:00",
+ "generated_at": "2026-12-15T00:32:45.887991+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -286,23 +286,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "3664ae031d9f",
+   "title": "Keiko Fujimori apunta a que Perú se convierta en el hub logístico de Sudamérica",
+   "excerpt": "La presidenta de la República, Keiko Fujimori, afirmó que el Perú vive una etapa excepcional de dinamismo comercial y portuario. En ese contexto, señaló que el país busca consolidarse como…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/politica/keiko-fujimori-apunta-a-que-peru-se-convierta-en-el-hub-logistico-de-sudamerica-noticia/",
+   "date": "2026-12-15T00:15:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "3912c8116330",
+   "title": "El Niño avanza y Gobierno de Keiko Fujimori solo suma cuatro decretos legislativos para enfrentarlo",
+   "excerpt": "El Ejecutivo recibió 90 días de facultades para legislar sobre prevención, atención y respuesta ante el fenómeno climático. Sin embargo, a poco más de un mes de que venza el…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/14/el-nino-avanza-y-gobierno-de-keiko-fujimori-solo-suma-cuatro-decretos-legislativos-para-enfrentarlo-hnews-1067220",
+   "date": "2026-12-15T00:13:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ce2dfc02f723",
    "title": "Lee Jae Myung visitará Perú tras el G20: reunión con Keiko Fujimori sobre defensa y minerales",
    "excerpt": "",
    "source": "Maya Comunicación",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02NFlMVzIwUkJaSmtzMjY1VjAxZnh0dFhrZXVZTUZzZDhjbkdCRnk3eXNMNnlQRG1TVTV6b09sb3lORUw2SE1ydUlfcFhxc1p1YXlINEtQcVF3YTIwZkVSbGdSeEpsZGs5TVo5U2ctMDdPQjAyUVE?oc=5",
    "date": "2026-12-14T22:30:13+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3664ae031d9f",
-   "title": "Keiko Fujimori apunta a que Perú se convierta en el hub logístico de Sudamérica",
-   "excerpt": "La presidenta de la República, Keiko Fujimori, afirmó que el Perú vive una etapa excepcional de dinamismo comercial y portuario. En ese contexto, señaló que el país busca consolidarse como…",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/politica/keiko-fujimori-apunta-a-que-peru-se-convierta-en-el-hub-logistico-de-sudamerica-noticia/",
-   "date": "2026-12-14T22:24:26+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -382,6 +393,17 @@
   {
    "id": "4685df648559",
    "title": "Keiko Fujimori: El gobierno está más unido que nunca con sus FF.AA.",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNejNfUU1PZDlfZUYzSE95dXhkMzkxV19WckJkNTJTTXlUQ1JUa1psS1h4MmJjTlhrYlRKcFRUeERxNVEzT0FieEVvZ0VRb01DLTI0NU9kdVVlSEs4S1ppRnltWEVlQXI4aDlBYW0xNzhhMHNnLTJ0cU16Ti14RXBTZTl3TTlBVW9mZFJVcGpHUFFpQV9R?oc=5",
+   "date": "2026-12-14T20:44:37+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "4a0d17b31865",
+   "title": "Keiko Fujimori: El gobierno está más unido que nunca con FF.AA.",
    "excerpt": "",
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNejNfUU1PZDlfZUYzSE95dXhkMzkxV19WckJkNTJTTXlUQ1JUa1psS1h4MmJjTlhrYlRKcFRUeERxNVEzT0FieEVvZ0VRb01DLTI0NU9kdVVlSEs4S1ppRnltWEVlQXI4aDlBYW0xNzhhMHNnLTJ0cU16Ti14RXBTZTl3TTlBVW9mZFJVcGpHUFFpQV9R?oc=5",
@@ -949,28 +971,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUUQ2ZGRkQVhVQ2tJVG9JNi1Ya2w2UVhCcjAya3RUb012NEdWcVFCbDNVLU1ZV3FWSDBfcHV6YThZMEQ0cHJPRG1sNmVHY044MjVHNHh5VG1WZlFtZEd5TjVZdktnejZzd25qLVNOZTZ6NW9TOXNfbjZjWGlvbDZQTUk3aW5vN0FrUXVETHRpSXpsY3hVOU5VRldpSldpY05TdE1lZnlkRFhBRTZqQzNVNHFvdnjSAcgBQVVfeXFMTmZJWnlyVFRneElEVFRiSDZGdFp3V3dBYzFlaWkxQnllR1BTbDE3VUptNnlpdXU4OS1jVFBnSHhhaTQ3emhibXJKSDdwX19XbWFBTVhMd1NnQ0l1bXpmVmpwS21QNVBvWnk0VUdKTmUwVWc5MDI4dWozM3JUdmlIM2N3RUN5dWw5dTVHRkhJLXFFeTVKZGVRWlQyTzFMUi1ZWGw3UzFUZVhuVW1ORkNiWGR5QTM3REhoTmZEZUp5TDdOb05YZzBCSnI?oc=5",
    "date": "2026-12-13T19:41:40+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "5269a3692704",
-   "title": "Keiko Fujimori nombra a Oswaldo Calle jefe del Comando Conjunto y a Julio Castañeda comandante general del Ejército",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUUQ2ZGRkQVhVQ2tJVG9JNi1Ya2w2UVhCcjAya3RUb012NEdWcVFCbDNVLU1ZV3FWSDBfcHV6YThZMEQ0cHJPRG1sNmVHY044MjVHNHh5VG1WZlFtZEd5TjVZdktnejZzd25qLVNOZTZ6NW9TOXNfbjZjWGlvbDZQTUk3aW5vN0FrUXVETHRpSXpsY3hVOU5VRldpSldpY05TdE1lZnlkRFhBRTZqQzNVNHFvdnjSAcgBQVVfeXFMTmZJWnlyVFRneElEVFRiSDZGdFp3V3dBYzFlaWkxQnllR1BTbDE3VUptNnlpdXU4OS1jVFBnSHhhaTQ3emhibXJKSDdwX19XbWFBTVhMd1NnQ0l1bXpmVmpwS21QNVBvWnk0VUdKTmUwVWc5MDI4dWozM3JUdmlIM2N3RUN5dWw5dTVHRkhJLXFFeTVKZGVRWlQyTzFMUi1ZWGw3UzFUZVhuVW1ORkNiWGR5QTM3REhoTmZEZUp5TDdOb05YZzBCSnI?oc=5",
-   "date": "2026-12-13T19:35:50+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "bc6299c14fcd",
-   "title": "Keiko Fujimori cierra 2026 con un 37 % de aprobación y un 55 % de rechazo, según un sondeo",
-   "excerpt": "",
-   "source": "El Dia.com.do",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZGFrTTlyeDJYSEF2bkZBVWZDZjhPek1CakE0WXZaeVFMVE1qblBfZmgtN0loRmZzRDlqTkoyMjI2SFZiTzRHalhycllaUjl3Um9MU1U4VTJaeUQ1WjNqYS1qcUVVVnBpRkc1SGdqQWtYSHVyZm1nejVNYUhRQmpWS0JGbFZxdFZkVnNlbnhGM0VfejVuT0hwbDVBN19nYzVKYmxqcDNlVGswQ00?oc=5",
-   "date": "2026-12-13T19:06:04+00:00",
    "state": "posando",
    "place": null,
    "next": null
