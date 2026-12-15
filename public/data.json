@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T04:51:13.435537+00:00",
+ "generated_at": "2026-12-15T05:12:33.842760+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -264,25 +264,9 @@
     "lng": -76.98461,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-12-07T17:10:00-05:00",
-   "end": "2026-12-07T18:00:00-05:00",
-   "minutes": 50,
-   "subject": "Reunión de trabajo con el ministro de Relaciones Exteriores, Carlos Espá y Garcés-Alvear, con quien abordó las prioridades que impulsará el Perú tras asumir la Presidencia Pro Témpore de la Alianza del Pacífico para el periodo 2027.",
-   "lugar": "Palacio de Gobierno",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "full": "Palacio de Gobierno",
-    "city": "Lima",
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   }
   }
  ],
- "agenda_minutes_7d": 639,
+ "agenda_minutes_7d": 589,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
