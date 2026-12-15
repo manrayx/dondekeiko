@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:41:47.736915+00:00",
+ "generated_at": "2026-12-15T17:03:35.765885+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Congreso",
+   "name": "Escuela Militar de Chorrillos",
    "city": null,
-   "lat": -12.04814,
-   "lng": -77.02636,
+   "lat": -12.16507,
+   "lng": -77.01414,
    "abroad": false
   },
-  "source": "La República",
-  "date": "2026-12-15T10:57:38+00:00"
+  "source": "El Peruano",
+  "date": "2026-12-15T16:42:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -269,6 +269,34 @@
  "agenda_minutes_7d": 589,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "3b6bd4982691",
+   "title": "Presidenta Keiko Fujimori lidera ceremonia de graduación en la Escuela Militar de Chorrillos",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaUkxTGtDcTZLNWVCdWk1aHRDcjFIN2pHU3paSTdRUzNsRk53cXBDS2FSbzRhZlBkXzNMMFljQW15bDJhQ2NqZDFvdEJEX1QwRGtiMFVMajdMNGpTVkVaYnp1WU9ZWXdWTUZMYVRIMjh2QnR1NlROQy0welpmNlItaElLMjJUME1XT2tWX1FyYl9tb2dSblJTVU1yODljcFBvcXdYbnVJZGhoZ0d6ZXFVRVBtSXlzM3NUeF9UbWh4Mmh3Wnd6NE5B?oc=5",
+   "date": "2026-12-15T16:42:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Escuela Militar de Chorrillos",
+    "city": null,
+    "lat": -12.16507,
+    "lng": -77.01414,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
+   "id": "7b4de007b7bb",
+   "title": "Déficit hídrico amenaza a 19 regiones del Perú: gobierno declara estado de emergencia por 60 días",
+   "excerpt": "La disposición, firmada por la presidenta Keiko Fujimori, activa intervenciones de prevención, atención y recuperación ante la posible escasez de agua durante las lluvias de 2026-2027 en las áreas incluidas",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/15/deficit-hidrico-amenaza-a-19-regiones-del-peru-gobierno-declara-estado-de-emergencia-por-60-dias/",
+   "date": "2026-12-15T16:40:10+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "49835f9ae342",
    "title": "EE.UU. responde a China con sarcasmo mientras echa flores a Keiko Fujimori y a sus ministros (VIDEO)",
@@ -942,28 +970,6 @@
     "abroad": false
    },
    "next": null
-  },
-  {
-   "id": "6bad3b1d8a86",
-   "title": "Datum: Un 37% aprueba a Keiko Fujimori y sube el pesimismo",
-   "excerpt": "",
-   "source": "América TV",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWtCbjhfQWhnRlFaWk1yblFOaE80eHQ4ekpIa245NE9GLV9taGRkSVUwV0VhdnFkbnc5TklzaVVFQkFXZGhSNEtzVWU5SzBuNmV6VTdNOGR0aEh2OGpZVnRwLTJoQjFxdFFJU3BmNWxiVVZkOThpeTVINFZVTEJXSkdndU05LUIzbXNFLWNtdFA4MUZBRDBMWnFmcVVCeWJGNG1xUVdCOE9mbGFJYUFj0gG0AUFVX3lxTE1uS1JncF9mZk1Sd0tpd2lDZjdQQ0dNUDAzRjRZTWZlOHFwMnU3SlZtUDJCQ1ZnM0Fmb2RHUFVoRm0xSDRmTmVSYmlES2pOTDJ6N1hQTlYyeHdqMGxic3p3aEVxSDQ0LWFfQ0dCM1VvTzc2RVJwekdGVkloWDBJNGZSbnRHUEs0T1VoTDFOYi1pX3pxeG84dmpPSWd2a01OSEtJczNkdDRPNTNrZ25Dbk84YVdsVg?oc=5",
-   "date": "2026-12-14T03:08:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b6580a3d650b",
-   "title": "De proveedor de Fuerza Popular a publicista en la sombra de la presidenta Keiko Fujimori",
-   "excerpt": "",
-   "source": "Latina Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUHpaSlpYZ2k0el9heHRVUjJibDNfd3BHbDFjNG1hczFmdVYxeTBGSU5zc05MYVpmdzdBQWw4NXFYV0NKTF94Z0RsWC1JWXJScWl0YU4weWdMZXcwaVFoUWpGTG5mNHRmZGVNSlhxTVFPNUVQNFdmcXhLa2JCb3VJaEtwV1V6amRmNklRaVN5N1cwNnlTYlM2ZUtmaE5lY1FGM3RNRTNveFFkVGo4R01nLVpFYTl2VWhlS1R3ODUzZ0xNV0RPU3hyQkhGYnpUN0RlODBTLVgxZWk?oc=5",
-   "date": "2026-12-14T02:34:13+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1174,6 +1180,10 @@
   "base naval, callao, peru": [
    -12.03303,
    -77.13791
+  ],
+  "escuela militar de chorrillos, peru": [
+   -12.16507,
+   -77.01414
   ]
  }
 }
