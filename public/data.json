@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:24:52.952475+00:00",
+ "generated_at": "2026-12-15T17:46:00.347763+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-15T11:25:00-05:00",
+   "end": "2026-12-15T12:25:00-05:00",
+   "minutes": 60,
+   "subject": "Ceremonia de graduación de nuevos alféreces y subtenientes de la Escuela Militar de Chorrillos “Coronel Francisco Bolognesi”.",
+   "lugar": "Escuela Militar de Chorrillos",
+   "state": "posando",
+   "place": {
+    "name": "Escuela Militar de Chorrillos",
+    "full": "Escuela Militar de Chorrillos",
+    "city": null,
+    "lat": -12.16507,
+    "lng": -77.01414,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-14T12:26:00-05:00",
    "end": "2026-12-14T13:05:00-05:00",
@@ -266,9 +282,20 @@
    }
   }
  ],
- "agenda_minutes_7d": 589,
+ "agenda_minutes_7d": 649,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "2b39c00f32ec",
+   "title": "Presidenta Keiko Fujimori: \"Tengo la firme determinación de fortalecer nuestro Ejército\"",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSmtpZW1OeHFRNk1EUXNWX2NSamZmampOM3B0OHBHTGxJTDhkUWZqVGNXdlE5SWYxTUNGbGtYZ0hRNzNkQTRMbWs4Z0xMVVJULUVZOVZsVU5QbWUtRXFsLUFzQzE3OUNneVhUVmJGMFNWamctUXI5NjFzeVQ4YkVTTE8yMnZKR1ZqbEtZSFI5aHh4d0JfLU80UmwyOF91dFc4NWxrV0FuYXRVZmlKcmxDdzcyZEtwVEJqSHFicWotN2xldzJ1?oc=5",
+   "date": "2026-12-15T17:24:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "3b6bd4982691",
    "title": "Presidenta Keiko Fujimori lidera ceremonia de graduación en la Escuela Militar de Chorrillos",
@@ -946,23 +973,6 @@
    "date": "2026-12-14T04:19:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "36bbb18a01ce",
-   "title": "De proveedor de Fuerza Popular a operador en Palacio: las actividades de Héctor Flores junto a Keiko",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ3VjbkVCR0FwLVFkQnN1Q1E1X2xOMXJtZzUybzVZaGtCSWk5NUZPa2EyMzNXeUswUmxUZE1ERWlWeFpqUjVhZUE4QzJQdXdqU3pFS28zUGtKWjNtUEVMUUJHTHljUm1adTdSSzlzOXJQMWp4Y3VEdzc4XzdZQmJrcHNnN25SY040VG5RTElCZHJxeGpYa3RVLWtRd2VvUTNuVExsNGVHcHNOVVJIem50YnlEZHVrRmstalFRUlpybnpuWWxHQjFTamJqNXExa214elczTVBuYUs?oc=5",
-   "date": "2026-12-14T04:11:27+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
    "next": null
   }
  ],
