@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T02:20:39.887012+00:00",
+ "generated_at": "2026-12-15T02:41:48.866614+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -110,9 +110,9 @@
   "transmitiendo": 0,
   "entrevista": 1,
   "celebrando": 0,
-  "molesta": 2,
+  "molesta": 1,
   "triste": 1,
-  "posando": 56
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -285,6 +285,28 @@
  "agenda_minutes_7d": 639,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "00d339337e28",
+   "title": "Dirigentes advierten que Keiko Fujimori no volverá a pisar suelo puneño",
+   "excerpt": "Demandaron que primero pida perdón porque el fujimorismo, desde el Parlamento, fue soporte de Dina Boluarte.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/14/dirigentes-advierten-que-keiko-fujimori-no-volvera-a-pisar-suelo-puneno-hnews-821254",
+   "date": "2026-12-15T02:27:38+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "e6dc64e2badc",
+   "title": "Audio de Cerimedo y asesor de Keiko Fujimori: piden investigar la elección",
+   "excerpt": "",
+   "source": "La Lupa",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcHg2NmhIMktGR0NXSm9VeEh2eldjSWpaZklCcDh0dk5UZGJuck9YdlpJZ3pNV09CNTAwRndiTVJNdEU4VTZoVlhqcGJxYnMyWVUycjR1YXdVOGtmS3VpdmhpRG9zTHU0dmE5VHU3dkZ5eS1tYTkxdjlwbHZxMmRmTVdZaWRlc0hqX0RJSTlybTNHZi0z?oc=5",
+   "date": "2026-12-15T02:24:08+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "8f8f6761e0ea",
    "title": "Presidenta Fujimori: Aquí está el Gobierno más unido que nunca con sus Fuerzas Armadas",
@@ -956,28 +978,6 @@
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE91cU5UMko1RUc0QkJSVDB2aWk2SklsczFqb25GbW1aTE16bk0tNzR4dDA2SFMyaFVyaUJF?oc=5",
    "date": "2026-12-13T20:57:46+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3ee7ad006555",
-   "title": "Presidenta Fujimori designa nuevas jefaturas del Comando Conjunto de las FF. AA. y del Ejército",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHlEa0dsc2U4WEtLeW1LVHFPUENWQ2ZJRlYtbFhYaFZwVlV6U0hLNUN3dWdVYXAyQmRIQnFham45QUx6c3FETmdGY1JteTFOQVdZSVRWTm03ZXE2YnpmYkFjZ3JBT0JiWG1CRmU4S3FpUzFncEluNV9ZUXJac1prbzBnRDFraWZsZ2pBaU9ZVWpnWDFYN2VkNWlSLXlUV3ljVUtJLVE0V24wYW1ueW9jSkNPMG9MdTFob2RtZGdmQWw5QQ?oc=5",
-   "date": "2026-12-13T20:19:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "147d97b03de0",
-   "title": "Keiko Fujimori pierde 24 puntos de aprobación en Perú",
-   "excerpt": "",
-   "source": "La Radio del Sur",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdENQMFdZQUtKaHpUOGp2NUVIRFdvc1dXeW1fWENOYVBRWlFaNW56eVZVemk4YjNkSkVyUC1ocV9Xckh4cDVUTXZLYlZlNEFJbDB5TlRfSTNpMDJMQnM5QXlNQm4yQXZub1pCSFZHZXFNbmViMkJIMUtNVFZOS2ZUMUNiM2Z0a0ZUMjZqUWFLdzU?oc=5",
-   "date": "2026-12-13T20:15:58+00:00",
-   "state": "molesta",
    "place": null,
    "next": null
   }
