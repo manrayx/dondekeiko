@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:59:20.638921+00:00",
+ "generated_at": "2026-12-15T02:20:39.887012+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 1,
   "celebrando": 0,
   "molesta": 2,
-  "triste": 0,
-  "posando": 57
+  "triste": 1,
+  "posando": 56
  },
  "total_7d": 60,
  "silence": {
@@ -285,6 +285,28 @@
  "agenda_minutes_7d": 639,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "8f8f6761e0ea",
+   "title": "Presidenta Fujimori: Aquí está el Gobierno más unido que nunca con sus Fuerzas Armadas",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3hwTE11anNuYnN3VE9jR1o3X21hb2tFeEdvdXljb1V2STFUREZQOFhUSlNTR3c1OEhsQUw0c3B0aF9PMUdubE9UZy11Y1Q4SE90SXR4ODFJdEsybzdwLWVSSGVGbGpEWXhuWkNSQXJieGJ2dUFBWTQ0Nk1YMGZGbXZfVFU3c19WVjVnRXVQMndxTlFFMmtQOVJ0aDZlQ05ic1ZrN2cydjZIRnZDaS1CUkZvWTRTdjA2VUFKaENn?oc=5",
+   "date": "2026-12-15T02:12:44+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "9d8e0932c0d3",
+   "title": "Ángel Yucra cuestiona visita de Keiko Fujimori a Juliaca y pone en duda cumplimiento de promesas sobre el PIA",
+   "excerpt": "",
+   "source": "La Decana Radio Juliaca",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdHFZUGhvaU8wbFhkMk5Db1VfUHBoTkN5VTFyNHozMWpXN1M5RUI2ZWdUT2RJVG0yaGJVTGwxMzh5NTZ3M1MyMldGeVZ1MU9tLUFMOHRkZjFkazJnNUJkd1VPejZyb2RfZGs0TlUzeTRCM3dOWnlDY21Dam1lNU5GTTZlM25TNnRkRFJ1emlnd213UVVtS19uRTYtZTdOVGxOVGliaXNnTUJxTWFiNlhjaXJOdUN0Z1hUQWpmOVF3ZXZQN2xtX2ZxUWE2OHp0NFJOU3BQVnRoTVVrS1VZVzJ1T0lXVGpUdw?oc=5",
+   "date": "2026-12-15T02:00:00+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
   {
    "id": "bb11947f6612",
    "title": "Presidenta Keiko Fujimori lidera zarpe del B.A.P. Carrasco hacia la Antártida",
@@ -491,17 +513,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUXk3eVN5ZnFjbkxiOExFaEh3dDdRZjNVcFBCVFVwdVhoVnBnejQ4Z1hRN0JrT0cwb0pBUW1SNnpiNXkxTVZ2eFRjS182R0ktdVlUcWZFTlBRXzl5RjlOemRhZFFrZDk1MXR6aDd5X3hwRHZLTVFWWWtHSVloejFrZHY5TWs2YTEtOE1TcHR0SlFfYkphRElTLXQ5azNjM3JjSzMxSUQ0VC1IdXNVakhKWkpDZUlaeWswMmhfRV96MnNfNzZnM0piZG5B?oc=5",
    "date": "2026-12-14T20:15:18+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8f8f6761e0ea",
-   "title": "Presidenta Fujimori: Aquí está el Gobierno más unido que nunca con sus Fuerzas Armadas",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3hwTE11anNuYnN3VE9jR1o3X21hb2tFeEdvdXljb1V2STFUREZQOFhUSlNTR3c1OEhsQUw0c3B0aF9PMUdubE9UZy11Y1Q4SE90SXR4ODFJdEsybzdwLWVSSGVGbGpEWXhuWkNSQXJieGJ2dUFBWTQ0Nk1YMGZGbXZfVFU3c19WVjVnRXVQMndxTlFFMmtQOVJ0aDZlQ05ic1ZrN2cydjZIRnZDaS1CUkZvWTRTdjA2VUFKaENn?oc=5",
-   "date": "2026-12-14T20:13:10+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -967,17 +978,6 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdENQMFdZQUtKaHpUOGp2NUVIRFdvc1dXeW1fWENOYVBRWlFaNW56eVZVemk4YjNkSkVyUC1ocV9Xckh4cDVUTXZLYlZlNEFJbDB5TlRfSTNpMDJMQnM5QXlNQm4yQXZub1pCSFZHZXFNbmViMkJIMUtNVFZOS2ZUMUNiM2Z0a0ZUMjZqUWFLdzU?oc=5",
    "date": "2026-12-13T20:15:58+00:00",
    "state": "molesta",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "1cd21c244f9c",
-   "title": "Keiko Fujimori cierra el año 2026 con 37% de aprobación",
-   "excerpt": "",
-   "source": "Diario Altavoz",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNHJMZnNQTUExM0tOYTRZalVqZW9EdkVVbUY1Si1aNC00VkI2Zk9wZkJZLWFBcU8tTWxpWWJNdzZaeVdiTW5RbWhNejdMSEJSb24tWTdORDNhWmN4b1V1bzNkeFhCQ3BGRmdxeFJicXlLbE94c2JuRFRRN3BsN0hWZE9TYXdNNHI5NlRN?oc=5",
-   "date": "2026-12-13T20:08:57+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   }
