@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:56:25.319930+00:00",
+ "generated_at": "2026-12-16T06:18:12.506519+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -292,6 +292,17 @@
    "source": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVmdXUXBqUnVwTmxlQ3N5ODdXZWtSak9xMlJrMzBBbWhpS2ItSE9qNXNuTG9jWTlOZHZMMldnSXI0UlBvZ2E2dXNiYTBRZURmV242VVB6dDBQSnFrdTM1V2pYd2xOb1JhaFFzVHBXYU9xMjdDYmxncTNyUEdYS1d2amx3a0p4bW1scDBFVXhNSVVteVpNYW0xWVE0ZTJmMzVOOEg2VFZsNnh1YXBpUjFhN0hyUjBoTlV4ZEZZX01DcFBITHF1MTl6VmZ3c0hWNm5vVUpNME5BWkhyaGRVRE9JMllFRDVLV0FXQVIzcdIBhwJBVV95cUxNa3RVdXhaRUV4OHM4V3MyLUMwUl9GUXB6c1BmLTNtdU5EQXh6bHlhTU8tNUxNMWZielFNMk5WQk40bzJXeGNpSEhCUFlXZml2NHZhaG01bUtkQTRJdV9wMk81T3JXX1RfTmgzN080QkFHZlNrb2FKcTEyajRfdHVDUHZVeWYtR3BBaVk2bE9yV1p0VURkcHdBbkV3bjBjcVNGNlJDUFI3ZFROMUU4VDZzVFMzdEdpQzdPQXVUZWJCMFJaTm82a05qb0hNQmU4Q2ZxNGJkdTFRczRCbm5qcUlPUTlEZEh5MWZiSGtfek51WFM2MDZST2kzQjdUbW8xa2dmTU9SaDJEcw?oc=5",
    "date": "2026-12-16T01:44:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "60416cc26d0e",
+   "title": "Canciller Martínez-Acha viajará a Perú para reunirse con la presidenta Keiko Fujimori y fortalecer relaciones bilaterales",
+   "excerpt": "",
+   "source": "En Mayúscula",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVzhFQmFaY3R2Umh5ZE9LSXNoZmtfWmRZVm9VOGUzLU5VQXlBc3hjZTEyTXVCdUJ0TGtsbHZ6OWRYZk9Nb3o2TS1oSzdEN3NvTXZfUXNyaVdSQW9TRWY1UkZ0Zzg2MlM0aXlIV1NZS2xJblBoTFZ0emgxQ25RVnQzNVQxcUM0b094M3RVV1RYTjJvNDZzTWhoNk1OUV9RZVZfSFIzd21fUjFpWGMtd29BTXhfTjJLamVkNWtydElfdlVUTmtJRW43WUM3M2RURTJyYXhCcXNSWUtPMl9sai1FNWxDdXpDMmxNLXU4Wl9GcUtzUmdMa1dyZndvSkR4WmtSTlBKRk1wemk?oc=5",
+   "date": "2026-12-16T01:43:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -960,17 +971,6 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRm1MUTJvS00xNTFZTmhSbjRFeklLWWlPc0QzdkE2STkxYnJEeFloWW55WGZPd21STUM5QlJrQjNPRGxKdDRaMENpWHJHWVN1aWllbVQtcUxpR29ZODJzUXViTjQ3cGlFYzZlVjhKcThLZi1uM2JQVjdEUlZyMGhuR3h0d1ptbjlrT0txbU9kRXF5NUVJRjctNDNNOF8xdktmRi15TUpjSFNUSFpoMy1kc213?oc=5",
    "date": "2026-12-14T16:11:09+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c45479ee99e6",
-   "title": "Keiko Fujimori destaca potencial del Perú para convertirse en un centro logístico de Sudamérica",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNamJLaHJSYk03eDUxcWo4SWZfRW1IYnN2bzFIc2w1UFNVOXJqRm1wRXB0UHJyZ3BjTlJ2cEoxRGtOTU9kNEw4bW5LS3EwVTlTQ2Z1SjNkSmJ5aHUxMUlQYXdjcXlJMWtOWTFTLWtWei1naERrNTJvQzVqLTJaeFRjd3BIeWwwSnRJLTJLZVk3NGMtc1hxM3htTDU0dENNSUYxcGRQYk5DTDJ3SDA2cmo3d2hXRGIxLU1SbHczQk5kM0M2eFRKdU5pMm9CU3pSRTVCX0dz0gHnAUFVX3lxTE9PSGVRMzNteEdFTEVZenByT1FwR3poVHd6Y0xiUllqaWcydUtOSWJWUUVkcmVraVdGU01XZHpVa0QzcVpNVVR4OXFQWXpkd2c3bG1GS3oydklvUmxBMEpHQkZIenYwRll6WTJ6VUlQVHE0ZUZ1RnpWVEd1dVo2TDRKZDlDeU96RlJETTUxZFhpQjcyOXJMck90aEVvWGlYLTlwcGFrWHF0emxDSEd0aGV1dlJUMldoZ0hUU0dFQ21mUzhBaXVNbmxxQ0JqbXd1elFhZXZjMXQ1RnBWU21BRnEzYnhaSlBjMA?oc=5",
-   "date": "2026-12-14T16:05:50+00:00",
    "state": "posando",
    "place": null,
    "next": null
