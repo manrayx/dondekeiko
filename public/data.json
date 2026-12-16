@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:02:32.281474+00:00",
+ "generated_at": "2026-12-16T22:24:08.468367+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,21 +96,23 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Chile",
-   "abroad": true,
-   "city": "Chile"
+   "name": "Base Aérea",
+   "city": null,
+   "lat": -12.16056,
+   "lng": -77.00256,
+   "abroad": false
   },
-  "source": "La Lupa",
-  "date": "2026-12-16T15:00:52+00:00"
+  "source": "La República",
+  "date": "2026-12-16T22:15:58+00:00"
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 1,
+  "transmitiendo": 0,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 1,
-  "posando": 58
+  "posando": 59
  },
  "total_7d": 60,
  "silence": {
@@ -317,12 +319,96 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "f344a4c5f261",
+   "title": "Presidenta Keiko Fujimori entrega barrera dinámica en Lurigancho - Chosica",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmtJNl9udDd5d2o3OWJyeExyZVlXVnY0ZkVJQk9jZGZKTFJYX1FVNVJEOUUtUi0zSVo2NG1JaEpzcldvSWlNY3JpSEd1UUFSc3dPeVIyOWxYazdpaVB1Qm5MQm9UVzBmell0V3A3cXVfLTA3M1d1MTVlRTl2c2pmSmtVWHNUQUN0eHEzZ0JwNTUydFNGSnhVMmV0NzJKWXlBMEFhY20yVXFOR0h2UmlJTDFzclpkZVE?oc=5",
+   "date": "2026-12-16T22:15:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "c4f75de6afbf",
+   "title": "Presidente de Corea del Sur llegó a Perú para visita oficial: se reunirá con Keiko Fujimori",
+   "excerpt": "Lee Jae-Myung aterrizó en la Base Aérea del Callao para realizar una visita oficial el 16 y 17 de diciembre. Se espera que en su visita discuta oportunidades de colaboración…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/16/presidente-de-corea-del-sur-llego-a-peru-para-visita-oficial-se-reunira-con-keiko-fujimori-hnews-908208",
+   "date": "2026-12-16T22:15:58+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Base Aérea",
+    "city": null,
+    "lat": -12.16056,
+    "lng": -77.00256,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
+   "id": "8aff84be7d3e",
+   "title": "Presidente de la República de Corea se reúne con Keiko Fujimori este jueves en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
+   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
+   "date": "2026-12-16T22:14:15+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
+   "id": "55cee2ea8dfe",
+   "title": "Presidente de Corea se reúne con Keiko Fujimori este jueves en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
+   "excerpt": "",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZXRCVm54MjBhM0MyVFlVVEVUX0J6Tk1iUXdxRVBFWU10ZXJGbjdoMjNEdDEyRGxac2U4SS02RndPaGNzWmdDVHVOTzhVM2wzTXpWdHEyMzJybHlfTmJTM051YmhqNWs2MDVlQ2Qzb2FhZXluWFZQdjhfY01hcFVraDd5bFkzSTUwc3l3b2tVdUFfNzJQNkUxdUltMVVxNW91X2tUbEE3UVJNUFJGNk9ld2YwanBYbHZqZnN5SnRuNkpjVlVmMWtKaTVOaUtGZ3UyZWRPcnZaRHZJZWlZMnFNSEkyb2d4b2J0VWdVZURkcW1SblpCYkQxNjRZZDhGZ2llSmfSAZYCQVVfeXFMT2NBcDdvVGFNVTRtaTNlT25mdjhNX2sxZm9QMGpDQ3BaeTgzb1M1RTVWQ0Z5NGxMZzhRdXRwODRMX1I1MnBZOFEtY2p5X2ZyUFRES3lBbWlnM1dreWdjaGpvaHc5OWJYREZzcXAxbU05WUxhTnYwTDJVWWh0QTFwWDk3ZWd2eDB0djVkeHFVVlgwamE0MWRFOXFoVzlWcnZLR2szSkJsVm5HczF0TU1MNXNkOWNCTlYzYXpSemNfd2t5STNiQTJhczV1RW5nRnZSckQwSXBYY1pFSGhyNTlVSEpVZDQ1QjJta0ItREVScU8wSWEzLXZ3MkhGeDZ6ZzI5WjM5aXJWT28wZUNUWVJtWXhUeHRwTGc?oc=5",
+   "date": "2026-12-16T22:05:57+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
+   "id": "f8f622e171c2",
+   "title": "Keiko Fujimori aparece con Roger Astucuri, senador de Obras, que votó a favor de facultades y Ley Mape",
+   "excerpt": "El senador participó en la entrega de una barrera dinámica en la quebrada Quirio, en Chosica, junto con la presidenta Fujimori. Como parte de su actividad parlamentaria, Astacuri votó a…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/16/keiko-fujimori-aparece-con-roger-astucuri-senador-de-obras-que-voto-a-favor-de-facultades-y-ley-mape-hnews-1241504",
+   "date": "2026-12-16T22:05:46+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "24f57453203a",
    "title": "Keiko Fujimori anuncia que escolares estudiarán la historia de la subversión y el terrorismo en el Perú",
    "excerpt": "La presidenta incluyó este contenido en el curso de Educación Cívica para el Año Escolar 2027 y sostuvo que permitirá fortalecer el pensamiento crítico. Sin embargo, no precisó si las…",
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/16/keiko-fujimori-anuncia-que-escolares-estudiaran-la-historia-de-la-subversion-y-el-terrorismo-en-el-peru-hnews-207200",
    "date": "2026-12-16T21:31:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "067f84667d16",
+   "title": "Keiko Fujimori: “Hemos culminado 600 puntos críticos” ante la llegada de El Niño",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHRUazJ6OGFrSU1FanVwVkFCc3FfOVhhWmlCcS1LMG5keUF1d2xNcUU3Ung4dHRJcFU5RW4zTEdsT1NQRUxLY183Uk5sRDJjOVFsbWZDMkxpSGJvbTVjX2NTSWNtUEJyZDh4UWlsNGNfSEVYcEpoMUtGY1hpcE1POWZvY0xoOU1vbFRPeUg0Uy1lTGFQVnRrM1d4d282TnF4ajlXSkx30gGrAUFVX3lxTE5xcmx1NFVzYXg3NVVPTEs0ZnJiUm1ZYVhzSTdoc0hhSG1BVlpYbzAwOHN5bTBuRE0yaXlXT1V1SHd2S1dhUWd5bXNjZkJzWHFzd2daaGU5Rzk0ZDVIQmVFQ0QxaURfSnJCUkZ0SGVHVklNMjExWEtTX0lfSno5QUhJN0plRlhKYlZFYW5pbC11U0pGYUVDOGF2RmxUdmpjQ3ZrM3FPUWg2YTRJYw?oc=5",
+   "date": "2026-12-16T21:04:11+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -598,17 +684,6 @@
    "source": "El Peruano",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk5IRGhaY0FfRy0tUzg3cVItUklNLTZUUTVhZU4tc1Uya3FhSXRkYTNLMDllbmhUb1VaaFNTOXBlQTVKR0M0TG9ydS0zMXFaUDVLVTB2eEZqZE41dUIzSHJrMUlBSm5lZllHb0dZNHBnZndpVmlvcXo3NWlfOEFYTDJoUzA3WGVlUGhVR0xMeklYbHVXV05IeTIzTHREODdsVXE0T01scGI1eUliSjczX0tEc2lNTWhHNC0xNElQeHJnRWtwUmZJ?oc=5",
    "date": "2026-12-16T16:18:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f344a4c5f261",
-   "title": "Presidenta Keiko Fujimori entrega barrera dinámica en Lurigancho - Chosica",
-   "excerpt": "",
-   "source": "notiecuador",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZTB2UVNhS0JhZkY5ZUQtSlZrUndocFYyMUtEbGFIcWE4b1R1bzhfSmlJSGFONFZaZmhScmo3ZkVJNF82eFpERFlrYXdfNDdLVjZYbzZad05qT3k1TjhmbExMN1JWT2NzS2FtQW1YNWtxOWt5OTV6eTg0Unl5X012emV3M3JxeUJGRHFhcGpHcVR1RWpWY2tZMmNtX1BlSmgwX2pMVkYzLXVjR2trcmk0MFFfSlFYZk1ZdW12dldkWmNObDJxeGNja3hJOHBQdThi?oc=5",
-   "date": "2026-12-16T16:13:40+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -931,61 +1006,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNellqVEdmMWJrdFhZQ3phUVdzSUR2bkVZSkZ5TVBLMDEzVy1WWjZ0b05yTGFrMFFXOENRU2s0OEk0NFFlQkJNOHQ5MGhTbTRLbF95Mk45ODJUMURzMWF0YnZHMlJCX0xzYmdwUzRkd2xFdzZpdWEtYTZNRXZ3SENJem9wZUg0U1plN0RTbm96LU9tbTNzVDNaQTFEVWhXaEhhMFJUZTN5cldkZGx2QV93UzNZaEhiYUM1aG5NanRYQ0huenNXUUxHdmE3dHhybEJIVWJib2FNZGZjRGpCNXfSAfIBQVVfeXFMTVVGaE4yWGdTMDFYSkJJV0FnTUNtS0Z1bWZaUE1SX3ptNUJSNDhUUHpDRUVlY3VTS3J5akxDZlNuRzhKU0R3VEgzVjJEdk95MDJ3UFJyMFZ1Q0NtSDVxOEJETWtKbXNBYUhldHJ6X20yZTNNZlpWQkwzdVVpNTlmS1IzeVlfSE10Ri1fOVFrYmdmelNBSVlwQ21FY2pzaTA4S1FhNTRRWm8yOV81NlBiZTJnaG9Dbnp6cW1FYmVWczFOWjZPUW9Ib1JmRElobng0M2ktR0s0UEJzWG5jNU04MDg2VHRQMnQ0eDMwMXlEcGU1LUE?oc=5",
    "date": "2026-12-15T20:33:02+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7b4de007b7bb",
-   "title": "Déficit hídrico amenaza a 19 regiones del Perú: gobierno declara estado de emergencia por 60 días",
-   "excerpt": "La disposición, firmada por la presidenta Keiko Fujimori, activa intervenciones de prevención, atención y recuperación ante la posible escasez de agua durante las lluvias de 2026-2027 en las áreas incluidas",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/15/deficit-hidrico-amenaza-a-19-regiones-del-peru-gobierno-declara-estado-de-emergencia-por-60-dias/",
-   "date": "2026-12-15T19:30:03+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c8f7dfb3b429",
-   "title": "Diputada Dina Hancco anuncia el fallecimiento de su hija en redes sociales: Keiko Fujimori le envió sus condolencias",
-   "excerpt": "La representante de Puno pidió oraciones para su familia y describió la pérdida como inmensa en una publicación donde despidió a la joven y aseguró que la recordará siempre con…",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUHZMbWhxRXVBdVVyaEVOeHdMQTNrMml2UXlaYk9XQmlMWl9pWFRVQ3ZDSWFad21vU19jaHJIOTl2Y1EzR3Juc01NSkFCQzFENTlUUUxXTXhHS1Z6aTZpWVZOemI2XzRHMDlqTjM4LUVGbmhXbEJSWmduNkwtSndNSjF3NEhaQzlpaUxhclpBX05JSHp6OTZtcms4UUlCTk9HdUVjUUxtOWNxN1RWNi1pSmFvLVRZSEY3dkRTZUM5ak9PMXJMTHAtZXM2TVB3MGFwYkEtUFc5QUhpWFE2VkpaQ3d4N1N2N2V1VksxMdIBhwJBVV95cUxNbnNTWW5IYUc3OUd3OWxnLXdRb2ZHeUtUTkh4UUV3Qkd0Vm9qV090eW1vNWRUR2NNaEhVa1cyRHd3S3IwbU9hSVFCSnFKUWdJM1g1cVZMZFZ2VEV6QkxLM25hcjBXOEphdXUwUG5lbEZYbUg0SHloaEpXYV9WbE1mSWtWdXotZEhWNDc2RVd1RjBFNGhHdnlnLVpFRFYwd3QwcmFiWWI3dUZxOV92T2tGYnV3cm90MEpyTVVRTWhMLVFzc1ZQLThFLUVkdHFMMWpoVV9iYkNZRHRFMUdWdVJ6WFVJcDcxX0RkSDI1Y1p2NVdibzJEekxfeUNIUFFwSlM1NnZOQXVGbw?oc=5",
-   "date": "2026-12-15T18:56:00+00:00",
-   "state": "transmitiendo",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "5262f1623b60",
-   "title": "Keiko Fujimori: El Ejército \"tendrá el rol protagónico en la lucha contra la delincuencia\"",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYnprRWdnTFVEMVFHWTkyUGptYjZLQ1kxYjhEM0U5V1A1aFV2M0xUbFlMQWhaTkRad0V0T1pVOXFFb3FYQTA2VFlPRVJZcXJJUmtpSV8ySS1fWVhua21fazNJN25LMjc0Z01OVG9jeE5kUWpWYzRBdEtLVzVnR05DT2ZDbHl3TUh0c2FlMDNBU04taUc3VUIzanZoc0ZmWXpHd0ZEN3paN2lNcm91UDZoelRxUzBESGZxNkZ2d1QydkY3akQxb2pIeXM4SkVTeVE?oc=5",
-   "date": "2026-12-15T18:50:59+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b82061b39ade",
-   "title": "Gobierno confirma los seis feriados que moverán a lunes en 2027, en proyecto de ley enviado al Congreso",
-   "excerpt": "Finalmente el gobierno de Keiko Fujimori ha presentado el proyecto de ley para cambiar los feriados",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/15/estos-seis-feriados-se-moveran-a-lunes-2027-ejecutivo-presenta-proyecto-con-formula-final-para-traslado/",
-   "date": "2026-12-15T18:48:12+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2b39c00f32ec",
-   "title": "Presidenta Keiko Fujimori: \"Tengo la firme determinación de fortalecer nuestro Ejército\"",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFcxaWZpdnAzQ2VGX2M1NHEzcGpEOUZMME02TWZBS290UWhCZDJLc19VTzdNNzdHNlVXSGU5cXc0TDZ5X3R3d2lvS2xrQkhrcXk3LU9QMnYzX29yUE1fQmRLMEItcElXeWctUk05Yk5QUzBtS28yRHYwbG0wR2FQN2hGbUhlcUI2a2NreDkxaFduUGV6QWs0dkQ2YnVfOHVOMWRHNDJCZDZwc0hFWk5JNHk0Ny15ZHpBOXQzTFNzcw?oc=5",
-   "date": "2026-12-15T18:43:44+00:00",
    "state": "posando",
    "place": null,
    "next": null
