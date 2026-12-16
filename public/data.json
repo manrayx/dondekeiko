@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:31:28.068922+00:00",
+ "generated_at": "2026-12-16T19:53:23.616227+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,12 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Congreso",
-   "city": null,
-   "lat": -12.04814,
-   "lng": -77.02636,
-   "abroad": false
+   "name": "Chile",
+   "abroad": true,
+   "city": "Chile"
   },
-  "source": "La República",
-  "date": "2026-12-15T23:24:37+00:00"
+  "source": "Perú21",
+  "date": "2026-12-16T12:12:01+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -319,6 +317,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "4634d92b84dc",
+   "title": "Keiko Fujimori: señalan a su asesor de imagen como presunto agresor de periodista durante un mitin en Barranca",
+   "excerpt": "El periodista Xiomar Infantes denunció que un sujeto lo golpeó y le dobló la muñeca cuando intentaba recoger declaraciones de la entonces candidata presidencial y Miki Torres durante una actividad…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/16/keiko-fujimori-senalan-a-su-asesor-de-imagen-como-presunto-agresor-de-periodista-durante-un-mitin-en-barranca-hnews-614096",
+   "date": "2026-12-16T19:39:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "74dfa27d8996",
    "title": "Presidenta Keiko Fujimori entregó barrera dinámica en Lurigancho- Chosica, como parte de las acciones de preparación ante el fenómeno El Niño",
    "excerpt": "",
@@ -379,7 +388,7 @@
    "excerpt": "",
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY3NNMXVFeWozTUVKY19QX1dGSnRhekJHLTlnZUVIdjVKVVhVTks0YzVfYXFFazJYY29wZzFlVU5FZWwwV1lubG42QkR6WHpTck52NkpqTExzYmtpcWFSMjNGMTJPUlNlWHNYT3prUG83ODRhQ1hsQXh0aFF2N2lPMmpscXh4eEFRRzFIaWhmU2l4bEw3cGl4eUlvRW81RkVKVncwdkdfVlh2RTkySG9GYkdnRGl4ckV1UjJrNnhVc2FKMks0TWdn?oc=5",
-   "date": "2026-12-16T17:41:57+00:00",
+   "date": "2026-12-16T17:57:39+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -624,6 +633,21 @@
    "date": "2026-12-16T13:11:07+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "0263451f8e96",
+   "title": "Keiko Fujimori reconoce captura de ‘Óscar Pulpo’ en Chile: “Es una muy buena noticia para el Perú” | VIDEO",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVqSTBFajE3bENoQTBjWWdpRTZMWUdMTTlhR3VZUVZSYTgzRENRM05ielF5R2JzQXFDbFkwTXQxUGdlbnBLS0dMa0FCWjhDbTRJc0IxZXRIa3Y2cXpJUldqcjV5ZXNZdDhhd0tHVEZPdWNOZHpYWDFSR3lPMTl0dnN4aU55Mmx0WWpnOWxid1FMRTQ?oc=5",
+   "date": "2026-12-16T12:12:01+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Chile",
+    "abroad": true,
+    "city": "Chile"
+   },
    "next": null
   },
   {
@@ -958,34 +982,6 @@
    "source": "https://www.notiperu.com.pe/",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVp4U0ZMUWNZOW9aZHRUSnl2NDRmbm5yZkNCRmgwQ0k1U0dGVzlVZG5aYjFhNmVCMkgycUJ2S0lMMmFQV0xjSm1IZjBoZ2VWbWNHbkRDMUdtZWdEN2d3a3R1TndjX2ZHQmE0UkdtbGJiSWJLVHNvc0swLXUzX0M3MGNyeXVpSmc4ZlBvRWxER081MklmdnZ2eVl3MGs1UE1WRnVUbTJNUV8zUVdRNXRkVWZUZDdkNHFZcmZSR245MGtEVUduZW1iM1JYSmtlb1NKR3lz?oc=5",
    "date": "2026-12-15T17:32:50+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3b6bd4982691",
-   "title": "Presidenta Keiko Fujimori lidera ceremonia de graduación en la Escuela Militar de Chorrillos",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaUkxTGtDcTZLNWVCdWk1aHRDcjFIN2pHU3paSTdRUzNsRk53cXBDS2FSbzRhZlBkXzNMMFljQW15bDJhQ2NqZDFvdEJEX1QwRGtiMFVMajdMNGpTVkVaYnp1WU9ZWXdWTUZMYVRIMjh2QnR1NlROQy0welpmNlItaElLMjJUME1XT2tWX1FyYl9tb2dSblJTVU1yODljcFBvcXdYbnVJZGhoZ0d6ZXFVRVBtSXlzM3NUeF9UbWh4Mmh3Wnd6NE5B?oc=5",
-   "date": "2026-12-15T16:42:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Escuela Militar de Chorrillos",
-    "city": null,
-    "lat": -12.16507,
-    "lng": -77.01414,
-    "abroad": false
-   },
-   "next": null
-  },
-  {
-   "id": "96dac62a47fc",
-   "title": "Presidenta Keiko Fujimori encabeza ceremonia de graduación de 252 nuevos oficiales del Ejército",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPREU3SzVIMWNzMXdFY2NSYW44eERIQ3ZwRUw1aEQtNTlTYTdSWWZ4cFRBOXdzV3k5Z1RBZUVRLVlNODZrUVdCVHplUE1ON0hRdV9YZTdHNFRtRlpIYmlkWC1TdXctN21WUlF5QktOYmMzX2JKV3hZUDNLRk9EM2F1cjVQczY3OTV5Z2ppbDBMTG9oZ1pOUDRuMEhpZDhfYjNSdDlDQU9jcWpCNTZ0UXdsX250Rnc5WjBTcEdfRTI2MHRlTGs1SjhybGo3Yw?oc=5",
-   "date": "2026-12-15T16:42:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
