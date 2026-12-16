@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:26:09.375586+00:00",
+ "generated_at": "2026-12-16T08:48:03.445471+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -286,6 +286,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-16T08:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "7272967a6174",
    "title": "Cerimedo leaks: audio del “rey de los trolls” nombra a Kast en maniobra de apoyo a Keiko",
    "excerpt": "",
@@ -347,17 +358,6 @@
    "source": "En Mayúscula",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVzhFQmFaY3R2Umh5ZE9LSXNoZmtfWmRZVm9VOGUzLU5VQXlBc3hjZTEyTXVCdUJ0TGtsbHZ6OWRYZk9Nb3o2TS1oSzdEN3NvTXZfUXNyaVdSQW9TRWY1UkZ0Zzg2MlM0aXlIV1NZS2xJblBoTFZ0emgxQ25RVnQzNVQxcUM0b094M3RVV1RYTjJvNDZzTWhoNk1OUV9RZVZfSFIzd21fUjFpWGMtd29BTXhfTjJLamVkNWtydElfdlVUTmtJRW43WUM3M2RURTJyYXhCcXNSWUtPMl9sai1FNWxDdXpDMmxNLXU4Wl9GcUtzUmdMa1dyZndvSkR4WmtSTlBKRk1wemk?oc=5",
    "date": "2026-12-16T01:43:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-15T23:28:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
