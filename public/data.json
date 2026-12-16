@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:01:52.865535+00:00",
+ "generated_at": "2026-12-16T17:22:55.647153+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 58
+  "triste": 0,
+  "posando": 59
  },
  "total_7d": 60,
  "silence": {
@@ -322,9 +322,31 @@
    "id": "0706a1fa7d36",
    "title": "Keiko Fujimori anuncia incorporación de la \"historia de la subversión y el terrorismo\" en regreso del curso de Educación Cívica",
    "excerpt": "",
-   "source": "geniostv.pe",
+   "source": "https://geniostv.pe/",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONVNQbEtUZGdoSENZY1Rka3hzYUM0RDhtTm1tSkpCMTlialZOT19wQll1Q3FhVDliZWwzVnU1TXJ2QTNuTnJLdEhLM21MV1BPcFowQXZGdWJ0YjNQNTdUZjk0bE53bzlpMnFyVnlhY0hwV0FjS3NwY1BPMkN6WjQ3LWpQaWRKTzV3RmxIQTJpSWV0LS1uWUtjOFFtTXY2LVJscll6NU9sUUtOLUtScmg0c1lGaTVoNkVwTFVOZDR2Q01aNnR2Q0hSRVQ3TlFmakJtbjRHX1FXd1BIX25JRlVfdUM0X1RIS1I2ZllNVXktY0c?oc=5",
    "date": "2026-12-16T17:01:03+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "c7edfe2268af",
+   "title": "Presidenta Keiko Fujimori: estamos entregando de obras que salvarán vidas",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1EyY1FSTHo1T1VBbU5rRHdzbWhTN3hJOFlNRU5zOXUxWXowZ0NkVmFaWVVVM0FfTkxVUnhEbld3MlBiLW8yUkRFM1dvdHVJejUtM2VrNkEtRmlqb0d4bWoySnNnNjBqanBVV3FEcXM3Y2JQWTUyTXJ0ZVprYTYtOUo0QUZta09DU0JTN0VvV1VyazRZX1otREowdVZoZ0pnbDJmUks3V2dQR1FDYThsbnFR?oc=5",
+   "date": "2026-12-16T17:00:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "a4dd2ff15e01",
+   "title": "Minedu anunció más días de clases para el año escolar 2027 y la incorporación de “historia del terrorismo” en currículo escolar",
+   "excerpt": "La presidenta Keiko Fujimori indicó que espera que los estudiantes “tengan un pensamiento crítico”. También se anunció que las evaluaciones a los alumnos se harán con notas entre 0 y…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/16/minedu-anuncio-mas-dias-de-clases-para-el-ano-escolar-2027-y-la-incorporacion-de-historia-del-terrorismo-en-curriculo-escolar/",
+   "date": "2026-12-16T16:57:11+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -336,6 +358,17 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWlF4Q1lidlhRVHdCcFh4VXhjMVJGWjJ1NHJwTWFRZ0ItMm5CbUtUQTVZbXNuejMwaEg0bERtZTRqcl9rU2Vib010bTQ4OFo0WG9VSDJLdVRCb3h6dmpXRktkWlZWc3BVdHFkUHZobHFCQkJzTy1EMG1qRGNvcUJFVEpvQmhLNGdTTGJhd1ktR1BhQkxWR0xLa2VPY09IQXQ4dlpUUEJpWXR3NW1oblpYRmlfZnM4ZVRmR21KSzN4LVhjYXE1ZEhlb1FJOXpOaC16NFhmNTB2VXAxU3AwUkJXcHYwUzJsazdwNXhpcV85RlFqM3RQRG1XQ2ZVam4yOHJ1WE1oRQ?oc=5",
    "date": "2026-12-16T16:53:06+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ebaea5b1ff5e",
+   "title": "Keiko Fujimori anuncia que desde el 2027 se enseñará en los colegios la historia de subversión y el terrorismo en el Perú",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZXo0aE1TNWNUYjdkLU9pREVESEF0TlZieTBwdGFpZnZvdnlRUE1mV292M2FnREFaUFNreGNHSVFnMER3alE4MVB1dWZlanRWd3cySDExb1FZSHphTjVyVEkyMU9aQS1GZ004b2tVMkk4RXd6TndzUEhFVC1HN1hlVXVpMVo3Ym1yM1RrVTg4N3lpQk9qU3YxZTQ5Sml6SThrRnhURWcyRFlKZlhFc3UxZU15cDFtWklLVm9zbFlrNmx6c1hiV0I0T0FoVQ?oc=5",
+   "date": "2026-12-16T16:50:49+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -881,17 +914,6 @@
    "next": null
   },
   {
-   "id": "bb11947f6612",
-   "title": "Presidenta Keiko Fujimori lidera zarpe del B.A.P. Carrasco hacia la Antártida",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa3VmSF9iUTNNUGRoMUxRMy1JSmF2RG9LZmstcVBWQ3M0dHpuMWVPejdmZVY4RVJFN1RRSGw2bENna1dCZUN4Qml6MGV1Q1V6cklyVjlXa0Rhc09xbzN2LXYxdER5QjFmVERhN0U5eHowQ3I0LVZ6MUsxcnFfYmRyRHVDWGVMekF0NmR4RmtTaTRqS0RjY0gtVEc5dENwcFREcFg0aXZYcmtSSkZWZVRGMUk2Nm4zLS1nb0E?oc=5",
-   "date": "2026-12-15T04:14:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "d6bce18d3ad9",
    "title": "Empresario habría trabajado con Keiko Fujimori sin tener contrato",
    "excerpt": "",
@@ -964,28 +986,6 @@
    "source": "Chimbote en Línea",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdnZ2VUh0SUZBNnBUVGFieXhxRHJSZEQxaHhzSnhfelVwaDNfeG5EVGRJblFzUGRRUXZRYTE1VWhGSFlKRGloQVpFSnFlUEhrejM5M0RMUUUwcWtKMWZNVlZzSGVpUERpV0ViRVNjMXprZlZPZ0Ffa1gwb0dZc2ljREJTRFZScWF4NGJ4WUxzazRHUVB4RVFDb055MlYwUEVlNl8xOW5OQldlMkdEV2NRVmJwZEgxMnRKSWNDeDRLeTFjOThaLXBOS0xUcTVud2JMRXhvOE5GZUhYNmRxbTd6LXZ5VURjcWw5SmhxdXFJbjlKY1RaMFpNaVRR?oc=5",
    "date": "2026-12-15T02:12:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "9d8e0932c0d3",
-   "title": "Ángel Yucra cuestiona visita de Keiko Fujimori a Juliaca y pone en duda cumplimiento de promesas sobre el PIA",
-   "excerpt": "",
-   "source": "La Decana Radio Juliaca",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObWwwXzREMU1vZ3ZNMVRpSEptbXAyWERidjVkTEQ1a3ZIODVibU1fbjVlZTBScldrMlR4b3Y1RzdnblZLZXIwTmJwY29PT1cwMURkMTZpazhvdnRfODZseEc3dXNycm96M2IzdC1HZVJuVHp6aVBuVzRTMzlqcVZxdEFHMGtsQWYtQkNwYVJJSktUZnJ0UGtwR1pfZmhMLWFidVplSTdrazhmMGk1dEQ2emJvZDN2X0tCNXRZZVVkR29VMHE5YTlCUVlvMUhXYzlRazlwRGtBUFNaU0h2S0xhT1ptZkE2VUVjNWNSV1ktaw?oc=5",
-   "date": "2026-12-15T02:00:00+00:00",
-   "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7a71697d2537",
-   "title": "Habilitarán paso fronterizo en zona amazónica entre Bolivia y Perú, anuncia: Rodrigo Paz",
-   "excerpt": "Habilitarán paso fronterizo en zona amazónica entre Bolivia y Perú, anuncia: Rodrigo Paz. Presidenta Keiko Fujimori se reunirá con su homólogo boliviano Rodrigo Paz.",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/politica/habilitaran-paso-fronterizo-en-zona-amazonica-entre-bolivia-y-peru-anuncia-rodrigo-paz-noticia/",
-   "date": "2026-12-15T00:45:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
