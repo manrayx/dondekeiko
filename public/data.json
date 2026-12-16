@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:57:26.639614+00:00",
+ "generated_at": "2026-12-16T16:18:39.250708+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -302,6 +302,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "f344a4c5f261",
+   "title": "Presidenta Keiko Fujimori entrega barrera dinámica en Lurigancho - Chosica",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmtJNl9udDd5d2o3OWJyeExyZVlXVnY0ZkVJQk9jZGZKTFJYX1FVNVJEOUUtUi0zSVo2NG1JaEpzcldvSWlNY3JpSEd1UUFSc3dPeVIyOWxYazdpaVB1Qm5MQm9UVzBmell0V3A3cXVfLTA3M1d1MTVlRTl2c2pmSmtVWHNUQUN0eHEzZ0JwNTUydFNGSnhVMmV0NzJKWXlBMEFhY20yVXFOR0h2UmlJTDFzclpkZVE?oc=5",
+   "date": "2026-12-16T16:12:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "571878b08ce3",
    "title": "Keiko Fujimori anuncia que el año escolar 2027 tendrá 39 semanas de clases y evaluación vigesimal",
    "excerpt": "",
@@ -319,17 +330,6 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/15/estos-seis-feriados-se-moveran-a-lunes-2027-ejecutivo-presenta-proyecto-con-formula-final-para-traslado/",
    "date": "2026-12-16T14:29:03+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "fc8036308af0",
-   "title": "Año escolar 2027: Presidenta Keiko Fujimori presenta norma técnica que regirá en los colegios",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk5IRGhaY0FfRy0tUzg3cVItUklNLTZUUTVhZU4tc1Uya3FhSXRkYTNLMDllbmhUb1VaaFNTOXBlQTVKR0M0TG9ydS0zMXFaUDVLVTB2eEZqZE41dUIzSHJrMUlBSm5lZllHb0dZNHBnZndpVmlvcXo3NWlfOEFYTDJoUzA3WGVlUGhVR0xMeklYbHVXV05IeTIzTHREODdsVXE0T01scGI1eUliSjczX0tEc2lNTWhHNC0xNElQeHJnRWtwUmZJ?oc=5",
-   "date": "2026-12-16T14:21:59+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -473,6 +473,17 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTA5em5HRUxqd1dpZS1CS25YZzlJZXBZc3U2SG1fSUNmMEJwWXk2bEROQnluWnFXdm9nSUFuV1llQklkYjNQd1g0dC1heVNSb1JLanJINmQySzJGbUhhcnBTNTM2cTYzQTFQM2lpcWk2dkU1ckZTVG5NR3Z2Y1VDSG1fME9nVzBBTDhxU3RJQ1VuVk1hOWNwakRhOFI2Zk9IRncxR1BKaHVqZGZmcEF4OG5KcWwwZ21aZjdmaE9ZTkliMHJPR28tUA?oc=5",
    "date": "2026-12-16T06:41:23+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "fc8036308af0",
+   "title": "Año escolar 2027: Presidenta Keiko Fujimori presenta norma técnica que regirá en los colegios",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk5IRGhaY0FfRy0tUzg3cVItUklNLTZUUTVhZU4tc1Uya3FhSXRkYTNLMDllbmhUb1VaaFNTOXBlQTVKR0M0TG9ydS0zMXFaUDVLVTB2eEZqZE41dUIzSHJrMUlBSm5lZllHb0dZNHBnZndpVmlvcXo3NWlfOEFYTDJoUzA3WGVlUGhVR0xMeklYbHVXV05IeTIzTHREODdsVXE0T01scGI1eUliSjczX0tEc2lNTWhHNC0xNElQeHJnRWtwUmZJ?oc=5",
+   "date": "2026-12-16T05:00:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -804,17 +815,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVG5mc2xBcWROVGlCdWJYaTdSb1dVNG1SV2l0ZEdsUG5LZWtuMGZtWjZwZDFwV1h1SGcxMHNDejl6VzhZajhRNV9SSy10ajJkRGkwSlhWb3FyOEhjZzgwam9tQl9HYURVcnlXTXZnVGQ5THk3eUVaak9kVk91SUZfc0lCYmktN1VfR2tpSmxrRk5vLVZqOVgtUXR3aC1qenhGdnVEeU5tbVNNbVlSVlhGUnJzckpiektFMU53RnFWVQ?oc=5",
    "date": "2026-12-15T05:15:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "bb11947f6612",
-   "title": "Presidenta Keiko Fujimori lidera zarpe del B.A.P. Carrasco hacia la Antártida",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa3VmSF9iUTNNUGRoMUxRMy1JSmF2RG9LZmstcVBWQ3M0dHpuMWVPejdmZVY4RVJFN1RRSGw2bENna1dCZUN4Qml6MGV1Q1V6cklyVjlXa0Rhc09xbzN2LXYxdER5QjFmVERhN0U5eHowQ3I0LVZ6MUsxcnFfYmRyRHVDWGVMekF0NmR4RmtTaTRqS0RjY0gtVEc5dENwcFREcFg0aXZYcmtSSkZWZVRGMUk2Nm4zLS1nb0E?oc=5",
-   "date": "2026-12-15T04:14:11+00:00",
    "state": "posando",
    "place": null,
    "next": null
