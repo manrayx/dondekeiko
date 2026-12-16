@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:48:00.967226+00:00",
+ "generated_at": "2026-12-16T19:10:12.608146+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -319,6 +319,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "fa825f48cd98",
+   "title": "Presidenta Keiko Fujimori anuncia fortalecimiento de la educación cívica",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmowb0NwMHpjOUQ4cjI1ek1jclpndmpzN3VzMGZpbUJuelhEZzJaejJsWkVWSVA4SFRFcUtnNzJlRXN0b2xUZTlGUkJVZXZwWWFHSDJTS2dnTVRwZm5ZSWtzWjU4Q0Y1NFNIVW5NdEZndXYzSUhLcEpPMlhwd2VFRjYtdE5jdEZXUEw2RkVRamdEVzFkZHFsX2FEb013MVVkWTFsNXVqNGQzb1dLNGhJekZ3bl9ZaG8?oc=5",
+   "date": "2026-12-16T19:04:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "9ad45a6c5451",
    "title": "Regresa Educación Cívica: Keiko Fujimori anuncia que colegios enseñarán historia de la subversión y el terrorismo",
    "excerpt": "",
@@ -336,6 +347,17 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-no-importa-de-que-movimiento-de-que-color-de-que-partido-sea-vamos-a-enfrentar-el-fenomeno-el-nino-juntos-ultimas-noticia/",
    "date": "2026-12-16T18:03:25+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "571878b08ce3",
+   "title": "Keiko Fujimori anuncia que el año escolar 2027 tendrá 39 semanas de clases y evaluación vigesimal",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY3NNMXVFeWozTUVKY19QX1dGSnRhekJHLTlnZUVIdjVKVVhVTks0YzVfYXFFazJYY29wZzFlVU5FZWwwV1lubG42QkR6WHpTck52NkpqTExzYmtpcWFSMjNGMTJPUlNlWHNYT3prUG83ODRhQ1hsQXh0aFF2N2lPMmpscXh4eEFRRzFIaWhmU2l4bEw3cGl4eUlvRW81RkVKVncwdkdfVlh2RTkySG9GYkdnRGl4ckV1UjJrNnhVc2FKMks0TWdn?oc=5",
+   "date": "2026-12-16T17:57:39+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -534,17 +556,6 @@
    "source": "El Comercio Perú",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ0xWeVFOSEpGLVpBYXR0Rm5qYnhCQVFEQ0VpVXp0VFVGTGY0TU1VLUJRa0lGTEJxVkRrU0JudUFVaFM3WS1hNkM2ai14aExpTDU4dkZrU2ZhUTJia0UwVXZleXRGRm9zUEV2RmNEMmpjS2VNREoyQWprYzZPNDk0X0drNWZYc0x2X0tEbkpMUS1hWVhJc3kwbjJ2djlUQk9lOEM0ZEdsbUVVZ1hEOVRVU3phclJlQkt3RDdIcExtMnlBRmhyNWJRb0tRVU5nMTlOMWhRQXZB0gHqAUFVX3lxTFBHems2c0dtVHM5Q3lidDBRTElLWXNXN2J1MXBjMUZRRldUOUxTd0tVdWNFR3h4Y0NTUkVNM051SEVjV2NDT0tRZWZQSkt2S2pBMmMwVXVoQjVGUXVrdlNOZ1ZCVFVSTU9YQ0tmOU8wX09kOWJaMjE5d2NDbTJUZW55cDVtMzRnOThPclJQbU9KZHAzZXpQcXlsOVVaX3NjSnRkd1Vld0RMZUJpa08wUEpPTUs5cFlDVGpnVDNTUlgyTlQ3NzdjcmJOeElNTDBkbXFfU1dSUlFmckZJS0dpSUdNNWxGbjZSQTNNUQ?oc=5",
    "date": "2026-12-16T15:24:25+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "571878b08ce3",
-   "title": "Keiko Fujimori anuncia que el año escolar 2027 tendrá 39 semanas de clases y evaluación vigesimal",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY3NNMXVFeWozTUVKY19QX1dGSnRhekJHLTlnZUVIdjVKVVhVTks0YzVfYXFFazJYY29wZzFlVU5FZWwwV1lubG42QkR6WHpTck52NkpqTExzYmtpcWFSMjNGMTJPUlNlWHNYT3prUG83ODRhQ1hsQXh0aFF2N2lPMmpscXh4eEFRRzFIaWhmU2l4bEw3cGl4eUlvRW81RkVKVncwdkdfVlh2RTkySG9GYkdnRGl4ckV1UjJrNnhVc2FKMks0TWdn?oc=5",
-   "date": "2026-12-16T15:07:44+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -975,17 +986,6 @@
    "source": "Cutivalú Piura",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzFWWTJxS0s5aDNwMVVCcFFhbFlNWXBrM3hLWFZiRXlOSVZXSnJWanRHbVM0UjFSZ1hQMDZTV3pwM256WjV5TU52REx3Uno5b0N0UXNBTlBBTndYVEdzaHFTc2hJcXRTY2dkVmM2cTRlMTk3bzRvcEc4bXg1UDUxNDVLbW8teEpHa0Rya1VvdFJZbEFKUjljR0ZUalZ0Rzllcng1SVg0aXZsTG1wcmhLWklGdTlzUVdtMWFVa3FkbFNPYUNscldpb29IX0QxY1pOYVU4UXpHdTdmQUk?oc=5",
    "date": "2026-12-15T15:08:42+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7525087fb9c0",
-   "title": "Traslado de feriados en camino al Congreso: PCM aprobó proyecto de ley para optimizar jornadas laborales",
-   "excerpt": "En los próximos días el gobierno de Keiko Fujimori finalmente propondrá al Congreso formalmente que los feriados que caigan entre semana se muevan a los lunes",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/15/traslado-de-feriados-en-camino-al-congreso-pcm-aprobo-proyecto-de-ley-para-optimizar-jornadas-laborales/",
-   "date": "2026-12-15T13:06:17+00:00",
    "state": "posando",
    "place": null,
    "next": null
