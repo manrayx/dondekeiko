@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:52:29.885282+00:00",
+ "generated_at": "2026-12-16T15:13:52.272204+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-16T08:55:00-05:00",
+   "end": "2026-12-16T10:00:00-05:00",
+   "minutes": 65,
+   "subject": "Lidera la presentación de la norma técnica que regulará el Año Escolar 2027.",
+   "lugar": "Institución Educativa 1188 Juan Pablo II, Chaclacayo",
+   "state": "posando",
+   "place": {
+    "name": "Institución Educativa 1188 Juan Pablo II",
+    "full": "Institución Educativa 1188 Juan Pablo II, Chaclacayo",
+    "city": null,
+    "lat": -11.98087,
+    "lng": -76.79571,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-15T11:25:00-05:00",
    "end": "2026-12-15T12:25:00-05:00",
@@ -282,9 +298,20 @@
    }
   }
  ],
- "agenda_minutes_7d": 649,
+ "agenda_minutes_7d": 714,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "571878b08ce3",
+   "title": "Keiko Fujimori anuncia que el año escolar 2027 tendrá 39 semanas de clases y evaluación vigesimal",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY3NNMXVFeWozTUVKY19QX1dGSnRhekJHLTlnZUVIdjVKVVhVTks0YzVfYXFFazJYY29wZzFlVU5FZWwwV1lubG42QkR6WHpTck52NkpqTExzYmtpcWFSMjNGMTJPUlNlWHNYT3prUG83ODRhQ1hsQXh0aFF2N2lPMmpscXh4eEFRRzFIaWhmU2l4bEw3cGl4eUlvRW81RkVKVncwdkdfVlh2RTkySG9GYkdnRGl4ckV1UjJrNnhVc2FKMks0TWdn?oc=5",
+   "date": "2026-12-16T15:07:44+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "3197365b44ed",
    "title": "Estos seis feriados se moverán a lunes en 2027, según proyecto de ley del Gobierno",
@@ -402,6 +429,17 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZXpXaThiWVMyMUhjaEJDcFc4NmxPaFpzUTREVzV6Nl8wQ3UwY0dfdnkwUVFrbDVpaHViVFZ3cGxteWVZbElIRTlVSVhfbjdWR2Q4MGctdXBQY1l0bEVKMldpOFBtUEJ2NlRWZndvaEVxOTRvU0RQY28tZnZEUWgxUFc1dmRjXzduQXdYdzdfMGZoY19MVmNQUkx0ZFUzc1N3VDFfS05TNmc2RTBRQ3Z5aE1QYjFCSG01?oc=5",
    "date": "2026-12-16T07:23:25+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "76d7be32fbd9",
+   "title": "Presidenta Fujimori aborda impulso de exportaciones con jefe ejecutivo de Hong Kong",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSUhKdHZ6cUJQdHVPWVVkVlZTTDJldEFaY01zNk1TaElaUkdlZUJTNTZTNjJIOVpuY2ZOX1BfalBuQTdJMFdROFY1ajByS1RTcmVhSWlIN3kzdEswMjlTQVR3VzJnemVBS3JGeU1ScGdNQlJnZWVMZWlqLUc4N2xSN1VTQmhsejhXY0RXVC1yOWZwb3lPbVZRMEhmQnZBVVkwRzJKY0FPZnNhZ2JJR3c?oc=5",
+   "date": "2026-12-16T06:49:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -934,28 +972,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "ce2dfc02f723",
-   "title": "Lee Jae Myung visitará Perú tras el G20: reunión con Keiko Fujimori sobre defensa y minerales",
-   "excerpt": "",
-   "source": "Maya Comunicación",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02NFlMVzIwUkJaSmtzMjY1VjAxZnh0dFhrZXVZTUZzZDhjbkdCRnk3eXNMNnlQRG1TVTV6b09sb3lORUw2SE1ydUlfcFhxc1p1YXlINEtQcVF3YTIwZkVSbGdSeEpsZGs5TVo5U2ctMDdPQjAyUVE?oc=5",
-   "date": "2026-12-14T22:30:13+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "eaf8e59f6a23",
-   "title": "Rodrigo Paz anunció que se reunirá con Keiko Fujimori para habilitar un paso fronterizo en la Amazonía",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdDJibHUwTU5TazlROGlsQS1vRl9wc2NCM1N5NGVlM0NpNlhxcVpnVFptYlp1MVczUU5qR1VGLTFtMnB6eHlBSGJQR2JSZkhWeVlaQmRmVGJGY2FULTVMTGVLV1pUcHdhWEsxSExRY0J5ZEExOHhMaHg2TVhKMm1COUdNSHVxRTgwY2d6RWNxLU1DSWNTMmxHeEtqSUhtYkFsdFdobG5HRFBLVWpRNnBxcTExRjREOHFRdS1EZWlTSDFNRDlKdmdmNzJCUl8yOUcxMjJHMEF2Y3BIZnJWZ3NmeG5PdHo?oc=5",
-   "date": "2026-12-14T22:03:14+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1170,6 +1186,10 @@
   "escuela militar de chorrillos, peru": [
    -12.16507,
    -77.01414
+  ],
+  "institucion educativa 1188 juan pablo ii, chaclacayo, peru": [
+   -11.98087,
+   -76.79571
   ]
  }
 }
