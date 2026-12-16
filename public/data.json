@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:40:29.416916+00:00",
+ "generated_at": "2026-12-16T17:01:52.865535+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,23 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-16T10:55:00-05:00",
+   "end": "2026-12-16T11:52:00-05:00",
+   "minutes": 57,
+   "subject": "Entrega barrera dinámica en la quebrada Quirio, la cual brindará protección directa a más de 120 mil personas.",
+   "lugar": "Distrito de Lurigancho-Chosica",
+   "state": "posando",
+   "place": {
+    "name": "Distrito de Lurigancho-Chosica",
+    "full": "Distrito de Lurigancho-Chosica",
+    "city": null,
+    "lat": -12.046,
+    "lng": -77.043,
+    "abroad": false,
+    "approx": true
+   }
+  },
   {
    "start": "2026-12-16T08:55:00-05:00",
    "end": "2026-12-16T10:00:00-05:00",
@@ -298,9 +315,31 @@
    }
   }
  ],
- "agenda_minutes_7d": 714,
+ "agenda_minutes_7d": 771,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "0706a1fa7d36",
+   "title": "Keiko Fujimori anuncia incorporación de la \"historia de la subversión y el terrorismo\" en regreso del curso de Educación Cívica",
+   "excerpt": "",
+   "source": "geniostv.pe",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONVNQbEtUZGdoSENZY1Rka3hzYUM0RDhtTm1tSkpCMTlialZOT19wQll1Q3FhVDliZWwzVnU1TXJ2QTNuTnJLdEhLM21MV1BPcFowQXZGdWJ0YjNQNTdUZjk0bE53bzlpMnFyVnlhY0hwV0FjS3NwY1BPMkN6WjQ3LWpQaWRKTzV3RmxIQTJpSWV0LS1uWUtjOFFtTXY2LVJscll6NU9sUUtOLUtScmg0c1lGaTVoNkVwTFVOZDR2Q01aNnR2Q0hSRVQ3TlFmakJtbjRHX1FXd1BIX25JRlVfdUM0X1RIS1I2ZllNVXktY0c?oc=5",
+   "date": "2026-12-16T17:01:03+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "cf4637690a53",
+   "title": "Keiko Fujimori anuncia incorporación de la historia de la subversión y el terrorismo en regreso del curso de Educación Cívica",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWlF4Q1lidlhRVHdCcFh4VXhjMVJGWjJ1NHJwTWFRZ0ItMm5CbUtUQTVZbXNuejMwaEg0bERtZTRqcl9rU2Vib010bTQ4OFo0WG9VSDJLdVRCb3h6dmpXRktkWlZWc3BVdHFkUHZobHFCQkJzTy1EMG1qRGNvcUJFVEpvQmhLNGdTTGJhd1ktR1BhQkxWR0xLa2VPY09IQXQ4dlpUUEJpWXR3NW1oblpYRmlfZnM4ZVRmR21KSzN4LVhjYXE1ZEhlb1FJOXpOaC16NFhmNTB2VXAxU3AwUkJXcHYwUzJsazdwNXhpcV85RlFqM3RQRG1XQ2ZVam4yOHJ1WE1oRQ?oc=5",
+   "date": "2026-12-16T16:53:06+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "24f57453203a",
    "title": "Keiko Fujimori anuncia que escolares estudiarán la historia de la subversión y el terrorismo en el Perú",
@@ -842,6 +881,17 @@
    "next": null
   },
   {
+   "id": "bb11947f6612",
+   "title": "Presidenta Keiko Fujimori lidera zarpe del B.A.P. Carrasco hacia la Antártida",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa3VmSF9iUTNNUGRoMUxRMy1JSmF2RG9LZmstcVBWQ3M0dHpuMWVPejdmZVY4RVJFN1RRSGw2bENna1dCZUN4Qml6MGV1Q1V6cklyVjlXa0Rhc09xbzN2LXYxdER5QjFmVERhN0U5eHowQ3I0LVZ6MUsxcnFfYmRyRHVDWGVMekF0NmR4RmtTaTRqS0RjY0gtVEc5dENwcFREcFg0aXZYcmtSSkZWZVRGMUk2Nm4zLS1nb0E?oc=5",
+   "date": "2026-12-15T04:14:11+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "d6bce18d3ad9",
    "title": "Empresario habría trabajado con Keiko Fujimori sin tener contrato",
    "excerpt": "",
@@ -936,39 +986,6 @@
    "source": "Gestión",
    "url": "https://gestion.pe/peru/politica/habilitaran-paso-fronterizo-en-zona-amazonica-entre-bolivia-y-peru-anuncia-rodrigo-paz-noticia/",
    "date": "2026-12-15T00:45:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8fadb465f2d4",
-   "title": "Habilitarán paso fronterizo en zona amazónica entre Bolivia y Perú, anuncia Rodrigo Paz",
-   "excerpt": "Habilitarán paso fronterizo en zona amazónica entre Bolivia y Perú, anuncia: Rodrigo Paz. Presidenta Keiko Fujimori se reunirá con su homólogo boliviano Rodrigo Paz.",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/politica/habilitaran-paso-fronterizo-en-zona-amazonica-entre-bolivia-y-peru-anuncia-rodrigo-paz-noticia/",
-   "date": "2026-12-15T00:45:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3c6d8765cd66",
-   "title": "Rodrigo Paz se reunirá con Keiko Fujimori para habilitar paso fronterizo en la Amazonía",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTElEcUFKdjN3Skp0Ull3RURseGxHbFVBMFhMdWxqRi1ZMFJBZm9qRXhkdlRUeldKUTk3dTlqRkxwNGxSNXBMLXlWWS00RkEtcXFYdkduNThtcXFqdHkwVkctUzVIb0tRaWRtMmhzWER4djRmNmxNUWx5a0VWTG90LVBGbGpkR2ZkMmEwWnIxUWNlaVBDZEJkSU8tNmJydTdKYjJj?oc=5",
-   "date": "2026-12-15T00:18:59+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "5272a11a0acc",
-   "title": "Señalan que llegada de Keiko Fujimori a Juliaca no trajo nuevos compromisos para saneamiento",
-   "excerpt": "",
-   "source": "Radio Onda Azul",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkhtaDBoeWY0R3JJWlc4VmNTc3BRZTB6MEYyOVM0Z3lVcmhqN1JlcjU4WmxjTzdxSWcxVUlDRUt4TThTaXlYdDNXSWpXYkdWQ25QU0lfYTNvOUxQSmY3dV93T2pLdGs3bG5fVVRMOEs2dU5LYVJNeU9jTEdLMVBydlNKdjZWWFJpbVpZbE5mTXVBNHFXX1ZpbmE1ZlhDUzVEX1FfOW5IVGdqb2NxZktIb1lrQ0RMUU9GY21V?oc=5",
-   "date": "2026-12-15T00:15:56+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1190,6 +1207,7 @@
   "institucion educativa 1188 juan pablo ii, chaclacayo, peru": [
    -11.98087,
    -76.79571
-  ]
+  ],
+  "distrito de lurigancho-chosica, peru": null
  }
 }
