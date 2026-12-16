@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:26:53.916361+00:00",
+ "generated_at": "2026-12-16T18:48:00.967226+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -380,6 +380,17 @@
    "source": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeUFSb2c0Sl9Ca1lPT1FsQ0lPWWpnY3l1Y1VnQnJrOVRyRTF2SkJDVl9XaDdUQnNYdW8xcU9pdXZVTjVSOFZ5eVhjel9zN0JxUTkzUEdmVmRwcjhyckMxb0c3YV9QeEc3OU9XMlc0cS04R0NMWC0xOEJwQ3lOaDNOTEtiOUZ1bWdRSmxtQmNxb2tBVDAwQ2V6N2VfMUVBTVphbUhZYVRCa0tfbVBEb3JSdS1QQmZCb01nTGNHZ2cxWE0yajRIWWxIU2FsdUlZdGp2dVBoQ2dDbkhRN1dYYmhEUUNBdkNLaVhhR0xjNklQRnVtOUU3cnU4?oc=5",
    "date": "2026-12-16T17:24:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "91df7aea01b1",
+   "title": "Keiko Fujimori anuncia que escolares estudiarán historia del terrorismo desde 2027",
+   "excerpt": "",
+   "source": "soltv peru",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZNlA3RHdBa3pyQWkyemcxU0syeUZnWHN3c0ktMjB0V2tFb25vUDFlOXZUei03LVRzdU1Dc0t2NFBKRHpHZWN6VUt4OER2WGxlWWFaRXJCOU5fb3BmVzE0czhya2JrWWZSU2haeGlZMmhLS3JDQUVsUUNzWDA?oc=5",
+   "date": "2026-12-16T17:10:06+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -975,17 +986,6 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/15/traslado-de-feriados-en-camino-al-congreso-pcm-aprobo-proyecto-de-ley-para-optimizar-jornadas-laborales/",
    "date": "2026-12-15T13:06:17+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "457c55176afb",
-   "title": "Senadora exige esclarecer proceso electoral tras aparición de audios de Cerimedo sobre triunfo de Keiko Fujimori",
-   "excerpt": "La senadora Mirtha Vásquez pide investigar los audios y asegura que en la Cámara de Diputados no hay una oposición verdadera que cuestione al Gobierno.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/14/senadora-exige-esclarecer-proceso-electoral-tras-aparicion-de-audios-de-cerimedo-sobre-triunfo-de-keiko-fujimori-hnews-393498",
-   "date": "2026-12-15T10:37:21+00:00",
    "state": "posando",
    "place": null,
    "next": null
