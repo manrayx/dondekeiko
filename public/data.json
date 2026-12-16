@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:51:52.206709+00:00",
+ "generated_at": "2026-12-16T10:13:08.377089+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -286,6 +286,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "faef0c8f0070",
+   "title": "Aprobación de Keiko Fujimori sube al 40% mientras los peruanos recuperan el optimismo económico",
+   "excerpt": "",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk9xTlBlTVlNejg4b3E2Y3ljOFJOVXd0YV85VlRvb01IcXg5Mk12bUp6UVg4LUNuNGNlUzZobDllZ3VBUGF1M3JibEVYOEE5NEVoaDRiRTBHUkNaRjJqeTVla0pQYUxfZlJFdkxDQVlnYzNVVGRJMXpDY21KdTFQbHdKRkZ0X2Z2aVF6dFVHRVJaaWZNV3NNZ01OdFNnaV9jVm9xa2g2ZXFfd1JFd3VPSEVuU3dpVThB?oc=5",
+   "date": "2026-12-16T10:00:13+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ddb081b9a2fd",
    "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
    "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
@@ -408,6 +419,17 @@
    "source": "radio uno 93.7",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYXlTVnlCYlVBSlpwZ0VUbG9UcEREOXRPVzVnMU1JTWJKWGRRbm9xNEtfOUhSNGZNUkxjMk9oaXZSSFdwMlRRVldPdmxWMElYS1B3NTZsVzhKOWVzVjQ2MWNUQ0tZcTJXZ21DM3F2dmJSVTNDV0ZQRUo1cE5fVXNnci1MVHVaUUw5RDI0OWlOckdaT0JNWnJldEwyUzM3RjJXd19YS083dHl5bHhUeEhQUw?oc=5",
    "date": "2026-12-15T23:01:18+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ce456685ccec",
+   "title": "Keiko Fujimori: “El soldado volverá a ser el mejor amigo del pueblo” en lucha contra el crimen",
+   "excerpt": "",
+   "source": "Diario Altavoz",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUl95dVZ0bks1aTVQZkh0SXR3RVFPRG1PLWp2bjZVWUpLdTVZOHg5eXZUT2lScWN1MnF6ZjV4ajBrV1QxaG5LOWhUcFNocUR0bzBnUUtmTVJLcktPVmdxNHFiNG5IbmhNMUpsQzdEV1JZNDV0aHpISFNJck5HTXJVVGU4THZuR0x2OFpMLVVXVTZoQkRDT1VvY3NwcDF3TkRoMnJYNlEwZjV0YnBDYnhTS3BoR1JpLVNtaXdRQQ?oc=5",
+   "date": "2026-12-15T22:25:46+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -943,28 +965,6 @@
    "source": "Chimbote en Línea",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVUp1SC1ENFF1TF94V1lwRTlTcEtheEJEQm94aUJuYjFaVVE5WXAxaEVhSjQyVm5YUWlleGtaS2toTU9qaHY3RjMtZ1dhQmZSZ0VqS0tTb3BMQVNCOC1QQ1Zlblpxb2REMEhXRnlxUnpBcUY1ZloxUkFHOTFZUzNRbGN2U0tWamZYcEl0TkJVYWFuRkdjSUJJUG9wb0FFNUxGbzNXb1pPelU3RmJkWUl0R3dWaGNxWjU3ZHg4SGw1UGs1ZGg1bnZWekp1eTBURXpQZ2lWZWswVQ?oc=5",
    "date": "2026-12-14T18:57:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8fce7119aca7",
-   "title": "Keiko Fujimori destaca misión a la Antártida para investigar El Niño y La Niña",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZUNLNnRWdldvNlZVOHdNTVJMcE93cDRIVnNiX1hVanFWWjZtU3BTZkdmRkRHZGdubndfY1Z6V1JkODRxZzdNNS0xSC1qZHNLanhsb2VsSUp3QkVUdGhhbldoQ3V1U1dJT294bXVESEhkWjZFOEdrQ3RqVTVxaWZHaUJjY05kc0UwSUFNVU9QeEttRlloeEd4QzdjYTRCVUhuT2hFdmlHM2hBcmNYRjV3QUp3UFIzb05pYVVRetIB0AFBVV95cUxQTUlkR0pRTVNQWllPMlVSd3BqYllVdEdLdFZ4NWJCRnhsZG9fRG9KQnk4TTlMU1h5ZFVRS0Z4U2tGZXNvS0VzV3c3S1VaWmhqWE1NR1RxTHhjd2dsM1pyMXBKdWMyRFdkN0NqZzJGOGs1YTQzYlJoY3l6bjAyV0Y1SHdpZjFSNjRaSEFKa0FKZVpWX2JtRk1YY1Btc1U1ZG5CdmNjNVB5T21KRDRhOWVLbEdURFJNM24xT0tsOFhCb0MwV3hURnhkcUJPZWhSUXlp?oc=5",
-   "date": "2026-12-14T18:51:44+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "36a5e9774564",
-   "title": "Eduardo Zegarra: el gobierno de Keiko Fujimori no sabe cómo encarar la crisis alimentaria",
-   "excerpt": "",
-   "source": "Ideele Radio",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONGxhSWgwTXVnaTJGLVFxNGhjSWdIbjhwWFRDREFXQjVKc3BhUjNrVkNEMktNSE1ZNkFMODk1cHJPN1hiblZlUU5QZGR3Q3hrZTdpb2lHLWd2cEFPdWVuWWU0cUJaa2ZwLTVIS2JwQ1NWX3E2eWt4aC0xZEpoNnpzNG1aUWFXdktieUl3YlRTUXE0TERvdHpKWnp6MTBHRXpjY2JnMkVmWVY3SFB1RHB6WU5vZ0xQZm1LSTZxQTU1ZlJRVHNp?oc=5",
-   "date": "2026-12-14T18:40:49+00:00",
    "state": "posando",
    "place": null,
    "next": null
