@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:22:55.647153+00:00",
+ "generated_at": "2026-12-16T17:44:02.324144+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -319,6 +319,50 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "1af04c19b594",
+   "title": "Keiko Fujimori anuncia regreso de Educación Cívica con clases sobre terrorismo y subversión en Perú",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGRPM2ZtZWlHbzlLLTlaS2x5VWFkOGF6SnRoVENYbVdoMUUtTjdSdkZFNVV1bU1uWHM5Wm9GOG84R1Vpam8zLXZaUzFsOU94cU1TMWQycWtsUlN0bl8xNklEcFNhdXozLWI4ZW4tYkZKYVU4UHpXVzB6a3YtTi1nUWdpa01rdXRV?oc=5",
+   "date": "2026-12-16T17:38:17+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-16T17:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "0fedd91a2925",
+   "title": "Economista César Zamora: Gobierno de Keiko Fujimori debe actuar con firmeza contra la minería ilegal",
+   "excerpt": "",
+   "source": "Rumbo Minero",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXp4WlZwOEZWMEJhd0VpN2FWTFNLcXhWTmE4Wk8zZFpicjZ0TnZaTk4zQ1BmR3djRF9GelZPRS1TREZaVFYxcWxUdEZuMGFla25XWE1fTGdidDU1RmdtQlR6WGh6MGxvSmotMGpBbFVpZUZNRy1QV3NBbHUxTnY0RzYxQjdYTU5neFpHcWIxc181X2ZZelZzRVJHQ0xVenVvQ3dLYVYxZDZWWjNWQXE1bC13NA?oc=5",
+   "date": "2026-12-16T17:27:52+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ec756ca23b8c",
+   "title": "Keiko Fujimori convoca a partidos políticos a unirse contra el fenómeno El Niño",
+   "excerpt": "",
+   "source": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeUFSb2c0Sl9Ca1lPT1FsQ0lPWWpnY3l1Y1VnQnJrOVRyRTF2SkJDVl9XaDdUQnNYdW8xcU9pdXZVTjVSOFZ5eVhjel9zN0JxUTkzUEdmVmRwcjhyckMxb0c3YV9QeEc3OU9XMlc0cS04R0NMWC0xOEJwQ3lOaDNOTEtiOUZ1bWdRSmxtQmNxb2tBVDAwQ2V6N2VfMUVBTVphbUhZYVRCa0tfbVBEb3JSdS1QQmZCb01nTGNHZ2cxWE0yajRIWWxIU2FsdUlZdGp2dVBoQ2dDbkhRN1dYYmhEUUNBdkNLaVhhR0xjNklQRnVtOUU3cnU4?oc=5",
+   "date": "2026-12-16T17:24:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "0706a1fa7d36",
    "title": "Keiko Fujimori anuncia incorporación de la \"historia de la subversión y el terrorismo\" en regreso del curso de Educación Cívica",
    "excerpt": "",
@@ -391,6 +435,17 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/15/diputada-dina-hancco-anuncia-el-fallecimiento-de-su-hija-en-redes-sociales-keiko-fujimori-le-envio-sus-condolencias/",
    "date": "2026-12-16T16:18:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "fc8036308af0",
+   "title": "Año escolar 2027: presidenta Keiko Fujimori presenta norma técnica que regirá en los colegios",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk5IRGhaY0FfRy0tUzg3cVItUklNLTZUUTVhZU4tc1Uya3FhSXRkYTNLMDllbmhUb1VaaFNTOXBlQTVKR0M0TG9ydS0zMXFaUDVLVTB2eEZqZE41dUIzSHJrMUlBSm5lZllHb0dZNHBnZndpVmlvcXo3NWlfOEFYTDJoUzA3WGVlUGhVR0xMeklYbHVXV05IeTIzTHREODdsVXE0T01scGI1eUliSjczX0tEc2lNTWhHNC0xNElQeHJnRWtwUmZJ?oc=5",
+   "date": "2026-12-16T16:18:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -484,17 +539,6 @@
    "next": null
   },
   {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-16T08:28:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "7272967a6174",
    "title": "Cerimedo leaks: audio del “rey de los trolls” nombra a Kast en maniobra de apoyo a Keiko",
    "excerpt": "",
@@ -567,17 +611,6 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTA5em5HRUxqd1dpZS1CS25YZzlJZXBZc3U2SG1fSUNmMEJwWXk2bEROQnluWnFXdm9nSUFuV1llQklkYjNQd1g0dC1heVNSb1JLanJINmQySzJGbUhhcnBTNTM2cTYzQTFQM2lpcWk2dkU1ckZTVG5NR3Z2Y1VDSG1fME9nVzBBTDhxU3RJQ1VuVk1hOWNwakRhOFI2Zk9IRncxR1BKaHVqZGZmcEF4OG5KcWwwZ21aZjdmaE9ZTkliMHJPR28tUA?oc=5",
    "date": "2026-12-16T06:41:23+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "fc8036308af0",
-   "title": "Año escolar 2027: Presidenta Keiko Fujimori presenta norma técnica que regirá en los colegios",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk5IRGhaY0FfRy0tUzg3cVItUklNLTZUUTVhZU4tc1Uya3FhSXRkYTNLMDllbmhUb1VaaFNTOXBlQTVKR0M0TG9ydS0zMXFaUDVLVTB2eEZqZE41dUIzSHJrMUlBSm5lZllHb0dZNHBnZndpVmlvcXo3NWlfOEFYTDJoUzA3WGVlUGhVR0xMeklYbHVXV05IeTIzTHREODdsVXE0T01scGI1eUliSjczX0tEc2lNTWhHNC0xNElQeHJnRWtwUmZJ?oc=5",
-   "date": "2026-12-16T05:00:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -953,39 +986,6 @@
    "source": "La Decana Radio Juliaca",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQblRacTlUeEhRN3dlMkhrRWZYYjFYeVNtbjhfWmdrOTIwbGJNVTNVQVR3dUQtVi1QU1htakh3d2wxN0NKTTJhY00wMnN1T2lndUhYcTdmQW5rS2h6TEozSVlrYmpyT2hjZDFIRnlkQkZyQVJvQVA0bDd1S2E3dG5rZEdZa0luREttU1VmMHp0OFhJYnRNX0lKVzFncDZ6WjZZdUxmMlp0V1N1VTRTOTZWdThoeDQ0QnNoblhtVE15ekVELVpLQWZYUDZFYWtmbUdWSXk4dl9fRnRvem1QVE5VTVlaaUluVk1ONjU2Z1VvcTNoUQ?oc=5",
    "date": "2026-12-15T02:56:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "00d339337e28",
-   "title": "Dirigentes advierten que Keiko Fujimori no volverá a pisar suelo puneño",
-   "excerpt": "Demandaron que primero pida perdón porque el fujimorismo, desde el Parlamento, fue soporte de Dina Boluarte.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/14/dirigentes-advierten-que-keiko-fujimori-no-volvera-a-pisar-suelo-puneno-hnews-821254",
-   "date": "2026-12-15T02:27:38+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e6dc64e2badc",
-   "title": "Audio de Cerimedo y asesor de Keiko Fujimori: piden investigar la elección",
-   "excerpt": "",
-   "source": "La Lupa",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcHg2NmhIMktGR0NXSm9VeEh2eldjSWpaZklCcDh0dk5UZGJuck9YdlpJZ3pNV09CNTAwRndiTVJNdEU4VTZoVlhqcGJxYnMyWVUycjR1YXdVOGtmS3VpdmhpRG9zTHU0dmE5VHU3dkZ5eS1tYTkxdjlwbHZxMmRmTVdZaWRlc0hqX0RJSTlybTNHZi0z?oc=5",
-   "date": "2026-12-15T02:24:08+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "9f6c31c76d8b",
-   "title": "Presidenta Fujimori: B.A.P. Chimbote y B.A.P. Talara fortalecerán la capacidad de respuesta de la Marina ante “El Niño”",
-   "excerpt": "",
-   "source": "Chimbote en Línea",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdnZ2VUh0SUZBNnBUVGFieXhxRHJSZEQxaHhzSnhfelVwaDNfeG5EVGRJblFzUGRRUXZRYTE1VWhGSFlKRGloQVpFSnFlUEhrejM5M0RMUUUwcWtKMWZNVlZzSGVpUERpV0ViRVNjMXprZlZPZ0Ffa1gwb0dZc2ljREJTRFZScWF4NGJ4WUxzazRHUVB4RVFDb055MlYwUEVlNl8xOW5OQldlMkdEV2NRVmJwZEgxMnRKSWNDeDRLeTFjOThaLXBOS0xUcTVud2JMRXhvOE5GZUhYNmRxbTd6LXZ5VURjcWw5SmhxdXFJbjlKY1RaMFpNaVRR?oc=5",
-   "date": "2026-12-15T02:12:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
