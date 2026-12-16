@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:24:08.468367+00:00",
+ "generated_at": "2026-12-16T22:45:25.391395+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Base Aérea",
+   "name": "Palacio de Gobierno",
    "city": null,
-   "lat": -12.16056,
-   "lng": -77.00256,
+   "lat": -12.04491,
+   "lng": -77.0298,
    "abroad": false
   },
-  "source": "La República",
-  "date": "2026-12-16T22:15:58+00:00"
+  "source": "El Comercio",
+  "date": "2026-12-16T22:28:39+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -319,6 +319,45 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "fa825f48cd98",
+   "title": "Presidenta Keiko Fujimori anuncia fortalecimiento de la educación cívica",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmowb0NwMHpjOUQ4cjI1ek1jclpndmpzN3VzMGZpbUJuelhEZzJaejJsWkVWSVA4SFRFcUtnNzJlRXN0b2xUZTlGUkJVZXZwWWFHSDJTS2dnTVRwZm5ZSWtzWjU4Q0Y1NFNIVW5NdEZndXYzSUhLcEpPMlhwd2VFRjYtdE5jdEZXUEw2RkVRamdEVzFkZHFsX2FEb013MVVkWTFsNXVqNGQzb1dLNGhJekZ3bl9ZaG8?oc=5",
+   "date": "2026-12-16T22:29:50+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "8aff84be7d3e",
+   "title": "Presidente de la República de Corea se reúne con Keiko Fujimori este jueves en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
+   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
+   "date": "2026-12-16T22:28:39+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
+   "id": "bbbc41f28ee4",
+   "title": "Presidenta Fujimori: captura de \"Óscar Pulpo\" es una buena noticia para el Perú",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUVVUDJJVGZkN2o4QUItSEhUbFZHNjlSanhFUDd0dUM2V0RJdEpDbXZaMDJHcmF6VkFzQS0zdU4yVlhMQk94TEh6bEtINndmendycnBuM2hrUk5XMk1IR3NGUDJoVWF4U2puNVhub3JoOUlrZGNJdUl0djltMXNaVF95VWE4WjluclVmYWZ1eWowc040WkhhbXUzTnpxMlpzZ01HYnNTbWhtYXJpMFJDUTJacVRxUWFO?oc=5",
+   "date": "2026-12-16T22:27:36+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "f344a4c5f261",
    "title": "Presidenta Keiko Fujimori entrega barrera dinámica en Lurigancho - Chosica",
    "excerpt": "",
@@ -342,23 +381,6 @@
     "city": null,
     "lat": -12.16056,
     "lng": -77.00256,
-    "abroad": false
-   },
-   "next": null
-  },
-  {
-   "id": "8aff84be7d3e",
-   "title": "Presidente de la República de Corea se reúne con Keiko Fujimori este jueves en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
-   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
-   "date": "2026-12-16T22:14:15+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
     "abroad": false
    },
    "next": null
@@ -436,17 +458,6 @@
    "next": null
   },
   {
-   "id": "bbbc41f28ee4",
-   "title": "Presidenta Fujimori: captura de \"Óscar Pulpo\" es una buena noticia para el Perú",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUVVUDJJVGZkN2o4QUItSEhUbFZHNjlSanhFUDd0dUM2V0RJdEpDbXZaMDJHcmF6VkFzQS0zdU4yVlhMQk94TEh6bEtINndmendycnBuM2hrUk5XMk1IR3NGUDJoVWF4U2puNVhub3JoOUlrZGNJdUl0djltMXNaVF95VWE4WjluclVmYWZ1eWowc040WkhhbXUzTnpxMlpzZ01HYnNTbWhtYXJpMFJDUTJacVRxUWFO?oc=5",
-   "date": "2026-12-16T19:43:16+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "4634d92b84dc",
    "title": "Keiko Fujimori: señalan a su asesor de imagen como presunto agresor de periodista durante un mitin en Barranca",
    "excerpt": "El periodista Xiomar Infantes denunció que un sujeto lo golpeó y le dobló la muñeca cuando intentaba recoger declaraciones de la entonces candidata presidencial y Miki Torres durante una actividad…",
@@ -475,17 +486,6 @@
    "source": "Radio Nacional",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY3BpOFN2OVhZZXNJUWdpVHZKc0M3LUxFNUEzTlFNM0FXc0xHR0g5Y0NBbFFfS3F1a3FFWFQycy05TWVUdVVnX2RkZFRROVRhWFk2RGZyMVpvcUJOd1hkclNGM3ItaktYVVQ4RE9xdUxyd1B3T2xHTnJwcmVTdktRTXZnU2VVbjJwbFF3VTV4dVU5TVh5ejdfWVF1WGZEcEtKdlBpdWJONE1CdnFKaGY1Y3VhXzBsT0lhUC1DSTQ1eU9kdkxSNVEyaXFqY1dSLTgwR1pNZGRsZ01WZkJMTFE?oc=5",
    "date": "2026-12-16T19:12:01+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "fa825f48cd98",
-   "title": "Presidenta Keiko Fujimori anuncia fortalecimiento de la educación cívica",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmowb0NwMHpjOUQ4cjI1ek1jclpndmpzN3VzMGZpbUJuelhEZzJaejJsWkVWSVA4SFRFcUtnNzJlRXN0b2xUZTlGUkJVZXZwWWFHSDJTS2dnTVRwZm5ZSWtzWjU4Q0Y1NFNIVW5NdEZndXYzSUhLcEpPMlhwd2VFRjYtdE5jdEZXUEw2RkVRamdEVzFkZHFsX2FEb013MVVkWTFsNXVqNGQzb1dLNGhJekZ3bl9ZaG8?oc=5",
-   "date": "2026-12-16T19:04:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -527,7 +527,7 @@
    "id": "1af04c19b594",
    "title": "Keiko Fujimori anuncia regreso de Educación Cívica con clases sobre terrorismo y subversión en Perú",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGRPM2ZtZWlHbzlLLTlaS2x5VWFkOGF6SnRoVENYbVdoMUUtTjdSdkZFNVV1bU1uWHM5Wm9GOG84R1Vpam8zLXZaUzFsOU94cU1TMWQycWtsUlN0bl8xNklEcFNhdXozLWI4ZW4tYkZKYVU4UHpXVzB6a3YtTi1nUWdpa01rdXRV?oc=5",
    "date": "2026-12-16T17:38:17+00:00",
    "state": "posando",
@@ -898,9 +898,9 @@
    "id": "f41bf7de4490",
    "title": "Rafael López Aliaga vuelve a atacar al Gobierno de Keiko Fujimori por el tren Lima-Chosica: “Otra promesa sin cumplir”",
    "excerpt": "El líder de Renovación Popular cuestionó los plazos anunciados por el Ejecutivo y puso en duda que el servicio ferroviario comience a operar este mes, como había adelantado el titular…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/16/rafael-lopez-aliaga-vuelve-a-atacar-al-gobierno-de-keiko-fujimori-por-el-tren-lima-chosica-otra-promesa-sin-cumplir/",
-   "date": "2026-12-16T02:19:39+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVmdXUXBqUnVwTmxlQ3N5ODdXZWtSak9xMlJrMzBBbWhpS2ItSE9qNXNuTG9jWTlOZHZMMldnSXI0UlBvZ2E2dXNiYTBRZURmV242VVB6dDBQSnFrdTM1V2pYd2xOb1JhaFFzVHBXYU9xMjdDYmxncTNyUEdYS1d2amx3a0p4bW1scDBFVXhNSVVteVpNYW0xWVE0ZTJmMzVOOEg2VFZsNnh1YXBpUjFhN0hyUjBoTlV4ZEZZX01DcFBITHF1MTl6VmZ3c0hWNm5vVUpNME5BWkhyaGRVRE9JMllFRDVLV0FXQVIzcdIBhwJBVV95cUxNa3RVdXhaRUV4OHM4V3MyLUMwUl9GUXB6c1BmLTNtdU5EQXh6bHlhTU8tNUxNMWZielFNMk5WQk40bzJXeGNpSEhCUFlXZml2NHZhaG01bUtkQTRJdV9wMk81T3JXX1RfTmgzN080QkFHZlNrb2FKcTEyajRfdHVDUHZVeWYtR3BBaVk2bE9yV1p0VURkcHdBbkV3bjBjcVNGNlJDUFI3ZFROMUU4VDZzVFMzdEdpQzdPQXVUZWJCMFJaTm82a05qb0hNQmU4Q2ZxNGJkdTFRczRCbm5qcUlPUTlEZEh5MWZiSGtfek51WFM2MDZST2kzQjdUbW8xa2dmTU9SaDJEcw?oc=5",
+   "date": "2026-12-16T02:19:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
