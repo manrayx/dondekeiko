@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:19:23.154817+00:00",
+ "generated_at": "2026-12-16T21:40:32.299943+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -317,6 +317,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "24f57453203a",
+   "title": "Keiko Fujimori anuncia que escolares estudiarán la historia de la subversión y el terrorismo en el Perú",
+   "excerpt": "La presidenta incluyó este contenido en el curso de Educación Cívica para el Año Escolar 2027 y sostuvo que permitirá fortalecer el pensamiento crítico. Sin embargo, no precisó si las…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/16/keiko-fujimori-anuncia-que-escolares-estudiaran-la-historia-de-la-subversion-y-el-terrorismo-en-el-peru-hnews-207200",
+   "date": "2026-12-16T21:31:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "fef3b1b3a667",
+   "title": "Presidenta Fujimori: “El fenómeno El Niño nos debe encontrar unidos, más allá de los colores políticos”",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2cwOFhKeWNZRjh2OENxbWVDZ0o1T2pEVS1YSzNYczNya2ZGQWNkcjNJcXJ4b1BHZGRKa19HMVNiTXlWODNXRURwUFJYV0N1VUpMVHZzS3Z4MllMQjdVaXp2Mk1Yd05LY0NlTVJ6NnZ0Wm1vdXA1NjBRcXRoYWo2WWFuQXpkR0Rhel85SGVpWDNxTFEtLXpnZmZ1aU84MWItNF9CMjF0Q2JPZFBhMU5lVlFUZzcydnJ4M0pjbWFYazg4T2s?oc=5",
+   "date": "2026-12-16T20:41:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "58dbfd425f5a",
    "title": "Padre Luis Zambrano cuestiona visita de Keiko a Juliaca y pide no olvidar a las víctimas del 9 de enero",
    "excerpt": "",
@@ -361,23 +383,23 @@
    "next": null
   },
   {
-   "id": "b101d4518694",
-   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
-   "excerpt": "",
-   "source": "Radio Nacional",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY3BpOFN2OVhZZXNJUWdpVHZKc0M3LUxFNUEzTlFNM0FXc0xHR0g5Y0NBbFFfS3F1a3FFWFQycy05TWVUdVVnX2RkZFRROVRhWFk2RGZyMVpvcUJOd1hkclNGM3ItaktYVVQ4RE9xdUxyd1B3T2xHTnJwcmVTdktRTXZnU2VVbjJwbFF3VTV4dVU5TVh5ejdfWVF1WGZEcEtKdlBpdWJONE1CdnFKaGY1Y3VhXzBsT0lhUC1DSTQ1eU9kdkxSNVEyaXFqY1dSLTgwR1pNZGRsZ01WZkJMTFE?oc=5",
-   "date": "2026-12-16T19:12:01+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "fa825f48cd98",
    "title": "Presidenta Keiko Fujimori anuncia fortalecimiento de la educación cívica",
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmowb0NwMHpjOUQ4cjI1ek1jclpndmpzN3VzMGZpbUJuelhEZzJaejJsWkVWSVA4SFRFcUtnNzJlRXN0b2xUZTlGUkJVZXZwWWFHSDJTS2dnTVRwZm5ZSWtzWjU4Q0Y1NFNIVW5NdEZndXYzSUhLcEpPMlhwd2VFRjYtdE5jdEZXUEw2RkVRamdEVzFkZHFsX2FEb013MVVkWTFsNXVqNGQzb1dLNGhJekZ3bl9ZaG8?oc=5",
    "date": "2026-12-16T19:04:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "b101d4518694",
+   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzJBOTFVNFJwT28wX3dPMk5uLWNxYmJMZTdJODMyLV8xZDRZaHJOWFF5Qi00OHlQejhsa0lJUGlkNVoyWEhybzJ0VW1ETWR1MU9hSTRmN2VIUU1QQTJlLTctUWdpMURTYzdJWHJBWC1sc1RGbnVmd1QtRldTUFg3Q2Q3Ym45cXZqWC1SbU1QYUtyVGIzRXVXNkVNSGJ3b1Bhak95RTJCMDYyd3U5YTk0bWhjYWJwZFBtbHc?oc=5",
+   "date": "2026-12-16T18:53:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -471,6 +493,17 @@
    "next": null
   },
   {
+   "id": "c7edfe2268af",
+   "title": "Presidenta Keiko Fujimori: estamos entregando de obras que salvarán vidas",
+   "excerpt": "",
+   "source": "notiecuador",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3hBN1ZUT1lSbU9zR29jN20xSGV1M3gzeWFrY2dKLUxwTXBCOTJjNThfSGZVWmdqQzBPOFdOTVhGRDJNM1pEVVRKTGJoN0JUNzgxV0VabFRGX1VkXzhpakl4LU5Ya09kbDJqMnpVMGtmeG42Q2hsTkpFYndMMS01aklCV19KeDhKVU5QaTdFN1Z1LUc4NmlhanJNOWRZT0R1ZUxRdDI4REhqaEN2NXJiZWxKZE0wZ3QzSjJreDB6aWV4UUxJZUhqVkJSbw?oc=5",
+   "date": "2026-12-16T17:04:02+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "0706a1fa7d36",
    "title": "Keiko Fujimori anuncia incorporación de la \"historia de la subversión y el terrorismo\" en regreso del curso de Educación Cívica",
    "excerpt": "",
@@ -482,8 +515,8 @@
    "next": null
   },
   {
-   "id": "c7edfe2268af",
-   "title": "Presidenta Keiko Fujimori: estamos entregando de obras que salvarán vidas",
+   "id": "d6916f2f69e2",
+   "title": "Presidenta Keiko Fujimori: estamos entregando obras que salvarán vidas",
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1EyY1FSTHo1T1VBbU5rRHdzbWhTN3hJOFlNRU5zOXUxWXowZ0NkVmFaWVVVM0FfTkxVUnhEbld3MlBiLW8yUkRFM1dvdHVJejUtM2VrNkEtRmlqb0d4bWoySnNnNjBqanBVV3FEcXM3Y2JQWTUyTXJ0ZVprYTYtOUo0QUZta09DU0JTN0VvV1VyazRZX1otREowdVZoZ0pnbDJmUks3V2dQR1FDYThsbnFR?oc=5",
@@ -543,17 +576,6 @@
    "source": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOOUFFRzU1ZTZiTXB0V21wdFB6TXhkYTZ0NGg1MnpEYU5qT09LcDhQbDBKandxWDIwSU9HZHBtWGgzcXFlYVZIblRqbWFyak1hWHROX0VwblVVZ09jN3dIY0FJaDJBWHY1X2NtR1pHMUZSOWlxemRHZkNSWmVrZ000dTdtMzFTQ0xUX2dXcWdDUFd2QTIyX3d5V2ZsZGpuUjZPak5FV19ObzZMcDcwTktuOTg2MDluZ0JyTXRza0VKTFkwWWppdWVELUNnR2lBR0p5eTBGdTlsd2xqZVpEOHA3dE1MQUxzTW5uNngzVVFYT3BMdmdRNTZWRnE0M2lZY0tEeWpMd3lB?oc=5",
    "date": "2026-12-16T16:40:19+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "24f57453203a",
-   "title": "Keiko Fujimori anuncia que escolares estudiarán la historia de la subversión y el terrorismo en el Perú",
-   "excerpt": "La presidenta incluyó este contenido en el curso de Educación Cívica para el Año Escolar 2027 y sostuvo que permitirá fortalecer el pensamiento crítico. Sin embargo, no precisó si las…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/16/keiko-fujimori-anuncia-que-escolares-estudiaran-la-historia-de-la-subversion-y-el-terrorismo-en-el-peru-hnews-207200",
-   "date": "2026-12-16T16:22:14+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -964,28 +986,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFcxaWZpdnAzQ2VGX2M1NHEzcGpEOUZMME02TWZBS290UWhCZDJLc19VTzdNNzdHNlVXSGU5cXc0TDZ5X3R3d2lvS2xrQkhrcXk3LU9QMnYzX29yUE1fQmRLMEItcElXeWctUk05Yk5QUzBtS28yRHYwbG0wR2FQN2hGbUhlcUI2a2NreDkxaFduUGV6QWs0dkQ2YnVfOHVOMWRHNDJCZDZwc0hFWk5JNHk0Ny15ZHpBOXQzTFNzcw?oc=5",
    "date": "2026-12-15T18:43:44+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "4247e84e3782",
-   "title": "Keiko Fujimori promete modernizar el Ejército: \"Tengo la firme determinación\"",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtUnZoVEN6S2NWS0JXR05zdkVFT2RuRXFKMHRqV09BRC1XZ2ZmYVJ5UWRBMy1pQ1Nac2dfUTdyeUwwTVF0S1I4TldINXdaMmJvSWlILUFnS3VESFFldkNsSVhubExOWWFRNElKZG56eWNZREdIeGhub2dsalM?oc=5",
-   "date": "2026-12-15T18:24:38+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7d3a03ab1a3e",
-   "title": "Presidenta Fujimori: “Tengo la firme determinación de fortalecer nuestro Ejército”",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcl9IVzlWT3RScU85MHNsVnVGb0ozcEV1QXppVmdsY3hQM01hcVcyNVdIdV9ZaTZNcVdpWjhESEwtd2E3b2dKb29yWFpOLTlBWTN3QXh1dXlxRG1sS0NPeHBoaUQ2S1pucjZXZXVEU212ZjVxc0hUS1p6UGIzVURWbzlHN1R2TEJZd1UwWlRkbVJ4TU84Sk0wa3ExdmVhUGJpTmhMdTFFWkVGanoteXI3ZlNiRlFlOXBJcVRmZFpmajE?oc=5",
-   "date": "2026-12-15T18:24:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
