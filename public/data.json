@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:11:51.337185+00:00",
+ "generated_at": "2026-12-17T00:33:11.256940+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -319,12 +319,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "3932ab45dd93",
+   "title": "Keiko Fujimori no repartió llantas como salvavidas en una calle inundada a causa del fenómeno El Niño: imagen fue generada con IA",
+   "excerpt": "",
+   "source": "La República",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVWI3MFNGLUdqY0duZnF0VHBrNHlQd3dJd1VNNWctZ0V2aWQtMnlQcFFxNy16VmdKZlZ5b3djR2NrYTRpTGo1MzB6Q3JrX2pfZnNvbjlnLWxwMjZOTXRnaGdibjVUcHRMUi1qdWdrTVlaSXRqc3E4cnBzYXZCWGRMMTFiV2EySFdPZl9EV193dHY4QnFnbDRGTUJ3Qjk3TVd6WnpZR0tzUlM4ZkgwdmljajBsR1l3Mmh5cm5IejN2QUpTSmU3bXdTeW1kMU53N0djdC1kc0VyMGwzdF9ScTNQa1ZMRGkzSllFMTJxaWt1YXJ6Yl9KTTlBMHZiMU9oSnVuSDlIb0phQVd3ZEtheV9r0gGUAkFVX3lxTE5ZS3hSX1pJNE5iNF9JSXlqUmFXTjdhcm9PN1dIcjZLcC1GZFRxMldXNlBsRVhCOUJ5Vk5hczYzNmo1RWFZLVlRT2pzVlVpMmpCeThDSFc0YjVGeVg3NkdCQVItT3dRU0JLcE9pcWI2Ym9NYkhqYXNvZVdGa0hnbE1peXZ2UXNaaVA4NTFLZWhmYTIxN2VXa0ZxRlVLZGF4YllGaXhvM3pvYl9Gb1ZITTVRQnhsTkx2RkVYalZjSllJMWl5eEJfX1ROYUNuSlNSa09uYkhUbDFCcmViekJKU0UzTF8xdXFSSmsxVGp5X3kzVkd0X090TGhmRWFDQzZ0QTlmNnhOV00zVUJxaVhxVUxNcENsOQ?oc=5",
+   "date": "2026-12-17T00:25:47+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "4f5af210ae49",
    "title": "Presidenta Fujimori recibirá a su homólogo de la República de Corea, Lee Jae-Myung",
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT01jc1BVQXZuZGpsUUJNRjk2VmpWQlJERy1zOE53NmNlOUFObkVFS1ZDN3pGV0FvdnpZNk1LOWNGdm9tb0pGcDQzX0tFVkJuaDdaV2V4VlQ5Z3RRUVA5UEZYVUNNdDRiNFpOMDRWZzFJWGhJMGtHQzU1STM1UC15YVg4WGpvN2JETWJ2VEN3VFVHQlZXTy1CSlgzWk1CMXhVUUxESXlkME9fdVpnamowR2ZrRWlGbDZ2UXZKUWpB?oc=5",
    "date": "2026-12-16T23:35:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "2f749ace8ea1",
+   "title": "Presidente de Corea del Sur llegó al Perú para reunirse con Keiko Fujimori y revisar acuerdos de defensa e inversiones",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVlhZZGJhX3BTOHFxRFhhV21fSDJuVktzVWdISlhhN2xiNUVBVkdPbEFKQi00ZWx0b2VJME5lS09XR2IxNFhrblo4a1I5b25DeDhTTW1MWDZJOWhZUGJQLXdLYlBFbDdCdzk0ZzdaaDZtY0ZwUTlHTUQzZm8wWDlMb2dyTV9nYjZ4bGFjRW1pa0ZqNy11VTRnT1F5ZF9BYTZsakdiamxqR3ZOSXBxTGtHc2xmeXJQTTZFV3ZFQUN0WnNpUHFOTEkzUm9iN1N6c2ZOeW9qRE1JOXBUeVhuV0k3aEJEeGdaS0k?oc=5",
+   "date": "2026-12-16T23:25:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -486,17 +508,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2cwOFhKeWNZRjh2OENxbWVDZ0o1T2pEVS1YSzNYczNya2ZGQWNkcjNJcXJ4b1BHZGRKa19HMVNiTXlWODNXRURwUFJYV0N1VUpMVHZzS3Z4MllMQjdVaXp2Mk1Yd05LY0NlTVJ6NnZ0Wm1vdXA1NjBRcXRoYWo2WWFuQXpkR0Rhel85SGVpWDNxTFEtLXpnZmZ1aU84MWItNF9CMjF0Q2JPZFBhMU5lVlFUZzcydnJ4M0pjbWFYazg4T2s?oc=5",
    "date": "2026-12-16T20:41:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7272967a6174",
-   "title": "Cerimedo leaks: audio del “rey de los trolls” nombra a Kast en maniobra de apoyo a Keiko",
-   "excerpt": "",
-   "source": "El Mostrador",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcm5NUUh1YlJjTXhldndiMHhtTnRRUWRZZko1TGxaSUt2NDRFRXJ0UW9VYVE5dTloU1hLUkVaSmd6OHFRenQ2Z1pSN0FlaXoxVWtRT2hRdmstY0VxUW8wQnBJdG56dDFBZlczV1FEZHBLcGxzY0VsRnFCa1JxbndUTXF2cVUyZWxyLXd4eS1jcV9DYXdBNXhaY09wM1VCdElZNzRvQXJidy01SEEwdTRrcXpsNVAzbU5mWDRXU0t1RXN1RnpaNm1XcHpDcURESnRwOVFJTVBlUGxzZi1Ub0pvbVJB?oc=5",
-   "date": "2026-12-16T20:30:54+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -744,17 +755,6 @@
    "next": null
   },
   {
-   "id": "46189d417194",
-   "title": "Dina Hancco, diputada de Obras, anuncia el fallecimiento de su hija: Keiko Fujimori le expresó sus condolencias",
-   "excerpt": "La representante de Puno pidió oraciones para su familia y describió la pérdida como inmensa en una publicación donde despidió a la joven y aseguró que la recordará siempre con…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/15/diputada-dina-hancco-anuncia-el-fallecimiento-de-su-hija-en-redes-sociales-keiko-fujimori-le-envio-sus-condolencias/",
-   "date": "2026-12-16T16:18:59+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "fc8036308af0",
    "title": "Año escolar 2027: presidenta Keiko Fujimori presenta norma técnica que regirá en los colegios",
    "excerpt": "",
@@ -884,6 +884,17 @@
    "next": null
   },
   {
+   "id": "7272967a6174",
+   "title": "Cerimedo leaks: audio del “rey de los trolls” nombra a Kast en maniobra de apoyo a Keiko",
+   "excerpt": "",
+   "source": "El Mostrador",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcm5NUUh1YlJjTXhldndiMHhtTnRRUWRZZko1TGxaSUt2NDRFRXJ0UW9VYVE5dTloU1hLUkVaSmd6OHFRenQ2Z1pSN0FlaXoxVWtRT2hRdmstY0VxUW8wQnBJdG56dDFBZlczV1FEZHBLcGxzY0VsRnFCa1JxbndUTXF2cVUyZWxyLXd4eS1jcV9DYXdBNXhaY09wM1VCdElZNzRvQXJidy01SEEwdTRrcXpsNVAzbU5mWDRXU0t1RXN1RnpaNm1XcHpDcURESnRwOVFJTVBlUGxzZi1Ub0pvbVJB?oc=5",
+   "date": "2026-12-16T08:10:06+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "5d4cd5579a2b",
    "title": "Ejército asumirá rol protagónico contra delincuencia, anuncia presidenta Keiko Fujimori",
    "excerpt": "",
@@ -997,17 +1008,6 @@
     "lng": -77.02636,
     "abroad": false
    },
-   "next": null
-  },
-  {
-   "id": "bd7b1fbaf2d1",
-   "title": "Keiko Fujmori: “El soldado volverá a ser el mejor amigo del pueblo, le duela a quien le duela, tendrá el rol protagónico en la lucha contra la delincuencia”",
-   "excerpt": "La presidenta de la República, Keiko Fujimori, destacó el papel que tendrá el Ejército en la lucha contra la delincuencia y la atención de emergencias, durante la ceremonia de graduación…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujmori-el-soldado-volvera-a-ser-el-mejor-amigo-del-pueblo-le-duela-a-quien-le-duela-tendra-el-rol-protagonico-en-la-lucha-contra-la-delincuencia-noticia/",
-   "date": "2026-12-15T23:08:02+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
