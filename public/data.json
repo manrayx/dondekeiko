@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:21:42.876338+00:00",
+ "generated_at": "2026-12-17T09:08:39.485789+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -347,17 +347,6 @@
    "next": null
   },
   {
-   "id": "b101d4518694",
-   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzJBOTFVNFJwT28wX3dPMk5uLWNxYmJMZTdJODMyLV8xZDRZaHJOWFF5Qi00OHlQejhsa0lJUGlkNVoyWEhybzJ0VW1ETWR1MU9hSTRmN2VIUU1QQTJlLTctUWdpMURTYzdJWHJBWC1sc1RGbnVmd1QtRldTUFg3Q2Q3Ym45cXZqWC1SbU1QYUtyVGIzRXVXNkVNSGJ3b1Bhak95RTJCMDYyd3U5YTk0bWhjYWJwZFBtbHc?oc=5",
-   "date": "2026-12-17T03:30:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "4f9468f84f59",
    "title": "¡Educación Cívica vuelve a los colegios! Keiko Fujimori anuncia que se enseñará historia del terrorismo en el 2027",
    "excerpt": "",
@@ -588,9 +577,9 @@
    "id": "fef3b1b3a667",
    "title": "Presidenta Fujimori: “El fenómeno El Niño nos debe encontrar unidos, más allá de los colores políticos”",
    "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2cwOFhKeWNZRjh2OENxbWVDZ0o1T2pEVS1YSzNYczNya2ZGQWNkcjNJcXJ4b1BHZGRKa19HMVNiTXlWODNXRURwUFJYV0N1VUpMVHZzS3Z4MllMQjdVaXp2Mk1Yd05LY0NlTVJ6NnZ0Wm1vdXA1NjBRcXRoYWo2WWFuQXpkR0Rhel85SGVpWDNxTFEtLXpnZmZ1aU84MWItNF9CMjF0Q2JPZFBhMU5lVlFUZzcydnJ4M0pjbWFYazg4T2s?oc=5",
-   "date": "2026-12-16T20:41:00+00:00",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSDhwbERrSzBId0haUm55eGNaZjhSbEVsUzZncjBNTDVkNDVIT3h6eUo0SE8wWG5CdW85UUhIRFpkc09KVkU5TXVjSWVIZWljZzJSOXBMVE4yQ19zaUVVdU1QMV81NmdiYkJpbFJVTDhIa2lVeHdhM0EzVm1mQm0yRGdiYkdoUm5sYURzWXpOWW5LMU1uUzItX0Z5aVE4MzI4UDJ6WlRKME5kZUthRTRKRWZubjB5ajQ0NGFzeE82QkE4U2wzc250OGY5c3duZFg2?oc=5",
+   "date": "2026-12-16T21:00:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -613,6 +602,17 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcE1WbVBrNXFFOTd3cVZ2d2FmS3M4UF9RSzhIem9JanJFdUVjTW12Vmo0UVVlQVowc0VTWm9meEE0UHhBd0p3QTE3WGoza3dWM0Zka3ZVTlk2a0pzSFlzdFR4SHJvZnoyTmhjczdlU1lZc2NYZnlHeVdLOXpZR3F5YjRUb1A4eHZYSzNhRUFBV1VNQkJ0WnllNV9idkpZOWZCejNkaFFyTE9kdU9WY3hENHo2ZHZ0N29LblZyTTlMNUt5bHZiTkFaYjlYdXdBSEZKWGZEa1hUSkIxTHBZeFc4d0lCbjNQUXA0OHlGWFROcENkeE42enFmUGxYdEtCZw?oc=5",
    "date": "2026-12-16T19:26:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "b101d4518694",
+   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
+   "excerpt": "",
+   "source": "Radio Nacional",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY3BpOFN2OVhZZXNJUWdpVHZKc0M3LUxFNUEzTlFNM0FXc0xHR0g5Y0NBbFFfS3F1a3FFWFQycy05TWVUdVVnX2RkZFRROVRhWFk2RGZyMVpvcUJOd1hkclNGM3ItaktYVVQ4RE9xdUxyd1B3T2xHTnJwcmVTdktRTXZnU2VVbjJwbFF3VTV4dVU5TVh5ejdfWVF1WGZEcEtKdlBpdWJONE1CdnFKaGY1Y3VhXzBsT0lhUC1DSTQ1eU9kdkxSNVEyaXFqY1dSLTgwR1pNZGRsZ01WZkJMTFE?oc=5",
+   "date": "2026-12-16T19:12:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
