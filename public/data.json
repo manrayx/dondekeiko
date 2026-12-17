@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:20:43.214523+00:00",
+ "generated_at": "2026-12-17T17:42:14.845092+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "lng": -77.0298,
    "abroad": false
   },
-  "source": "Diario Correo",
-  "date": "2026-12-17T16:51:34+00:00"
+  "source": "Agencia Andina",
+  "date": "2026-12-17T17:38:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -319,6 +319,68 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "61e5dcdbfda2",
+   "title": "Presidenta Keiko Fujimori y su homólogo de la República de Corea, Lee Jae-Myung sostienen encuentro bilateral",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRmVOaVZ1c1JXY1NHd1h6ZElXbGJQRGNfOXlxNHRPMFBLR0JxSE9TaGRselZVWmNBb05PeU84eThXUWFtd01pVXQ4WldHMnRPazhNMnNmM1lzeU10TW80UzBvTkxpNXhJM3AxcU9QLUx5V1E5Q2VQMjQwV0xmaVZmWXJjN3RaYzU1SkdKU2MyMVdHMW4xMGtZbVh3YlJXUWdTbVBMQVFHZGZQTktnU3V6cTFLYUltbV9HTTNtNFRhSXAzTXM2TTBVUEpzSS1xOUtVeHI3RGg1UjZtcW11eVpB?oc=5",
+   "date": "2026-12-17T17:38:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "1ada3982f08b",
+   "title": "Presidenta Keiko Fujimori recibió a su homólogo de la República de Corea, Lee JaeMyung en Palacio de Gobierno",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZnFFeWU4ZUpCX1BrQ1pUU3UwSUpWcDZ5bFdEd1Q3ZlpSdzJndDgybVFHMDVnYVRMdWJSS0pVdm1pWUpfRDBGWHU0VExIZEVfak5WUjJlNDRYdURuRTJxbHI5MXJqYmhNVkw4cEhMcHNLbTM4LUdmX085QUdYQU0zcUNNSnVwcVBRb0g0cjB4emszdi1FTExRX1l2SVdFOVZDZTF1cDc2dVlIa1pjUWNrM1BrWDh5Y0xydUtKWVhCWlNkLXBUckVyTTRrUFhEQ2JKdHR3Z1dOTjI?oc=5",
+   "date": "2026-12-17T17:38:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
+   "id": "b8d3258be454",
+   "title": "Lima: Keiko Fujimori informa respuesta tras deslizamiento mortal en Huancavelica",
+   "excerpt": "",
+   "source": "Gaceta Perú TV",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzlEV2hIT0FaRC03ZkpMT2tzcjlIZjM3VkRUZEMyU2M5QWhxVmN2ZHZHTDJlUzJTTmZUeUtEM29PMXNuTGdkYWx2UGZSaGVBWWY4alpEOWFZenllRFNINkRuM29EV3ZiYVJkT0YzcW45cks1MkY2MkQ5Wm5qT2NMeDBGS0FBdk5nYkd6RzhjTTl3SUlxOG9tSm1OMFFvQy1pSUR0MlZpcnltcEpGS1FsTzNOVFoxSjQ?oc=5",
+   "date": "2026-12-17T17:27:24+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
+   "id": "5769ce0710d1",
+   "title": "Tragedia en Huancavelica: Keiko Fujimori rompe su silencio y envía mensaje de condolencias",
+   "excerpt": "",
+   "source": "Revista Caretas",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ3puWHJ0cHNEV0lIS09JNG8wa0dRbENoOW9nMW9ySGNlYTREbjZhdHYySXlrbjY0VF9yYVVqQ052WF9lVGxpeWR3VzgxYkg5YVU1OFY3Z1hlMWwwQjhlTWpSaGN4WVJ2eUhVVEZFdXVVQ0NkR3poTXl0b2xsUkxWQWVSTjJhSllra2ZB?oc=5",
+   "date": "2026-12-17T17:07:06+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
    "id": "152931737455",
    "title": "Keiko Fujimori se reune con el presidente de Corea del Sur, Lee Jae-myung",
    "excerpt": "La delegación peruana que acompaña a la presidenta incluye al canciller Carlos Espá y al ministro de Defensa, Rafael Belaúnde. Por su parte, participa también de la reunión el embajador…",
@@ -484,7 +546,7 @@
    "id": "cab9fd1ce4b1",
    "title": "¿Cuál es el nivel de aprobación de Keiko Fujimori a casi cinco meses de iniciada su gestión? Esto dice la encuesta CPI",
    "excerpt": "",
-   "source": "RPP Noticias",
+   "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUXB2T0puTEJ3NjdNUVFsVGc5NnBGanpUczNHSFhLdlp6NldZVDZHd2s0ZXJhQjVyTEVvUjlTV3E0aVdKMm1PNEpiUi1qaFo4cExqb0hhdEMwMXBIWkw5WHk3Sm9aVGY1WVZrV0VLZl9VY0hqRTN6R29HME9NLWlFRk9IMzhFYjY3cF80S2E0RTQxN1JYSjNNaFJSaktxZUxWRWxmQVUzT19nOWpndnI0UVJfQ1k4djd4UEJmTUhiV1RFZXE1MlVvZXl2UFZfcDNCVm9xSGlIa2hmcWtxc3M1SHBKN01yXzhXRFE3MXdaNktBektaUGYxMA?oc=5",
    "date": "2026-12-17T13:35:45+00:00",
    "state": "posando",
@@ -990,50 +1052,6 @@
    "source": "https://geniostv.pe/",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONVNQbEtUZGdoSENZY1Rka3hzYUM0RDhtTm1tSkpCMTlialZOT19wQll1Q3FhVDliZWwzVnU1TXJ2QTNuTnJLdEhLM21MV1BPcFowQXZGdWJ0YjNQNTdUZjk0bE53bzlpMnFyVnlhY0hwV0FjS3NwY1BPMkN6WjQ3LWpQaWRKTzV3RmxIQTJpSWV0LS1uWUtjOFFtTXY2LVJscll6NU9sUUtOLUtScmg0c1lGaTVoNkVwTFVOZDR2Q01aNnR2Q0hSRVQ3TlFmakJtbjRHX1FXd1BIX25JRlVfdUM0X1RIS1I2ZllNVXktY0c?oc=5",
    "date": "2026-12-16T17:15:59+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "91df7aea01b1",
-   "title": "Keiko Fujimori anuncia que escolares estudiarán historia del terrorismo desde 2027",
-   "excerpt": "",
-   "source": "soltv peru",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZNlA3RHdBa3pyQWkyemcxU0syeUZnWHN3c0ktMjB0V2tFb25vUDFlOXZUei03LVRzdU1Dc0t2NFBKRHpHZWN6VUt4OER2WGxlWWFaRXJCOU5fb3BmVzE0czhya2JrWWZSU2haeGlZMmhLS3JDQUVsUUNzWDA?oc=5",
-   "date": "2026-12-16T17:10:06+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "10024250c556",
-   "title": "Keiko Fujimori: Se busca recuperar la autoridad de los docentes con nuevo reglamento escolar",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTTgyMEJMT1pjaXR6bVlQS2tLVVNza204bXdYemFwNTlubzVDRmt3REVCemJ2QXhlT2RkQmhyYUhmN3BKNW5VWnpJcTFvNFJGS0llZTZ2RXhPaHR2REMxUnJOVTRGdFgtM1VxMTVrV2JuWW5iNVAzaHAxSUVqcHdtRzdFUEtpZjlLZDcxY0tseWNHTWNFWERfNG8zY19DVDJVQkFyVWJfMFAwa0k3QTNKZmJIal84NHNmSXlpd1dwcnZwN09mY051ZXJ3WUpOZDVKcWJUbmJrbXZCdmdNRjhMNFQ3SGE3QVnSAfsBQVVfeXFMTVhfWU0xdDFXbHVxUHhRRGY1ckhyN0djMVRGR3BES3dScUh5Sk1HT1RrMVlkSW5FNWVPZmdQakM0cWhZRG1LMnBGN3EzNDcxdWs2Y091QzBCU3prSnViRzN6aTlXOVk3RUp6dmkyb1lfTTFWMzlfV3IwQ1dDejRScTZwVlg2dTdWRU1PWS1KRTg0U2Y4dTVSZ3diWnp1d0pwQWExbjV4M3RHTGpYOWo5YXdsV2lJM0xCbHlpcFJPdFBZNUVXV3d6SjVIVEdZX0JfX0lCRVJaNG1zNnBPR2dGcTg2SWFkRnVfVi1lN0ZOQXg5TUNERi1EZDJ4QUk?oc=5",
-   "date": "2026-12-16T17:04:37+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c7edfe2268af",
-   "title": "Presidenta Keiko Fujimori: estamos entregando de obras que salvarán vidas",
-   "excerpt": "",
-   "source": "notiecuador",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3hBN1ZUT1lSbU9zR29jN20xSGV1M3gzeWFrY2dKLUxwTXBCOTJjNThfSGZVWmdqQzBPOFdOTVhGRDJNM1pEVVRKTGJoN0JUNzgxV0VabFRGX1VkXzhpakl4LU5Ya09kbDJqMnpVMGtmeG42Q2hsTkpFYndMMS01aklCV19KeDhKVU5QaTdFN1Z1LUc4NmlhanJNOWRZT0R1ZUxRdDI4REhqaEN2NXJiZWxKZE0wZ3QzSjJreDB6aWV4UUxJZUhqVkJSbw?oc=5",
-   "date": "2026-12-16T17:04:02+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d6916f2f69e2",
-   "title": "Presidenta Keiko Fujimori: estamos entregando obras que salvarán vidas",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1EyY1FSTHo1T1VBbU5rRHdzbWhTN3hJOFlNRU5zOXUxWXowZ0NkVmFaWVVVM0FfTkxVUnhEbld3MlBiLW8yUkRFM1dvdHVJejUtM2VrNkEtRmlqb0d4bWoySnNnNjBqanBVV3FEcXM3Y2JQWTUyTXJ0ZVprYTYtOUo0QUZta09DU0JTN0VvV1VyazRZX1otREowdVZoZ0pnbDJmUks3V2dQR1FDYThsbnFR?oc=5",
-   "date": "2026-12-16T17:00:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
