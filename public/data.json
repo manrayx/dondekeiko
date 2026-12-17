@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:38:04.648477+00:00",
+ "generated_at": "2026-12-17T16:59:19.754586+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Palacio de Gobierno",
-   "city": null,
-   "lat": -12.04491,
-   "lng": -77.0298,
-   "abroad": false
+   "name": "Huancavelica",
+   "lat": -12.787,
+   "lng": -74.976,
+   "abroad": false,
+   "city": "Huancavelica"
   },
-  "source": "El Comercio",
-  "date": "2026-12-17T16:28:16+00:00"
+  "source": "RPP",
+  "date": "2026-12-17T16:46:42+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -319,12 +319,51 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "859c4596abe9",
+   "title": "Keiko Fujimori recibe al presidente de Corea del Sur, Lee Jae-Myung (FOTOS)",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmJIc2pkUjNLTC1YdVVsWElrUDRkZlVxYXhmcGpQa1Fuc3NkOFNXN1RFRWY1VGI5WUdhY2RZakRlUHNKRDc1LU45eDRWcTV5VDhib1NtMXpTTG9naDZoWldVaE5PdGZMTS1qRW1obURtZDRzcXhqWmtVVnlCRmRZOHFDOVpmUUg2ZmhuRU80cTJNSnNrTlpHY1YzVndxTzhSSlBxWU1IUlhGMDJJ0gHAAUFVX3lxTE56VERCaF9LLVNvWWN0Nkt2cHREdXcwMHRTaENxd3phajBudkdiYzZPWExkMW5wQXZIUllkQnRLcFBfaWs5TWt0NEZMUEFhRU5Id01KMUNFTHk4YUtxelhKbW9Hd1laZFQ5V0k1d0toSkRwSFctSWZHWnNJQkozRm5qQkE1eXFEOEYyWnQ1ZjhVM3FYT0w4VlNsekhrT2psQWFoYVUydFkxWVBsM2dqdmhKaTV3ZDVIOVU2WGw1c2gtVg?oc=5",
+   "date": "2026-12-17T16:51:34+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "2ae6c053de16",
+   "title": "Keiko Fujimori se reúne con presidente de República de Corea: ¿qué hay detrás del encuentro?",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPem1MQjFmcS1TdnlVSHZTSGlFMDZyU3gtSkRpZnl3V0xCYkdxNkhqZExXbHdxZEtTVWtJeTRHNUdTR0I1cWhiU2hWRW44YXRUbEMzVmZCMXhBVzBxMWJoLVJKM0Z6U0ljOUdiQ0hDcl9zZ1g5MUJ4MU9GVGVJeWprLXJqSE4yQjhXd2RhRTdSWFdCcEtCZ2E3Q1c3WDY2TWNaMUlyTF95OEdaUF9hVzRJMEVncTZCMjhqeWlhOXhYekljR1JYRVhTdy0xY3BJQkJKaWhienFBak1MWWdJNl91dW9idlZodUg5TUxSX2hvczB0U3B6SHNNRHYxcVdEeC1fNEF0dHh2aw?oc=5",
+   "date": "2026-12-17T16:49:31+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "d4e2637fa3c9",
+   "title": "Keiko Fujimori se pronuncia tras el deslizamiento de un cerro que deja 10 fallecidos en Huancavelica",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUXFiSzlfNnV5TERucGptLXdvbHI2VUtGOXlsLVBIU1JLbFdPR0xzTlE5b1hBeU9obFI4NmIzTVFrYkxESnNxTmhJR2t4LXdlLUNPU2VEZU5yaTZwVWZYcjk1N3d5UGJsNUFoSHVtREY5UmJ6a3dyVFNJbGp2aW5jalpKczhRZmVuUjh3bG9oNXJOTUx2M2dKSHhMMFRIcE1nODNKaldiWlN4SUJ6aTlzSXpwQ3R0SnhKc2xQek1jbjVzalBNOWlRNnFWV29sUQ?oc=5",
+   "date": "2026-12-17T16:46:42+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
    "id": "bb83a3f1907b",
    "title": "EN VIVO: Keiko Fujimori se reúne con presidente de la República de Corea en Palacio de Gobierno",
    "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
-   "date": "2026-12-17T16:28:16+00:00",
+   "date": "2026-12-17T16:45:51+00:00",
    "state": "transmitiendo",
    "place": {
     "name": "Palacio de Gobierno",
@@ -333,6 +372,17 @@
     "lng": -77.0298,
     "abroad": false
    },
+   "next": null
+  },
+  {
+   "id": "57d7b74bd2e0",
+   "title": "Diputado José Baella respalda enseñanza en colegios de la historia del terrorismo",
+   "excerpt": "El diputado de Renovación Popular José Baella expresó su respaldo al anuncio de la presidenta Keiko Fujimori de incorporar la enseñanza de la historia de la subversión y el terrorismo…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/diputado-jose-baella-respalda-ensenanza-en-colegios-de-la-historia-del-terrorismo-para-el-2027-aplaudo-este-anuncio-de-la-presidenta-ultimasa-noticia/",
+   "date": "2026-12-17T16:40:47+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -542,17 +592,6 @@
    "source": "Trujillo en Línea",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR2g1V3o2X2ctRmMzakpYaVU3SEtvU29XMTRKTTFDUlR2VHZjci1pZllNMzJLOHdXTUVFbVd6aXpuZ1ljQWhoQ0F4SDBoRkk4SjlENE1nU0VISUN1VEhmRFk1WC10RTVQVTZIdC1XbHZBVzI3a1ExeEZOaWxicGdHb2I3MjRBT2IxTjk1WXlEVXhidTh0eWhLOFFxM0stSW9pbk8taURiNWtCem03SDZ5LVM3X19mOXYxeUpkNHQ2bHdjSkdDQXEycUJwN3laY0Q2N3NMX0dJTGx1Yzcyd1A5MDNralpVb3p1ZUhfcg?oc=5",
    "date": "2026-12-17T05:17:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b101d4518694",
-   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzJBOTFVNFJwT28wX3dPMk5uLWNxYmJMZTdJODMyLV8xZDRZaHJOWFF5Qi00OHlQejhsa0lJUGlkNVoyWEhybzJ0VW1ETWR1MU9hSTRmN2VIUU1QQTJlLTctUWdpMURTYzdJWHJBWC1sc1RGbnVmd1QtRldTUFg3Q2Q3Ym45cXZqWC1SbU1QYUtyVGIzRXVXNkVNSGJ3b1Bhak95RTJCMDYyd3U5YTk0bWhjYWJwZFBtbHc?oc=5",
-   "date": "2026-12-17T03:30:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -818,6 +857,17 @@
    "next": null
   },
   {
+   "id": "b101d4518694",
+   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
+   "excerpt": "",
+   "source": "Radio Nacional",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY3BpOFN2OVhZZXNJUWdpVHZKc0M3LUxFNUEzTlFNM0FXc0xHR0g5Y0NBbFFfS3F1a3FFWFQycy05TWVUdVVnX2RkZFRROVRhWFk2RGZyMVpvcUJOd1hkclNGM3ItaktYVVQ4RE9xdUxyd1B3T2xHTnJwcmVTdktRTXZnU2VVbjJwbFF3VTV4dVU5TVh5ejdfWVF1WGZEcEtKdlBpdWJONE1CdnFKaGY1Y3VhXzBsT0lhUC1DSTQ1eU9kdkxSNVEyaXFqY1dSLTgwR1pNZGRsZ01WZkJMTFE?oc=5",
+   "date": "2026-12-16T19:12:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "fa825f48cd98",
    "title": "Presidenta Keiko Fujimori anuncia fortalecimiento de la educación cívica",
    "excerpt": "",
@@ -978,50 +1028,6 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWlF4Q1lidlhRVHdCcFh4VXhjMVJGWjJ1NHJwTWFRZ0ItMm5CbUtUQTVZbXNuejMwaEg0bERtZTRqcl9rU2Vib010bTQ4OFo0WG9VSDJLdVRCb3h6dmpXRktkWlZWc3BVdHFkUHZobHFCQkJzTy1EMG1qRGNvcUJFVEpvQmhLNGdTTGJhd1ktR1BhQkxWR0xLa2VPY09IQXQ4dlpUUEJpWXR3NW1oblpYRmlfZnM4ZVRmR21KSzN4LVhjYXE1ZEhlb1FJOXpOaC16NFhmNTB2VXAxU3AwUkJXcHYwUzJsazdwNXhpcV85RlFqM3RQRG1XQ2ZVam4yOHJ1WE1oRQ?oc=5",
    "date": "2026-12-16T16:53:06+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a44e149a0384",
-   "title": "Keiko Fujimori llama a la unidad política para enfrentar el fenómeno El Niño",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTXJGM2gzd2lVd19KeU8xaDBSbllWTFBieFVfR2lCVXJaM3pQeHp2Zjhlc2JNb0VVQWpmTTEwbS04UVBOX2k4U3BVRjRFRUlDOFlWUFRGSXRDSmdUMzA3NUM3QzVPbFlWTU1LZlJfZnFxb1NPTUU1VFFOMlphMnI5UVRNdFR5X1FHUmhnWi1EeFIzTkJUR0FKODdwcThoZw?oc=5",
-   "date": "2026-12-16T16:52:44+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "bc68c57c2f5c",
-   "title": "Keiko Fujimori anuncia que se enseñará en los colegios la \"historia de la subversión y el terrorismo en el Perú",
-   "excerpt": "",
-   "source": "Diario Altavoz",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORndLS09NOWF2ZzB0eTNqdHctM2U5czRvS1oyelBidHFjQWx1UVBtampCcnFPLTdTM0JGcTNJOWxOcTF2eDQ1YkZUYnVST3ZqaTczTWtKUVI1TXdadVlIWmg5WHdGQWJ3TldnRlRoQzhmeExYVmFRZzlOckFTZC1WYzEzSFVWU3RWZlk4SDNlZ2plRDBtM2JFLWFHb0Q2NkZ3OEkzZW1ZS1RMeV82cmRNaHBDZjc0QW1XN3NWVW1zZFE2ZTFPVFh3T0wwVmNEUGVHUlE4bmNn?oc=5",
-   "date": "2026-12-16T16:48:21+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "fc8036308af0",
-   "title": "Año escolar 2027: presidenta Keiko Fujimori presenta norma técnica que regirá en los colegios",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk5IRGhaY0FfRy0tUzg3cVItUklNLTZUUTVhZU4tc1Uya3FhSXRkYTNLMDllbmhUb1VaaFNTOXBlQTVKR0M0TG9ydS0zMXFaUDVLVTB2eEZqZE41dUIzSHJrMUlBSm5lZllHb0dZNHBnZndpVmlvcXo3NWlfOEFYTDJoUzA3WGVlUGhVR0xMeklYbHVXV05IeTIzTHREODdsVXE0T01scGI1eUliSjczX0tEc2lNTWhHNC0xNElQeHJnRWtwUmZJ?oc=5",
-   "date": "2026-12-16T16:18:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f344a4c5f261",
-   "title": "Presidenta Keiko Fujimori entrega barrera dinámica en Lurigancho - Chosica",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmtJNl9udDd5d2o3OWJyeExyZVlXVnY0ZkVJQk9jZGZKTFJYX1FVNVJEOUUtUi0zSVo2NG1JaEpzcldvSWlNY3JpSEd1UUFSc3dPeVIyOWxYazdpaVB1Qm5MQm9UVzBmell0V3A3cXVfLTA3M1d1MTVlRTl2c2pmSmtVWHNUQUN0eHEzZ0JwNTUydFNGSnhVMmV0NzJKWXlBMEFhY20yVXFOR0h2UmlJTDFzclpkZVE?oc=5",
-   "date": "2026-12-16T16:12:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
