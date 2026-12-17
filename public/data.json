@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:33:33.191601+00:00",
+ "generated_at": "2026-12-17T15:55:16.965811+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,16 +103,16 @@
    "abroad": false
   },
   "source": "El Comercio",
-  "date": "2026-12-17T15:27:55+00:00"
+  "date": "2026-12-17T15:53:50+00:00"
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 0,
+  "transmitiendo": 1,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 2,
-  "posando": 58
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-17T10:38:00-05:00",
+   "end": "2026-12-17T10:45:00-05:00",
+   "minutes": 7,
+   "subject": "Recibe a su homólogo de Corea del Sur, Lee Jae-Myung.",
+   "lugar": "Palacio de Gobierno",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "full": "Palacio de Gobierno",
+    "city": "Lima",
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-16T10:55:00-05:00",
    "end": "2026-12-16T11:52:00-05:00",
@@ -299,17 +315,17 @@
    }
   }
  ],
- "agenda_minutes_7d": 624,
+ "agenda_minutes_7d": 631,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
-   "id": "933e172d03f5",
-   "title": "Presidente de la República de Corea se reúne hoy con Keiko Fujimori en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
+   "id": "bb83a3f1907b",
+   "title": "EN VIVO: Keiko Fujimori se reúne con presidente de la República de Corea en Palacio de Gobierno",
    "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
-   "date": "2026-12-17T15:27:55+00:00",
-   "state": "posando",
+   "date": "2026-12-17T15:53:50+00:00",
+   "state": "transmitiendo",
    "place": {
     "name": "Palacio de Gobierno",
     "city": null,
@@ -317,6 +333,17 @@
     "lng": -77.0298,
     "abroad": false
    },
+   "next": null
+  },
+  {
+   "id": "49b5de684308",
+   "title": "Presidenta Fujimori recibe a su homólogo de la República de Corea, Lee Jae-Myung",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObFZwakxxVjJSQjh5cExXcUR2Q1ZoTXNwMTN2emVDWGxrTVF2Wjh3M2lhUnk3WlY1YzJfSVhuamVsSGFqMmsxTU11ZGwyelE2S1MzdUlrVEFIcE9MR1Y5S1FSWWk3VHFmM2gxSVl4MVNpbnM0TlBkeUxVS3htZkF5aW5MUWFpdllkQkpKQkp4Y1E3THliRGh4YldYcXdyeS16SGZvN1l2X0dVTERpMVdaeVlFN2dhNnl2TzdZ?oc=5",
+   "date": "2026-12-17T15:43:00+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -339,6 +366,23 @@
    "date": "2026-12-17T13:35:45+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "933e172d03f5",
+   "title": "Presidente de la República de Corea se reúne hoy con Keiko Fujimori en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
+   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOVIyOFlfN2hxaDFIMUFoVl9nY2dxb2c2LUc5Q29XNmJoa2hEdmx1Qm03NkJoY3ZpZ1EwU1lXOV9yV3FXSTJoMHVRb1B0elJ3MmJVOUt1eW15cVJlU1h5cF8xR1hWUENyVk93N1ZXZHg0cVNaYktqUDVlU0xySVU5cEU0bmdOYW1QdGRMN2N0aGU3MGdGTkFLMUxNZFFtaG9qQldwWEY5ZXVXMENReXg3RHFVY1FFLTd1cUlhWFJ6RDFacllfNWVqa0FnYTZuRzZkMjR5eEwybEZuMnBGRGpQbXo1dExuZGkwTWh1TTFkR2MyWTFxcEE2c0hIRm9FdFRnS0hWWm5HN09WdzBDZTExX19WaUhMcEHSAasCQVVfeXFMTkpqTW5pUFhCTjBqZk0wcDBfWGFKanJISnhkcTlHQ3lhc3Vla2gzcjJTMGRWRm1KZHhRbS1pZDMzTXFVUXBIdDBBcHVFZl9yajB5U0NnRFhOYnN5VUQwYzR0YVpkUTFVQ3NBX0RXdFFLTndjV1U2R0FGVTVjUmlRelFkdFJvTWs5M1MyTDZGWlFEV3p5Rk9NVFplMzh3bXNIREgxSUw4UVFydWhOZ21IMUsyNkQ0VXNtWTk1TERZeG1JWllQYTIzY0lia1RqME1ReGlvM00xdlBmeGxMMk4waGVMa0dKVmpraHVuZ2lnRi1qQjJFOElUWTdDTzFsTXpjNl80MU1Xal9QdlRNdldCWHhTbjQ1Z0JVREZCZ1BZR1BJV0JiUmIxYkdJRE0?oc=5",
+   "date": "2026-12-17T12:37:09+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
    "next": null
   },
   {
@@ -972,28 +1016,6 @@
     "abroad": true,
     "city": "Chile"
    },
-   "next": null
-  },
-  {
-   "id": "3197365b44ed",
-   "title": "Estos seis feriados se moverán a lunes en 2027, según proyecto de ley del Gobierno",
-   "excerpt": "Finalmente el gobierno de Keiko Fujimori ha presentado el proyecto de ley para cambiar los feriados",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/15/estos-seis-feriados-se-moveran-a-lunes-2027-ejecutivo-presenta-proyecto-con-formula-final-para-traslado/",
-   "date": "2026-12-16T14:29:03+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0ed36dfcdad6",
-   "title": "Canciller Martínez-Acha se reunirá con Keiko Fujimori durante su visita de trabajo a Perú",
-   "excerpt": "",
-   "source": "La Estrella de Panamá",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWElDNUJ1TFNIR3o1MERtSkYtUXVNRExjTi11dzVrOVp4eVZBOVFiRUxsWmhHRi05dUU3RmZJYUJpZi1yVlJnTHdPT2RnWC1jTmVJY3ZLQVlOTTJ4aENBbmQ1RGZzWVdIcFA0dWdYX0xkbTMwZUlqaktxbnc4UWx5TjdLZ2xxVk94WHhpMzdCTVhmYmxsYTFacnRLSktIQkF3QmZhRTBlWXlWUGpHYm9BV2JZdDhERlRpSHZWbGxJeWNvUFJIYTRnbng5eHFxZm95YUZrd19aVEd3OHdBUGtN0gHkAUFVX3lxTFBhcmFad3o5N081UktGRDAwbGtpWXdLZy13NzhGTWhyNlAwVmJTR0J5SDdTQnJSRDVyZDNETERBWG9LQk9LaW9LdFBBUWZHUVQ1U0kyZUNEV2dfbHYwWUJQR3J4VVhZMWhTRWJ2NjhuekNMdjBEVzNLRmNFSXZ5eGkzVzdRQnZwMzVzMVdkdGVGOF9JbTFhN1JhYWxuMkdJVElGajhqTnFWZlVvbTVXWW1uT192NzY0U0RkTDNJcnpNSGsyekliUVVzeWJFNGNkNWtSV29pd3ZkRlFvQ09td2NVMlBvdQ?oc=5",
-   "date": "2026-12-16T14:01:57+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
