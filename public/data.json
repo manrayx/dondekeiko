@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:55:49.466421+00:00",
+ "generated_at": "2026-12-17T21:17:08.592308+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -319,6 +319,39 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "e4b50a82ea37",
+   "title": "Renuncia ministra de Desarrollo e Inclusión Social: Maritza Canales es la segunda baja del gabinete Galarreta",
+   "excerpt": "La salida de Maritza Canales se convierte en el segundo cambio ministerial desde que Keiko Fujimori asumió el Gobierno. Su renuncia ocurre a menos de cinco meses del inicio de…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/17/renuncia-ministra-de-desarrollo-e-inclusion-social-maritza-canales-es-la-segunda-baja-del-gabinete-galarreta-hnews-1505316",
+   "date": "2026-12-17T21:09:56+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "0a6e166e93d9",
+   "title": "Perú y Corea del Sur concretan acuerdos de cooperación: los sectores que buscan impulsar",
+   "excerpt": "La presidenta de la República, Keiko Fujimori, y su homólogo de Corea del Sur, Lee Jae-myung, concretaron nuevos acuerdos de cooperación bilateral orientados a impulsar el desarrollo productivo del Perú,…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/peru-y-corea-del-sur-concretan-acuerdos-de-cooperacion-los-sectores-que-buscan-impulsar-noticia/",
+   "date": "2026-12-17T20:59:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f41b301a0629",
+   "title": "Presidenta Fujimori anuncia hoja de ruta para fortalecer alianza estratégica con Corea",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRm1ROWxZRmt2cS00S0EyMVZSc25OTklmekd1em5yQ3FSY3RBR3NwQmxOQUY4dUdjX1IxU3NWbTVQTG0zUXU3a25MWjZoQWcxbWNJOGJjWFExUVJqYzJJeXAtZzBJTFIyYlZfNGZTdHRJWlhteUdzdVAwY3p3cEE1WHVnNURaTElwOTAxWTR0RFFHRVBMVlFSUFF3RElzYjY3ekVMUlliQWZzNUxVNzRvRlVMaDFkSmI2RjVYTGY3WQ?oc=5",
+   "date": "2026-12-17T20:58:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "8bd34f5ca522",
    "title": "Keiko Fujimori y su homólogo de la República de Corea concretan 12 acuerdos de cooperación y brindan pronunciamiento",
    "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
@@ -333,17 +366,6 @@
     "lng": -77.0298,
     "abroad": false
    },
-   "next": null
-  },
-  {
-   "id": "e4b50a82ea37",
-   "title": "Renuncia ministra de Desarrollo e Inclusión Social: Maritza Canales es la segunda baja del gabinete Galarreta",
-   "excerpt": "La salida de Maritza Canales se convierte en el segundo cambio ministerial desde que Keiko Fujimori asumió el Gobierno. Su renuncia ocurre a menos de cinco meses del inicio de…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/17/renuncia-ministra-de-desarrollo-e-inclusion-social-maritza-canales-es-la-segunda-baja-del-gabinete-galarreta-hnews-1505316",
-   "date": "2026-12-17T20:45:27+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
@@ -1066,28 +1088,6 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/16/keiko-fujimori-anuncia-que-escolares-estudiaran-la-historia-de-la-subversion-y-el-terrorismo-en-el-peru-hnews-207200",
    "date": "2026-12-16T21:31:57+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "067f84667d16",
-   "title": "Keiko Fujimori: “Hemos culminado 600 puntos críticos” ante la llegada de El Niño",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHRUazJ6OGFrSU1FanVwVkFCc3FfOVhhWmlCcS1LMG5keUF1d2xNcUU3Ung4dHRJcFU5RW4zTEdsT1NQRUxLY183Uk5sRDJjOVFsbWZDMkxpSGJvbTVjX2NTSWNtUEJyZDh4UWlsNGNfSEVYcEpoMUtGY1hpcE1POWZvY0xoOU1vbFRPeUg0Uy1lTGFQVnRrM1d4d282TnF4ajlXSkx30gGrAUFVX3lxTE5xcmx1NFVzYXg3NVVPTEs0ZnJiUm1ZYVhzSTdoc0hhSG1BVlpYbzAwOHN5bTBuRE0yaXlXT1V1SHd2S1dhUWd5bXNjZkJzWHFzd2daaGU5Rzk0ZDVIQmVFQ0QxaURfSnJCUkZ0SGVHVklNMjExWEtTX0lfSno5QUhJN0plRlhKYlZFYW5pbC11U0pGYUVDOGF2RmxUdmpjQ3ZrM3FPUWg2YTRJYw?oc=5",
-   "date": "2026-12-16T21:04:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0a60d818d3dc",
-   "title": "Keiko Fujimori critica abandono de obras ante fenómeno El Niño: “Los gobiernos de esos tres años no hicieron nada al respecto”",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVjFSczNvTURLSUxaRDhpREJ4Y0JEWnA0Y0EzTUxQNXY3Z0lKSnZfM0NMZElBUWpWSVJmNzJxbDZ2NkRhRUtfVm9qSFQ1cmtTQl81ME1iNllsUXpUaVg1Y3BURmlqNkZENWJ0R3l3eDNKNkUzcThoMWFwQV94WXdXazk1M2J5bEdTT2hJTFpHazdvMXBGWGk3T0t0Y2ZuaUFuV3ppRg?oc=5",
-   "date": "2026-12-16T21:00:40+00:00",
    "state": "posando",
    "place": null,
    "next": null
