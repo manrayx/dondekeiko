@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:22:10.288938+00:00",
+ "generated_at": "2026-12-17T22:43:45.060452+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -388,7 +388,18 @@
    "excerpt": "Tras el anuncio de Keiko Fujimori, representantes del sector y docentes piden conocer los contenidos, materiales y objetivos que se aplicarán desde 2027.",
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/17/arequipa-autoridades-educativas-esperan-precisiones-sobre-ensenanza-del-terrorismo-en-colegios-hnews-1250129",
-   "date": "2026-12-17T22:18:22+00:00",
+   "date": "2026-12-17T22:21:33+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "746e96f488c5",
+   "title": "Maritza Canales renuncia al Ministerio de Desarrollo e Inclusión Social del Gobierno de Keiko Fujimori",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVExuYUNENklqTnppUS0wSFU3TDZ6eTcyalA2dGdTQnpNZW15X3hqTmdDc0d6Z05ZYl8zaDJ6OV9pbjY5UV9qazdCMXIxeXBkdEp2QkNpSlJPbGdsSnlYZEk0RU5nTlIxU2QzS1Z4cHdWa2trLUxGb080U0RUeTIzTTY0Y0RiWWhzMmpVMVNWTzNzNmlfY3NNQ2puajVVT0hUUjZPamtwOGx2blNJMUhieXNBVm9yNWdSUDBpQndzcUtqOEs4a3RkZ1p3?oc=5",
+   "date": "2026-12-17T22:12:19+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -979,6 +990,17 @@
    "next": null
   },
   {
+   "id": "b101d4518694",
+   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzJBOTFVNFJwT28wX3dPMk5uLWNxYmJMZTdJODMyLV8xZDRZaHJOWFF5Qi00OHlQejhsa0lJUGlkNVoyWEhybzJ0VW1ETWR1MU9hSTRmN2VIUU1QQTJlLTctUWdpMURTYzdJWHJBWC1sc1RGbnVmd1QtRldTUFg3Q2Q3Ym45cXZqWC1SbU1QYUtyVGIzRXVXNkVNSGJ3b1Bhak95RTJCMDYyd3U5YTk0bWhjYWJwZFBtbHc?oc=5",
+   "date": "2026-12-17T03:30:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "4f9468f84f59",
    "title": "¡Educación Cívica vuelve a los colegios! Keiko Fujimori anuncia que se enseñará historia del terrorismo en el 2027",
    "excerpt": "",
@@ -1118,34 +1140,6 @@
     "city": null,
     "lat": -12.16056,
     "lng": -77.00256,
-    "abroad": false
-   },
-   "next": null
-  },
-  {
-   "id": "cc318f1352de",
-   "title": "Presidente de Corea del Sur llega al Perú para reunirse con Keiko Fujimori",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm41ZHdzWEF6V1dRQUxDdnBrWkNTU3pINDE4RDRyR2F4UWFacHZuR2F4Q09uWUcyc3lmalFzMUNDdTNSaXZsbExDRE5fb0kyeTVlY3RLbXRhY3ZOaEREQlhDeDA4VHc2X080MnlEcW1UY0Q4R19mcExBQzltMVRQSEFYemtuaHlYR3NzcGxnRkpBMHhCNGtUZmR5emhOaTA2MWVDcQ?oc=5",
-   "date": "2026-12-16T22:12:21+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "621d8616e1ce",
-   "title": "Presidente de Corea del Sur llega a Palacio de Gobierno para reunirse con Keiko Fujimori",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm41ZHdzWEF6V1dRQUxDdnBrWkNTU3pINDE4RDRyR2F4UWFacHZuR2F4Q09uWUcyc3lmalFzMUNDdTNSaXZsbExDRE5fb0kyeTVlY3RLbXRhY3ZOaEREQlhDeDA4VHc2X080MnlEcW1UY0Q4R19mcExBQzltMVRQSEFYemtuaHlYR3NzcGxnRkpBMHhCNGtUZmR5emhOaTA2MWVDcQ?oc=5",
-   "date": "2026-12-16T22:12:21+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
     "abroad": false
    },
    "next": null
