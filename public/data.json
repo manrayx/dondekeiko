@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:11:57.921068+00:00",
+ "generated_at": "2026-12-17T20:33:45.327348+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -319,6 +319,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-17T20:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "8af3bfe43e55",
    "title": "Keiko Fujimori tras deslizamientos en Huancavelica que dejó fallecidos y heridos: \"Espero visitarlos pronto\"",
    "excerpt": "Los deslizamientos en cerro Aparinacu afectaron severamente a Ascensión, con la destrucción de 23 viviendas y daños en otras 54, además de 68 damnificados y 127 afectados, según Indeci. La…",
@@ -332,6 +343,23 @@
     "lng": -74.976,
     "abroad": false,
     "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
+   "id": "b1afaed422b0",
+   "title": "Keiko Fujimori recibe a Lee Jae-myung en Palacio y plantea modernizar el TLC hacia una economía digital y verde",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbUhOMmJFWWFpTUJZSi1ZbDBtNUxmVDFqVzNuX0hpZkcxR0xLOTRzNnZKQlpmcDFBZVkxTzBhaU94dGRhMW9UX2pKbmJaWjVrS29EakRDbXJreVVhR3h1OVdMU1psUkhXT2EwS3BweVRzWkVDamczdFVmSXhsMDJqTmc5ZHdtc19pYXEzMUp0VExvNUppMFl0WDFyU1BoMVBYbGlfZTFYR0JrcFBReGFSazQ2OFlnTjdSLTR3VXVRMjZ1OU9pd0tFc0dSck54cml1YkRhMVVqTEo5Q2EtcVE?oc=5",
+   "date": "2026-12-17T20:07:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
    },
    "next": null
   },
@@ -683,17 +711,6 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/15/estos-seis-feriados-se-moveran-a-lunes-2027-ejecutivo-presenta-proyecto-con-formula-final-para-traslado/",
    "date": "2026-12-17T11:35:13+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-17T11:28:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1065,17 +1082,6 @@
    "source": "Radio Nacional",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY3BpOFN2OVhZZXNJUWdpVHZKc0M3LUxFNUEzTlFNM0FXc0xHR0g5Y0NBbFFfS3F1a3FFWFQycy05TWVUdVVnX2RkZFRROVRhWFk2RGZyMVpvcUJOd1hkclNGM3ItaktYVVQ4RE9xdUxyd1B3T2xHTnJwcmVTdktRTXZnU2VVbjJwbFF3VTV4dVU5TVh5ejdfWVF1WGZEcEtKdlBpdWJONE1CdnFKaGY1Y3VhXzBsT0lhUC1DSTQ1eU9kdkxSNVEyaXFqY1dSLTgwR1pNZGRsZ01WZkJMTFE?oc=5",
    "date": "2026-12-16T19:12:01+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "fa825f48cd98",
-   "title": "Presidenta Keiko Fujimori anuncia fortalecimiento de la educación cívica",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmowb0NwMHpjOUQ4cjI1ek1jclpndmpzN3VzMGZpbUJuelhEZzJaejJsWkVWSVA4SFRFcUtnNzJlRXN0b2xUZTlGUkJVZXZwWWFHSDJTS2dnTVRwZm5ZSWtzWjU4Q0Y1NFNIVW5NdEZndXYzSUhLcEpPMlhwd2VFRjYtdE5jdEZXUEw2RkVRamdEVzFkZHFsX2FEb013MVVkWTFsNXVqNGQzb1dLNGhJekZ3bl9ZaG8?oc=5",
-   "date": "2026-12-16T19:04:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
