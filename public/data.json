@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:08:37.242995+00:00",
+ "generated_at": "2026-12-17T04:30:17.593067+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -319,6 +319,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "f344a4c5f261",
+   "title": "Presidenta Keiko Fujimori entrega barrera dinámica en Lurigancho - Chosica",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmtJNl9udDd5d2o3OWJyeExyZVlXVnY0ZkVJQk9jZGZKTFJYX1FVNVJEOUUtUi0zSVo2NG1JaEpzcldvSWlNY3JpSEd1UUFSc3dPeVIyOWxYazdpaVB1Qm5MQm9UVzBmell0V3A3cXVfLTA3M1d1MTVlRTl2c2pmSmtVWHNUQUN0eHEzZ0JwNTUydFNGSnhVMmV0NzJKWXlBMEFhY20yVXFOR0h2UmlJTDFzclpkZVE?oc=5",
+   "date": "2026-12-17T04:16:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "4f9468f84f59",
    "title": "¡Educación Cívica vuelve a los colegios! Keiko Fujimori anuncia que se enseñará historia del terrorismo en el 2027",
    "excerpt": "",
@@ -488,7 +499,7 @@
    "id": "cc318f1352de",
    "title": "Presidente de Corea del Sur llega al Perú para reunirse con Keiko Fujimori",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm41ZHdzWEF6V1dRQUxDdnBrWkNTU3pINDE4RDRyR2F4UWFacHZuR2F4Q09uWUcyc3lmalFzMUNDdTNSaXZsbExDRE5fb0kyeTVlY3RLbXRhY3ZOaEREQlhDeDA4VHc2X080MnlEcW1UY0Q4R19mcExBQzltMVRQSEFYemtuaHlYR3NzcGxnRkpBMHhCNGtUZmR5emhOaTA2MWVDcQ?oc=5",
    "date": "2026-12-16T22:12:21+00:00",
    "state": "posando",
@@ -648,7 +659,7 @@
    "id": "1af04c19b594",
    "title": "Keiko Fujimori anuncia regreso de Educación Cívica con clases sobre terrorismo y subversión en Perú",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGRPM2ZtZWlHbzlLLTlaS2x5VWFkOGF6SnRoVENYbVdoMUUtTjdSdkZFNVV1bU1uWHM5Wm9GOG84R1Vpam8zLXZaUzFsOU94cU1TMWQycWtsUlN0bl8xNklEcFNhdXozLWI4ZW4tYkZKYVU4UHpXVzB6a3YtTi1nUWdpa01rdXRV?oc=5",
    "date": "2026-12-16T17:38:17+00:00",
    "state": "posando",
@@ -758,7 +769,7 @@
    "id": "cf4637690a53",
    "title": "Keiko Fujimori anuncia incorporación de la historia de la subversión y el terrorismo en regreso del curso de Educación Cívica",
    "excerpt": "",
-   "source": "RPP",
+   "source": "RPP Noticias",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWlF4Q1lidlhRVHdCcFh4VXhjMVJGWjJ1NHJwTWFRZ0ItMm5CbUtUQTVZbXNuejMwaEg0bERtZTRqcl9rU2Vib010bTQ4OFo0WG9VSDJLdVRCb3h6dmpXRktkWlZWc3BVdHFkUHZobHFCQkJzTy1EMG1qRGNvcUJFVEpvQmhLNGdTTGJhd1ktR1BhQkxWR0xLa2VPY09IQXQ4dlpUUEJpWXR3NW1oblpYRmlfZnM4ZVRmR21KSzN4LVhjYXE1ZEhlb1FJOXpOaC16NFhmNTB2VXAxU3AwUkJXcHYwUzJsazdwNXhpcV85RlFqM3RQRG1XQ2ZVam4yOHJ1WE1oRQ?oc=5",
    "date": "2026-12-16T16:53:06+00:00",
    "state": "posando",
@@ -805,17 +816,6 @@
    "source": "El Peruano",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk5IRGhaY0FfRy0tUzg3cVItUklNLTZUUTVhZU4tc1Uya3FhSXRkYTNLMDllbmhUb1VaaFNTOXBlQTVKR0M0TG9ydS0zMXFaUDVLVTB2eEZqZE41dUIzSHJrMUlBSm5lZllHb0dZNHBnZndpVmlvcXo3NWlfOEFYTDJoUzA3WGVlUGhVR0xMeklYbHVXV05IeTIzTHREODdsVXE0T01scGI1eUliSjczX0tEc2lNTWhHNC0xNElQeHJnRWtwUmZJ?oc=5",
    "date": "2026-12-16T16:18:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f344a4c5f261",
-   "title": "Presidenta Keiko Fujimori entrega barrera dinámica en Lurigancho - Chosica",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmtJNl9udDd5d2o3OWJyeExyZVlXVnY0ZkVJQk9jZGZKTFJYX1FVNVJEOUUtUi0zSVo2NG1JaEpzcldvSWlNY3JpSEd1UUFSc3dPeVIyOWxYazdpaVB1Qm5MQm9UVzBmell0V3A3cXVfLTA3M1d1MTVlRTl2c2pmSmtVWHNUQUN0eHEzZ0JwNTUydFNGSnhVMmV0NzJKWXlBMEFhY20yVXFOR0h2UmlJTDFzclpkZVE?oc=5",
-   "date": "2026-12-16T16:12:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
