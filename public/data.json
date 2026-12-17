@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:03:52.742867+00:00",
+ "generated_at": "2026-12-17T18:25:32.297229+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "lng": -77.0298,
    "abroad": false
   },
-  "source": "Agencia Andina",
-  "date": "2026-12-17T17:38:00+00:00"
+  "source": "El Comercio",
+  "date": "2026-12-17T18:21:04+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -319,6 +319,40 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "f481f78bec0f",
+   "title": "Keiko Fujimori y su homólogo de la República de Corea concretan acuerdos de cooperación y brindan pronunciamiento",
+   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
+   "date": "2026-12-17T18:21:04+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
+   "id": "d82d7b7ec35d",
+   "title": "Perú y Corea del Sur buscan ampliar inversiones y cooperación en industria naval",
+   "excerpt": "La presidenta de Perú, Keiko Fujimori, y el mandatario de Corea del Sur, Lee Jae-myung, iniciaron este jueves una reunión en Lima con el objetivo de profundizar la Asociación Estratégica…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/peru-y-corea-del-sur-buscan-ampliar-inversiones-y-cooperacion-en-industria-naval-noticia/",
+   "date": "2026-12-17T18:20:57+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Lima",
+    "lat": -12.046,
+    "lng": -77.043,
+    "abroad": false,
+    "city": "Lima"
+   },
+   "next": null
+  },
+  {
    "id": "cf408b6271d1",
    "title": "Presidenta Fujimori reafirma voluntad de fortalecer la asociación estratégica con Corea",
    "excerpt": "",
@@ -445,7 +479,7 @@
    "id": "2ae6c053de16",
    "title": "Keiko Fujimori se reúne con presidente de República de Corea: ¿qué hay detrás del encuentro?",
    "excerpt": "",
-   "source": "Diario Expreso",
+   "source": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPem1MQjFmcS1TdnlVSHZTSGlFMDZyU3gtSkRpZnl3V0xCYkdxNkhqZExXbHdxZEtTVWtJeTRHNUdTR0I1cWhiU2hWRW44YXRUbEMzVmZCMXhBVzBxMWJoLVJKM0Z6U0ljOUdiQ0hDcl9zZ1g5MUJ4MU9GVGVJeWprLXJqSE4yQjhXd2RhRTdSWFdCcEtCZ2E3Q1c3WDY2TWNaMUlyTF95OEdaUF9hVzRJMEVncTZCMjhqeWlhOXhYekljR1JYRVhTdy0xY3BJQkJKaWhienFBak1MWWdJNl91dW9idlZodUg5TUxSX2hvczB0U3B6SHNNRHYxcVdEeC1fNEF0dHh2aw?oc=5",
    "date": "2026-12-17T16:49:31+00:00",
    "state": "posando",
@@ -473,8 +507,8 @@
    "id": "bb83a3f1907b",
    "title": "EN VIVO: Keiko Fujimori se reúne con presidente de la República de Corea en Palacio de Gobierno",
    "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOVIyOFlfN2hxaDFIMUFoVl9nY2dxb2c2LUc5Q29XNmJoa2hEdmx1Qm03NkJoY3ZpZ1EwU1lXOV9yV3FXSTJoMHVRb1B0elJ3MmJVOUt1eW15cVJlU1h5cF8xR1hWUENyVk93N1ZXZHg0cVNaYktqUDVlU0xySVU5cEU0bmdOYW1QdGRMN2N0aGU3MGdGTkFLMUxNZFFtaG9qQldwWEY5ZXVXMENReXg3RHFVY1FFLTd1cUlhWFJ6RDFacllfNWVqa0FnYTZuRzZkMjR5eEwybEZuMnBGRGpQbXo1dExuZGkwTWh1TTFkR2MyWTFxcEE2c0hIRm9FdFRnS0hWWm5HN09WdzBDZTExX19WaUhMcEHSAasCQVVfeXFMTkpqTW5pUFhCTjBqZk0wcDBfWGFKanJISnhkcTlHQ3lhc3Vla2gzcjJTMGRWRm1KZHhRbS1pZDMzTXFVUXBIdDBBcHVFZl9yajB5U0NnRFhOYnN5VUQwYzR0YVpkUTFVQ3NBX0RXdFFLTndjV1U2R0FGVTVjUmlRelFkdFJvTWs5M1MyTDZGWlFEV3p5Rk9NVFplMzh3bXNIREgxSUw4UVFydWhOZ21IMUsyNkQ0VXNtWTk1TERZeG1JWllQYTIzY0lia1RqME1ReGlvM00xdlBmeGxMMk4waGVMa0dKVmpraHVuZ2lnRi1qQjJFOElUWTdDTzFsTXpjNl80MU1Xal9QdlRNdldCWHhTbjQ1Z0JVREZCZ1BZR1BJV0JiUmIxYkdJRE0?oc=5",
    "date": "2026-12-17T16:45:51+00:00",
    "state": "transmitiendo",
    "place": {
@@ -1030,28 +1064,6 @@
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY3NNMXVFeWozTUVKY19QX1dGSnRhekJHLTlnZUVIdjVKVVhVTks0YzVfYXFFazJYY29wZzFlVU5FZWwwV1lubG42QkR6WHpTck52NkpqTExzYmtpcWFSMjNGMTJPUlNlWHNYT3prUG83ODRhQ1hsQXh0aFF2N2lPMmpscXh4eEFRRzFIaWhmU2l4bEw3cGl4eUlvRW81RkVKVncwdkdfVlh2RTkySG9GYkdnRGl4ckV1UjJrNnhVc2FKMks0TWdn?oc=5",
    "date": "2026-12-16T17:57:39+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "1af04c19b594",
-   "title": "Keiko Fujimori anuncia regreso de Educación Cívica con clases sobre terrorismo y subversión en Perú",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGRPM2ZtZWlHbzlLLTlaS2x5VWFkOGF6SnRoVENYbVdoMUUtTjdSdkZFNVV1bU1uWHM5Wm9GOG84R1Vpam8zLXZaUzFsOU94cU1TMWQycWtsUlN0bl8xNklEcFNhdXozLWI4ZW4tYkZKYVU4UHpXVzB6a3YtTi1nUWdpa01rdXRV?oc=5",
-   "date": "2026-12-16T17:38:17+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0fedd91a2925",
-   "title": "Economista César Zamora: Gobierno de Keiko Fujimori debe actuar con firmeza contra la minería ilegal",
-   "excerpt": "",
-   "source": "Rumbo Minero",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXp4WlZwOEZWMEJhd0VpN2FWTFNLcXhWTmE4Wk8zZFpicjZ0TnZaTk4zQ1BmR3djRF9GelZPRS1TREZaVFYxcWxUdEZuMGFla25XWE1fTGdidDU1RmdtQlR6WGh6MGxvSmotMGpBbFVpZUZNRy1QV3NBbHUxTnY0RzYxQjdYTU5neFpHcWIxc181X2ZZelZzRVJHQ0xVenVvQ3dLYVYxZDZWWjNWQXE1bC13NA?oc=5",
-   "date": "2026-12-16T17:27:52+00:00",
    "state": "posando",
    "place": null,
    "next": null
