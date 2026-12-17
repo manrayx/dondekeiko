@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:50:18.952563+00:00",
+ "generated_at": "2026-12-17T20:11:57.921068+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Huancavelica"
   },
   "source": "La República",
-  "date": "2026-12-17T19:06:56+00:00"
+  "date": "2026-12-17T20:08:05+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -324,7 +324,7 @@
    "excerpt": "Los deslizamientos en cerro Aparinacu afectaron severamente a Ascensión, con la destrucción de 23 viviendas y daños en otras 54, además de 68 damnificados y 127 afectados, según Indeci. La…",
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/17/keiko-fujimori-tras-deslizamientos-en-huancavelica-que-dejo-fallecidos-y-heridos-espero-visitarlos-pronto-hnews-1559104",
-   "date": "2026-12-17T19:06:56+00:00",
+   "date": "2026-12-17T20:08:05+00:00",
    "state": "posando",
    "place": {
     "name": "Huancavelica",
@@ -333,6 +333,17 @@
     "abroad": false,
     "city": "Huancavelica"
    },
+   "next": null
+  },
+  {
+   "id": "882ac1e47a3c",
+   "title": "Keiko Fujimori se reunió con presidente de Corea del Sur y acordaron colaboración bilateral en distintos ámbitos",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVWNMU0s1Y0hWMTBCS2ptVHI3SXdlV1VrXzlyRm1YQXpJdDRYbGZlRFlpR0R3STZtLVFNSUpvSkhHM1RnUjhSNW9hOUx1OE0xWHNMem9xRE1ucXhmN1NtbUZ5WkI2aGFyVzlsMXBjVkZBU1BQVlN5ME9XWUFNVEVpVEhHRXYyWEh1dWJRVHA0ZXFPVGhqRHRKcjM2Q1VWYnAxc0hCeWk5VVR5b1hRVHV1TkZma0JPX0Y3MmVIeU1NbkhBM2hvUDFfUENaa1hJNTl2Wkd6YnRsZDdpVE95MjRvT0xQajFMSGlWMkNHa0ExYVpQMXM?oc=5",
+   "date": "2026-12-17T19:54:33+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -560,6 +571,23 @@
    "next": null
   },
   {
+   "id": "596fec49f72a",
+   "title": "Keiko Fujimori ante deslizamiento en Huancavelica: \"Hemos movilizado a los equipos de emergencia\"",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOHlSMlA1X25fb3NFSi1KSGtGNjlLMkRQcUVWdVprUWV0blZjLXcyWmVnWkctbmgzSVlQWEtvekZFV2p4Z29LbHBBTDRwcEFjS1FXd285ODlLZTY1WUwtQUM5QXdxeGRFSEFqbkkzUEFqZXhQN1VtR0REVGdMNW54TlhTLU03SF9fUC0yX25vWnV2VWJJei1EcmZBNTJySGZwYmFpYkFKQnp0MVJwNVhaTWxTakVZU0VjYUV1TU5wSmE4UGxlbXVZ?oc=5",
+   "date": "2026-12-17T16:08:07+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
    "id": "bc3f832809cb",
    "title": "Presidenta Keiko Fujimori expresa condolencias por tragedia en Huancavelica",
    "excerpt": "",
@@ -596,23 +624,6 @@
    "date": "2026-12-17T15:04:26+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "596fec49f72a",
-   "title": "Keiko Fujimori ante deslizamiento en Huancavelica: \"Hemos movilizado a los equipos de emergencia\"",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMnNVWXhRUzFwdGtNLVBpaDFlRGVWNWlQZ09lWXNUOTZYdkFFRTBWbDFMendjczNzZ1kwWW1UMXJtUFlPMDZXZ1NTdkpKVVlrUXY0U0dYaGZ1T0FiMTNIZERxdkpCeDVnUTU1cndkRzhuM1lrNElHRkFKMDhzLXZNdnRleThLajJVNDVqcHhGWDliMFNKeFhjXzA3TVNhSVpZV0xDdWEzaThwMmRqZFdsYXYzb3dkQ3FhamdiSkhkWUJKWkZrX0E?oc=5",
-   "date": "2026-12-17T14:58:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
    "next": null
   },
   {
@@ -1065,17 +1076,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmowb0NwMHpjOUQ4cjI1ek1jclpndmpzN3VzMGZpbUJuelhEZzJaejJsWkVWSVA4SFRFcUtnNzJlRXN0b2xUZTlGUkJVZXZwWWFHSDJTS2dnTVRwZm5ZSWtzWjU4Q0Y1NFNIVW5NdEZndXYzSUhLcEpPMlhwd2VFRjYtdE5jdEZXUEw2RkVRamdEVzFkZHFsX2FEb013MVVkWTFsNXVqNGQzb1dLNGhJekZ3bl9ZaG8?oc=5",
    "date": "2026-12-16T19:04:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "dd3f3259aaad",
-   "title": "Keiko Fujimori emite decreto legislativo para ver registros telefónicos sin orden judicial",
-   "excerpt": "",
-   "source": "Crónica Viva",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXzV5c2hOd1NwN3dveGRjSnRkZ3E3WW9rR0hzdUYzeDVQSDNKYnpfVnBYWjhfT3RSWUFxQnpvMmNtRzViTVQydmJ0cVVXTlVmUHpIbG56SmRLMjB3a3h3a1hNbWlkMHM3c3JiNG9xSHpXdU9XUHBrV2t4dHA5YVlOSVlWS0VjSUJTeUUzWEIxRjJWVWdRUVlON0tiOG8?oc=5",
-   "date": "2026-12-16T18:44:43+00:00",
    "state": "posando",
    "place": null,
    "next": null
