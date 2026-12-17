@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:55:16.965811+00:00",
+ "generated_at": "2026-12-17T16:16:46.382510+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Palacio de Gobierno",
-   "city": null,
-   "lat": -12.04491,
-   "lng": -77.0298,
-   "abroad": false
+   "name": "Huancavelica",
+   "lat": -12.787,
+   "lng": -74.976,
+   "abroad": false,
+   "city": "Huancavelica"
   },
-  "source": "El Comercio",
-  "date": "2026-12-17T15:53:50+00:00"
+  "source": "tvperu.gob.pe",
+  "date": "2026-12-17T16:08:46+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -319,12 +319,46 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "bc3f832809cb",
+   "title": "Presidenta Keiko Fujimori expresa condolencias por tragedia en Huancavelica",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWHpiQlFnZi04Y0dSeThlVTBFb2p3TnpyM1hEWjBlb1dMZEpQaVRES051MmRhb29ONHR3ejlXSUxNZlVXTUQ0SUF0VHdVTEJwTGJvQ0tNem9MekdWZnlXQnJpc25HS0g2RXhZSU5lMnVFM0dJTWZpcWZxbGRtMVJqNmxnMVk2bU9XSGtKZjlVaFVzVWFzQzBBd2taOXFrVEw5SFNWTEpYT3N3QTB2YzBpVmhRbUR2NjRvQXlj?oc=5",
+   "date": "2026-12-17T16:08:46+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
+   "id": "596fec49f72a",
+   "title": "Keiko Fujimori ante deslizamiento en Huancavelica: \"Hemos movilizado a los equipos de emergencia\"",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOHlSMlA1X25fb3NFSi1KSGtGNjlLMkRQcUVWdVprUWV0blZjLXcyWmVnWkctbmgzSVlQWEtvekZFV2p4Z29LbHBBTDRwcEFjS1FXd285ODlLZTY1WUwtQUM5QXdxeGRFSEFqbkkzUEFqZXhQN1VtR0REVGdMNW54TlhTLU03SF9fUC0yX25vWnV2VWJJei1EcmZBNTJySGZwYmFpYkFKQnp0MVJwNVhaTWxTakVZU0VjYUV1TU5wSmE4UGxlbXVZ?oc=5",
+   "date": "2026-12-17T16:08:07+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
    "id": "bb83a3f1907b",
    "title": "EN VIVO: Keiko Fujimori se reúne con presidente de la República de Corea en Palacio de Gobierno",
    "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
-   "date": "2026-12-17T15:53:50+00:00",
+   "date": "2026-12-17T16:02:52+00:00",
    "state": "transmitiendo",
    "place": {
     "name": "Palacio de Gobierno",
@@ -990,32 +1024,6 @@
    "date": "2026-12-16T15:44:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "8a5b0734deef",
-   "title": "Keiko Fujimori presenta norma técnica para regular el Año Escolar 2027 a nivel nacional",
-   "excerpt": "",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ0xWeVFOSEpGLVpBYXR0Rm5qYnhCQVFEQ0VpVXp0VFVGTGY0TU1VLUJRa0lGTEJxVkRrU0JudUFVaFM3WS1hNkM2ai14aExpTDU4dkZrU2ZhUTJia0UwVXZleXRGRm9zUEV2RmNEMmpjS2VNREoyQWprYzZPNDk0X0drNWZYc0x2X0tEbkpMUS1hWVhJc3kwbjJ2djlUQk9lOEM0ZEdsbUVVZ1hEOVRVU3phclJlQkt3RDdIcExtMnlBRmhyNWJRb0tRVU5nMTlOMWhRQXZB0gHqAUFVX3lxTFBHems2c0dtVHM5Q3lidDBRTElLWXNXN2J1MXBjMUZRRldUOUxTd0tVdWNFR3h4Y0NTUkVNM051SEVjV2NDT0tRZWZQSkt2S2pBMmMwVXVoQjVGUXVrdlNOZ1ZCVFVSTU9YQ0tmOU8wX09kOWJaMjE5d2NDbTJUZW55cDVtMzRnOThPclJQbU9KZHAzZXpQcXlsOVVaX3NjSnRkd1Vld0RMZUJpa08wUEpPTUs5cFlDVGpnVDNTUlgyTlQ3NzdjcmJOeElNTDBkbXFfU1dSUlFmckZJS0dpSUdNNWxGbjZSQTNNUQ?oc=5",
-   "date": "2026-12-16T15:24:25+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d30d4348c99c",
-   "title": "Presidenta Keiko Fujimori confirma gestiones diplomáticas para extradición inmediata de alias Óscar Pulpo desde Chile",
-   "excerpt": "",
-   "source": "La Lupa",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZzhGbHlPelFNQkFVOXBoTTBIb2dPeXlDdXFKc1Q2YXFxZDFJeTJTWjh1bUxnd1h2OFlHLVFNbTdId3VXVTlRNzZVbW5uSk5WMElKZjdTc21HSklCRllyX2pKdS11ZWxrcGJYZk9CdEJaTE5EaklKQy16d1BUUTdGeExQT1Voa2ZtV3JONFFpaXdhVXMtdzREUWo3Y2VvMkNmeHBZVUlwdnY4amJsdFFfNWRBRjI4UUw2?oc=5",
-   "date": "2026-12-16T15:00:52+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Chile",
-    "abroad": true,
-    "city": "Chile"
-   },
    "next": null
   }
  ],
