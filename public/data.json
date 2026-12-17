@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:05:16.848937+00:00",
+ "generated_at": "2026-12-17T23:27:08.214669+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 58
+  "triste": 2,
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -383,12 +383,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "385ed8f853bc",
+   "title": "Especialistas cuestionan anuncio de Keiko Fujimori sobre enseñanza del terrorismo: \"Se busca instalar una visión única\"",
+   "excerpt": "La propuesta de la mandataria de incorporar la enseñanza de la subversión y el terrorismo en los colegios genera cuestionamientos entre especialistas, quienes advierten que podría responder a intereses políticos…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/17/especialistas-cuestionan-anuncio-de-keiko-fujimori-sobre-ensenanza-del-terrorismo-se-busca-instalar-una-vision-unica-hnews-1499485",
+   "date": "2026-12-17T23:18:07+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e947b811e310",
    "title": "Keiko Fujimori impulsa alianza con Corea del Sur para construir submarinos y recuperar la flota mercante peruana",
    "excerpt": "La mandataria suscribió acuerdos con Lee Jae-myung para ampliar la cooperación industrial, fabricar embarcaciones comerciales y fortalecer las capacidades navales del país",
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/17/keiko-fujimori-impulsa-alianza-con-corea-del-sur-para-construir-submarinos-y-recuperar-la-flota-mercante-peruana/",
-   "date": "2026-12-17T22:59:54+00:00",
+   "date": "2026-12-17T23:02:02+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -706,6 +717,23 @@
    "next": null
   },
   {
+   "id": "f6794043cf0d",
+   "title": "Keiko Fujimori rompe su silencio y envía mensaje de condolencias tras huaico en Huancavelica",
+   "excerpt": "",
+   "source": "Revista Caretas",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ3puWHJ0cHNEV0lIS09JNG8wa0dRbENoOW9nMW9ySGNlYTREbjZhdHYySXlrbjY0VF9yYVVqQ052WF9lVGxpeWR3VzgxYkg5YVU1OFY3Z1hlMWwwQjhlTWpSaGN4WVJ2eUhVVEZFdXVVQ0NkR3poTXl0b2xsUkxWQWVSTjJhSllra2ZB?oc=5",
+   "date": "2026-12-17T17:07:06+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
    "id": "152931737455",
    "title": "Keiko Fujimori se reune con el presidente de Corea del Sur, Lee Jae-myung",
    "excerpt": "La delegación peruana que acompaña a la presidenta incluye al canciller Carlos Espá y al ministro de Defensa, Rafael Belaúnde. Por su parte, participa también de la reunión el embajador…",
@@ -748,7 +776,7 @@
    "id": "2ae6c053de16",
    "title": "Keiko Fujimori se reúne con presidente de República de Corea: ¿qué hay detrás del encuentro?",
    "excerpt": "",
-   "source": "Expreso",
+   "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPem1MQjFmcS1TdnlVSHZTSGlFMDZyU3gtSkRpZnl3V0xCYkdxNkhqZExXbHdxZEtTVWtJeTRHNUdTR0I1cWhiU2hWRW44YXRUbEMzVmZCMXhBVzBxMWJoLVJKM0Z6U0ljOUdiQ0hDcl9zZ1g5MUJ4MU9GVGVJeWprLXJqSE4yQjhXd2RhRTdSWFdCcEtCZ2E3Q1c3WDY2TWNaMUlyTF95OEdaUF9hVzRJMEVncTZCMjhqeWlhOXhYekljR1JYRVhTdy0xY3BJQkJKaWhienFBak1MWWdJNl91dW9idlZodUg5TUxSX2hvczB0U3B6SHNNRHYxcVdEeC1fNEF0dHh2aw?oc=5",
    "date": "2026-12-17T16:49:31+00:00",
    "state": "posando",
@@ -1108,40 +1136,6 @@
    "date": "2026-12-16T22:38:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "8aff84be7d3e",
-   "title": "Presidente de la República de Corea se reúne con Keiko Fujimori este jueves en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
-   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOVIyOFlfN2hxaDFIMUFoVl9nY2dxb2c2LUc5Q29XNmJoa2hEdmx1Qm03NkJoY3ZpZ1EwU1lXOV9yV3FXSTJoMHVRb1B0elJ3MmJVOUt1eW15cVJlU1h5cF8xR1hWUENyVk93N1ZXZHg0cVNaYktqUDVlU0xySVU5cEU0bmdOYW1QdGRMN2N0aGU3MGdGTkFLMUxNZFFtaG9qQldwWEY5ZXVXMENReXg3RHFVY1FFLTd1cUlhWFJ6RDFacllfNWVqa0FnYTZuRzZkMjR5eEwybEZuMnBGRGpQbXo1dExuZGkwTWh1TTFkR2MyWTFxcEE2c0hIRm9FdFRnS0hWWm5HN09WdzBDZTExX19WaUhMcEHSAasCQVVfeXFMTkpqTW5pUFhCTjBqZk0wcDBfWGFKanJISnhkcTlHQ3lhc3Vla2gzcjJTMGRWRm1KZHhRbS1pZDMzTXFVUXBIdDBBcHVFZl9yajB5U0NnRFhOYnN5VUQwYzR0YVpkUTFVQ3NBX0RXdFFLTndjV1U2R0FGVTVjUmlRelFkdFJvTWs5M1MyTDZGWlFEV3p5Rk9NVFplMzh3bXNIREgxSUw4UVFydWhOZ21IMUsyNkQ0VXNtWTk1TERZeG1JWllQYTIzY0lia1RqME1ReGlvM00xdlBmeGxMMk4waGVMa0dKVmpraHVuZ2lnRi1qQjJFOElUWTdDTzFsTXpjNl80MU1Xal9QdlRNdldCWHhTbjQ1Z0JVREZCZ1BZR1BJV0JiUmIxYkdJRE0?oc=5",
-   "date": "2026-12-16T22:28:39+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
-   "next": null
-  },
-  {
-   "id": "c4f75de6afbf",
-   "title": "Presidente de Corea del Sur llegó a Perú para visita oficial: se reunirá con Keiko Fujimori",
-   "excerpt": "Lee Jae-Myung aterrizó en la Base Aérea del Callao para realizar una visita oficial el 16 y 17 de diciembre. Se espera que en su visita discuta oportunidades de colaboración…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/16/presidente-de-corea-del-sur-llego-a-peru-para-visita-oficial-se-reunira-con-keiko-fujimori-hnews-908208",
-   "date": "2026-12-16T22:15:58+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Base Aérea",
-    "city": null,
-    "lat": -12.16056,
-    "lng": -77.00256,
-    "abroad": false
-   },
    "next": null
   }
  ],
