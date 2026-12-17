@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:54:42.846254+00:00",
+ "generated_at": "2026-12-17T01:16:50.403990+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -319,6 +319,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "fa825f48cd98",
+   "title": "Presidenta Keiko Fujimori anuncia fortalecimiento de la educación cívica",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmowb0NwMHpjOUQ4cjI1ek1jclpndmpzN3VzMGZpbUJuelhEZzJaejJsWkVWSVA4SFRFcUtnNzJlRXN0b2xUZTlGUkJVZXZwWWFHSDJTS2dnTVRwZm5ZSWtzWjU4Q0Y1NFNIVW5NdEZndXYzSUhLcEpPMlhwd2VFRjYtdE5jdEZXUEw2RkVRamdEVzFkZHFsX2FEb013MVVkWTFsNXVqNGQzb1dLNGhJekZ3bl9ZaG8?oc=5",
+   "date": "2026-12-17T01:05:54+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "3932ab45dd93",
    "title": "Keiko Fujimori no repartió llantas como salvavidas en una calle inundada a causa del fenómeno El Niño: imagen fue generada con IA",
    "excerpt": "",
@@ -369,17 +380,6 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYndNYVh0SHV5SFltVWtiYXllYjEwbVVBa3A3b0NwT1k4SjJ0SzRlTHpmTXdvRXA4WS1EY2huNmRHeC1hZXZoT2dLZ3ZLUWprRGNKT25yNnpOQlZ5eWxTdmdwNVNjRmI2S2ttN0lxY2tPdmhvcFI1U3NJRkU5NElUVWd4TWw1S3lrTzRsQ18wTkhJR2c?oc=5",
    "date": "2026-12-16T22:47:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "fa825f48cd98",
-   "title": "Presidenta Keiko Fujimori anuncia fortalecimiento de la educación cívica",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmowb0NwMHpjOUQ4cjI1ek1jclpndmpzN3VzMGZpbUJuelhEZzJaejJsWkVWSVA4SFRFcUtnNzJlRXN0b2xUZTlGUkJVZXZwWWFHSDJTS2dnTVRwZm5ZSWtzWjU4Q0Y1NFNIVW5NdEZndXYzSUhLcEpPMlhwd2VFRjYtdE5jdEZXUEw2RkVRamdEVzFkZHFsX2FEb013MVVkWTFsNXVqNGQzb1dLNGhJekZ3bl9ZaG8?oc=5",
-   "date": "2026-12-16T22:29:50+00:00",
    "state": "posando",
    "place": null,
    "next": null
