@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:47:24.998918+00:00",
+ "generated_at": "2026-12-17T14:08:35.306303+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -303,6 +303,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "cab9fd1ce4b1",
+   "title": "¿Cuál es el nivel de aprobación de Keiko Fujimori a casi cinco meses de iniciada su gestión? Esto dice la encuesta CPI",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUXB2T0puTEJ3NjdNUVFsVGc5NnBGanpUczNHSFhLdlp6NldZVDZHd2s0ZXJhQjVyTEVvUjlTV3E0aVdKMm1PNEpiUi1qaFo4cExqb0hhdEMwMXBIWkw5WHk3Sm9aVGY1WVZrV0VLZl9VY0hqRTN6R29HME9NLWlFRk9IMzhFYjY3cF80S2E0RTQxN1JYSjNNaFJSaktxZUxWRWxmQVUzT19nOWpndnI0UVJfQ1k4djd4UEJmTUhiV1RFZXE1MlVvZXl2UFZfcDNCVm9xSGlIa2hmcWtxc3M1SHBKN01yXzhXRFE3MXdaNktBektaUGYxMA?oc=5",
+   "date": "2026-12-17T13:35:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "933e172d03f5",
    "title": "Presidente de la República de Corea se reúne hoy con Keiko Fujimori en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
    "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
@@ -331,23 +342,6 @@
    "next": null
   },
   {
-   "id": "04d5cd2dfebf",
-   "title": "Keiko Fujimori se reúne este jueves 17 de diciembre en Palacio con su homólogo de Corea del Sur, Lee Jae-Myung",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUDhOVGtCZnlsMUJtN2N4WldwR1NseDVucy1HZ2pEeDB3em9mYk81ZFJWd1ZSWHdyMFpvTmo4RW5MTFRWNkpGX0pKamJWWlNMTGdfSFlpRDFYa3kyVnc0UjE4dVpuUVVhcS1HakxoSENhUUVFRmEtMmhkWlBfR1o2andxMnlIYWVfWExXSHJObjg0eTB3TGRQZE1ZTlhBbld0YXk1Zm02N29rTUhxd05QNnQ3Nmxic2RuWFJFMUxuY0pySWItZGVIaDRoOEFrYzhqY0FxRHliaVh1QlU?oc=5",
-   "date": "2026-12-17T12:10:07+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
-   "next": null
-  },
-  {
    "id": "ca73e3c57ebe",
    "title": "Seis feriados se moverán a los lunes en 2027, según proyecto de ley del Gobierno",
    "excerpt": "Finalmente el gobierno de Keiko Fujimori ha presentado el proyecto de ley para cambiar los feriados",
@@ -367,6 +361,23 @@
    "date": "2026-12-17T11:28:00+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "04d5cd2dfebf",
+   "title": "Keiko Fujimori se reúne este jueves 17 de diciembre en Palacio con su homólogo de Corea del Sur, Lee Jae-Myung",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamozc2tKNV8tWUNTSTl1S2duNDlEOC1NZklJdHc0eWlnRFduMWdOTDRpUFFXdTY1el9faGhqZEpCY1NjZWRFbVpCek9PV2ZlbEtaUTJVWklydnZ1WThZSmF4ZmRGXzIzMS1XSDFxUU5aRGRsMWI4akZfRkxmbHRLZ3JnbG1YMWlPRDZCdllSbVByNV9OWWIyODBIVDZhZGc3VDktZDlacnREU0FpR0t6VHVLSklUWkpfLTk3aG5UWXpoWFVMTEwxQnhia2E?oc=5",
+   "date": "2026-12-17T11:07:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
    "next": null
   },
   {
@@ -442,17 +453,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmtJNl9udDd5d2o3OWJyeExyZVlXVnY0ZkVJQk9jZGZKTFJYX1FVNVJEOUUtUi0zSVo2NG1JaEpzcldvSWlNY3JpSEd1UUFSc3dPeVIyOWxYazdpaVB1Qm5MQm9UVzBmell0V3A3cXVfLTA3M1d1MTVlRTl2c2pmSmtVWHNUQUN0eHEzZ0JwNTUydFNGSnhVMmV0NzJKWXlBMEFhY20yVXFOR0h2UmlJTDFzclpkZVE?oc=5",
    "date": "2026-12-17T04:51:45+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b101d4518694",
-   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzJBOTFVNFJwT28wX3dPMk5uLWNxYmJMZTdJODMyLV8xZDRZaHJOWFF5Qi00OHlQejhsa0lJUGlkNVoyWEhybzJ0VW1ETWR1MU9hSTRmN2VIUU1QQTJlLTctUWdpMURTYzdJWHJBWC1sc1RGbnVmd1QtRldTUFg3Q2Q3Ym45cXZqWC1SbU1QYUtyVGIzRXVXNkVNSGJ3b1Bhak95RTJCMDYyd3U5YTk0bWhjYWJwZFBtbHc?oc=5",
-   "date": "2026-12-17T03:30:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -713,6 +713,17 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcE1WbVBrNXFFOTd3cVZ2d2FmS3M4UF9RSzhIem9JanJFdUVjTW12Vmo0UVVlQVowc0VTWm9meEE0UHhBd0p3QTE3WGoza3dWM0Zka3ZVTlk2a0pzSFlzdFR4SHJvZnoyTmhjczdlU1lZc2NYZnlHeVdLOXpZR3F5YjRUb1A4eHZYSzNhRUFBV1VNQkJ0WnllNV9idkpZOWZCejNkaFFyTE9kdU9WY3hENHo2ZHZ0N29LblZyTTlMNUt5bHZiTkFaYjlYdXdBSEZKWGZEa1hUSkIxTHBZeFc4d0lCbjNQUXA0OHlGWFROcENkeE42enFmUGxYdEtCZw?oc=5",
    "date": "2026-12-16T19:26:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "b101d4518694",
+   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
+   "excerpt": "",
+   "source": "Radio Nacional",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY3BpOFN2OVhZZXNJUWdpVHZKc0M3LUxFNUEzTlFNM0FXc0xHR0g5Y0NBbFFfS3F1a3FFWFQycy05TWVUdVVnX2RkZFRROVRhWFk2RGZyMVpvcUJOd1hkclNGM3ItaktYVVQ4RE9xdUxyd1B3T2xHTnJwcmVTdktRTXZnU2VVbjJwbFF3VTV4dVU5TVh5ejdfWVF1WGZEcEtKdlBpdWJONE1CdnFKaGY1Y3VhXzBsT0lhUC1DSTQ1eU9kdkxSNVEyaXFqY1dSLTgwR1pNZGRsZ01WZkJMTFE?oc=5",
+   "date": "2026-12-16T19:12:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -981,17 +992,6 @@
    "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2FpMkFJOGhQTjR3REIteXZZV0dCbkphZ2JlVHVOYm1weG1JSGVUeUpadkxWY0Z1NTdWRDdsS3RqZkZqTkhnX1RGZ2JkTlB1LUotV2J2elpTVTNydDZIaHNtR2RNQzFYaVZTdUZtYVVBTTRkLWlBVXVHS0dob1h5WFRSNUE3MHY3Tm9wc0lQZw?oc=5",
    "date": "2026-12-16T13:18:32+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e30cc6318fff",
-   "title": "Desde este miércoles gobierno de Keiko Fujimori rastreará llamadas teléfonicas sin orden judicial",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHhsRXFTa3VUNFB5TU55NjlSY2lMenlncEE2VExuSGRpamhoVTBFTGNoQllmMGlUT05yRW5KLUdUYnFSRVNpMTVTWDdPYTNNc2R5TTNfNFNCUTJyaWpFbVFGS01JMzMtOGRUeGtHU1N5Wlo1RTR3MUV2enVFeGpyYzRzNDlqc1E3ajBNMnpiRXpFTURVeEllSU9YOVhCdzIxaFpuOFV2d2lKQ2F6QjMtcU1TMFpRZkhJakQzY3AtS3pFQQ?oc=5",
-   "date": "2026-12-16T13:11:07+00:00",
    "state": "posando",
    "place": null,
    "next": null
