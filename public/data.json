@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:33:45.327348+00:00",
+ "generated_at": "2026-12-17T20:55:49.466421+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Huancavelica",
-   "lat": -12.787,
-   "lng": -74.976,
-   "abroad": false,
-   "city": "Huancavelica"
+   "name": "Palacio de Gobierno",
+   "city": null,
+   "lat": -12.04491,
+   "lng": -77.0298,
+   "abroad": false
   },
-  "source": "La República",
-  "date": "2026-12-17T20:08:05+00:00"
+  "source": "El Comercio",
+  "date": "2026-12-17T20:47:25+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
-  "posando": 57
+  "triste": 1,
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -319,12 +319,73 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "8bd34f5ca522",
+   "title": "Keiko Fujimori y su homólogo de la República de Corea concretan 12 acuerdos de cooperación y brindan pronunciamiento",
+   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
+   "date": "2026-12-17T20:47:25+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
+   "id": "e4b50a82ea37",
+   "title": "Renuncia ministra de Desarrollo e Inclusión Social: Maritza Canales es la segunda baja del gabinete Galarreta",
+   "excerpt": "La salida de Maritza Canales se convierte en el segundo cambio ministerial desde que Keiko Fujimori asumió el Gobierno. Su renuncia ocurre a menos de cinco meses del inicio de…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/17/renuncia-ministra-de-desarrollo-e-inclusion-social-maritza-canales-es-la-segunda-baja-del-gabinete-galarreta-hnews-1505316",
+   "date": "2026-12-17T20:45:27+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "52cdcb843155",
+   "title": "Ministra de Desarrollo e Inclusión Social renuncia: ¿Quiénes están en el bolo para sucederla?",
+   "excerpt": "La ministra de Desarrollo e Inclusión Social, Maritza Canales, presentó su carta de renuncia al cargo ante la presidenta Keiko Fujimori.",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/ministra-de-desarrollo-e-inclusion-social-renuncia-quienes-estan-en-el-bolo-para-sucederla-keiko-fujimori-noticia/",
+   "date": "2026-12-17T20:44:25+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "6e079a4464cd",
+   "title": "Solo un 31.6 % de peruanos aprueba gestión de la presidenta Keiko Fujimori, según CPI -",
+   "excerpt": "",
+   "source": "Perú Informa",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazV1ZmF2TDBOSTVuRzhZd2wzSEhjN1BhMDMxeFRlOVBadG1ZOE9ITk9lTjM4RERLRGhZMWJUb1BBUHhkTlEycmRXZHJRSnNFTnIxV2pBVnpzX29FMzZzbnhVWEtqMEFhYWE2SkE2d05ROG9iN0tRQy1NcTdXVzF4anFOdVJTZ2xkYVhpVlpERlRPNnFKazFwTDlYUGFQQ2FqdnRqdlRHajJfdFpUNkdBMA?oc=5",
+   "date": "2026-12-17T20:36:53+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ddb081b9a2fd",
    "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
    "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
    "date": "2026-12-17T20:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "8cc8eed89884",
+   "title": "Presidenta Keiko Fujimori destaca a Corea del Sur como socio estratégico para el desarrollo del Perú",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYXlodk94MmpvVGIteHVHZW1SN0FaME43cU0zZl9jWEptZ1BKcE41T0MtUDFDQ1A4cUotSnVDZnNhWFZycnhaakIzakpWQnlaMFFvcnVXMEZtNW4teDhFeE40UXFsZUFOblRsQlJ4T1pnLXRSV0NaZlJqUFVCR0tGWU50UGplU3VCbG5kYzVydGk4Vmkwa1VsVmp3UV9WUElncS00N3JvTm1LN0l0aE9aZHlHX2NUZ2tWRWtZQlB5Yw?oc=5",
+   "date": "2026-12-17T20:10:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -370,17 +431,6 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVWNMU0s1Y0hWMTBCS2ptVHI3SXdlV1VrXzlyRm1YQXpJdDRYbGZlRFlpR0R3STZtLVFNSUpvSkhHM1RnUjhSNW9hOUx1OE0xWHNMem9xRE1ucXhmN1NtbUZ5WkI2aGFyVzlsMXBjVkZBU1BQVlN5ME9XWUFNVEVpVEhHRXYyWEh1dWJRVHA0ZXFPVGhqRHRKcjM2Q1VWYnAxc0hCeWk5VVR5b1hRVHV1TkZma0JPX0Y3MmVIeU1NbkhBM2hvUDFfUENaa1hJNTl2Wkd6YnRsZDdpVE95MjRvT0xQajFMSGlWMkNHa0ExYVpQMXM?oc=5",
    "date": "2026-12-17T19:54:33+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "52cdcb843155",
-   "title": "Ministra de Desarrollo e Inclusión Social renuncia: ¿Quiénes están en el bolo para sucederla?",
-   "excerpt": "La ministra de Desarrollo e Inclusión Social, Maritza Canales, presentó su carta de renuncia al cargo ante la presidenta Keiko Fujimori.",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/ministra-de-desarrollo-e-inclusion-social-renuncia-quienes-estan-en-el-bolo-para-sucederla-keiko-fujimori-noticia/",
-   "date": "2026-12-17T18:55:14+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1038,50 +1088,6 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVjFSczNvTURLSUxaRDhpREJ4Y0JEWnA0Y0EzTUxQNXY3Z0lKSnZfM0NMZElBUWpWSVJmNzJxbDZ2NkRhRUtfVm9qSFQ1cmtTQl81ME1iNllsUXpUaVg1Y3BURmlqNkZENWJ0R3l3eDNKNkUzcThoMWFwQV94WXdXazk1M2J5bEdTT2hJTFpHazdvMXBGWGk3T0t0Y2ZuaUFuV3ppRg?oc=5",
    "date": "2026-12-16T21:00:40+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "fef3b1b3a667",
-   "title": "Presidenta Fujimori: “El fenómeno El Niño nos debe encontrar unidos, más allá de los colores políticos”",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSDhwbERrSzBId0haUm55eGNaZjhSbEVsUzZncjBNTDVkNDVIT3h6eUo0SE8wWG5CdW85UUhIRFpkc09KVkU5TXVjSWVIZWljZzJSOXBMVE4yQ19zaUVVdU1QMV81NmdiYkJpbFJVTDhIa2lVeHdhM0EzVm1mQm0yRGdiYkdoUm5sYURzWXpOWW5LMU1uUzItX0Z5aVE4MzI4UDJ6WlRKME5kZUthRTRKRWZubjB5ajQ0NGFzeE82QkE4U2wzc250OGY5c3duZFg2?oc=5",
-   "date": "2026-12-16T21:00:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "58dbfd425f5a",
-   "title": "Padre Luis Zambrano cuestiona visita de Keiko a Juliaca y pide no olvidar a las víctimas del 9 de enero",
-   "excerpt": "",
-   "source": "Pachamama Radio",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWkRHWi1VLWJzUFZGTUx4ay1mNkMwSzU5LUdKM0pybDlsTnhtUVVlRjU5UjVTeUtUQnpja3B6TEx5eXJKYTdaQ3RwdXRoNDBycDVtMy1kYWZLYmk4N0VwUmo1UzR6bW9OaWVrZXdOeDRyQlU3QUtIREhTdnkxcHQ1UmRqbDhNOVV5YVZ4cExTUmhpRkVqV2pfaHBGZDctN1VzYjJKTEtFcHBrRFMtRTlUbG1ZYlhWYmRKMno1cDBFa2JxWmY1Zm91OUJjVQ?oc=5",
-   "date": "2026-12-16T20:26:04+00:00",
-   "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "74dfa27d8996",
-   "title": "Presidenta Keiko Fujimori entregó barrera dinámica en Lurigancho- Chosica, como parte de las acciones de preparación ante el fenómeno El Niño",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcE1WbVBrNXFFOTd3cVZ2d2FmS3M4UF9RSzhIem9JanJFdUVjTW12Vmo0UVVlQVowc0VTWm9meEE0UHhBd0p3QTE3WGoza3dWM0Zka3ZVTlk2a0pzSFlzdFR4SHJvZnoyTmhjczdlU1lZc2NYZnlHeVdLOXpZR3F5YjRUb1A4eHZYSzNhRUFBV1VNQkJ0WnllNV9idkpZOWZCejNkaFFyTE9kdU9WY3hENHo2ZHZ0N29LblZyTTlMNUt5bHZiTkFaYjlYdXdBSEZKWGZEa1hUSkIxTHBZeFc4d0lCbjNQUXA0OHlGWFROcENkeE42enFmUGxYdEtCZw?oc=5",
-   "date": "2026-12-16T19:26:15+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b101d4518694",
-   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
-   "excerpt": "",
-   "source": "Radio Nacional",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY3BpOFN2OVhZZXNJUWdpVHZKc0M3LUxFNUEzTlFNM0FXc0xHR0g5Y0NBbFFfS3F1a3FFWFQycy05TWVUdVVnX2RkZFRROVRhWFk2RGZyMVpvcUJOd1hkclNGM3ItaktYVVQ4RE9xdUxyd1B3T2xHTnJwcmVTdktRTXZnU2VVbjJwbFF3VTV4dVU5TVh5ejdfWVF1WGZEcEtKdlBpdWJONE1CdnFKaGY1Y3VhXzBsT0lhUC1DSTQ1eU9kdkxSNVEyaXFqY1dSLTgwR1pNZGRsZ01WZkJMTFE?oc=5",
-   "date": "2026-12-16T19:12:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
