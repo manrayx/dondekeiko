@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:17:33.414199+00:00",
+ "generated_at": "2026-12-17T11:38:43.744984+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -303,6 +303,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "4f5af210ae49",
+   "title": "Presidenta Fujimori recibirá a su homólogo de la República de Corea, Lee Jae-Myung",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT01jc1BVQXZuZGpsUUJNRjk2VmpWQlJERy1zOE53NmNlOUFObkVFS1ZDN3pGV0FvdnpZNk1LOWNGdm9tb0pGcDQzX0tFVkJuaDdaV2V4VlQ5Z3RRUVA5UEZYVUNNdDRiNFpOMDRWZzFJWGhJMGtHQzU1STM1UC15YVg4WGpvN2JETWJ2VEN3VFVHQlZXTy1CSlgzWk1CMXhVUUxESXlkME9fdVpnamowR2ZrRWlGbDZ2UXZKUWpB?oc=5",
+   "date": "2026-12-17T11:36:55+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-17T11:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e926a7fa9162",
    "title": "Keiko Fujimori y el desafío de recuperar la memoria histórica del Perú",
    "excerpt": "",
@@ -353,6 +375,17 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUVVUDJJVGZkN2o4QUItSEhUbFZHNjlSanhFUDd0dUM2V0RJdEpDbXZaMDJHcmF6VkFzQS0zdU4yVlhMQk94TEh6bEtINndmendycnBuM2hrUk5XMk1IR3NGUDJoVWF4U2puNVhub3JoOUlrZGNJdUl0djltMXNaVF95VWE4WjluclVmYWZ1eWowc040WkhhbXUzTnpxMlpzZ01HYnNTbWhtYXJpMFJDUTJacVRxUWFO?oc=5",
    "date": "2026-12-17T05:31:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "fc90469bee15",
+   "title": "Presidente de Corea, Lee Jae-Myung, llega al Perú en visita oficial, se reunirá con mandataria Fujimori",
+   "excerpt": "",
+   "source": "Trujillo en Línea",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR2g1V3o2X2ctRmMzakpYaVU3SEtvU29XMTRKTTFDUlR2VHZjci1pZllNMzJLOHdXTUVFbVd6aXpuZ1ljQWhoQ0F4SDBoRkk4SjlENE1nU0VISUN1VEhmRFk1WC10RTVQVTZIdC1XbHZBVzI3a1ExeEZOaWxicGdHb2I3MjRBT2IxTjk1WXlEVXhidTh0eWhLOFFxM0stSW9pbk8taURiNWtCem03SDZ5LVM3X19mOXYxeUpkNHQ2bHdjSkdDQXEycUJwN3laY0Q2N3NMX0dJTGx1Yzcyd1A5MDNralpVb3p1ZUhfcg?oc=5",
+   "date": "2026-12-17T05:17:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -413,17 +446,6 @@
    "next": null
   },
   {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-17T02:28:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "3932ab45dd93",
    "title": "Keiko Fujimori no repartió llantas como salvavidas en una calle inundada a causa del fenómeno El Niño: imagen fue generada con IA",
    "excerpt": "",
@@ -452,17 +474,6 @@
    "source": "Crónica Viva",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZERFd1YwZnZKVkxSZk9ZR1lmWHFGODY5NXhvWGI1X0VBaUFWMThWYlowSGlkM3liZXFPb0c3bzBkTFU2alpBaS1IZkRSNXNuREpMUHMwaE1aWF9yWEtFbU1oVFpJbjV6bUcxVlZHR0F3TG1pUzR2cTdmeHpzY0Vma3Z4RFJpNTQ?oc=5",
    "date": "2026-12-16T23:39:56+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "4f5af210ae49",
-   "title": "Presidenta Fujimori recibirá a su homólogo de la República de Corea, Lee Jae-Myung",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT01jc1BVQXZuZGpsUUJNRjk2VmpWQlJERy1zOE53NmNlOUFObkVFS1ZDN3pGV0FvdnpZNk1LOWNGdm9tb0pGcDQzX0tFVkJuaDdaV2V4VlQ5Z3RRUVA5UEZYVUNNdDRiNFpOMDRWZzFJWGhJMGtHQzU1STM1UC15YVg4WGpvN2JETWJ2VEN3VFVHQlZXTy1CSlgzWk1CMXhVUUxESXlkME9fdVpnamowR2ZrRWlGbDZ2UXZKUWpB?oc=5",
-   "date": "2026-12-16T23:35:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -973,17 +984,6 @@
    "source": "El Mostrador",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcm5NUUh1YlJjTXhldndiMHhtTnRRUWRZZko1TGxaSUt2NDRFRXJ0UW9VYVE5dTloU1hLUkVaSmd6OHFRenQ2Z1pSN0FlaXoxVWtRT2hRdmstY0VxUW8wQnBJdG56dDFBZlczV1FEZHBLcGxzY0VsRnFCa1JxbndUTXF2cVUyZWxyLXd4eS1jcV9DYXdBNXhaY09wM1VCdElZNzRvQXJidy01SEEwdTRrcXpsNVAzbU5mWDRXU0t1RXN1RnpaNm1XcHpDcURESnRwOVFJTVBlUGxzZi1Ub0pvbVJB?oc=5",
    "date": "2026-12-16T08:10:06+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "5d4cd5579a2b",
-   "title": "Ejército asumirá rol protagónico contra delincuencia, anuncia presidenta Keiko Fujimori",
-   "excerpt": "",
-   "source": "Revelación.pe",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaEhwOXVNQjJLd0JrOFV5QXp0cFYyV2hjWGRnQ2lCUlRFQTZPM205dzNmUVdzZmMxV0hHTUtsZ1NzUjJaQTU5TmI2dXB1aFBKNlJnalRady0tUHM5c19RSkVxT2QyckY0UmlzTEl6TC1qR3U1MFhkZVpzclBhSFJCaGtiNnBtNzh3RWloVl9kQ2JfUlVVR2JrYWM2ZnA0cVpXeUJscGFmQlBwczF0Q19nY0tvaEc1Ykl2eVR2OThFTmlVZk12dUhKZVJVSEpBSVo5?oc=5",
-   "date": "2026-12-16T07:58:31+00:00",
    "state": "posando",
    "place": null,
    "next": null
