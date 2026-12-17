@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:16:46.382510+00:00",
+ "generated_at": "2026-12-17T16:38:04.648477+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Huancavelica",
-   "lat": -12.787,
-   "lng": -74.976,
-   "abroad": false,
-   "city": "Huancavelica"
+   "name": "Palacio de Gobierno",
+   "city": null,
+   "lat": -12.04491,
+   "lng": -77.0298,
+   "abroad": false
   },
-  "source": "tvperu.gob.pe",
-  "date": "2026-12-17T16:08:46+00:00"
+  "source": "El Comercio",
+  "date": "2026-12-17T16:28:16+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -319,19 +319,19 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
-   "id": "bc3f832809cb",
-   "title": "Presidenta Keiko Fujimori expresa condolencias por tragedia en Huancavelica",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWHpiQlFnZi04Y0dSeThlVTBFb2p3TnpyM1hEWjBlb1dMZEpQaVRES051MmRhb29ONHR3ejlXSUxNZlVXTUQ0SUF0VHdVTEJwTGJvQ0tNem9MekdWZnlXQnJpc25HS0g2RXhZSU5lMnVFM0dJTWZpcWZxbGRtMVJqNmxnMVk2bU9XSGtKZjlVaFVzVWFzQzBBd2taOXFrVEw5SFNWTEpYT3N3QTB2YzBpVmhRbUR2NjRvQXlj?oc=5",
-   "date": "2026-12-17T16:08:46+00:00",
-   "state": "posando",
+   "id": "bb83a3f1907b",
+   "title": "EN VIVO: Keiko Fujimori se reúne con presidente de la República de Corea en Palacio de Gobierno",
+   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
+   "date": "2026-12-17T16:28:16+00:00",
+   "state": "transmitiendo",
    "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
    },
    "next": null
   },
@@ -353,19 +353,19 @@
    "next": null
   },
   {
-   "id": "bb83a3f1907b",
-   "title": "EN VIVO: Keiko Fujimori se reúne con presidente de la República de Corea en Palacio de Gobierno",
-   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
-   "date": "2026-12-17T16:02:52+00:00",
-   "state": "transmitiendo",
+   "id": "bc3f832809cb",
+   "title": "Presidenta Keiko Fujimori expresa condolencias por tragedia en Huancavelica",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWHpiQlFnZi04Y0dSeThlVTBFb2p3TnpyM1hEWjBlb1dMZEpQaVRES051MmRhb29ONHR3ejlXSUxNZlVXTUQ0SUF0VHdVTEJwTGJvQ0tNem9MekdWZnlXQnJpc25HS0g2RXhZSU5lMnVFM0dJTWZpcWZxbGRtMVJqNmxnMVk2bU9XSGtKZjlVaFVzVWFzQzBBd2taOXFrVEw5SFNWTEpYT3N3QTB2YzBpVmhRbUR2NjRvQXlj?oc=5",
+   "date": "2026-12-17T15:43:00+00:00",
+   "state": "posando",
    "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
    },
    "next": null
   },
@@ -376,6 +376,17 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObFZwakxxVjJSQjh5cExXcUR2Q1ZoTXNwMTN2emVDWGxrTVF2Wjh3M2lhUnk3WlY1YzJfSVhuamVsSGFqMmsxTU11ZGwyelE2S1MzdUlrVEFIcE9MR1Y5S1FSWWk3VHFmM2gxSVl4MVNpbnM0TlBkeUxVS3htZkF5aW5MUWFpdllkQkpKQkp4Y1E3THliRGh4YldYcXdyeS16SGZvN1l2X0dVTERpMVdaeVlFN2dhNnl2TzdZ?oc=5",
    "date": "2026-12-17T15:43:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "c4239d08d445",
+   "title": "Análisis al Gobierno de Keiko: ¿cómo enfrenta la inseguridad y El Niño? | por Santiago Bedoya",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOFZ1dFZ2bnVJeXZRdVZOSER3Nms2TmgxZ1VaU0NsOHZINWUzcWpzOWh0U3ROaURldlNkUDFPSGJXWmNVa0JWSW5KXzZBaktGMW5FYTdaWjNvdlVkN2NLVUc4aGJzSmk1TklsMFRZaG9yWmFxUUs2aE1hajBVbDBZb01hYW9KQlptQy15Z0M4ZHRMMy1OSTBOWWhLNlVHNV9fN0FGeFdfR3d0V0VTVmVSV0NaNWE3NWvSAbwBQVVfeXFMTzBhNDFuaDFFQ1ZHUWxyNWJZR0JkSGJZVi1oRVJEakdNWlVYY29QOHp2cnlFSlhrR2UtN1JoN3BMU2ZoMkhlTlhFUUVQb2wyZXRfQXZxcHpuVHdDejZ0a19WREN2U19SbFNtdHBKOWItbHJJNkRUaVBYeVhNQ25DVnQzbmhndy0zaE56S2RkMFJMd2Z6Z0s1Z1lRLW9vQTM2cExjZEtBalI0NlEwdndyT0lQdV9CaWZjV1hLOEU?oc=5",
+   "date": "2026-12-17T15:04:26+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1011,17 +1022,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmtJNl9udDd5d2o3OWJyeExyZVlXVnY0ZkVJQk9jZGZKTFJYX1FVNVJEOUUtUi0zSVo2NG1JaEpzcldvSWlNY3JpSEd1UUFSc3dPeVIyOWxYazdpaVB1Qm5MQm9UVzBmell0V3A3cXVfLTA3M1d1MTVlRTl2c2pmSmtVWHNUQUN0eHEzZ0JwNTUydFNGSnhVMmV0NzJKWXlBMEFhY20yVXFOR0h2UmlJTDFzclpkZVE?oc=5",
    "date": "2026-12-16T16:12:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ebaea5b1ff5e",
-   "title": "Keiko Fujimori anuncia que desde el 2027 se enseñará en los colegios la historia de subversión y el terrorismo en el Perú",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZXo0aE1TNWNUYjdkLU9pREVESEF0TlZieTBwdGFpZnZvdnlRUE1mV292M2FnREFaUFNreGNHSVFnMER3alE4MVB1dWZlanRWd3cySDExb1FZSHphTjVyVEkyMU9aQS1GZ004b2tVMkk4RXd6TndzUEhFVC1HN1hlVXVpMVo3Ym1yM1RrVTg4N3lpQk9qU3YxZTQ5Sml6SThrRnhURWcyRFlKZlhFc3UxZU15cDFtWklLVm9zbFlrNmx6c1hiV0I0T0FoVQ?oc=5",
-   "date": "2026-12-16T15:44:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
