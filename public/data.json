@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:59:31.072096+00:00",
+ "generated_at": "2026-12-17T02:42:36.391745+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -319,6 +319,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-17T02:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "fa825f48cd98",
    "title": "Presidenta Keiko Fujimori anuncia fortalecimiento de la educación cívica",
    "excerpt": "",
@@ -618,17 +629,6 @@
    "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGRPM2ZtZWlHbzlLLTlaS2x5VWFkOGF6SnRoVENYbVdoMUUtTjdSdkZFNVV1bU1uWHM5Wm9GOG84R1Vpam8zLXZaUzFsOU94cU1TMWQycWtsUlN0bl8xNklEcFNhdXozLWI4ZW4tYkZKYVU4UHpXVzB6a3YtTi1nUWdpa01rdXRV?oc=5",
    "date": "2026-12-16T17:38:17+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-16T17:28:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
