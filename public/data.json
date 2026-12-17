@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:00:53.631959+00:00",
+ "generated_at": "2026-12-17T22:22:10.288938+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,70 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-17T15:47:00-05:00",
+   "end": "2026-12-17T16:38:00-05:00",
+   "minutes": 51,
+   "subject": "Suscripción de acuerdos de cooperación industrial y naval.",
+   "lugar": "Muelle antedique de la Base Naval del Callao",
+   "state": "posando",
+   "place": {
+    "name": "Muelle antedique de la Base Naval del Callao",
+    "full": "Muelle antedique de la Base Naval del Callao",
+    "city": "Callao",
+    "lat": -12.056,
+    "lng": -77.118,
+    "abroad": false
+   }
+  },
+  {
+   "start": "2026-12-17T15:15:00-05:00",
+   "end": "2026-12-17T15:17:00-05:00",
+   "minutes": 2,
+   "subject": "Despedida a su homólogo de Corea del Sur, Lee Jae-Myung",
+   "lugar": "Palacio de Gobierno",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "full": "Palacio de Gobierno",
+    "city": "Lima",
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   }
+  },
+  {
+   "start": "2026-12-17T13:12:00-05:00",
+   "end": "2026-12-17T13:30:00-05:00",
+   "minutes": 18,
+   "subject": "Declaración conjunta con su homólogo de Corea del Sur, Lee Jae-Myung.",
+   "lugar": "Palacio de Gobierno",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "full": "Palacio de Gobierno",
+    "city": "Lima",
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   }
+  },
+  {
+   "start": "2026-12-17T13:00:00-05:00",
+   "end": "2026-12-17T13:11:00-05:00",
+   "minutes": 11,
+   "subject": "Suscripción de 12 instrumentos de cooperación orientados a fortalecer la Asociación Estratégica Integral entre el Perú y Corea del Sur, impulsar el desarrollo productivo del país y mejorar las capacidades de prevención y respuesta frente al fenómeno EI Niño.",
+   "lugar": "Palacio de Gobierno",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "full": "Palacio de Gobierno",
+    "city": "Lima",
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-17T10:38:00-05:00",
    "end": "2026-12-17T10:45:00-05:00",
@@ -315,9 +379,42 @@
    }
   }
  ],
- "agenda_minutes_7d": 631,
+ "agenda_minutes_7d": 713,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "b1abd2e5441b",
+   "title": "Arequipa: autoridades educativas esperan precisiones sobre enseñanza del terrorismo en colegios",
+   "excerpt": "Tras el anuncio de Keiko Fujimori, representantes del sector y docentes piden conocer los contenidos, materiales y objetivos que se aplicarán desde 2027.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/17/arequipa-autoridades-educativas-esperan-precisiones-sobre-ensenanza-del-terrorismo-en-colegios-hnews-1250129",
+   "date": "2026-12-17T22:18:22+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "3d02b3fc636a",
+   "title": "Perú y Corea acuerdan impulsar construcción naval y coproducción de submarinos",
+   "excerpt": "La presidenta de la República, Keiko Fujimori, y su homólogo de Corea del Sur, Lee Jae Myung, encabezaron la suscripción de nuevos acuerdos de cooperación bilateral orientados a fortalecer la…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/peru-y-corea-acuerdan-impulsar-construccion-naval-y-coproduccion-de-submarinos-noticia/",
+   "date": "2026-12-17T22:07:29+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "90387d7a961e",
+   "title": "Keiko Fujimori y presidente de Corea del Sur firman acuerdos de cooperación naval",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnF1MDBja1BMa2UyYzFRSmlFeDRXSnMwWmdjZEJaZVJseV9ZbEdIa09iak8ySl8yekc5cVRmM1NmUHY4VnRmVlM1X2xkdWcwRVB5M0w1T0FPRWZOUERULTE3OGRNcDNBU25EWXM5WXpWY1dobGt2NldUd29ueGhPdktSWVdGam5CYXE1Zi14cGRhY2JONnpEY0tieDZjQ0cyeGVIYV9lMm1tNXVz?oc=5",
+   "date": "2026-12-17T22:02:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "73d96a30454a",
    "title": "Maritza Canales renuncia al Ministerio de Desarrollo y se convierte en la segunda baja del gabinete de Keiko Fujimori",
@@ -444,8 +541,8 @@
    "id": "b1afaed422b0",
    "title": "Keiko Fujimori recibe a Lee Jae-myung en Palacio y plantea modernizar el TLC hacia una economía digital y verde",
    "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbUhOMmJFWWFpTUJZSi1ZbDBtNUxmVDFqVzNuX0hpZkcxR0xLOTRzNnZKQlpmcDFBZVkxTzBhaU94dGRhMW9UX2pKbmJaWjVrS29EakRDbXJreVVhR3h1OVdMU1psUkhXT2EwS3BweVRzWkVDamczdFVmSXhsMDJqTmc5ZHdtc19pYXEzMUp0VExvNUppMFl0WDFyU1BoMVBYbGlfZTFYR0JrcFBReGFSazQ2OFlnTjdSLTR3VXVRMjZ1OU9pd0tFc0dSck54cml1YkRhMVVqTEo5Q2EtcVE?oc=5",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcW9KY0EzdjhzbXI4MFlsM2FqR3JqTmQ4TlBXZmlvRFFfQmIzS0ZwTmJNRU5KY1ZXdFdIV0JEV2JzVXNxNmpGQ0F4NWR0NXRZcl9fRzk0RlJzc05YRE9SM3ZfU2IzQ012bEdjNlNlN1VaS2RKamNDX2ZyaW9CaGtxWTduUkRwTGxiRERscWl0cklvMEh3NGlnYWxXeU1sYnFDZ0lVRl9QSUhFamdqcUNqSTc3SGxpb25yQWlfNmd0RWZTcTllOGhxS3dzbVpIc3hCZkREUjJfNVg?oc=5",
    "date": "2026-12-17T20:07:00+00:00",
    "state": "posando",
    "place": {
@@ -461,9 +558,9 @@
    "id": "882ac1e47a3c",
    "title": "Keiko Fujimori se reunió con presidente de Corea del Sur y acordaron colaboración bilateral en distintos ámbitos",
    "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdC12T1FjQUNxUUR3U2lBb0VUaVhVRlRVRi14Nk02ZndBSTdCbTZ2QVhRYUlESElzaER5RS11NzByTGVGR0JlbmJRQ2xFbHlVZzl1b1lTTk00ZjRBV3hlLXFNcVFUVnNSc3FQZFI2M1BNTG44VXRXZWhIZC14MmtyX0U1UnVSU0pFc3NudGZnaE05d2hNT1htWGZicDdULWU4NFp3Rk9yZC1YWWF1aFJJMmVGYzRpRmlTSUhQVTlPNDNhV3Ruc09ab0dOUDBjTi1rcjMtanNPTHNjNm0tSmJEeTJIaw?oc=5",
-   "date": "2026-12-17T20:06:35+00:00",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVWNMU0s1Y0hWMTBCS2ptVHI3SXdlV1VrXzlyRm1YQXpJdDRYbGZlRFlpR0R3STZtLVFNSUpvSkhHM1RnUjhSNW9hOUx1OE0xWHNMem9xRE1ucXhmN1NtbUZ5WkI2aGFyVzlsMXBjVkZBU1BQVlN5ME9XWUFNVEVpVEhHRXYyWEh1dWJRVHA0ZXFPVGhqRHRKcjM2Q1VWYnAxc0hCeWk5VVR5b1hRVHV1TkZma0JPX0Y3MmVIeU1NbkhBM2hvUDFfUENaa1hJNTl2Wkd6YnRsZDdpVE95MjRvT0xQajFMSGlWMkNHa0ExYVpQMXM?oc=5",
+   "date": "2026-12-17T19:54:33+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -640,7 +737,7 @@
    "id": "d4e2637fa3c9",
    "title": "Keiko Fujimori se pronuncia tras el deslizamiento de un cerro que deja 10 fallecidos en Huancavelica",
    "excerpt": "",
-   "source": "RPP Noticias",
+   "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUXFiSzlfNnV5TERucGptLXdvbHI2VUtGOXlsLVBIU1JLbFdPR0xzTlE5b1hBeU9obFI4NmIzTVFrYkxESnNxTmhJR2t4LXdlLUNPU2VEZU5yaTZwVWZYcjk1N3d5UGJsNUFoSHVtREY5UmJ6a3dyVFNJbGp2aW5jalpKczhRZmVuUjh3bG9oNXJOTUx2M2dKSHhMMFRIcE1nODNKaldiWlN4SUJ6aTlzSXpwQ3R0SnhKc2xQek1jbjVzalBNOWlRNnFWV29sUQ?oc=5",
    "date": "2026-12-17T16:46:42+00:00",
    "state": "posando",
@@ -679,23 +776,6 @@
    "date": "2026-12-17T16:40:47+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "596fec49f72a",
-   "title": "Keiko Fujimori ante deslizamiento en Huancavelica: \"Hemos movilizado a los equipos de emergencia\"",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOHlSMlA1X25fb3NFSi1KSGtGNjlLMkRQcUVWdVprUWV0blZjLXcyWmVnWkctbmgzSVlQWEtvekZFV2p4Z29LbHBBTDRwcEFjS1FXd285ODlLZTY1WUwtQUM5QXdxeGRFSEFqbkkzUEFqZXhQN1VtR0REVGdMNW54TlhTLU03SF9fUC0yX25vWnV2VWJJei1EcmZBNTJySGZwYmFpYkFKQnp0MVJwNVhaTWxTakVZU0VjYUV1TU5wSmE4UGxlbXVZ?oc=5",
-   "date": "2026-12-17T16:08:07+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
    "next": null
   },
   {
@@ -738,6 +818,23 @@
    "next": null
   },
   {
+   "id": "596fec49f72a",
+   "title": "Keiko Fujimori ante deslizamiento en Huancavelica: \"Hemos movilizado a los equipos de emergencia\"",
+   "excerpt": "",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOHlSMlA1X25fb3NFSi1KSGtGNjlLMkRQcUVWdVprUWV0blZjLXcyWmVnWkctbmgzSVlQWEtvekZFV2p4Z29LbHBBTDRwcEFjS1FXd285ODlLZTY1WUwtQUM5QXdxeGRFSEFqbkkzUEFqZXhQN1VtR0REVGdMNW54TlhTLU03SF9fUC0yX25vWnV2VWJJei1EcmZBNTJySGZwYmFpYkFKQnp0MVJwNVhaTWxTakVZU0VjYUV1TU5wSmE4UGxlbXVZ?oc=5",
+   "date": "2026-12-17T14:58:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
    "id": "29f3c44b7ad0",
    "title": "Diputada Dina Hancco anuncia el fallecimiento de su hija: Keiko Fujimori le envió sus condolencias",
    "excerpt": "La representante de Puno pidió oraciones para su familia y describió la pérdida como inmensa en una publicación donde despidió a la joven y aseguró que la recordará siempre con…",
@@ -752,9 +849,9 @@
    "id": "cab9fd1ce4b1",
    "title": "¿Cuál es el nivel de aprobación de Keiko Fujimori a casi cinco meses de iniciada su gestión? Esto dice la encuesta CPI",
    "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMUFESFpiSzRyVkpRdjgxLUEzeDE2M2FKOWhzcFZYSVVFMHQ1eVFHZ0ZSRldCbFl6NWdLSUhnc3NkMW8yUldfOUVibVllM1kwX2RKN0lKS0cxVHFqWDRjaG5kVlpwdURobFViNW1yamQwSzlub2lTLS1UMFYzaV9TZXlScjk1a0xrOVZiTXVvbzlGWk42WUhvdm1zLVh6Y2pxZXkwLTBIT3hRWlVMbDdtRW95ZHVVU2g4Yi1kTC1rUFB1cFZoOG5pVHR4VTNfV3oxYXVXSnRGT19jUkRuYnFhTmh2ejk1TGhwZ3FB?oc=5",
-   "date": "2026-12-17T13:51:27+00:00",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUXB2T0puTEJ3NjdNUVFsVGc5NnBGanpUczNHSFhLdlp6NldZVDZHd2s0ZXJhQjVyTEVvUjlTV3E0aVdKMm1PNEpiUi1qaFo4cExqb0hhdEMwMXBIWkw5WHk3Sm9aVGY1WVZrV0VLZl9VY0hqRTN6R29HME9NLWlFRk9IMzhFYjY3cF80S2E0RTQxN1JYSjNNaFJSaktxZUxWRWxmQVUzT19nOWpndnI0UVJfQ1k4djd4UEJmTUhiV1RFZXE1MlVvZXl2UFZfcDNCVm9xSGlIa2hmcWtxc3M1SHBKN01yXzhXRFE3MXdaNktBektaUGYxMA?oc=5",
+   "date": "2026-12-17T13:35:45+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1052,45 +1149,6 @@
     "abroad": false
    },
    "next": null
-  },
-  {
-   "id": "55cee2ea8dfe",
-   "title": "Presidente de Corea se reúne con Keiko Fujimori este jueves en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
-   "excerpt": "",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZXRCVm54MjBhM0MyVFlVVEVUX0J6Tk1iUXdxRVBFWU10ZXJGbjdoMjNEdDEyRGxac2U4SS02RndPaGNzWmdDVHVOTzhVM2wzTXpWdHEyMzJybHlfTmJTM051YmhqNWs2MDVlQ2Qzb2FhZXluWFZQdjhfY01hcFVraDd5bFkzSTUwc3l3b2tVdUFfNzJQNkUxdUltMVVxNW91X2tUbEE3UVJNUFJGNk9ld2YwanBYbHZqZnN5SnRuNkpjVlVmMWtKaTVOaUtGZ3UyZWRPcnZaRHZJZWlZMnFNSEkyb2d4b2J0VWdVZURkcW1SblpCYkQxNjRZZDhGZ2llSmfSAZYCQVVfeXFMT2NBcDdvVGFNVTRtaTNlT25mdjhNX2sxZm9QMGpDQ3BaeTgzb1M1RTVWQ0Z5NGxMZzhRdXRwODRMX1I1MnBZOFEtY2p5X2ZyUFRES3lBbWlnM1dreWdjaGpvaHc5OWJYREZzcXAxbU05WUxhTnYwTDJVWWh0QTFwWDk3ZWd2eDB0djVkeHFVVlgwamE0MWRFOXFoVzlWcnZLR2szSkJsVm5HczF0TU1MNXNkOWNCTlYzYXpSemNfd2t5STNiQTJhczV1RW5nRnZSckQwSXBYY1pFSGhyNTlVSEpVZDQ1QjJta0ItREVScU8wSWEzLXZ3MkhGeDZ6ZzI5WjM5aXJWT28wZUNUWVJtWXhUeHRwTGc?oc=5",
-   "date": "2026-12-16T22:05:57+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
-   "next": null
-  },
-  {
-   "id": "516880aa09b6",
-   "title": "Piura lleva más de ocho días sin agua potable y crece la desesperación de familias: “Es un atentado contra la dignidad”",
-   "excerpt": "El diputado Ernesto Zunini pidió la intervención del Gobierno de Keiko Fujimori y cuestionó la ausencia de un plan de contingencia frente a la emergencia",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/16/piura-lleva-mas-de-ocho-dias-sin-agua-potable-y-crece-la-desesperacion-de-familias-es-un-atentado-contra-la-dignidad/",
-   "date": "2026-12-16T22:02:47+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "175a02f4f6ad",
-   "title": "Keiko Fujimori anuncia que colegios enseñarán historia de la subversión y el terrorismo en 2027",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOdUltT1FEUXBYTm9JNGlLR0dnTnhxSmplRF9aTGdpbXNSOENGWDNwLUplQmpZSnhHV0ViQUxPMzdKQnV5cVRpM0lUeDJZVWJnOVBIVFdYTHdjMnZGWW1UZTBhOVpfU1drSUVKUVJ4dmNJVUtuUnVxS1dHUzM4TkpQMlVNZlk3dzh2MjEwOFliQklndEVHRVRxcEVERWJMUHFUUngtenR2TVY3ZklmUkhQX3RRQkxIUEVmVk10R085bWIweXgtVTU3WkVSOTY4Nmx6RXB3c1RQNFlWaXJnRXRIbGQ3LWlyNkhYMzNGT1Z1N3NvWWVrUExoaWFpWHZFZ2xEWVVDd041NHVFRWR5VDkta05oRXZGSVBQVlB4RjZtRXA?oc=5",
-   "date": "2026-12-16T22:01:49+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1310,6 +1368,7 @@
    -11.98087,
    -76.79571
   ],
-  "distrito de lurigancho-chosica, peru": null
+  "distrito de lurigancho-chosica, peru": null,
+  "muelle antedique de la base naval del callao, peru": null
  }
 }
