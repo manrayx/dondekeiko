@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:46:52.796462+00:00",
+ "generated_at": "2026-12-17T19:07:57.282505+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Palacio de Gobierno",
-   "city": null,
-   "lat": -12.04491,
-   "lng": -77.0298,
-   "abroad": false
+   "name": "Huancavelica",
+   "lat": -12.787,
+   "lng": -74.976,
+   "abroad": false,
+   "city": "Huancavelica"
   },
-  "source": "El Comercio",
-  "date": "2026-12-17T18:22:29+00:00"
+  "source": "La República",
+  "date": "2026-12-17T19:06:56+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -318,6 +318,34 @@
  "agenda_minutes_7d": 631,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "8af3bfe43e55",
+   "title": "Keiko Fujimori tras deslizamientos en Huancavelica que dejó fallecidos y heridos: \"Espero visitarlos pronto\"",
+   "excerpt": "Los deslizamientos en cerro Aparinacu afectaron severamente a Ascensión, con la destrucción de 23 viviendas y daños en otras 54, además de 68 damnificados y 127 afectados, según Indeci. La…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/17/keiko-fujimori-tras-deslizamientos-en-huancavelica-que-dejo-fallecidos-y-heridos-espero-visitarlos-pronto-hnews-1559104",
+   "date": "2026-12-17T19:06:56+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
+   "id": "52cdcb843155",
+   "title": "Ministra de Desarrollo e Inclusión Social renuncia: ¿Quiénes están en el bolo para sucederla?",
+   "excerpt": "La ministra de Desarrollo e Inclusión Social, Maritza Canales, presentó su carta de renuncia al cargo ante la presidenta Keiko Fujimori.",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/ministra-de-desarrollo-e-inclusion-social-renuncia-quienes-estan-en-el-bolo-para-sucederla-keiko-fujimori-noticia/",
+   "date": "2026-12-17T18:55:14+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "f481f78bec0f",
    "title": "Keiko Fujimori y su homólogo de la República de Corea concretan acuerdos de cooperación y brindan pronunciamiento",
@@ -1042,28 +1070,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcmpYMGxxNjBaZVhCSW1nZ1kwOUQzWHlVMExJMVh2WGlYdEc5MnJpbHowTHUweFprbzltaV9fMllCTTVxa010YlY3OXh2cnVwMVdrb0s2Z1hNMkxDeFpKUXR5NFZBSE5RN1poQWhZYVlLWmt3bnI1Sm9xaXpFdDdEczI4cDBsUHYxcGV3a3Z1QzNHTkpQNnl6d3ZwU2JzYjJsT0c2M0ZyOVhZbl9ZMm1uVGFLNGdtb2dHTUNNVDJiNndNZnlLSHFHbGRhcnNOZW5fbnNxMHA4dExxa05mdHpyOHVoakhmOTl3Yl8xR0VBU3k5V3BnVmtuanRfY3EtSGV00gGUAkFVX3lxTE04aHFoQ1lva3pUUnpSTHRHNmRzeXRSRkxreUtLZnhTWllIRDZLbzd3YWxJeERJdVdSYWRESDAwbEZMR0hHbUlwZU1yckxLT24zcDBWVThZVHUzT3V4OXp4TC1rSmduX3NqeVctT0V6bU9VekpCU0FlaEJkbmFnU3F0RG5aNjEwdkRCWHI0Sy1iWHdFU1FkTjhCS0pSa3UzM2F0UmdlMzMyTmNyZzUtTEkyd284eUxDbVVhY1FmNHYzamJqZTFSNXJlc3NDTVdicUxrYXN3ZzZkZkZIcnVjajVoZ3J1dEdxdDUwMWpWLWd5MFAyak1vOWxObE5KSkhodURnZEp0YmV0OWRzdHZjRTJhMkVjXw?oc=5",
    "date": "2026-12-16T18:05:17+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3158a8c2211d",
-   "title": "Keiko Fujimori: “No importa de qué movimiento, de qué color, de qué partido sea. Vamos a enfrentar el Fenómeno El Niño juntos”",
-   "excerpt": "La presidenta Keiko Fujimori afirmó que su Gobierno enfrentará los efectos del Fenómeno El Niño extraordinario con el apoyo del Congreso de la República y de las autoridades regionales y…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-no-importa-de-que-movimiento-de-que-color-de-que-partido-sea-vamos-a-enfrentar-el-fenomeno-el-nino-juntos-ultimas-noticia/",
-   "date": "2026-12-16T18:03:25+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "571878b08ce3",
-   "title": "Keiko Fujimori anuncia que el año escolar 2027 tendrá 39 semanas de clases y evaluación vigesimal",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY3NNMXVFeWozTUVKY19QX1dGSnRhekJHLTlnZUVIdjVKVVhVTks0YzVfYXFFazJYY29wZzFlVU5FZWwwV1lubG42QkR6WHpTck52NkpqTExzYmtpcWFSMjNGMTJPUlNlWHNYT3prUG83ODRhQ1hsQXh0aFF2N2lPMmpscXh4eEFRRzFIaWhmU2l4bEw3cGl4eUlvRW81RkVKVncwdkdfVlh2RTkySG9GYkdnRGl4ckV1UjJrNnhVc2FKMks0TWdn?oc=5",
-   "date": "2026-12-16T17:57:39+00:00",
    "state": "posando",
    "place": null,
    "next": null
