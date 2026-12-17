@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:50:59.616640+00:00",
+ "generated_at": "2026-12-17T15:12:19.922203+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -303,6 +303,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "29f3c44b7ad0",
+   "title": "Diputada Dina Hancco anuncia el fallecimiento de su hija: Keiko Fujimori le envió sus condolencias",
+   "excerpt": "La representante de Puno pidió oraciones para su familia y describió la pérdida como inmensa en una publicación donde despidió a la joven y aseguró que la recordará siempre con…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/15/diputada-dina-hancco-anuncia-el-fallecimiento-de-su-hija-en-redes-sociales-keiko-fujimori-le-envio-sus-condolencias/",
+   "date": "2026-12-17T14:51:38+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "cab9fd1ce4b1",
    "title": "¿Cuál es el nivel de aprobación de Keiko Fujimori a casi cinco meses de iniciada su gestión? Esto dice la encuesta CPI",
    "excerpt": "",
@@ -594,7 +605,7 @@
    "id": "cc318f1352de",
    "title": "Presidente de Corea del Sur llega al Perú para reunirse con Keiko Fujimori",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm41ZHdzWEF6V1dRQUxDdnBrWkNTU3pINDE4RDRyR2F4UWFacHZuR2F4Q09uWUcyc3lmalFzMUNDdTNSaXZsbExDRE5fb0kyeTVlY3RLbXRhY3ZOaEREQlhDeDA4VHc2X080MnlEcW1UY0Q4R19mcExBQzltMVRQSEFYemtuaHlYR3NzcGxnRkpBMHhCNGtUZmR5emhOaTA2MWVDcQ?oc=5",
    "date": "2026-12-16T22:12:21+00:00",
    "state": "posando",
@@ -776,7 +787,7 @@
    "id": "1af04c19b594",
    "title": "Keiko Fujimori anuncia regreso de Educación Cívica con clases sobre terrorismo y subversión en Perú",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGRPM2ZtZWlHbzlLLTlaS2x5VWFkOGF6SnRoVENYbVdoMUUtTjdSdkZFNVV1bU1uWHM5Wm9GOG84R1Vpam8zLXZaUzFsOU94cU1TMWQycWtsUlN0bl8xNklEcFNhdXozLWI4ZW4tYkZKYVU4UHpXVzB6a3YtTi1nUWdpa01rdXRV?oc=5",
    "date": "2026-12-16T17:38:17+00:00",
    "state": "posando",
@@ -981,17 +992,6 @@
    "source": "La Estrella de Panamá",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWElDNUJ1TFNIR3o1MERtSkYtUXVNRExjTi11dzVrOVp4eVZBOVFiRUxsWmhHRi05dUU3RmZJYUJpZi1yVlJnTHdPT2RnWC1jTmVJY3ZLQVlOTTJ4aENBbmQ1RGZzWVdIcFA0dWdYX0xkbTMwZUlqaktxbnc4UWx5TjdLZ2xxVk94WHhpMzdCTVhmYmxsYTFacnRLSktIQkF3QmZhRTBlWXlWUGpHYm9BV2JZdDhERlRpSHZWbGxJeWNvUFJIYTRnbng5eHFxZm95YUZrd19aVEd3OHdBUGtN0gHkAUFVX3lxTFBhcmFad3o5N081UktGRDAwbGtpWXdLZy13NzhGTWhyNlAwVmJTR0J5SDdTQnJSRDVyZDNETERBWG9LQk9LaW9LdFBBUWZHUVQ1U0kyZUNEV2dfbHYwWUJQR3J4VVhZMWhTRWJ2NjhuekNMdjBEVzNLRmNFSXZ5eGkzVzdRQnZwMzVzMVdkdGVGOF9JbTFhN1JhYWxuMkdJVElGajhqTnFWZlVvbTVXWW1uT192NzY0U0RkTDNJcnpNSGsyekliUVVzeWJFNGNkNWtSV29pd3ZkRlFvQ09td2NVMlBvdQ?oc=5",
    "date": "2026-12-16T14:01:57+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "5574f0a3f8dd",
-   "title": "Keiko Fujimori presentará norma técnica que establecerá las reglas para colegios públicos y privados",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2FpMkFJOGhQTjR3REIteXZZV0dCbkphZ2JlVHVOYm1weG1JSGVUeUpadkxWY0Z1NTdWRDdsS3RqZkZqTkhnX1RGZ2JkTlB1LUotV2J2elpTVTNydDZIaHNtR2RNQzFYaVZTdUZtYVVBTTRkLWlBVXVHS0dob1h5WFRSNUE3MHY3Tm9wc0lQZw?oc=5",
-   "date": "2026-12-16T13:18:32+00:00",
    "state": "posando",
    "place": null,
    "next": null
