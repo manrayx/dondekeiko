@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:21:20.825865+00:00",
+ "generated_at": "2026-12-17T12:42:52.523861+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "lng": -77.0298,
    "abroad": false
   },
-  "source": "www.apnoticias.pe",
-  "date": "2026-12-17T12:10:07+00:00"
+  "source": "El Comercio",
+  "date": "2026-12-17T12:37:09+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -303,6 +303,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "933e172d03f5",
+   "title": "Presidente de la República de Corea se reúne hoy con Keiko Fujimori en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
+   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
+   "date": "2026-12-17T12:37:09+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
+   "id": "a4dd2ff15e01",
+   "title": "Minedu anunció más días de clases para el año escolar 2027 y la incorporación de “historia del terrorismo” en currículo escolar",
+   "excerpt": "La presidenta Keiko Fujimori indicó que espera que los estudiantes “tengan un pensamiento crítico”. También se anunció que las evaluaciones a los alumnos se harán con notas entre 0 y…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/16/minedu-anuncio-mas-dias-de-clases-para-el-ano-escolar-2027-y-la-incorporacion-de-historia-del-terrorismo-en-curriculo-escolar/",
+   "date": "2026-12-17T12:19:33+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "04d5cd2dfebf",
    "title": "Keiko Fujimori se reúne este jueves 17 de diciembre en Palacio con su homólogo de Corea del Sur, Lee Jae-Myung",
    "excerpt": "",
@@ -320,12 +348,12 @@
    "next": null
   },
   {
-   "id": "4f5af210ae49",
-   "title": "Presidenta Fujimori recibirá a su homólogo de la República de Corea, Lee Jae-Myung",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT01jc1BVQXZuZGpsUUJNRjk2VmpWQlJERy1zOE53NmNlOUFObkVFS1ZDN3pGV0FvdnpZNk1LOWNGdm9tb0pGcDQzX0tFVkJuaDdaV2V4VlQ5Z3RRUVA5UEZYVUNNdDRiNFpOMDRWZzFJWGhJMGtHQzU1STM1UC15YVg4WGpvN2JETWJ2VEN3VFVHQlZXTy1CSlgzWk1CMXhVUUxESXlkME9fdVpnamowR2ZrRWlGbDZ2UXZKUWpB?oc=5",
-   "date": "2026-12-17T11:36:55+00:00",
+   "id": "ca73e3c57ebe",
+   "title": "Seis feriados se moverán a los lunes en 2027, según proyecto de ley del Gobierno",
+   "excerpt": "Finalmente el gobierno de Keiko Fujimori ha presentado el proyecto de ley para cambiar los feriados",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/15/estos-seis-feriados-se-moveran-a-lunes-2027-ejecutivo-presenta-proyecto-con-formula-final-para-traslado/",
+   "date": "2026-12-17T11:35:13+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -371,6 +399,17 @@
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVnVaM3pvR25vVGJQZlE5Y1BkOTFDaFNUZzNubUVMcXdZc3pZb1ZaRVQyZTkwWUdmbmI0d0dKM1FiS3ltOXk0Sy03WmxpMzRHaHFOcURWZVJ1ZEZmRHdBTk5yc2hUdzVNRGY2dGwxc0E5UjAtUm04VHBObjBBWkJyaTZJamx3Y0x1M1B0YkhxS3NQd1drVU42SUs5UFFGazg3dXBQUkdtWF9SN2FtaThSYl9zTDQ5WU9IWXl5STRreUU2dHVvUWx6RW1UZXJKaENwUEZucjAycHZwV2RBeW5sNFhCNGR4bG_SAfsBQVVfeXFMT3VfaldwdjlNd1JIZkZwWWhyOVVYNzNwWEdVSzEyaTZ2SzdWNUd2VDhUWGZsdURVd0hhem05LU05NzJhZkRGYjA1UWpLLW8xMzduak44ZFBJbXZtNmpmN2lYMF82V2U0YVNuQm5hbVV5emN5Y3gtSUdiQXl2WF9YRGhpNzhiQkZhV3o4Y05hbWVkek44b1dGNXBtWHFvZ05ydDlGZXBkRHdQWjV5NnlJX0Z5eFF5d3lPQWpSdlNzMlF4R1NORlpkcXgxS3dJTFJpRFdhVmFSVHVxUTNzMEhwVXltWnMzbThyN2Y0d3hWUVd2dXlHNTBwV0RKa28?oc=5",
    "date": "2026-12-17T09:30:00+00:00",
    "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "2e7d88aa26d9",
+   "title": "¿Llegará Keiko Fujimori al «pónganme cero» en 2027?",
+   "excerpt": "",
+   "source": "Lima Gris",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZYmxpeEdBUkRydUJROTI2NmpmQmlheldqTVpnTy1zSXJEUnVSVHhrbDVGN2FDUFhHNGRzb1ZZbUtSQ2RKQjVTRmVYY2NkczE2Nml6QkpQTG9IcmRXaDYxNXNfY3BtV1E1ZEdnbHhkdHRiLXdJbWNfUtIBfkFVX3lxTE94d01mNnBZczBnQVpaNWE4bGNWZlliZTB0b2FIbld0RlNQaDVxV0ZNRVJfWWYwdEYyblR2OUt5dEIxRFhyeEl2NUI4ZU9vYjZYckRlLUl1TkZFZ2FrTHRpc01FN3diUUc1UUZuYVNPVTZUek9JZTBrUVdjSWNsZw?oc=5",
+   "date": "2026-12-17T07:39:59+00:00",
+   "state": "posando",
    "place": null,
    "next": null
   },
@@ -532,8 +571,8 @@
    "id": "8aff84be7d3e",
    "title": "Presidente de la República de Corea se reúne con Keiko Fujimori este jueves en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
    "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOVIyOFlfN2hxaDFIMUFoVl9nY2dxb2c2LUc5Q29XNmJoa2hEdmx1Qm03NkJoY3ZpZ1EwU1lXOV9yV3FXSTJoMHVRb1B0elJ3MmJVOUt1eW15cVJlU1h5cF8xR1hWUENyVk93N1ZXZHg0cVNaYktqUDVlU0xySVU5cEU0bmdOYW1QdGRMN2N0aGU3MGdGTkFLMUxNZFFtaG9qQldwWEY5ZXVXMENReXg3RHFVY1FFLTd1cUlhWFJ6RDFacllfNWVqa0FnYTZuRzZkMjR5eEwybEZuMnBGRGpQbXo1dExuZGkwTWh1TTFkR2MyWTFxcEE2c0hIRm9FdFRnS0hWWm5HN09WdzBDZTExX19WaUhMcEHSAasCQVVfeXFMTkpqTW5pUFhCTjBqZk0wcDBfWGFKanJISnhkcTlHQ3lhc3Vla2gzcjJTMGRWRm1KZHhRbS1pZDMzTXFVUXBIdDBBcHVFZl9yajB5U0NnRFhOYnN5VUQwYzR0YVpkUTFVQ3NBX0RXdFFLTndjV1U2R0FGVTVjUmlRelFkdFJvTWs5M1MyTDZGWlFEV3p5Rk9NVFplMzh3bXNIREgxSUw4UVFydWhOZ21IMUsyNkQ0VXNtWTk1TERZeG1JWllQYTIzY0lia1RqME1ReGlvM00xdlBmeGxMMk4waGVMa0dKVmpraHVuZ2lnRi1qQjJFOElUWTdDTzFsTXpjNl80MU1Xal9QdlRNdldCWHhTbjQ1Z0JVREZCZ1BZR1BJV0JiUmIxYkdJRE0?oc=5",
    "date": "2026-12-16T22:28:39+00:00",
    "state": "posando",
    "place": {
@@ -588,6 +627,17 @@
     "lng": -77.0298,
     "abroad": false
    },
+   "next": null
+  },
+  {
+   "id": "516880aa09b6",
+   "title": "Piura lleva más de ocho días sin agua potable y crece la desesperación de familias: “Es un atentado contra la dignidad”",
+   "excerpt": "El diputado Ernesto Zunini pidió la intervención del Gobierno de Keiko Fujimori y cuestionó la ausencia de un plan de contingencia frente a la emergencia",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/16/piura-lleva-mas-de-ocho-dias-sin-agua-potable-y-crece-la-desesperacion-de-familias-es-un-atentado-contra-la-dignidad/",
+   "date": "2026-12-16T22:02:47+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -800,17 +850,6 @@
    "next": null
   },
   {
-   "id": "a4dd2ff15e01",
-   "title": "Minedu anunció más días de clases para el año escolar 2027 y la incorporación de “historia del terrorismo” en currículo escolar",
-   "excerpt": "La presidenta Keiko Fujimori indicó que espera que los estudiantes “tengan un pensamiento crítico”. También se anunció que las evaluaciones a los alumnos se harán con notas entre 0 y…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/16/minedu-anuncio-mas-dias-de-clases-para-el-ano-escolar-2027-y-la-incorporacion-de-historia-del-terrorismo-en-curriculo-escolar/",
-   "date": "2026-12-16T16:57:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "cf4637690a53",
    "title": "Keiko Fujimori anuncia incorporación de la historia de la subversión y el terrorismo en regreso del curso de Educación Cívica",
    "excerpt": "",
@@ -872,17 +911,6 @@
    "source": "Exitosa Noticias",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZXo0aE1TNWNUYjdkLU9pREVESEF0TlZieTBwdGFpZnZvdnlRUE1mV292M2FnREFaUFNreGNHSVFnMER3alE4MVB1dWZlanRWd3cySDExb1FZSHphTjVyVEkyMU9aQS1GZ004b2tVMkk4RXd6TndzUEhFVC1HN1hlVXVpMVo3Ym1yM1RrVTg4N3lpQk9qU3YxZTQ5Sml6SThrRnhURWcyRFlKZlhFc3UxZU15cDFtWklLVm9zbFlrNmx6c1hiV0I0T0FoVQ?oc=5",
    "date": "2026-12-16T15:44:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2e7d88aa26d9",
-   "title": "¿Llegará Keiko Fujimori al «pónganme cero» en 2027?",
-   "excerpt": "",
-   "source": "Lima Gris",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZYmxpeEdBUkRydUJROTI2NmpmQmlheldqTVpnTy1zSXJEUnVSVHhrbDVGN2FDUFhHNGRzb1ZZbUtSQ2RKQjVTRmVYY2NkczE2Nml6QkpQTG9IcmRXaDYxNXNfY3BtV1E1ZEdnbHhkdHRiLXdJbWNfUtIBfkFVX3lxTE94d01mNnBZczBnQVpaNWE4bGNWZlliZTB0b2FIbld0RlNQaDVxV0ZNRVJfWWYwdEYyblR2OUt5dEIxRFhyeEl2NUI4ZU9vYjZYckRlLUl1TkZFZ2FrTHRpc01FN3diUUc1UUZuYVNPVTZUek9JZTBrUVdjSWNsZw?oc=5",
-   "date": "2026-12-16T15:41:55+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -970,28 +998,6 @@
     "abroad": true,
     "city": "Chile"
    },
-   "next": null
-  },
-  {
-   "id": "2ae96f60ef87",
-   "title": "Keiko Fujimori recupera aprobación en Perú ante mejores expectativas económicas, pese a inflación y El Niño",
-   "excerpt": "",
-   "source": "Bloomberg Línea",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYVd2SmxPaXZFeUMxd2IxTEg4MnZZbnFqMFFqNWdGOXpsYUVnUVFUeFlpN0JsdlBraDRCdnAxcXJmYXpNcjh6Q05kYVVMd29qUlplS1A1QUhkWmJ1OWFRLVhLaGRxeDJjNG1zYTNZLUphdnVkX3hEbmZOQ1NmUk1BMnBBd3JWMk1pbjV0NTNQcjVpVmdHUFFZN2F0MnBVNDdCdGhEMDFtSDdPMzJiakJPNDVjc3Q4WUlKWnZhaGpDTzVrNHBkcnNBZ3hyQ2lFbG8wTWJMWEZIV29yRWtmanJBd3l5cFNMTnB0WjJKUXZB0gGCAkFVX3lxTE05YXhYd3JJektRS1NkRmdsaVBILWVlb01uWmhoa1JpanplbGFmQmZsQW51b0NBcE45bW01dHpKN3pmMV9OX1k5SFR0ZEdLZmZOUzNNbnA5VU5mYnlqRldKb0RfZFVMMXpMUmJRdEN5WnE0WlNMR0JXWDRRNWt1TXBQM2RPOHNadTBldzBIbVR0QXFwOWQ1eDBiRHhWRFU4VFdnODdxVkkwTHhyM0pOT1g5SlFkN2ptXzdYYzdraWdGOVZuTmR5TS1MYVFTS2ZQTTRJeGlKTUdKaUtiaVRVbm5LcnNSUlEtNkZOY2VNMG0zMGRfMXpmc0lLem5CYkNERjBwZw?oc=5",
-   "date": "2026-12-16T10:55:31+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "faef0c8f0070",
-   "title": "Aprobación de Keiko Fujimori sube al 40% mientras los peruanos recuperan el optimismo económico",
-   "excerpt": "",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk9xTlBlTVlNejg4b3E2Y3ljOFJOVXd0YV85VlRvb01IcXg5Mk12bUp6UVg4LUNuNGNlUzZobDllZ3VBUGF1M3JibEVYOEE5NEVoaDRiRTBHUkNaRjJqeTVla0pQYUxfZlJFdkxDQVlnYzNVVGRJMXpDY21KdTFQbHdKRkZ0X2Z2aVF6dFVHRVJaaWZNV3NNZ01OdFNnaV9jVm9xa2g2ZXFfd1JFd3VPSEVuU3dpVThB?oc=5",
-   "date": "2026-12-16T10:00:13+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
