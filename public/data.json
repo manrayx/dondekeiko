@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:51:49.895951+00:00",
+ "generated_at": "2026-12-17T05:13:07.946719+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -297,25 +297,9 @@
     "lng": -77.02953,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-12-09T10:04:00-05:00",
-   "end": "2026-12-09T12:31:00-05:00",
-   "minutes": 147,
-   "subject": "Participa en la ceremonia conmemorativa por el 202.º aniversario de la batalla de Ayacucho y el Día del Ejército del Perú.",
-   "lugar": "Cuartel General del Ejército, San Borja",
-   "state": "posando",
-   "place": {
-    "name": "Cuartel General del Ejército",
-    "full": "Cuartel General del Ejército, San Borja",
-    "city": null,
-    "lat": -12.10176,
-    "lng": -76.98461,
-    "abroad": false
-   }
   }
  ],
- "agenda_minutes_7d": 771,
+ "agenda_minutes_7d": 624,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -324,7 +308,7 @@
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmtJNl9udDd5d2o3OWJyeExyZVlXVnY0ZkVJQk9jZGZKTFJYX1FVNVJEOUUtUi0zSVo2NG1JaEpzcldvSWlNY3JpSEd1UUFSc3dPeVIyOWxYazdpaVB1Qm5MQm9UVzBmell0V3A3cXVfLTA3M1d1MTVlRTl2c2pmSmtVWHNUQUN0eHEzZ0JwNTUydFNGSnhVMmV0NzJKWXlBMEFhY20yVXFOR0h2UmlJTDFzclpkZVE?oc=5",
-   "date": "2026-12-17T04:16:00+00:00",
+   "date": "2026-12-17T04:51:45+00:00",
    "state": "posando",
    "place": null,
    "next": null
