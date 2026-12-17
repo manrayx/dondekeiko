@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:42:52.523861+00:00",
+ "generated_at": "2026-12-17T13:04:11.641893+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -641,6 +641,17 @@
    "next": null
   },
   {
+   "id": "175a02f4f6ad",
+   "title": "Keiko Fujimori anuncia que colegios enseñarán historia de la subversión y el terrorismo en 2027",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOdUltT1FEUXBYTm9JNGlLR0dnTnhxSmplRF9aTGdpbXNSOENGWDNwLUplQmpZSnhHV0ViQUxPMzdKQnV5cVRpM0lUeDJZVWJnOVBIVFdYTHdjMnZGWW1UZTBhOVpfU1drSUVKUVJ4dmNJVUtuUnVxS1dHUzM4TkpQMlVNZlk3dzh2MjEwOFliQklndEVHRVRxcEVERWJMUHFUUngtenR2TVY3ZklmUkhQX3RRQkxIUEVmVk10R085bWIweXgtVTU3WkVSOTY4Nmx6RXB3c1RQNFlWaXJnRXRIbGQ3LWlyNkhYMzNGT1Z1N3NvWWVrUExoaWFpWHZFZ2xEWVVDd041NHVFRWR5VDkta05oRXZGSVBQVlB4RjZtRXA?oc=5",
+   "date": "2026-12-16T22:01:49+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "24f57453203a",
    "title": "Keiko Fujimori anuncia que escolares estudiarán la historia de la subversión y el terrorismo en el Perú",
    "excerpt": "La presidenta incluyó este contenido en el curso de Educación Cívica para el Año Escolar 2027 y sostuvo que permitirá fortalecer el pensamiento crítico. Sin embargo, no precisó si las…",
@@ -983,21 +994,6 @@
    "date": "2026-12-16T13:11:07+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "0263451f8e96",
-   "title": "Keiko Fujimori reconoce captura de ‘Óscar Pulpo’ en Chile: “Es una muy buena noticia para el Perú” | VIDEO",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVqSTBFajE3bENoQTBjWWdpRTZMWUdMTTlhR3VZUVZSYTgzRENRM05ielF5R2JzQXFDbFkwTXQxUGdlbnBLS0dMa0FCWjhDbTRJc0IxZXRIa3Y2cXpJUldqcjV5ZXNZdDhhd0tHVEZPdWNOZHpYWDFSR3lPMTl0dnN4aU55Mmx0WWpnOWxid1FMRTQ?oc=5",
-   "date": "2026-12-16T12:12:01+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Chile",
-    "abroad": true,
-    "city": "Chile"
-   },
    "next": null
   }
  ],
