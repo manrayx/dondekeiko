@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:00:20.425452+00:00",
+ "generated_at": "2026-12-17T12:21:20.825865+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "lng": -77.0298,
    "abroad": false
   },
-  "source": "El Comercio",
-  "date": "2026-12-16T22:28:39+00:00"
+  "source": "www.apnoticias.pe",
+  "date": "2026-12-17T12:10:07+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -303,6 +303,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "04d5cd2dfebf",
+   "title": "Keiko Fujimori se reúne este jueves 17 de diciembre en Palacio con su homólogo de Corea del Sur, Lee Jae-Myung",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUDhOVGtCZnlsMUJtN2N4WldwR1NseDVucy1HZ2pEeDB3em9mYk81ZFJWd1ZSWHdyMFpvTmo4RW5MTFRWNkpGX0pKamJWWlNMTGdfSFlpRDFYa3kyVnc0UjE4dVpuUVVhcS1HakxoSENhUUVFRmEtMmhkWlBfR1o2andxMnlIYWVfWExXSHJObjg0eTB3TGRQZE1ZTlhBbld0YXk1Zm02N29rTUhxd05QNnQ3Nmxic2RuWFJFMUxuY0pySWItZGVIaDRoOEFrYzhqY0FxRHliaVh1QlU?oc=5",
+   "date": "2026-12-17T12:10:07+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
    "id": "4f5af210ae49",
    "title": "Presidenta Fujimori recibirá a su homólogo de la República de Corea, Lee Jae-Myung",
    "excerpt": "",
@@ -397,6 +414,17 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmtJNl9udDd5d2o3OWJyeExyZVlXVnY0ZkVJQk9jZGZKTFJYX1FVNVJEOUUtUi0zSVo2NG1JaEpzcldvSWlNY3JpSEd1UUFSc3dPeVIyOWxYazdpaVB1Qm5MQm9UVzBmell0V3A3cXVfLTA3M1d1MTVlRTl2c2pmSmtVWHNUQUN0eHEzZ0JwNTUydFNGSnhVMmV0NzJKWXlBMEFhY20yVXFOR0h2UmlJTDFzclpkZVE?oc=5",
    "date": "2026-12-17T04:51:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "b101d4518694",
+   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzJBOTFVNFJwT28wX3dPMk5uLWNxYmJMZTdJODMyLV8xZDRZaHJOWFF5Qi00OHlQejhsa0lJUGlkNVoyWEhybzJ0VW1ETWR1MU9hSTRmN2VIUU1QQTJlLTctUWdpMURTYzdJWHJBWC1sc1RGbnVmd1QtRldTUFg3Q2Q3Ym45cXZqWC1SbU1QYUtyVGIzRXVXNkVNSGJ3b1Bhak95RTJCMDYyd3U5YTk0bWhjYWJwZFBtbHc?oc=5",
+   "date": "2026-12-17T03:30:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -624,17 +652,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcE1WbVBrNXFFOTd3cVZ2d2FmS3M4UF9RSzhIem9JanJFdUVjTW12Vmo0UVVlQVowc0VTWm9meEE0UHhBd0p3QTE3WGoza3dWM0Zka3ZVTlk2a0pzSFlzdFR4SHJvZnoyTmhjczdlU1lZc2NYZnlHeVdLOXpZR3F5YjRUb1A4eHZYSzNhRUFBV1VNQkJ0WnllNV9idkpZOWZCejNkaFFyTE9kdU9WY3hENHo2ZHZ0N29LblZyTTlMNUt5bHZiTkFaYjlYdXdBSEZKWGZEa1hUSkIxTHBZeFc4d0lCbjNQUXA0OHlGWFROcENkeE42enFmUGxYdEtCZw?oc=5",
    "date": "2026-12-16T19:26:15+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b101d4518694",
-   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
-   "excerpt": "",
-   "source": "Radio Nacional",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY3BpOFN2OVhZZXNJUWdpVHZKc0M3LUxFNUEzTlFNM0FXc0xHR0g5Y0NBbFFfS3F1a3FFWFQycy05TWVUdVVnX2RkZFRROVRhWFk2RGZyMVpvcUJOd1hkclNGM3ItaktYVVQ4RE9xdUxyd1B3T2xHTnJwcmVTdktRTXZnU2VVbjJwbFF3VTV4dVU5TVh5ejdfWVF1WGZEcEtKdlBpdWJONE1CdnFKaGY1Y3VhXzBsT0lhUC1DSTQ1eU9kdkxSNVEyaXFqY1dSLTgwR1pNZGRsZ01WZkJMTFE?oc=5",
-   "date": "2026-12-16T19:12:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -973,17 +990,6 @@
    "source": "Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk9xTlBlTVlNejg4b3E2Y3ljOFJOVXd0YV85VlRvb01IcXg5Mk12bUp6UVg4LUNuNGNlUzZobDllZ3VBUGF1M3JibEVYOEE5NEVoaDRiRTBHUkNaRjJqeTVla0pQYUxfZlJFdkxDQVlnYzNVVGRJMXpDY21KdTFQbHdKRkZ0X2Z2aVF6dFVHRVJaaWZNV3NNZ01OdFNnaV9jVm9xa2g2ZXFfd1JFd3VPSEVuU3dpVThB?oc=5",
    "date": "2026-12-16T10:00:13+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7272967a6174",
-   "title": "Cerimedo leaks: audio del “rey de los trolls” nombra a Kast en maniobra de apoyo a Keiko",
-   "excerpt": "",
-   "source": "El Mostrador",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcm5NUUh1YlJjTXhldndiMHhtTnRRUWRZZko1TGxaSUt2NDRFRXJ0UW9VYVE5dTloU1hLUkVaSmd6OHFRenQ2Z1pSN0FlaXoxVWtRT2hRdmstY0VxUW8wQnBJdG56dDFBZlczV1FEZHBLcGxzY0VsRnFCa1JxbndUTXF2cVUyZWxyLXd4eS1jcV9DYXdBNXhaY09wM1VCdElZNzRvQXJidy01SEEwdTRrcXpsNVAzbU5mWDRXU0t1RXN1RnpaNm1XcHpDcURESnRwOVFJTVBlUGxzZi1Ub0pvbVJB?oc=5",
-   "date": "2026-12-16T08:10:06+00:00",
    "state": "posando",
    "place": null,
    "next": null
