@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:08:39.485789+00:00",
+ "generated_at": "2026-12-17T09:50:50.149392+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 59
+  "triste": 2,
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -302,6 +302,17 @@
  "agenda_minutes_7d": 624,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "911c6701c54b",
+   "title": "Keiko Fujimori lleva la historia del terrorismo a las escuelas de Perú entre críticas por el sesgo del relato",
+   "excerpt": "",
+   "source": "EL PAÍS",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVnVaM3pvR25vVGJQZlE5Y1BkOTFDaFNUZzNubUVMcXdZc3pZb1ZaRVQyZTkwWUdmbmI0d0dKM1FiS3ltOXk0Sy03WmxpMzRHaHFOcURWZVJ1ZEZmRHdBTk5yc2hUdzVNRGY2dGwxc0E5UjAtUm04VHBObjBBWkJyaTZJamx3Y0x1M1B0YkhxS3NQd1drVU42SUs5UFFGazg3dXBQUkdtWF9SN2FtaThSYl9zTDQ5WU9IWXl5STRreUU2dHVvUWx6RW1UZXJKaENwUEZucjAycHZwV2RBeW5sNFhCNGR4bG_SAfsBQVVfeXFMT3VfaldwdjlNd1JIZkZwWWhyOVVYNzNwWEdVSzEyaTZ2SzdWNUd2VDhUWGZsdURVd0hhem05LU05NzJhZkRGYjA1UWpLLW8xMzduak44ZFBJbXZtNmpmN2lYMF82V2U0YVNuQm5hbVV5emN5Y3gtSUdiQXl2WF9YRGhpNzhiQkZhV3o4Y05hbWVkek44b1dGNXBtWHFvZ05ydDlGZXBkRHdQWjV5NnlJX0Z5eFF5d3lPQWpSdlNzMlF4R1NORlpkcXgxS3dJTFJpRFdhVmFSVHVxUTNzMEhwVXltWnMzbThyN2Y0d3hWUVd2dXlHNTBwV0RKa28?oc=5",
+   "date": "2026-12-17T09:30:00+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
   {
    "id": "fa825f48cd98",
    "title": "Presidenta Keiko Fujimori anuncia fortalecimiento de la educación cívica",
@@ -577,9 +588,9 @@
    "id": "fef3b1b3a667",
    "title": "Presidenta Fujimori: “El fenómeno El Niño nos debe encontrar unidos, más allá de los colores políticos”",
    "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSDhwbERrSzBId0haUm55eGNaZjhSbEVsUzZncjBNTDVkNDVIT3h6eUo0SE8wWG5CdW85UUhIRFpkc09KVkU5TXVjSWVIZWljZzJSOXBMVE4yQ19zaUVVdU1QMV81NmdiYkJpbFJVTDhIa2lVeHdhM0EzVm1mQm0yRGdiYkdoUm5sYURzWXpOWW5LMU1uUzItX0Z5aVE4MzI4UDJ6WlRKME5kZUthRTRKRWZubjB5ajQ0NGFzeE82QkE4U2wzc250OGY5c3duZFg2?oc=5",
-   "date": "2026-12-16T21:00:00+00:00",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2cwOFhKeWNZRjh2OENxbWVDZ0o1T2pEVS1YSzNYczNya2ZGQWNkcjNJcXJ4b1BHZGRKa19HMVNiTXlWODNXRURwUFJYV0N1VUpMVHZzS3Z4MllMQjdVaXp2Mk1Yd05LY0NlTVJ6NnZ0Wm1vdXA1NjBRcXRoYWo2WWFuQXpkR0Rhel85SGVpWDNxTFEtLXpnZmZ1aU84MWItNF9CMjF0Q2JPZFBhMU5lVlFUZzcydnJ4M0pjbWFYazg4T2s?oc=5",
+   "date": "2026-12-16T20:41:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -973,17 +984,6 @@
    "source": "Revelación.pe",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaEhwOXVNQjJLd0JrOFV5QXp0cFYyV2hjWGRnQ2lCUlRFQTZPM205dzNmUVdzZmMxV0hHTUtsZ1NzUjJaQTU5TmI2dXB1aFBKNlJnalRady0tUHM5c19RSkVxT2QyckY0UmlzTEl6TC1qR3U1MFhkZVpzclBhSFJCaGtiNnBtNzh3RWloVl9kQ2JfUlVVR2JrYWM2ZnA0cVpXeUJscGFmQlBwczF0Q19nY0tvaEc1Ykl2eVR2OThFTmlVZk12dUhKZVJVSEpBSVo5?oc=5",
    "date": "2026-12-16T07:58:31+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f3e3a6a0067f",
-   "title": "🔴🔵 Keiko Fujimori pide a las Fuerzas Armadas asumir un rol clave ante emergencias",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZXpXaThiWVMyMUhjaEJDcFc4NmxPaFpzUTREVzV6Nl8wQ3UwY0dfdnkwUVFrbDVpaHViVFZ3cGxteWVZbElIRTlVSVhfbjdWR2Q4MGctdXBQY1l0bEVKMldpOFBtUEJ2NlRWZndvaEVxOTRvU0RQY28tZnZEUWgxUFc1dmRjXzduQXdYdzdfMGZoY19MVmNQUkx0ZFUzc1N3VDFfS05TNmc2RTBRQ3Z5aE1QYjFCSG01?oc=5",
-   "date": "2026-12-16T07:23:25+00:00",
    "state": "posando",
    "place": null,
    "next": null
