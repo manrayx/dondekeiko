@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:42:14.845092+00:00",
+ "generated_at": "2026-12-17T18:03:52.742867+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -319,6 +319,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "cf408b6271d1",
+   "title": "Presidenta Fujimori reafirma voluntad de fortalecer la asociación estratégica con Corea",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTzYtcTVoNllEM25PYS03SFRNZ2JCYnVyTzNDODZUdXFvX2lZVnJLRTBCTzJMbnlzOVZlMXJxRktZdnM1ZDZnSEpYakhZTzVyWTJxMjNXWVJkZm92eFQtQ1EycWtLT01vUXNMM05kNy1ab0tlcVRsVW5oNlNBSFUxdzJRZXVwRTIwMjJZVEEwRXVGT1luc2tuX2NvU2RPaS0xTXNFYzVpUkp3TVdRWmJyZERMUDhpVldmZVFCbGdsVnM?oc=5",
+   "date": "2026-12-17T17:44:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "61e5dcdbfda2",
    "title": "Presidenta Keiko Fujimori y su homólogo de la República de Corea, Lee Jae-Myung sostienen encuentro bilateral",
    "excerpt": "",
@@ -361,6 +372,17 @@
     "abroad": false,
     "city": "Huancavelica"
    },
+   "next": null
+  },
+  {
+   "id": "ecb4b8d63d33",
+   "title": "Presidenta Fujimori y su homólogo de Corea del Sur sostienen una reunión bilateral",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYWtRTFhNN0s4Q3hTU18yd3psdUJ5alNnMzI3YkdBZjljbXFrQW5yZGZFZWRkZi0tMkZwYUtpeHhnTHU1YlllUXNaTDl0YVV5a0xZeTRVWFNBZXJHY3ZZZFl1ZE9yVFNmdnRjWTdyRFpmUWNMeEJRNUdpR2txN0I5RDNuX1lDUFNsUXE4WVJ1ZHhmZFNhUGx1Zy1OajFwM3VGekFlcmJ5bjMwMTNKWHdEblQ5aTBFNVE?oc=5",
+   "date": "2026-12-17T17:23:00+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -604,6 +626,17 @@
    "next": null
   },
   {
+   "id": "e926a7fa9162",
+   "title": "Keiko Fujimori y el desafío de recuperar la memoria histórica del Perú",
+   "excerpt": "",
+   "source": "El Montonero",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNanBNbmhJYTEtMEUwa1BFNzVrWVhkMjNlVkZyZWI4V2s5cThyWGxVdWRSYW9PNnhhMFdlM1N0SDFLd0pBdlZHc3BFSGlfVHljbUQ5dkVEZ3JyNW1CM0pZVG0xc0EzR296TjlFNFJ6aXhsWWRzWnZRUE9wLXUzc24yM1pjc3BzMTV5VW5hZGlPWktEMFdUN0xEWE4zb2tscFJMb3Z6bw?oc=5",
+   "date": "2026-12-17T11:08:48+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "04d5cd2dfebf",
    "title": "Keiko Fujimori se reúne este jueves 17 de diciembre en Palacio con su homólogo de Corea del Sur, Lee Jae-Myung",
    "excerpt": "",
@@ -618,17 +651,6 @@
     "lng": -77.0298,
     "abroad": false
    },
-   "next": null
-  },
-  {
-   "id": "e926a7fa9162",
-   "title": "Keiko Fujimori y el desafío de recuperar la memoria histórica del Perú",
-   "excerpt": "",
-   "source": "El Montonero",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNanBNbmhJYTEtMEUwa1BFNzVrWVhkMjNlVkZyZWI4V2s5cThyWGxVdWRSYW9PNnhhMFdlM1N0SDFLd0pBdlZHc3BFSGlfVHljbUQ5dkVEZ3JyNW1CM0pZVG0xc0EzR296TjlFNFJ6aXhsWWRzWnZRUE9wLXUzc24yM1pjc3BzMTV5VW5hZGlPWktEMFdUN0xEWE4zb2tscFJMb3Z6bw?oc=5",
-   "date": "2026-12-17T11:03:45+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
@@ -1030,28 +1052,6 @@
    "source": "Rumbo Minero",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXp4WlZwOEZWMEJhd0VpN2FWTFNLcXhWTmE4Wk8zZFpicjZ0TnZaTk4zQ1BmR3djRF9GelZPRS1TREZaVFYxcWxUdEZuMGFla25XWE1fTGdidDU1RmdtQlR6WGh6MGxvSmotMGpBbFVpZUZNRy1QV3NBbHUxTnY0RzYxQjdYTU5neFpHcWIxc181X2ZZelZzRVJHQ0xVenVvQ3dLYVYxZDZWWjNWQXE1bC13NA?oc=5",
    "date": "2026-12-16T17:27:52+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ec756ca23b8c",
-   "title": "Keiko Fujimori convoca a partidos políticos a unirse contra el fenómeno El Niño",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeUFSb2c0Sl9Ca1lPT1FsQ0lPWWpnY3l1Y1VnQnJrOVRyRTF2SkJDVl9XaDdUQnNYdW8xcU9pdXZVTjVSOFZ5eVhjel9zN0JxUTkzUEdmVmRwcjhyckMxb0c3YV9QeEc3OU9XMlc0cS04R0NMWC0xOEJwQ3lOaDNOTEtiOUZ1bWdRSmxtQmNxb2tBVDAwQ2V6N2VfMUVBTVphbUhZYVRCa0tfbVBEb3JSdS1QQmZCb01nTGNHZ2cxWE0yajRIWWxIU2FsdUlZdGp2dVBoQ2dDbkhRN1dYYmhEUUNBdkNLaVhhR0xjNklQRnVtOUU3cnU4?oc=5",
-   "date": "2026-12-16T17:24:57+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0706a1fa7d36",
-   "title": "Keiko Fujimori anuncia incorporación de la \"historia de la subversión y el terrorismo\" en regreso del curso de Educación Cívica",
-   "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONVNQbEtUZGdoSENZY1Rka3hzYUM0RDhtTm1tSkpCMTlialZOT19wQll1Q3FhVDliZWwzVnU1TXJ2QTNuTnJLdEhLM21MV1BPcFowQXZGdWJ0YjNQNTdUZjk0bE53bzlpMnFyVnlhY0hwV0FjS3NwY1BPMkN6WjQ3LWpQaWRKTzV3RmxIQTJpSWV0LS1uWUtjOFFtTXY2LVJscll6NU9sUUtOLUtScmg0c1lGaTVoNkVwTFVOZDR2Q01aNnR2Q0hSRVQ3TlFmakJtbjRHX1FXd1BIX25JRlVfdUM0X1RIS1I2ZllNVXktY0c?oc=5",
-   "date": "2026-12-16T17:15:59+00:00",
    "state": "posando",
    "place": null,
    "next": null
