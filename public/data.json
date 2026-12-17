@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:59:19.754586+00:00",
+ "generated_at": "2026-12-17T17:20:43.214523+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Huancavelica",
-   "lat": -12.787,
-   "lng": -74.976,
-   "abroad": false,
-   "city": "Huancavelica"
+   "name": "Palacio de Gobierno",
+   "city": null,
+   "lat": -12.04491,
+   "lng": -77.0298,
+   "abroad": false
   },
-  "source": "RPP",
-  "date": "2026-12-17T16:46:42+00:00"
+  "source": "Diario Correo",
+  "date": "2026-12-17T16:51:34+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -319,6 +319,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "152931737455",
+   "title": "Keiko Fujimori se reune con el presidente de Corea del Sur, Lee Jae-myung",
+   "excerpt": "La delegación peruana que acompaña a la presidenta incluye al canciller Carlos Espá y al ministro de Defensa, Rafael Belaúnde. Por su parte, participa también de la reunión el embajador…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/17/keiko-fujimori-se-reune-con-el-presidente-de-corea-del-sur-lee-jaemyung-hnews-430338",
+   "date": "2026-12-17T17:02:28+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "859c4596abe9",
    "title": "Keiko Fujimori recibe al presidente de Corea del Sur, Lee Jae-Myung (FOTOS)",
    "excerpt": "",
@@ -327,6 +338,23 @@
    "date": "2026-12-17T16:51:34+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "e871f66b668e",
+   "title": "Keiko Fujimori recibe al presidente de Corea del Sur, Lee Jae-Myung, en Palacio de Gobierno (FOTOS)",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmJIc2pkUjNLTC1YdVVsWElrUDRkZlVxYXhmcGpQa1Fuc3NkOFNXN1RFRWY1VGI5WUdhY2RZakRlUHNKRDc1LU45eDRWcTV5VDhib1NtMXpTTG9naDZoWldVaE5PdGZMTS1qRW1obURtZDRzcXhqWmtVVnlCRmRZOHFDOVpmUUg2ZmhuRU80cTJNSnNrTlpHY1YzVndxTzhSSlBxWU1IUlhGMDJJ0gHAAUFVX3lxTE56VERCaF9LLVNvWWN0Nkt2cHREdXcwMHRTaENxd3phajBudkdiYzZPWExkMW5wQXZIUllkQnRLcFBfaWs5TWt0NEZMUEFhRU5Id01KMUNFTHk4YUtxelhKbW9Hd1laZFQ5V0k1d0toSkRwSFctSWZHWnNJQkozRm5qQkE1eXFEOEYyWnQ1ZjhVM3FYT0w4VlNsekhrT2psQWFoYVUydFkxWVBsM2dqdmhKaTV3ZDVIOVU2WGw1c2gtVg?oc=5",
+   "date": "2026-12-17T16:51:34+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
    "next": null
   },
   {
@@ -456,7 +484,7 @@
    "id": "cab9fd1ce4b1",
    "title": "¿Cuál es el nivel de aprobación de Keiko Fujimori a casi cinco meses de iniciada su gestión? Esto dice la encuesta CPI",
    "excerpt": "",
-   "source": "RPP",
+   "source": "RPP Noticias",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUXB2T0puTEJ3NjdNUVFsVGc5NnBGanpUczNHSFhLdlp6NldZVDZHd2s0ZXJhQjVyTEVvUjlTV3E0aVdKMm1PNEpiUi1qaFo4cExqb0hhdEMwMXBIWkw5WHk3Sm9aVGY1WVZrV0VLZl9VY0hqRTN6R29HME9NLWlFRk9IMzhFYjY3cF80S2E0RTQxN1JYSjNNaFJSaktxZUxWRWxmQVUzT19nOWpndnI0UVJfQ1k4djd4UEJmTUhiV1RFZXE1MlVvZXl2UFZfcDNCVm9xSGlIa2hmcWtxc3M1SHBKN01yXzhXRFE3MXdaNktBektaUGYxMA?oc=5",
    "date": "2026-12-17T13:35:45+00:00",
    "state": "posando",
@@ -1006,28 +1034,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1EyY1FSTHo1T1VBbU5rRHdzbWhTN3hJOFlNRU5zOXUxWXowZ0NkVmFaWVVVM0FfTkxVUnhEbld3MlBiLW8yUkRFM1dvdHVJejUtM2VrNkEtRmlqb0d4bWoySnNnNjBqanBVV3FEcXM3Y2JQWTUyTXJ0ZVprYTYtOUo0QUZta09DU0JTN0VvV1VyazRZX1otREowdVZoZ0pnbDJmUks3V2dQR1FDYThsbnFR?oc=5",
    "date": "2026-12-16T17:00:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "86d71ae4a3b9",
-   "title": "Cerimedo ofrecía gestionar felicitaciones de Kast y otros mandatarios a Keiko Fujimori mientras Perú todavía contaba los votos",
-   "excerpt": "",
-   "source": "elciudadano.com",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOa0RON0VFMEg5Sm5vOTdmTndpTXMwRE5IeWZzbEhqSDdVLS1MNFFTZzBHcC1scHlnam1qSGJZeXRrV0RlQ254V3ppQzdzaUtYN1d0d0RCRHV4cUtOWTRfN2ZMa2xHODU4OVRsdWxOMG9YeHVfVUxzeC1xMU9CUjdOamJKSHdVdUZjamJqRnllZ0g3MzZUV2pVMWlYS3I0ZWtMMWRrd0RUc2VNM0RadFltY25uYUJuNGgwYkhxYUYzM2VOOU9MSnBCazBCWjRCVXJfUDFKWVBCR0gzNnVTRGZRRXVFNFhieUFJZnBhNzI5dV8xMk81MG9UQ2FmWQ?oc=5",
-   "date": "2026-12-16T16:59:41+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "cf4637690a53",
-   "title": "Keiko Fujimori anuncia incorporación de la historia de la subversión y el terrorismo en regreso del curso de Educación Cívica",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWlF4Q1lidlhRVHdCcFh4VXhjMVJGWjJ1NHJwTWFRZ0ItMm5CbUtUQTVZbXNuejMwaEg0bERtZTRqcl9rU2Vib010bTQ4OFo0WG9VSDJLdVRCb3h6dmpXRktkWlZWc3BVdHFkUHZobHFCQkJzTy1EMG1qRGNvcUJFVEpvQmhLNGdTTGJhd1ktR1BhQkxWR0xLa2VPY09IQXQ4dlpUUEJpWXR3NW1oblpYRmlfZnM4ZVRmR21KSzN4LVhjYXE1ZEhlb1FJOXpOaC16NFhmNTB2VXAxU3AwUkJXcHYwUzJsazdwNXhpcV85RlFqM3RQRG1XQ2ZVam4yOHJ1WE1oRQ?oc=5",
-   "date": "2026-12-16T16:53:06+00:00",
    "state": "posando",
    "place": null,
    "next": null
