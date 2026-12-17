@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:12:19.922203+00:00",
+ "generated_at": "2026-12-17T15:33:33.191601+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "abroad": false
   },
   "source": "El Comercio",
-  "date": "2026-12-17T12:37:09+00:00"
+  "date": "2026-12-17T15:27:55+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -303,6 +303,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "933e172d03f5",
+   "title": "Presidente de la República de Corea se reúne hoy con Keiko Fujimori en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
+   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
+   "date": "2026-12-17T15:27:55+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
    "id": "29f3c44b7ad0",
    "title": "Diputada Dina Hancco anuncia el fallecimiento de su hija: Keiko Fujimori le envió sus condolencias",
    "excerpt": "La representante de Puno pidió oraciones para su familia y describió la pérdida como inmensa en una publicación donde despidió a la joven y aseguró que la recordará siempre con…",
@@ -322,23 +339,6 @@
    "date": "2026-12-17T13:35:45+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "933e172d03f5",
-   "title": "Presidente de la República de Corea se reúne hoy con Keiko Fujimori en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
-   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
-   "date": "2026-12-17T12:37:09+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
    "next": null
   },
   {
@@ -453,6 +453,17 @@
    "source": "Trujillo en Línea",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR2g1V3o2X2ctRmMzakpYaVU3SEtvU29XMTRKTTFDUlR2VHZjci1pZllNMzJLOHdXTUVFbVd6aXpuZ1ljQWhoQ0F4SDBoRkk4SjlENE1nU0VISUN1VEhmRFk1WC10RTVQVTZIdC1XbHZBVzI3a1ExeEZOaWxicGdHb2I3MjRBT2IxTjk1WXlEVXhidTh0eWhLOFFxM0stSW9pbk8taURiNWtCem03SDZ5LVM3X19mOXYxeUpkNHQ2bHdjSkdDQXEycUJwN3laY0Q2N3NMX0dJTGx1Yzcyd1A5MDNralpVb3p1ZUhfcg?oc=5",
    "date": "2026-12-17T05:17:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "b101d4518694",
+   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzJBOTFVNFJwT28wX3dPMk5uLWNxYmJMZTdJODMyLV8xZDRZaHJOWFF5Qi00OHlQejhsa0lJUGlkNVoyWEhybzJ0VW1ETWR1MU9hSTRmN2VIUU1QQTJlLTctUWdpMURTYzdJWHJBWC1sc1RGbnVmd1QtRldTUFg3Q2Q3Ym45cXZqWC1SbU1QYUtyVGIzRXVXNkVNSGJ3b1Bhak95RTJCMDYyd3U5YTk0bWhjYWJwZFBtbHc?oc=5",
+   "date": "2026-12-17T03:30:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -605,7 +616,7 @@
    "id": "cc318f1352de",
    "title": "Presidente de Corea del Sur llega al Perú para reunirse con Keiko Fujimori",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm41ZHdzWEF6V1dRQUxDdnBrWkNTU3pINDE4RDRyR2F4UWFacHZuR2F4Q09uWUcyc3lmalFzMUNDdTNSaXZsbExDRE5fb0kyeTVlY3RLbXRhY3ZOaEREQlhDeDA4VHc2X080MnlEcW1UY0Q4R19mcExBQzltMVRQSEFYemtuaHlYR3NzcGxnRkpBMHhCNGtUZmR5emhOaTA2MWVDcQ?oc=5",
    "date": "2026-12-16T22:12:21+00:00",
    "state": "posando",
@@ -718,17 +729,6 @@
    "next": null
   },
   {
-   "id": "b101d4518694",
-   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
-   "excerpt": "",
-   "source": "Radio Nacional",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY3BpOFN2OVhZZXNJUWdpVHZKc0M3LUxFNUEzTlFNM0FXc0xHR0g5Y0NBbFFfS3F1a3FFWFQycy05TWVUdVVnX2RkZFRROVRhWFk2RGZyMVpvcUJOd1hkclNGM3ItaktYVVQ4RE9xdUxyd1B3T2xHTnJwcmVTdktRTXZnU2VVbjJwbFF3VTV4dVU5TVh5ejdfWVF1WGZEcEtKdlBpdWJONE1CdnFKaGY1Y3VhXzBsT0lhUC1DSTQ1eU9kdkxSNVEyaXFqY1dSLTgwR1pNZGRsZ01WZkJMTFE?oc=5",
-   "date": "2026-12-16T19:12:01+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "fa825f48cd98",
    "title": "Presidenta Keiko Fujimori anuncia fortalecimiento de la educación cívica",
    "excerpt": "",
@@ -787,7 +787,7 @@
    "id": "1af04c19b594",
    "title": "Keiko Fujimori anuncia regreso de Educación Cívica con clases sobre terrorismo y subversión en Perú",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGRPM2ZtZWlHbzlLLTlaS2x5VWFkOGF6SnRoVENYbVdoMUUtTjdSdkZFNVV1bU1uWHM5Wm9GOG84R1Vpam8zLXZaUzFsOU94cU1TMWQycWtsUlN0bl8xNklEcFNhdXozLWI4ZW4tYkZKYVU4UHpXVzB6a3YtTi1nUWdpa01rdXRV?oc=5",
    "date": "2026-12-16T17:38:17+00:00",
    "state": "posando",
