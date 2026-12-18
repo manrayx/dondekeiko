@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:14:52.413524+00:00",
+ "generated_at": "2026-12-18T10:36:54.984319+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -351,6 +351,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "b1abd2e5441b",
+   "title": "Arequipa: autoridades educativas esperan precisiones sobre enseñanza del terrorismo en colegios",
+   "excerpt": "Tras el anuncio de Keiko Fujimori, representantes del sector y docentes piden conocer los contenidos, materiales y objetivos que se aplicarán desde 2027.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/17/arequipa-autoridades-educativas-esperan-precisiones-sobre-ensenanza-del-terrorismo-en-colegios-hnews-1250129",
+   "date": "2026-12-18T10:22:05+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "8af3bfe43e55",
    "title": "Keiko Fujimori tras deslizamientos en Huancavelica que dejó fallecidos y heridos: \"Espero visitarlos pronto\"",
    "excerpt": "Los deslizamientos en cerro Aparinacu afectaron severamente a Ascensión, con la destrucción de 23 viviendas y daños en otras 54, además de 68 damnificados y 127 afectados, según Indeci. La…",
@@ -533,17 +544,6 @@
    "next": null
   },
   {
-   "id": "b1abd2e5441b",
-   "title": "Arequipa: autoridades educativas esperan precisiones sobre enseñanza del terrorismo en colegios",
-   "excerpt": "Tras el anuncio de Keiko Fujimori, representantes del sector y docentes piden conocer los contenidos, materiales y objetivos que se aplicarán desde 2027.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/17/arequipa-autoridades-educativas-esperan-precisiones-sobre-ensenanza-del-terrorismo-en-colegios-hnews-1250129",
-   "date": "2026-12-17T22:21:33+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "746e96f488c5",
    "title": "Maritza Canales renuncia al Ministerio de Desarrollo e Inclusión Social del Gobierno de Keiko Fujimori",
    "excerpt": "",
@@ -561,17 +561,6 @@
    "source": "Gestión",
    "url": "https://gestion.pe/peru/peru-y-corea-acuerdan-impulsar-construccion-naval-y-coproduccion-de-submarinos-noticia/",
    "date": "2026-12-17T22:07:29+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "882ac1e47a3c",
-   "title": "Keiko Fujimori se reunió con presidente de Corea del Sur y acordaron colaboración bilateral en distintos ámbitos",
-   "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdC12T1FjQUNxUUR3U2lBb0VUaVhVRlRVRi14Nk02ZndBSTdCbTZ2QVhRYUlESElzaER5RS11NzByTGVGR0JlbmJRQ2xFbHlVZzl1b1lTTk00ZjRBV3hlLXFNcVFUVnNSc3FQZFI2M1BNTG44VXRXZWhIZC14MmtyX0U1UnVSU0pFc3NudGZnaE05d2hNT1htWGZicDdULWU4NFp3Rk9yZC1YWWF1aFJJMmVGYzRpRmlTSUhQVTlPNDNhV3Ruc09ab0dOUDBjTi1rcjMtanNPTHNjNm0tSmJEeTJIaw?oc=5",
-   "date": "2026-12-17T22:05:45+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -663,6 +652,17 @@
     "lng": -77.0298,
     "abroad": false
    },
+   "next": null
+  },
+  {
+   "id": "882ac1e47a3c",
+   "title": "Keiko Fujimori se reunió con presidente de Corea del Sur y acordaron colaboración bilateral en distintos ámbitos",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVWNMU0s1Y0hWMTBCS2ptVHI3SXdlV1VrXzlyRm1YQXpJdDRYbGZlRFlpR0R3STZtLVFNSUpvSkhHM1RnUjhSNW9hOUx1OE0xWHNMem9xRE1ucXhmN1NtbUZ5WkI2aGFyVzlsMXBjVkZBU1BQVlN5ME9XWUFNVEVpVEhHRXYyWEh1dWJRVHA0ZXFPVGhqRHRKcjM2Q1VWYnAxc0hCeWk5VVR5b1hRVHV1TkZma0JPX0Y3MmVIeU1NbkhBM2hvUDFfUENaa1hJNTl2Wkd6YnRsZDdpVE95MjRvT0xQajFMSGlWMkNHa0ExYVpQMXM?oc=5",
+   "date": "2026-12-17T19:54:33+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -843,7 +843,7 @@
    "id": "d4e2637fa3c9",
    "title": "Keiko Fujimori se pronuncia tras el deslizamiento de un cerro que deja 10 fallecidos en Huancavelica",
    "excerpt": "",
-   "source": "RPP Noticias",
+   "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUXFiSzlfNnV5TERucGptLXdvbHI2VUtGOXlsLVBIU1JLbFdPR0xzTlE5b1hBeU9obFI4NmIzTVFrYkxESnNxTmhJR2t4LXdlLUNPU2VEZU5yaTZwVWZYcjk1N3d5UGJsNUFoSHVtREY5UmJ6a3dyVFNJbGp2aW5jalpKczhRZmVuUjh3bG9oNXJOTUx2M2dKSHhMMFRIcE1nODNKaldiWlN4SUJ6aTlzSXpwQ3R0SnhKc2xQek1jbjVzalBNOWlRNnFWV29sUQ?oc=5",
    "date": "2026-12-17T16:46:42+00:00",
    "state": "posando",
@@ -933,9 +933,9 @@
    "id": "cab9fd1ce4b1",
    "title": "¿Cuál es el nivel de aprobación de Keiko Fujimori a casi cinco meses de iniciada su gestión? Esto dice la encuesta CPI",
    "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMUFESFpiSzRyVkpRdjgxLUEzeDE2M2FKOWhzcFZYSVVFMHQ1eVFHZ0ZSRldCbFl6NWdLSUhnc3NkMW8yUldfOUVibVllM1kwX2RKN0lKS0cxVHFqWDRjaG5kVlpwdURobFViNW1yamQwSzlub2lTLS1UMFYzaV9TZXlScjk1a0xrOVZiTXVvbzlGWk42WUhvdm1zLVh6Y2pxZXkwLTBIT3hRWlVMbDdtRW95ZHVVU2g4Yi1kTC1rUFB1cFZoOG5pVHR4VTNfV3oxYXVXSnRGT19jUkRuYnFhTmh2ejk1TGhwZ3FB?oc=5",
-   "date": "2026-12-17T13:51:27+00:00",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUXB2T0puTEJ3NjdNUVFsVGc5NnBGanpUczNHSFhLdlp6NldZVDZHd2s0ZXJhQjVyTEVvUjlTV3E0aVdKMm1PNEpiUi1qaFo4cExqb0hhdEMwMXBIWkw5WHk3Sm9aVGY1WVZrV0VLZl9VY0hqRTN6R29HME9NLWlFRk9IMzhFYjY3cF80S2E0RTQxN1JYSjNNaFJSaktxZUxWRWxmQVUzT19nOWpndnI0UVJfQ1k4djd4UEJmTUhiV1RFZXE1MlVvZXl2UFZfcDNCVm9xSGlIa2hmcWtxc3M1SHBKN01yXzhXRFE3MXdaNktBektaUGYxMA?oc=5",
+   "date": "2026-12-17T13:35:45+00:00",
    "state": "posando",
    "place": null,
    "next": null
