@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:55:02.420446+00:00",
+ "generated_at": "2026-12-18T23:16:30.280262+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -464,6 +464,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "140cb80434d1",
+   "title": "Presidenta Keiko Fujimori promulga Ley de la Pequeña Minería y Minería Artesanal (MAPE)",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanduYjRTN2lEWFFPT29Cc1c0YkE1a3VGeVVkeVFzdENnU005VDlrV29TeV9QWk9NSDNrNGR5NXYwQ1lkNjlWOXBnUW1TMXJLaEFoeWF0QldlUjZUSjFzV0F5eWJtbk9jc2o4ZnFoOWpEdWZNUXMzOWE3Y2VjdFpHNEs1NFlmam1CcmdMVkdLaS1LZkZiVWpRcmttRkpqX2hwdk5jVzZuWVFMb3B6Nk9TMnVWUzE5cHlVSVhsSGt4TFc0SHdwZXc?oc=5",
+   "date": "2026-12-18T23:05:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "98ef7577aec4",
    "title": "Presidenta Keiko Fujimori: Ley MAPE es un nuevo comienzo para la pequeña minería",
    "excerpt": "",
@@ -530,8 +541,30 @@
    "next": null
   },
   {
+   "id": "4d36ee1dfcfb",
+   "title": "Keiko Fujimori anuncia modernización de universidades públicas: ¿qué cambios plantea?",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXZmbUVLTm4zTGNLQmUyS3hyX1FxOGNHcElqUnlnUEZPdHhqUWdPanplalZsTzJwNDgwbU16ZWRZRXkzMk81UXZwZUN2WU1ObGgzVE9JZHd3OUkxbVVTNXlNaU10cHo1dS1lOS1vVEdkcDBYSWJwdGpOcE9ESjNvdDhibl95UC0tNjFZRXJRMFlxRU56ZFgxZU42YVFXS1lydVAwTVgzTGo1TnJ00gGyAUFVX3lxTE9iUFFqQlZpZ0xTR3l3MFRUbXBJU3JxeDExTVNmSnZVWlc5U0lWandEa1o5Si1UQnc5dzFQOHBSeEZRaTFSM281YWVSaW9TakZtSjhwTG4yS2J6aE5YOVpWWFl2VG9kMHNpME12V2EwYkJ6NEpNbm5DcEhRdlFWLTRfQmdtWERUWjdKemlyWVRNQnV1QkxsWUN1R012UmlDcXNyVHRSTl82LVhvM0U0aGhsTUE?oc=5",
+   "date": "2026-12-18T21:51:09+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "d674f0e62676",
    "title": "MAPE: Presidenta Keiko Fujimori promulga la nueva Ley de la Pequeña Minería y Minería Artesanal",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdDZvTEZQZ0Z5TV9Md2dWSlZTX0FIZVl0Qy00SXlfYjBZNmtFbEdQYWpYWUV5Qm0tSE05OE52cEVSdVJMblB4Z2o4eHNLVDJxeUZBNjhUSVA1V2ZCSkR0dy1mRUdReUJNMVlwYUdvMERja18zbVBXQkVnbDU0NUNIMHRrMXFRbERzeEQxUTBWcUFoSThNR0E0cUZjeFo0WmtSUGQ4aW0tLW1PaGlQQjVPb2FvY3lBbHhzTzZQWTJ5UVI5UdIB1gFBVV95cUxOQ29VUDdUdVZmcWxUYUJlbkw1a3J4ZlR0Q0VveDZ5alNWM2FyYmx5R05hVWswVVNMWVBHTHBDa2pKdnN3dHZtMDJvMVZjUklCZmhheVJvYlhQeHRzc1FJNXhLY2hGSUVYcDFUSmRweU94MXZjUUZnZDdpb01CcW5iNks1aXpKYk11U3ZXanFSU3dYTDFoNU1aT1JVdm9vZU42cmF3amZBdUY3azg4cGU5MHk4TDh0NTVYT1o5cDMtcTlFbzNCT1UxWXc1MURmUFl0M2hNUTlR?oc=5",
+   "date": "2026-12-18T21:33:41+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "825dcfbe7a9d",
+   "title": "Fin del Reinfo: Presidenta Keiko Fujimori promulga la Ley MAPE",
    "excerpt": "",
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdDZvTEZQZ0Z5TV9Md2dWSlZTX0FIZVl0Qy00SXlfYjBZNmtFbEdQYWpYWUV5Qm0tSE05OE52cEVSdVJMblB4Z2o4eHNLVDJxeUZBNjhUSVA1V2ZCSkR0dy1mRUdReUJNMVlwYUdvMERja18zbVBXQkVnbDU0NUNIMHRrMXFRbERzeEQxUTBWcUFoSThNR0E0cUZjeFo0WmtSUGQ4aW0tLW1PaGlQQjVPb2FvY3lBbHhzTzZQWTJ5UVI5UdIB1gFBVV95cUxOQ29VUDdUdVZmcWxUYUJlbkw1a3J4ZlR0Q0VveDZ5alNWM2FyYmx5R05hVWswVVNMWVBHTHBDa2pKdnN3dHZtMDJvMVZjUklCZmhheVJvYlhQeHRzc1FJNXhLY2hGSUVYcDFUSmRweU94MXZjUUZnZDdpb01CcW5iNks1aXpKYk11U3ZXanFSU3dYTDFoNU1aT1JVdm9vZU42cmF3amZBdUY3azg4cGU5MHk4TDh0NTVYT1o5cDMtcTlFbzNCT1UxWXc1MURmUFl0M2hNUTlR?oc=5",
@@ -1098,39 +1131,6 @@
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnF1MDBja1BMa2UyYzFRSmlFeDRXSnMwWmdjZEJaZVJseV9ZbEdIa09iak8ySl8yekc5cVRmM1NmUHY4VnRmVlM1X2xkdWcwRVB5M0w1T0FPRWZOUERULTE3OGRNcDNBU25EWXM5WXpWY1dobGt2NldUd29ueGhPdktSWVdGam5CYXE1Zi14cGRhY2JONnpEY0tieDZjQ0cyeGVIYV9lMm1tNXVz?oc=5",
    "date": "2026-12-17T22:02:57+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "73d96a30454a",
-   "title": "Maritza Canales renuncia al Ministerio de Desarrollo y se convierte en la segunda baja del gabinete de Keiko Fujimori",
-   "excerpt": "La salida fue atribuida a motivos de salud. Canales había asumido el cargo el 28 de julio, tras desempeñarse en ámbitos técnicos, diplomáticos y legislativos",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/17/maritza-canales-renuncia-al-ministerio-de-desarrollo-y-se-convierte-en-la-segunda-baja-del-gabinete-de-keiko-fujimori/",
-   "date": "2026-12-17T21:52:06+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e4b50a82ea37",
-   "title": "Renuncia ministra de Desarrollo e Inclusión Social: Maritza Canales es la segunda baja del gabinete Galarreta",
-   "excerpt": "La salida de Maritza Canales se convierte en el segundo cambio ministerial desde que Keiko Fujimori asumió el Gobierno. Su renuncia ocurre a menos de cinco meses del inicio de…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/17/renuncia-ministra-de-desarrollo-e-inclusion-social-maritza-canales-es-la-segunda-baja-del-gabinete-galarreta-hnews-1505316",
-   "date": "2026-12-17T21:09:56+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0a6e166e93d9",
-   "title": "Perú y Corea del Sur concretan acuerdos de cooperación: los sectores que buscan impulsar",
-   "excerpt": "La presidenta de la República, Keiko Fujimori, y su homólogo de Corea del Sur, Lee Jae-myung, concretaron nuevos acuerdos de cooperación bilateral orientados a impulsar el desarrollo productivo del Perú,…",
-   "source": "Gestión",
-   "url": "https://gestion.pe/peru/peru-y-corea-del-sur-concretan-acuerdos-de-cooperacion-los-sectores-que-buscan-impulsar-noticia/",
-   "date": "2026-12-17T20:59:24+00:00",
    "state": "posando",
    "place": null,
    "next": null
