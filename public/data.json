@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T03:23:13.132840+00:00",
+ "generated_at": "2026-12-18T04:06:51.112828+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -383,6 +383,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "385ed8f853bc",
+   "title": "Especialistas cuestionan anuncio de Keiko Fujimori sobre enseñanza del terrorismo: \"Se busca instalar una visión única\"",
+   "excerpt": "La propuesta de la mandataria de incorporar la enseñanza de la subversión y el terrorismo en los colegios genera cuestionamientos entre especialistas, quienes advierten que podría responder a intereses políticos…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/17/especialistas-cuestionan-anuncio-de-keiko-fujimori-sobre-ensenanza-del-terrorismo-se-busca-instalar-una-vision-unica-hnews-1499485",
+   "date": "2026-12-18T03:49:50+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "f18ef35331f6",
    "title": "Keiko Fujimori revela por qué Maritza Canales renunció al Midis y expresa su respaldo: “Hoy lo más importante es su recuperación”",
    "excerpt": "La mandataria se pronunció a través de sus redes sociales luego de conocerse la salida de la titular del Ministerio de Desarrollo e Inclusión Social y le dedicó un mensaje…",
@@ -445,17 +456,6 @@
    "url": "https://elcomercio.pe/politica/ministra-de-desarrollo-e-inclusion-social-renuncia-quienes-estan-en-el-bolo-para-sucederla-keiko-fujimori-noticia/",
    "date": "2026-12-17T23:33:00+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "385ed8f853bc",
-   "title": "Especialistas cuestionan anuncio de Keiko Fujimori sobre enseñanza del terrorismo: \"Se busca instalar una visión única\"",
-   "excerpt": "La propuesta de la mandataria de incorporar la enseñanza de la subversión y el terrorismo en los colegios genera cuestionamientos entre especialistas, quienes advierten que podría responder a intereses políticos…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/17/especialistas-cuestionan-anuncio-de-keiko-fujimori-sobre-ensenanza-del-terrorismo-se-busca-instalar-una-vision-unica-hnews-1499485",
-   "date": "2026-12-17T23:18:07+00:00",
-   "state": "triste",
    "place": null,
    "next": null
   },
