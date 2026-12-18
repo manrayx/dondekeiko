@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:16:30.280262+00:00",
+ "generated_at": "2026-12-18T23:38:36.448891+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -464,12 +464,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-18T23:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "140cb80434d1",
    "title": "Presidenta Keiko Fujimori promulga Ley de la Pequeña Minería y Minería Artesanal (MAPE)",
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanduYjRTN2lEWFFPT29Cc1c0YkE1a3VGeVVkeVFzdENnU005VDlrV29TeV9QWk9NSDNrNGR5NXYwQ1lkNjlWOXBnUW1TMXJLaEFoeWF0QldlUjZUSjFzV0F5eWJtbk9jc2o4ZnFoOWpEdWZNUXMzOWE3Y2VjdFpHNEs1NFlmam1CcmdMVkdLaS1LZkZiVWpRcmttRkpqX2hwdk5jVzZuWVFMb3B6Nk9TMnVWUzE5cHlVSVhsSGt4TFc0SHdwZXc?oc=5",
    "date": "2026-12-18T23:05:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "941a0c868ddb",
+   "title": "Presidenta Keiko Fujimori afirma que el Perú saldrá adelante frente al fenómeno El Niño",
+   "excerpt": "",
+   "source": "Radio Nacional",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMERHUVZXZWROVkNHQ011Y1kybHBrdVdTYjdRNXdfd2owT1NNdm4zbFRienBzN01WazlRd2ticExEeHduV3M5bFNLeU94S1d1aUxvejZGbXlCeTZiNTNYZTcwUWlvaER5a2V1WG12dDRXS3p6RG1tZTdfaFYzdVh0ZWcxMXUxMG43OHRRYkp6bzlFaGdXRGQ5a3MyUm16OW0xci1tajAxSjF1MlFMWGppdXpCSkVCM241cGFOeXBVdjluaWFpbDA2SkdPQnhzQUNSRE5vcQ?oc=5",
+   "date": "2026-12-18T22:47:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -525,17 +547,6 @@
    "source": "Rumbo Minero",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcmZ1NV8ycFkwN21fZ2ZBSENXRW9yZXVibms2UEFZNHF0alpXemtMd3R5ODRKWHo0Y0xSeE9hT2R5ektsYS1kLXlYSEg1Z2xJWXZNNklZWEx4ajQwcGo3N1VaN2xwc2R6ZXhkSGdPa1hzX2J6N2x3d2RTVDlHaDVWcW9GWjA1Sl9yQy1ZRi11OFhkcXlGOWJ6RDdIUQ?oc=5",
    "date": "2026-12-18T21:57:02+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "941a0c868ddb",
-   "title": "Presidenta Keiko Fujimori afirma que el Perú saldrá adelante frente al fenómeno El Niño",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEpDYTN0ZWVtZkd6dTdoZHZZV3RKQ2h6cXNXcGQ1S2doMEg0eUtBT1ZpOWF3WnVrM21iUThfTTRqc3Q3TW9TNXYzN1NyNVp2NWxSSnRKbHlOMGFzeGdzUE9wYlRDOUdUcXZCNDJ2d1BsRV9uaThWOEpMYzhWSE5qRWUwYlg4NHFmRUVQM2U3V2x5cGl1VEJVUWY3c2x6NVRaM3RqNUdUUDM2ZXJ3cjJ4eENBODlMbUhieERwSVRRbUo?oc=5",
-   "date": "2026-12-18T21:52:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -839,17 +850,6 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkx2Tk9ubFF5c2FKRE5yaDNVRHNldjNzSVVlOVhjZGFjNDlJQ0Nrd3JpbmdMYU1Yb1pZS09FRHVnR3hPY1V3cThoRlByRG9LSGtEU0dncDZhQWRZcDY0Zlhpam10bWZxRlVqSWhZNTNndXZYWEdydlB3aDl0X2R1Zk0zVzF3YkNn?oc=5",
    "date": "2026-12-18T14:32:38+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-18T14:28:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
