@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:01:03.006811+00:00",
+ "generated_at": "2026-12-18T16:23:02.027116+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -351,6 +351,50 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "07fcb3f425c4",
+   "title": "Gobierno de Keiko Fujimori declara en reorganización al Ministerio de Cultura por 120 días",
+   "excerpt": "La Oficina General de Planeamiento y Presupuesto del Mincul será la encargada de elaborar un diagnóstico y propone medidas de cambio.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/18/gobierno-de-keiko-fujimori-declara-en-reorganizacion-al-ministerio-de-cultura-por-120-dias-hnews-851760",
+   "date": "2026-12-18T16:21:02+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "a9b761e0914a",
+   "title": "Keiko Fujimori sobre las organizaciones criminales: “Así como derrotamos al terrorismo, vamos a derrotar a esta nueva versión”",
+   "excerpt": "La presidenta de la república, Keiko Fujimori, resaltó la necesidad de llamar a las organizaciones criminales dedicadas a la extorsión y al homicidio como “terrorismo urbano”. Esto, en su discurso…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-hay-que-nombrar-a-las-organizaciones-criminales-como-lo-que-son-terrorismo-urbano-ultimas-noticia/",
+   "date": "2026-12-18T16:19:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f32853aaebc7",
+   "title": "Corea colaborará con el Perú frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
+   "excerpt": "La presidenta Keiko Fujimori y su homólogo Lee Jae Myung suscribieron 12 instrumentos para impulsar la cooperación bilateral y evaluar la modernización del TLC.",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/acuerdos-entre-peru-y-corea-del-sur-corea-colaborara-con-el-peru-para-fortalecer-la-respuesta-frente-al-fenomeno-de-el-nino-todos-los-acuerdos-alcanzados-y-su-impacto-keiko-fujimori-lee-jae-myung-visita-el-peru-noticia/",
+   "date": "2026-12-18T16:14:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "385ed8f853bc",
+   "title": "Especialistas cuestionan anuncio de Keiko Fujimori sobre enseñanza del terrorismo: \"Se busca instalar una visión única\"",
+   "excerpt": "La propuesta de la mandataria de incorporar la enseñanza de la subversión y el terrorismo en los colegios genera cuestionamientos entre especialistas, quienes advierten que podría responder a intereses políticos…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/17/especialistas-cuestionan-anuncio-de-keiko-fujimori-sobre-ensenanza-del-terrorismo-se-busca-instalar-una-vision-unica-hnews-1499485",
+   "date": "2026-12-18T16:03:14+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6178ee7eb0ea",
    "title": "Keiko Fujimori: “Hay que nombrar a las organizaciones criminales como lo que son, terrorismo urbano”",
    "excerpt": "La presidenta de la república, Keiko Fujimori, resaltó la necesidad de llamar a las organizaciones criminales dedicadas a la extorsión y al homicidio como “terrorismo urbano”. Esto, en su discurso…",
@@ -424,17 +468,6 @@
    "url": "https://larepublica.pe/politica/2026/12/18/ernesto-zunini-cuestiona-designacion-de-martha-moyano-este-gobierno-prioriza-las-lealtades-politicas-sobre-la-capacidad-tecnica-hnews-180900",
    "date": "2026-12-18T14:23:30+00:00",
    "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f32853aaebc7",
-   "title": "Corea colaborará con el Perú frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
-   "excerpt": "La presidenta Keiko Fujimori y su homólogo Lee Jae Myung suscribieron 12 instrumentos para impulsar la cooperación bilateral y evaluar la modernización del TLC.",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/acuerdos-entre-peru-y-corea-del-sur-corea-colaborara-con-el-peru-para-fortalecer-la-respuesta-frente-al-fenomeno-de-el-nino-todos-los-acuerdos-alcanzados-y-su-impacto-keiko-fujimori-lee-jae-myung-visita-el-peru-noticia/",
-   "date": "2026-12-18T14:14:37+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   },
@@ -529,17 +562,6 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZHNSTThPOU5ZNGhxM2dJX2VodWhleTR0Wl9MbnAybm14eTdYRFNBWm44b2JWQnV0RnJOWmFYS2NpUFdWVEFYM1Y0V1NUMWF2RnJLaU5scXM5Y1NGUUYtNGhVam83R1FHQnZpMHh6ZUFOSUlYc253MUZQTHBJMllrajVVWkV4dUlZY2o5NEVPOUk3UVoyMHN2OERMUDBSdkNyOUZwUmV2UkFZYk1GY01xd0drUmtsdnJmbGVoay12VmRGUDRyOHBJ?oc=5",
    "date": "2026-12-18T06:51:33+00:00",
    "state": "transmitiendo",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "385ed8f853bc",
-   "title": "Especialistas cuestionan anuncio de Keiko Fujimori sobre enseñanza del terrorismo: \"Se busca instalar una visión única\"",
-   "excerpt": "La propuesta de la mandataria de incorporar la enseñanza de la subversión y el terrorismo en los colegios genera cuestionamientos entre especialistas, quienes advierten que podría responder a intereses políticos…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/17/especialistas-cuestionan-anuncio-de-keiko-fujimori-sobre-ensenanza-del-terrorismo-se-busca-instalar-una-vision-unica-hnews-1499485",
-   "date": "2026-12-18T03:49:50+00:00",
-   "state": "triste",
    "place": null,
    "next": null
   },
@@ -1076,28 +1098,6 @@
     "abroad": false,
     "city": "Huancavelica"
    },
-   "next": null
-  },
-  {
-   "id": "cab9fd1ce4b1",
-   "title": "¿Cuál es el nivel de aprobación de Keiko Fujimori a casi cinco meses de iniciada su gestión? Esto dice la encuesta CPI",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUXB2T0puTEJ3NjdNUVFsVGc5NnBGanpUczNHSFhLdlp6NldZVDZHd2s0ZXJhQjVyTEVvUjlTV3E0aVdKMm1PNEpiUi1qaFo4cExqb0hhdEMwMXBIWkw5WHk3Sm9aVGY1WVZrV0VLZl9VY0hqRTN6R29HME9NLWlFRk9IMzhFYjY3cF80S2E0RTQxN1JYSjNNaFJSaktxZUxWRWxmQVUzT19nOWpndnI0UVJfQ1k4djd4UEJmTUhiV1RFZXE1MlVvZXl2UFZfcDNCVm9xSGlIa2hmcWtxc3M1SHBKN01yXzhXRFE3MXdaNktBektaUGYxMA?oc=5",
-   "date": "2026-12-17T13:35:45+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "05f90e47ba38",
-   "title": "Keiko Fujimori: colegios enseñarán historia de la subversión y el terrorismo %",
-   "excerpt": "",
-   "source": "La Razón",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaWpKUVREVVUwcGowMExseVFXcVRvaU5PejROQ21NYlNuTEtUOXk0VjlHemhLYWJ6R0ZOYlpXdkNoRkNnSi1SSG4weHY0Y1NBdmNaX1hXeE82UzNMNHZ6UU9XU0xWbjRsMWlDY3AwTjV1d09qYjBncHBpV056VlA1YWN5TDk3a2dwNnczVWp2YVVvc00zVk93M1F6NA?oc=5",
-   "date": "2026-12-17T13:32:00+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
