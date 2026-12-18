@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:39:10.704479+00:00",
+ "generated_at": "2026-12-18T16:01:03.006811+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -351,6 +351,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "6178ee7eb0ea",
+   "title": "Keiko Fujimori: “Hay que nombrar a las organizaciones criminales como lo que son, terrorismo urbano”",
+   "excerpt": "La presidenta de la república, Keiko Fujimori, resaltó la necesidad de llamar a las organizaciones criminales dedicadas a la extorsión y al homicidio como “terrorismo urbano”. Esto, en su discurso…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-hay-que-nombrar-a-las-organizaciones-criminales-como-lo-que-son-terrorismo-urbano-ultimas-noticia/",
+   "date": "2026-12-18T15:46:09+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "91d660d9e575",
+   "title": "Julio Rau Rau pide a Keiko Fujimori poner \"mano dura\" contra los criminales que atentan contra la ciudadanía",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV3cxNzZsTV95SENGT2N2b1FKS1dFR1NwSjBVQ2prZWNBTmVyQ3YxMVoxeDVfX3M1NVhBV1piam5yV3VGbXVsUDRNRVRDQXJfSTYtQ2VUWmN2N1RaWi1TRFFPckFJX1dWY2k3enBONjlYalVOTDUzZy0tWmhWU1haWlhYTC1ZdG5rcDFEV2hRVV95b09BMWo2dm9Ra0U4bEJ5QkpqcVB0a19vcWtzbkt0dmxsQU1IOWxHU2dsS3RkaEJaZl9LYzZUNjdhYXQ5azgxODFXTWJIRDZpcExpWmw5NGlTRW5ONlZk?oc=5",
+   "date": "2026-12-18T15:30:26+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "d8bb626ecb64",
    "title": "Keiko Fujimori sobre organizaciones criminales: “Así como derrotamos al terrorismo, vamos a derrotar a esta nueva versión”",
    "excerpt": "",
@@ -635,9 +657,9 @@
    "id": "e947b811e310",
    "title": "Keiko Fujimori impulsa alianza con Corea del Sur para construir submarinos y recuperar la flota mercante peruana",
    "excerpt": "La mandataria suscribió acuerdos con Lee Jae-myung para ampliar la cooperación industrial, fabricar embarcaciones comerciales y fortalecer las capacidades navales del país",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/17/keiko-fujimori-impulsa-alianza-con-corea-del-sur-para-construir-submarinos-y-recuperar-la-flota-mercante-peruana/",
-   "date": "2026-12-17T23:02:02+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVm5VZ1dnOVNNc293cEhRNV9HMFp1b0N0elBBdEtOWWNDQ0Z3MTZ1NEd5RUU5WEZPMV9oaTYtajY4bUswN2ppbWN1MUVtTUVaV1J4S0ttdzhZenVhbGtTdl9KZFdDdDRsVzY0eEJCZmY5a1d3TWg2OW5IUXJBcWw3akE3QVpZX21YbFVYZjJOVlV4dlI2OVlGenMyU0d5dzNZSHpPSXpmZ3ZsemVmQlhKZXN0RjVWT0RfWUZzYmhzNHBOZVpMZlQxZXZVWkJEdmFaOHVQMUVER0ZNS0w0YkJrV3Z5NnhCSnc20gGDAkFVX3lxTE9hb0luRzlCa2x0Z0JhQjBrTHZrZ01xelh6ZW5UbzlLb1BMNF9DNjJ6cUh4bUxnOTFRcEhfd2xnU3Y1eGlZdVdlalB5Y2hhSS0zZ0F6S0pGRUdCRWdIZUxqRXU2bDRvUWFlS0JvNjcwTW9TcnpORXpsdmYxM1lNSmh6QkFLZjk4eUw1b1Y0NVRwUjNOUy04dEE3SG9qQW9JMWdxdlc4UVhmWDhiRzhoLVBsS1RZN2x6U21RbVBGU0dMSXEtWGtZZmIxTEswb20teV9aTDI4eGx0UHhmY2hqT2U3OGFFQjlsRC1NYzNaY1lTRnN6aHF6b3FneGRJa1p6QzFKb2c?oc=5",
+   "date": "2026-12-17T23:02:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1074,34 +1096,6 @@
    "source": "La Razón",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaWpKUVREVVUwcGowMExseVFXcVRvaU5PejROQ21NYlNuTEtUOXk0VjlHemhLYWJ6R0ZOYlpXdkNoRkNnSi1SSG4weHY0Y1NBdmNaX1hXeE82UzNMNHZ6UU9XU0xWbjRsMWlDY3AwTjV1d09qYjBncHBpV056VlA1YWN5TDk3a2dwNnczVWp2YVVvc00zVk93M1F6NA?oc=5",
    "date": "2026-12-17T13:32:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "933e172d03f5",
-   "title": "Presidente de la República de Corea se reúne hoy con Keiko Fujimori en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
-   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOVIyOFlfN2hxaDFIMUFoVl9nY2dxb2c2LUc5Q29XNmJoa2hEdmx1Qm03NkJoY3ZpZ1EwU1lXOV9yV3FXSTJoMHVRb1B0elJ3MmJVOUt1eW15cVJlU1h5cF8xR1hWUENyVk93N1ZXZHg0cVNaYktqUDVlU0xySVU5cEU0bmdOYW1QdGRMN2N0aGU3MGdGTkFLMUxNZFFtaG9qQldwWEY5ZXVXMENReXg3RHFVY1FFLTd1cUlhWFJ6RDFacllfNWVqa0FnYTZuRzZkMjR5eEwybEZuMnBGRGpQbXo1dExuZGkwTWh1TTFkR2MyWTFxcEE2c0hIRm9FdFRnS0hWWm5HN09WdzBDZTExX19WaUhMcEHSAasCQVVfeXFMTkpqTW5pUFhCTjBqZk0wcDBfWGFKanJISnhkcTlHQ3lhc3Vla2gzcjJTMGRWRm1KZHhRbS1pZDMzTXFVUXBIdDBBcHVFZl9yajB5U0NnRFhOYnN5VUQwYzR0YVpkUTFVQ3NBX0RXdFFLTndjV1U2R0FGVTVjUmlRelFkdFJvTWs5M1MyTDZGWlFEV3p5Rk9NVFplMzh3bXNIREgxSUw4UVFydWhOZ21IMUsyNkQ0VXNtWTk1TERZeG1JWllQYTIzY0lia1RqME1ReGlvM00xdlBmeGxMMk4waGVMa0dKVmpraHVuZ2lnRi1qQjJFOElUWTdDTzFsTXpjNl80MU1Xal9QdlRNdldCWHhTbjQ1Z0JVREZCZ1BZR1BJV0JiUmIxYkdJRE0?oc=5",
-   "date": "2026-12-17T12:37:09+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
-   "next": null
-  },
-  {
-   "id": "a4dd2ff15e01",
-   "title": "Minedu anunció más días de clases para el año escolar 2027 y la incorporación de “historia del terrorismo” en currículo escolar",
-   "excerpt": "La presidenta Keiko Fujimori indicó que espera que los estudiantes “tengan un pensamiento crítico”. También se anunció que las evaluaciones a los alumnos se harán con notas entre 0 y…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/16/minedu-anuncio-mas-dias-de-clases-para-el-ano-escolar-2027-y-la-incorporacion-de-historia-del-terrorismo-en-curriculo-escolar/",
-   "date": "2026-12-17T12:19:33+00:00",
    "state": "posando",
    "place": null,
    "next": null
