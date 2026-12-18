@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:23:02.027116+00:00",
+ "generated_at": "2026-12-18T16:44:54.138788+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -351,12 +351,12 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
-   "id": "07fcb3f425c4",
-   "title": "Gobierno de Keiko Fujimori declara en reorganización al Ministerio de Cultura por 120 días",
-   "excerpt": "La Oficina General de Planeamiento y Presupuesto del Mincul será la encargada de elaborar un diagnóstico y propone medidas de cambio.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/18/gobierno-de-keiko-fujimori-declara-en-reorganizacion-al-ministerio-de-cultura-por-120-dias-hnews-851760",
-   "date": "2026-12-18T16:21:02+00:00",
+   "id": "f32853aaebc7",
+   "title": "Corea colaborará con el Perú frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
+   "excerpt": "La presidenta Keiko Fujimori y su homólogo Lee Jae Myung suscribieron 12 instrumentos para impulsar la cooperación bilateral y evaluar la modernización del TLC.",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/acuerdos-entre-peru-y-corea-del-sur-corea-colaborara-con-el-peru-para-fortalecer-la-respuesta-frente-al-fenomeno-de-el-nino-todos-los-acuerdos-alcanzados-y-su-impacto-keiko-fujimori-lee-jae-myung-visita-el-peru-noticia/",
+   "date": "2026-12-18T16:32:33+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -367,18 +367,29 @@
    "excerpt": "La presidenta de la república, Keiko Fujimori, resaltó la necesidad de llamar a las organizaciones criminales dedicadas a la extorsión y al homicidio como “terrorismo urbano”. Esto, en su discurso…",
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-hay-que-nombrar-a-las-organizaciones-criminales-como-lo-que-son-terrorismo-urbano-ultimas-noticia/",
-   "date": "2026-12-18T16:19:15+00:00",
+   "date": "2026-12-18T16:25:54+00:00",
    "state": "posando",
    "place": null,
    "next": null
   },
   {
-   "id": "f32853aaebc7",
-   "title": "Corea colaborará con el Perú frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
-   "excerpt": "La presidenta Keiko Fujimori y su homólogo Lee Jae Myung suscribieron 12 instrumentos para impulsar la cooperación bilateral y evaluar la modernización del TLC.",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/acuerdos-entre-peru-y-corea-del-sur-corea-colaborara-con-el-peru-para-fortalecer-la-respuesta-frente-al-fenomeno-de-el-nino-todos-los-acuerdos-alcanzados-y-su-impacto-keiko-fujimori-lee-jae-myung-visita-el-peru-noticia/",
-   "date": "2026-12-18T16:14:00+00:00",
+   "id": "7a5cffce29a2",
+   "title": "Ruth Luque exige a Bladimir Soncco responder por expresiones sobre Keiko Fujimori",
+   "excerpt": "",
+   "source": "Pachamama Radio",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaS1rTnExZ0JYV3lWRDdIVTZ3RXhfQ1dRYTZmRVczanRscUFEVU9taXpEczJKYzdIWjFKQ1ZqNTFPcFdxOGk3TGNTVUplcHJud2wyelhaQ0d3MVdGZ1JULVdHcFB3cS04LUlVNFJVMUYwR3VCUkFlS0FuWTZPX0s2aGs2X3ZweEduenZ3dng2NG5jNERzSGZQMkpaNWFCblFOa1JzaldVUVdLRjNQemc?oc=5",
+   "date": "2026-12-18T16:22:55+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "07fcb3f425c4",
+   "title": "Gobierno de Keiko Fujimori declara en reorganización al Ministerio de Cultura por 120 días",
+   "excerpt": "La Oficina General de Planeamiento y Presupuesto del Mincul será la encargada de elaborar un diagnóstico y propone medidas de cambio.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/18/gobierno-de-keiko-fujimori-declara-en-reorganizacion-al-ministerio-de-cultura-por-120-dias-hnews-851760",
+   "date": "2026-12-18T16:21:02+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -391,6 +402,17 @@
    "url": "https://larepublica.pe/politica/2026/12/17/especialistas-cuestionan-anuncio-de-keiko-fujimori-sobre-ensenanza-del-terrorismo-se-busca-instalar-una-vision-unica-hnews-1499485",
    "date": "2026-12-18T16:03:14+00:00",
    "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "6c709bb9c511",
+   "title": "Keiko Fujimori califica de “terrorismo urbano” a bandas criminales que extorsionan y asesinan",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdmQ3MnZ1MmJxck9UM2lwTXR5TC1zVm1iMXp4Wk9MNXEzTE9zY1E3TmNzb1MtRlRKYm5VLUQ0MURwdWRMYlpmYmljVFdGMGVnQ0xUdXY4RnlIUm5HOHVXTGdVYVNrM1dlNzJrem1NTDIyR29qb3ZOanJXY1gyQ3YwSzY4T3pPRzBuYjZGMUJnSTNpd216WEMwVVN1b0JETW1xV3JCMW4tLW44ZTlNT0xONDdCODRUZFZaTGVkeWJyaWprdXlfX2pqN1JiR2tLZ9IB4gFBVV95cUxOYWtYZzg2Rzd2cnVtMExoc1h1T0R5ZnJuellvTk9NMUM5b0t4aWJtVi1UWDdHUTJSbi1VZkdHeTJheGxOSThVbUFoU1VXTVUyOTE5LU0yOVhFNC1jUW9Wa3oxdHpBSFMwX0pzQU94ak05bTAyY1p0aHZNSG8waFFVSlc3dzhmN2kyRTNKN0VSUTV4em9yTzM5RmZvWDQ4VDVCRHdoZW8tQVlXUlpvVDdDbWFTWGxDdmFSMUc2WllpZ2FwbFMzbXVmSjA4TkVfWXd6Z1ZvUHE4d1UyUXdyR25LMEZ3?oc=5",
+   "date": "2026-12-18T15:56:51+00:00",
+   "state": "posando",
    "place": null,
    "next": null
   },
@@ -1062,34 +1084,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWHpiQlFnZi04Y0dSeThlVTBFb2p3TnpyM1hEWjBlb1dMZEpQaVRES051MmRhb29ONHR3ejlXSUxNZlVXTUQ0SUF0VHdVTEJwTGJvQ0tNem9MekdWZnlXQnJpc25HS0g2RXhZSU5lMnVFM0dJTWZpcWZxbGRtMVJqNmxnMVk2bU9XSGtKZjlVaFVzVWFzQzBBd2taOXFrVEw5SFNWTEpYT3N3QTB2YzBpVmhRbUR2NjRvQXlj?oc=5",
    "date": "2026-12-17T15:43:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
-   "next": null
-  },
-  {
-   "id": "c4239d08d445",
-   "title": "Análisis al Gobierno de Keiko: ¿cómo enfrenta la inseguridad y El Niño? | por Santiago Bedoya",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOFZ1dFZ2bnVJeXZRdVZOSER3Nms2TmgxZ1VaU0NsOHZINWUzcWpzOWh0U3ROaURldlNkUDFPSGJXWmNVa0JWSW5KXzZBaktGMW5FYTdaWjNvdlVkN2NLVUc4aGJzSmk1TklsMFRZaG9yWmFxUUs2aE1hajBVbDBZb01hYW9KQlptQy15Z0M4ZHRMMy1OSTBOWWhLNlVHNV9fN0FGeFdfR3d0V0VTVmVSV0NaNWE3NWvSAbwBQVVfeXFMTzBhNDFuaDFFQ1ZHUWxyNWJZR0JkSGJZVi1oRVJEakdNWlVYY29QOHp2cnlFSlhrR2UtN1JoN3BMU2ZoMkhlTlhFUUVQb2wyZXRfQXZxcHpuVHdDejZ0a19WREN2U19SbFNtdHBKOWItbHJJNkRUaVBYeVhNQ25DVnQzbmhndy0zaE56S2RkMFJMd2Z6Z0s1Z1lRLW9vQTM2cExjZEtBalI0NlEwdndyT0lQdV9CaWZjV1hLOEU?oc=5",
-   "date": "2026-12-17T15:04:26+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "596fec49f72a",
-   "title": "Keiko Fujimori ante deslizamiento en Huancavelica: \"Hemos movilizado a los equipos de emergencia\"",
-   "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOHlSMlA1X25fb3NFSi1KSGtGNjlLMkRQcUVWdVprUWV0blZjLXcyWmVnWkctbmgzSVlQWEtvekZFV2p4Z29LbHBBTDRwcEFjS1FXd285ODlLZTY1WUwtQUM5QXdxeGRFSEFqbkkzUEFqZXhQN1VtR0REVGdMNW54TlhTLU03SF9fUC0yX25vWnV2VWJJei1EcmZBNTJySGZwYmFpYkFKQnp0MVJwNVhaTWxTakVZU0VjYUV1TU5wSmE4UGxlbXVZ?oc=5",
-   "date": "2026-12-17T14:58:00+00:00",
    "state": "posando",
    "place": {
     "name": "Huancavelica",
