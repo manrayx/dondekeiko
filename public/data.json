@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:43:44.966511+00:00",
+ "generated_at": "2026-12-18T21:05:42.877405+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -447,6 +447,17 @@
  "agenda_minutes_7d": 862,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "58cd8a7b948a",
+   "title": "Héctor Flores León: asesor de la presidenta Fujimori no cuenta con título profesional",
+   "excerpt": "En Palacio de Gobierno afirman que tiene “estudios en curso”, pero en la base de datos de la SUNEDU no registra ni grados ni títulos. Flores está obligado a presentar…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/18/hector-flores-leon-asesor-de-la-presidenta-fujimori-no-cuenta-con-titulo-profesional-hnews-388926",
+   "date": "2026-12-18T20:59:52+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "f32853aaebc7",
    "title": "Corea colaborará con el Perú frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
@@ -1141,23 +1152,6 @@
     "lat": -12.04491,
     "lng": -77.0298,
     "abroad": false
-   },
-   "next": null
-  },
-  {
-   "id": "b8d3258be454",
-   "title": "Lima: Keiko Fujimori informa respuesta tras deslizamiento mortal en Huancavelica",
-   "excerpt": "",
-   "source": "Gaceta Perú TV",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzlEV2hIT0FaRC03ZkpMT2tzcjlIZjM3VkRUZEMyU2M5QWhxVmN2ZHZHTDJlUzJTTmZUeUtEM29PMXNuTGdkYWx2UGZSaGVBWWY4alpEOWFZenllRFNINkRuM29EV3ZiYVJkT0YzcW45cks1MkY2MkQ5Wm5qT2NMeDBGS0FBdk5nYkd6RzhjTTl3SUlxOG9tSm1OMFFvQy1pSUR0MlZpcnltcEpGS1FsTzNOVFoxSjQ?oc=5",
-   "date": "2026-12-17T17:27:24+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
    },
    "next": null
   }
