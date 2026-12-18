@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:12:37.994409+00:00",
+ "generated_at": "2026-12-18T14:33:49.633197+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
-  "posando": 55
+  "triste": 3,
+  "posando": 54
  },
  "total_7d": 60,
  "silence": {
@@ -351,6 +351,39 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-18T14:28:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "3cac69d04e35",
+   "title": "Ernesto Zunini cuestiona la designación de Martha Moyano: \"Este gobierno prioriza las lealtades políticas sobre la capacidad técnica”",
+   "excerpt": "Tras la segunda baja en el gabinete de Keiko Fujimori en menos de cinco meses, el diputado de Juntos por el Perú exige a la nueva titular del Midis agilizar…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/18/ernesto-zunini-cuestiona-designacion-de-martha-moyano-este-gobierno-prioriza-las-lealtades-politicas-sobre-la-capacidad-tecnica-hnews-180900",
+   "date": "2026-12-18T14:23:30+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f32853aaebc7",
+   "title": "Corea colaborará con el Perú frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
+   "excerpt": "La presidenta Keiko Fujimori y su homólogo Lee Jae Myung suscribieron 12 instrumentos para impulsar la cooperación bilateral y evaluar la modernización del TLC.",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/acuerdos-entre-peru-y-corea-del-sur-corea-colaborara-con-el-peru-para-fortalecer-la-respuesta-frente-al-fenomeno-de-el-nino-todos-los-acuerdos-alcanzados-y-su-impacto-keiko-fujimori-lee-jae-myung-visita-el-peru-noticia/",
+   "date": "2026-12-18T14:14:37+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "2e0818c4a121",
    "title": "Corea colaborará con el Perú para fortalecer la respuesta frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
    "excerpt": "La presidenta Keiko Fujimori y su homólogo Lee Jae Myung suscribieron 12 instrumentos para impulsar la cooperación bilateral y evaluar la modernización del TLC.",
@@ -430,17 +463,6 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZHNSTThPOU5ZNGhxM2dJX2VodWhleTR0Wl9MbnAybm14eTdYRFNBWm44b2JWQnV0RnJOWmFYS2NpUFdWVEFYM1Y0V1NUMWF2RnJLaU5scXM5Y1NGUUYtNGhVam83R1FHQnZpMHh6ZUFOSUlYc253MUZQTHBJMllrajVVWkV4dUlZY2o5NEVPOUk3UVoyMHN2OERMUDBSdkNyOUZwUmV2UkFZYk1GY01xd0drUmtsdnJmbGVoay12VmRGUDRyOHBJ?oc=5",
    "date": "2026-12-18T06:51:33+00:00",
    "state": "transmitiendo",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-18T05:28:00+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   },
@@ -1087,28 +1109,6 @@
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVnVaM3pvR25vVGJQZlE5Y1BkOTFDaFNUZzNubUVMcXdZc3pZb1ZaRVQyZTkwWUdmbmI0d0dKM1FiS3ltOXk0Sy03WmxpMzRHaHFOcURWZVJ1ZEZmRHdBTk5yc2hUdzVNRGY2dGwxc0E5UjAtUm04VHBObjBBWkJyaTZJamx3Y0x1M1B0YkhxS3NQd1drVU42SUs5UFFGazg3dXBQUkdtWF9SN2FtaThSYl9zTDQ5WU9IWXl5STRreUU2dHVvUWx6RW1UZXJKaENwUEZucjAycHZwV2RBeW5sNFhCNGR4bG_SAfsBQVVfeXFMT3VfaldwdjlNd1JIZkZwWWhyOVVYNzNwWEdVSzEyaTZ2SzdWNUd2VDhUWGZsdURVd0hhem05LU05NzJhZkRGYjA1UWpLLW8xMzduak44ZFBJbXZtNmpmN2lYMF82V2U0YVNuQm5hbVV5emN5Y3gtSUdiQXl2WF9YRGhpNzhiQkZhV3o4Y05hbWVkek44b1dGNXBtWHFvZ05ydDlGZXBkRHdQWjV5NnlJX0Z5eFF5d3lPQWpSdlNzMlF4R1NORlpkcXgxS3dJTFJpRFdhVmFSVHVxUTNzMEhwVXltWnMzbThyN2Y0d3hWUVd2dXlHNTBwV0RKa28?oc=5",
    "date": "2026-12-17T09:30:00+00:00",
    "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2e7d88aa26d9",
-   "title": "¿Llegará Keiko Fujimori al «pónganme cero» en 2027?",
-   "excerpt": "",
-   "source": "Lima Gris",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZYmxpeEdBUkRydUJROTI2NmpmQmlheldqTVpnTy1zSXJEUnVSVHhrbDVGN2FDUFhHNGRzb1ZZbUtSQ2RKQjVTRmVYY2NkczE2Nml6QkpQTG9IcmRXaDYxNXNfY3BtV1E1ZEdnbHhkdHRiLXdJbWNfUtIBfkFVX3lxTE94d01mNnBZczBnQVpaNWE4bGNWZlliZTB0b2FIbld0RlNQaDVxV0ZNRVJfWWYwdEYyblR2OUt5dEIxRFhyeEl2NUI4ZU9vYjZYckRlLUl1TkZFZ2FrTHRpc01FN3diUUc1UUZuYVNPVTZUek9JZTBrUVdjSWNsZw?oc=5",
-   "date": "2026-12-17T07:39:59+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "bbbc41f28ee4",
-   "title": "Presidenta Fujimori: captura de \"Óscar Pulpo\" es una buena noticia para el Perú",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUVVUDJJVGZkN2o4QUItSEhUbFZHNjlSanhFUDd0dUM2V0RJdEpDbXZaMDJHcmF6VkFzQS0zdU4yVlhMQk94TEh6bEtINndmendycnBuM2hrUk5XMk1IR3NGUDJoVWF4U2puNVhub3JoOUlrZGNJdUl0djltMXNaVF95VWE4WjluclVmYWZ1eWowc040WkhhbXUzTnpxMlpzZ01HYnNTbWhtYXJpMFJDUTJacVRxUWFO?oc=5",
-   "date": "2026-12-17T05:31:01+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   }
