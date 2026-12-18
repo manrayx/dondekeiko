@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:39:22.719662+00:00",
+ "generated_at": "2026-12-18T20:00:45.389535+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-18T13:45:00-05:00",
+   "end": "2026-12-18T14:28:00-05:00",
+   "minutes": 43,
+   "subject": "Ceremonia de inauguración de la nueva línea de envasado de la empresa Backus.",
+   "lugar": "Ate – Vitarte",
+   "state": "posando",
+   "place": {
+    "name": "Ate – Vitarte",
+    "full": "Ate – Vitarte",
+    "city": null,
+    "lat": -12.02451,
+    "lng": -76.91622,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-18T11:18:00-05:00",
    "end": "2026-12-18T11:54:00-05:00",
@@ -428,16 +444,16 @@
    }
   }
  ],
- "agenda_minutes_7d": 819,
+ "agenda_minutes_7d": 862,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
-   "id": "c9159dad090d",
-   "title": "Keiko Fujimori dice que Perú enfrenta ‘nueva versión del terrorismo’ en embate de criminalidad",
-   "excerpt": "",
-   "source": "El Universo",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGpSZFA4TzA0dDhBLVVLRjhwWUdQMkZXMG4wMWRheV9YaHBDeV9UYXFlSkZ5X3l6NjQ2WHlsaWlIZUY3Z1lsUEFHRUFjb0tTbDI1RkhsNm83ZjFjSHlNMC1YWVhqd2xNcjdldDA2dm5SWnR5dzgtNUJXR1lSS1ZJaldpRGRIYWctS1ZWUGJHaks0Zm5qckF4WG5JRldVYjlvQkttMmdsMU9NUGtZcWtWQnZma1UzRzdtM2FlT01UazJ5RDRQbnFuelZvTFNuX0hlNnlPZnhDNGRsbzRqM3dESjBKRUZqSVlV0gH8AUFVX3lxTFA3aWZwS3N1M1dLRVZmNTdGRzJLdXR0enp5OGdIUDdPZmg4MDdWR3Q5YTAzbmZVbGN2S0VUakJjeTlUSDRxUksyNE9QbDZ5NnBicWROT1UtUWFzRnM5LWxQVFJQWXhMQTVMZFBfd21nQXhRdWNEUDhGZ0NwRUtiVWI3MUhrSFppWDJ5Zk01dTZKOTVpUEJwR3hJUlFLV01qTEtZaVBLZWtQMkFOZUl3dUhIWDJBRVNQRFFDczE1Mkt1QjlvWUdUV2h0d1JWTUJXUzJFc0JkcF93YjdBdDVydmFOWkVCNElCOTBXdDY5MkFRZUxEQ0Ffd3ZsS3BNSw?oc=5",
-   "date": "2026-12-18T19:32:42+00:00",
+   "id": "5293d114932d",
+   "title": "Keiko Fujimori promulga hoy autógrafa de la nueva Ley MAPE que pone fin al Reinfo este año",
+   "excerpt": "La presidenta de la República, Keiko Fujimori, promulgará la autógrafa de la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE) en la sede de Palacio de Gobierno. La…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-promulga-autografa-de-la-nueva-ley-mape-que-pone-fin-al-reinfo-este-ano-ultimas-noticia/",
+   "date": "2026-12-18T19:42:57+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1369,6 +1385,10 @@
    -12.08646,
    -77.22345
   ],
-  "escuela de educacion superior tecnico profesional capitan pnp alipio ponce vasquez (eestp-pnp), puente piedra, peru": null
+  "escuela de educacion superior tecnico profesional capitan pnp alipio ponce vasquez (eestp-pnp), puente piedra, peru": null,
+  "ate – vitarte, peru": [
+   -12.02451,
+   -76.91622
+  ]
  }
 }
