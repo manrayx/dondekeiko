@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:55:34.996431+00:00",
+ "generated_at": "2026-12-18T15:17:25.210989+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -351,12 +351,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "d8bb626ecb64",
+   "title": "Keiko Fujimori sobre organizaciones criminales: “Así como derrotamos al terrorismo, vamos a derrotar a esta nueva versión”",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObFRISkdXRmQxN0FHaW8xQi1BdEdURHBwTzY1Rm9uZDFVOERmc2hoVTJ0WjVBcFlxN2d4NWt0QVFlaW5FYlM4Z2xTZ0hqUi05VFpET3MtQU9RX0N2VkVLOC1lRDZrYjYtY1R2YVhHV1NDdW42WjhTUFdNZGRIcHVWSElxMnByOU1ZbXBTVkFhZmk2RVBBeTlYS1lFaFhqQ3FCaGxYQXZib3c3Wl9OZm42NWNOSTB6ZlFtZTBQUWhQNkpNbTB2ckt5QXpoQ1U1ZWJ5dURDVzlfY2lCUnUwa3BPQWN1THJsbXBQSU10Y1czZXJkOW9sWV9nemJxQQ?oc=5",
+   "date": "2026-12-18T15:10:50+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "86a6c40503a2",
    "title": "Keiko Fujimori: \"Hoy nos enfrentamos a una forma de terrorismo igual de sanguinario, pero distinta. El de las organizaciones criminales y hay que nombrarlos como lo que son, terrorismo urbano\"",
    "excerpt": "",
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWWNCTkJJendiZjFqSWgyZldFTFpodmxfRVVNMHBaX1R3U09IR3RkLXRvXzVkQVQ1MkYwX2swYmlFM2hpLXAzV0VZdnVIOUhhcHVNUEZSQkVVRUdzY1hQcGZaRkUwd3U0V011S05vc2FCcFZKV2RWLUhtX1JWNTNQdEhTaFl2bGNXT2lqY2t1QlRnaFNuVXhlOVR1enFSamxmZEZSLWR5cFMyTnljQ0lMLUJ5MjVSblV0T202STdzQ0pFQnVFVXM3OV9CNEZTaFhVTTBtWTg4TW5ENHBZZjNKS3poaFBKUQ?oc=5",
    "date": "2026-12-18T14:42:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "17665bc8cf1d",
+   "title": "Martha Moyano a Keiko Fujimori tras jurar como titular del Midis: \"Gracias, presidenta, por este reto\"",
+   "excerpt": "",
+   "source": "Willax",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkx2Tk9ubFF5c2FKRE5yaDNVRHNldjNzSVVlOVhjZGFjNDlJQ0Nrd3JpbmdMYU1Yb1pZS09FRHVnR3hPY1V3cThoRlByRG9LSGtEU0dncDZhQWRZcDY0Zlhpam10bWZxRlVqSWhZNTNndXZYWEdydlB3aDl0X2R1Zk0zVzF3YkNn?oc=5",
+   "date": "2026-12-18T14:32:38+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1082,34 +1104,6 @@
    "date": "2026-12-17T11:35:13+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "e926a7fa9162",
-   "title": "Keiko Fujimori y el desafío de recuperar la memoria histórica del Perú",
-   "excerpt": "",
-   "source": "El Montonero",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNanBNbmhJYTEtMEUwa1BFNzVrWVhkMjNlVkZyZWI4V2s5cThyWGxVdWRSYW9PNnhhMFdlM1N0SDFLd0pBdlZHc3BFSGlfVHljbUQ5dkVEZ3JyNW1CM0pZVG0xc0EzR296TjlFNFJ6aXhsWWRzWnZRUE9wLXUzc24yM1pjc3BzMTV5VW5hZGlPWktEMFdUN0xEWE4zb2tscFJMb3Z6bw?oc=5",
-   "date": "2026-12-17T11:08:48+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "04d5cd2dfebf",
-   "title": "Keiko Fujimori se reúne este jueves 17 de diciembre en Palacio con su homólogo de Corea del Sur, Lee Jae-Myung",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamozc2tKNV8tWUNTSTl1S2duNDlEOC1NZklJdHc0eWlnRFduMWdOTDRpUFFXdTY1el9faGhqZEpCY1NjZWRFbVpCek9PV2ZlbEtaUTJVWklydnZ1WThZSmF4ZmRGXzIzMS1XSDFxUU5aRGRsMWI4akZfRkxmbHRLZ3JnbG1YMWlPRDZCdllSbVByNV9OWWIyODBIVDZhZGc3VDktZDlacnREU0FpR0t6VHVLSklUWkpfLTk3aG5UWXpoWFVMTEwxQnhia2E?oc=5",
-   "date": "2026-12-17T11:07:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
    "next": null
   }
  ],
