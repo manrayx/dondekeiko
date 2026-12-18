@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:49:44.864726+00:00",
+ "generated_at": "2026-12-18T22:10:59.742320+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -463,6 +463,17 @@
  "agenda_minutes_7d": 892,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "ef6770b982fd",
+   "title": "Keiko Fujimori: «Se acabó el escudo del Reinfo, la ley Mape es un nuevo comienzo»",
+   "excerpt": "",
+   "source": "Rumbo Minero",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcmZ1NV8ycFkwN21fZ2ZBSENXRW9yZXVibms2UEFZNHF0alpXemtMd3R5ODRKWHo0Y0xSeE9hT2R5ektsYS1kLXlYSEg1Z2xJWXZNNklZWEx4ajQwcGo3N1VaN2xwc2R6ZXhkSGdPa1hzX2J6N2x3d2RTVDlHaDVWcW9GWjA1Sl9yQy1ZRi11OFhkcXlGOWJ6RDdIUQ?oc=5",
+   "date": "2026-12-18T21:57:02+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "d674f0e62676",
    "title": "MAPE: Presidenta Keiko Fujimori promulga la nueva Ley de la Pequeña Minería y Minería Artesanal",
@@ -1139,23 +1150,6 @@
     "lng": -74.976,
     "abroad": false,
     "city": "Huancavelica"
-   },
-   "next": null
-  },
-  {
-   "id": "f481f78bec0f",
-   "title": "Keiko Fujimori y su homólogo de la República de Corea concretan acuerdos de cooperación y brindan pronunciamiento",
-   "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
-   "date": "2026-12-17T18:22:29+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
    },
    "next": null
   }
