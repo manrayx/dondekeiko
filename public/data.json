@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:17:25.344075+00:00",
+ "generated_at": "2026-12-18T19:39:22.719662+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -431,6 +431,17 @@
  "agenda_minutes_7d": 819,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "c9159dad090d",
+   "title": "Keiko Fujimori dice que Perú enfrenta ‘nueva versión del terrorismo’ en embate de criminalidad",
+   "excerpt": "",
+   "source": "El Universo",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGpSZFA4TzA0dDhBLVVLRjhwWUdQMkZXMG4wMWRheV9YaHBDeV9UYXFlSkZ5X3l6NjQ2WHlsaWlIZUY3Z1lsUEFHRUFjb0tTbDI1RkhsNm83ZjFjSHlNMC1YWVhqd2xNcjdldDA2dm5SWnR5dzgtNUJXR1lSS1ZJaldpRGRIYWctS1ZWUGJHaks0Zm5qckF4WG5JRldVYjlvQkttMmdsMU9NUGtZcWtWQnZma1UzRzdtM2FlT01UazJ5RDRQbnFuelZvTFNuX0hlNnlPZnhDNGRsbzRqM3dESjBKRUZqSVlV0gH8AUFVX3lxTFA3aWZwS3N1M1dLRVZmNTdGRzJLdXR0enp5OGdIUDdPZmg4MDdWR3Q5YTAzbmZVbGN2S0VUakJjeTlUSDRxUksyNE9QbDZ5NnBicWROT1UtUWFzRnM5LWxQVFJQWXhMQTVMZFBfd21nQXhRdWNEUDhGZ0NwRUtiVWI3MUhrSFppWDJ5Zk01dTZKOTVpUEJwR3hJUlFLV01qTEtZaVBLZWtQMkFOZUl3dUhIWDJBRVNQRFFDczE1Mkt1QjlvWUdUV2h0d1JWTUJXUzJFc0JkcF93YjdBdDVydmFOWkVCNElCOTBXdDY5MkFRZUxEQ0Ffd3ZsS3BNSw?oc=5",
+   "date": "2026-12-18T19:32:42+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "f32853aaebc7",
    "title": "Corea colaborará con el Perú frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
@@ -1132,23 +1143,6 @@
    "date": "2026-12-17T17:23:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "5769ce0710d1",
-   "title": "Tragedia en Huancavelica: Keiko Fujimori rompe su silencio y envía mensaje de condolencias",
-   "excerpt": "",
-   "source": "Revista Caretas",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ3puWHJ0cHNEV0lIS09JNG8wa0dRbENoOW9nMW9ySGNlYTREbjZhdHYySXlrbjY0VF9yYVVqQ052WF9lVGxpeWR3VzgxYkg5YVU1OFY3Z1hlMWwwQjhlTWpSaGN4WVJ2eUhVVEZFdXVVQ0NkR3poTXl0b2xsUkxWQWVSTjJhSllra2ZB?oc=5",
-   "date": "2026-12-17T17:07:06+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
    "next": null
   }
  ],
