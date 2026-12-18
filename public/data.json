@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:46:54.268390+00:00",
+ "generated_at": "2026-12-18T13:08:23.966537+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -351,6 +351,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "a299a70245cd",
+   "title": "Presidenta Keiko Fujimori toma juramento a Martha Moyano como nueva ministra de Desarrollo e Inclusión Social de Perú",
+   "excerpt": "",
+   "source": "Panorama Ecuador",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUdZM0ZGNGZ5SUFZVVNhbWFXaDVHd3FzSXZHY2Q0ZTM5ZS1sTnk3cUtMa1g2ZXBwMlhDeGotRFZvZkRjRm5FRE9vVkxxWTBOZFUxNm04UmNBWENFaDUzemt3VmJ1VUVKa1pGYy1SSHVjeTY4VDJXeFBCU2NJMUxTSnQ5TE9uNTNGQmxiOVlrZUgzM1o0Q1B4My1qZnN4T1FTRnRUcFZDNVlDU1dDM2hR?oc=5",
+   "date": "2026-12-18T12:49:07+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "2e0818c4a121",
    "title": "Corea colaborará con el Perú para fortalecer la respuesta frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
    "excerpt": "La presidenta Keiko Fujimori y su homólogo Lee Jae Myung suscribieron 12 instrumentos para impulsar la cooperación bilateral y evaluar la modernización del TLC.",
@@ -451,6 +462,17 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObFZwakxxVjJSQjh5cExXcUR2Q1ZoTXNwMTN2emVDWGxrTVF2Wjh3M2lhUnk3WlY1YzJfSVhuamVsSGFqMmsxTU11ZGwyelE2S1MzdUlrVEFIcE9MR1Y5S1FSWWk3VHFmM2gxSVl4MVNpbnM0TlBkeUxVS3htZkF5aW5MUWFpdllkQkpKQkp4Y1E3THliRGh4YldYcXdyeS16SGZvN1l2X0dVTERpMVdaeVlFN2dhNnl2TzdZ?oc=5",
    "date": "2026-12-18T03:44:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "eb01c9baa7c9",
+   "title": "Presidenta Fujimori agradece a Maritza Canales tras dejar el cargo por motivos de salud",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdmJXR20zT0w5NzV6a1VGNFpQS1JXRmhaajY3VUdXMGs4OUZLUmhfZV85MGpYb1Ixa3BROG9LZmR2TFlDWE1RbVllY2lZcndJQ0djdUozUERqYWdrUlBtRFVWU0xxX3pfSjI3ZXczWDlXMEl5TVQ0ZWtXQUkxQ09FOXRvZWhxYTRCcjJnd3pINHo5blhVWXVWclJSMDBtMTlfSVU3UURzc2cwT1RldjV3RDQ0XzgyTmRQRmZhQjR6ZVE?oc=5",
+   "date": "2026-12-18T02:41:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1080,28 +1102,6 @@
    "source": "Trujillo en Línea",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR2g1V3o2X2ctRmMzakpYaVU3SEtvU29XMTRKTTFDUlR2VHZjci1pZllNMzJLOHdXTUVFbVd6aXpuZ1ljQWhoQ0F4SDBoRkk4SjlENE1nU0VISUN1VEhmRFk1WC10RTVQVTZIdC1XbHZBVzI3a1ExeEZOaWxicGdHb2I3MjRBT2IxTjk1WXlEVXhidTh0eWhLOFFxM0stSW9pbk8taURiNWtCem03SDZ5LVM3X19mOXYxeUpkNHQ2bHdjSkdDQXEycUJwN3laY0Q2N3NMX0dJTGx1Yzcyd1A5MDNralpVb3p1ZUhfcg?oc=5",
    "date": "2026-12-17T05:17:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "54bbee4023c7",
-   "title": "KEIKO FUJIMORI PROPONE CAMBIOS EN LOS CURSOS ESCOLARES: ¿QUÉ SE ENSEÑARÁ?",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb00ySnBlTFFFZ1lTRDU1MkI0V1k5R1M4US1Wck5wUGgxcmIzMy04eXp5c0NhTU1GRU5SWGdsdUhocThNR0tremRhSUZyQnptYTl3RjJvbWluUXRqeUZXelA0WFItaWVIOEFyOWtlRExxbGpGcXRnSkw2ajhzcnU3RWFFTHB4cktXYlJ3LWJGaXVaSE5oQjRmUFZRQ0IxS3YxeHI0WVluNDdVYmhyOGc?oc=5",
-   "date": "2026-12-17T05:02:36+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "4f9468f84f59",
-   "title": "¡Educación Cívica vuelve a los colegios! Keiko Fujimori anuncia que se enseñará historia del terrorismo en el 2027",
-   "excerpt": "",
-   "source": "Trome.com",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeEV4T0JKSGhmSjE2MjJiZW1WQi1kSnVwa003NmFXSFRWeWVYUzVYZFBGdDNUd3BlYVU4VkVYaTA2cnRWVEo3ZFdSblNaVTliS1ltQXJtTzUtVlNVMlNOS1NhdGZaY2lqWXF1VHpBeTNhNHZVZG10ck1CSGhIa3NLS0RLb0VJcGpHaVd5U2Jmb2dfclRrVTRjYjhRNjNweHlJUWk5OHAwSlBWVkxVUDdYMzVoTkJxd056SFN6SDBTb1JVdVMyZExoNGVYQktpcDB2S3FXUXZ2NzJjOGFfcWdsR0RtS2VIVmNPQmlaU1o2RDI1c0JEcC1fVtIBjAJBVV95cUxObmRjUmMxdE50dzMtRFAzbnBjTmpWLWdVUDBFbE9WZXB2WlBRQnZsZEJtdUtHd3lsSUdTc0tENi1BVERjMnpUWFVYOVJFNF95MGJVRGpreDNocUFLeFd4ZGt3N1haeVRWWlZTbHRpU0xPUUlrMkV6dmNBdlFLS0RfRXRwNFZuS2hrUnlEbWJNeTEyYW1YTi1XdnR4cnRsdUZtXzd1eHdYVmR3MjVrNkY2azV0RFBtVWxnVi1Sc1lOSVVkUTJRclVJNThmanhPaVd5RFI5dGUyUkZ1bXRIS0hKSlJQSll2aGhKLW9NOUZYbU8yRXZrRi1FdzFkdWt3YVdDa0lrd0JxeTNqeDFp?oc=5",
-   "date": "2026-12-17T03:19:47+00:00",
    "state": "posando",
    "place": null,
    "next": null
