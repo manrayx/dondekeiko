@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:48:21.179792+00:00",
+ "generated_at": "2026-12-18T00:10:11.123194+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -383,6 +383,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "3f21ed19dfe5",
+   "title": "Keiko Fujimori anuncia modernización del TLC entre Perú y Corea del Sur",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc21QUTlQZXp2V1BPbXNJYVNwbjc4YzlNV25HY1k0eXBUb1UydlcyMkpIVzVKSjNKRWo1WTl4bUpNNmFyN1BqWFBhenlJeWIxc1U0MkdJRUhkODBSYXE5LTVkeHJ1TTM1bkdBMEtaUWFzcER4NTNCaDNNYk9pdHE4SWlYOG9PR3ZpenNhTFVlbTJXNElsYWJFSUtDa0RmQdIBowFBVV95cUxPekpIRzZzTjBsRGxTMHRVTFJlRGRwakRtbHpxd2tMaTZXRUNkbjg4RGs2Q3Fwa0pna2JWVF8wQ2ZoWk8yN1hoRWJmZ0Y1Q2diU0t3NzNSWUNKWWhQcHBTRTV4OGFzNDRKR3hSV2tKdzFSZ3JmV3ZaMGFnT3VWcHlaYVIzcXlGZTdWd082RWxUbjBPaHZyYzVNTHg1X0R4TGVFS3RB?oc=5",
+   "date": "2026-12-17T23:58:13+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "52cdcb843155",
    "title": "Ministra de Desarrollo e Inclusión Social renuncia: ¿Quiénes están en el bolo para sucederla?",
    "excerpt": "La ministra de Desarrollo e Inclusión Social, Maritza Canales, presentó su carta de renuncia al cargo ante la presidenta Keiko Fujimori.",
@@ -401,6 +412,17 @@
    "url": "https://larepublica.pe/politica/2026/12/17/especialistas-cuestionan-anuncio-de-keiko-fujimori-sobre-ensenanza-del-terrorismo-se-busca-instalar-una-vision-unica-hnews-1499485",
    "date": "2026-12-17T23:18:07+00:00",
    "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "cf408b6271d1",
+   "title": "Presidenta Fujimori reafirma voluntad de fortalecer la asociación estratégica con Corea",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTzYtcTVoNllEM25PYS03SFRNZ2JCYnVyTzNDODZUdXFvX2lZVnJLRTBCTzJMbnlzOVZlMXJxRktZdnM1ZDZnSEpYakhZTzVyWTJxMjNXWVJkZm92eFQtQ1EycWtLT01vUXNMM05kNy1ab0tlcVRsVW5oNlNBSFUxdzJRZXVwRTIwMjJZVEEwRXVGT1luc2tuX2NvU2RPaS0xTXNFYzVpUkp3TVdRWmJyZERMUDhpVldmZVFCbGdsVnM?oc=5",
+   "date": "2026-12-17T23:10:00+00:00",
+   "state": "posando",
    "place": null,
    "next": null
   },
@@ -588,6 +610,17 @@
    "next": null
   },
   {
+   "id": "4b0e4d125d25",
+   "title": "Keiko Fujimori respalda la neutralidad del Canal de Panamá y sella alianza de seguridad",
+   "excerpt": "",
+   "source": "ElCapitalFinanciero.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcUZlcVhRT01mcXFpWkRCd2N6VHdqaThBUGlQbHliZS1lcjAzOUpYRVhJLTN3X1BLZl9YLWVJRHo3aUlBWGs3NEotZU9CRjdVN2hib2tsT1cwMlFUNTRkTnl0cWhrWjBCNWRHX0tQUjF1QkhuX2NDM0xudE9XaFNNN0Q0WE92NjhOLTZNc1JVaVEta29tWXBPMWxCN25oLXdpSzRXUlV3?oc=5",
+   "date": "2026-12-17T20:03:43+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "882ac1e47a3c",
    "title": "Keiko Fujimori se reunió con presidente de Corea del Sur y acordaron colaboración bilateral en distintos ámbitos",
    "excerpt": "",
@@ -630,17 +663,6 @@
     "abroad": false,
     "city": "Lima"
    },
-   "next": null
-  },
-  {
-   "id": "cf408b6271d1",
-   "title": "Presidenta Fujimori reafirma voluntad de fortalecer la asociación estratégica con Corea",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTzYtcTVoNllEM25PYS03SFRNZ2JCYnVyTzNDODZUdXFvX2lZVnJLRTBCTzJMbnlzOVZlMXJxRktZdnM1ZDZnSEpYakhZTzVyWTJxMjNXWVJkZm92eFQtQ1EycWtLT01vUXNMM05kNy1ab0tlcVRsVW5oNlNBSFUxdzJRZXVwRTIwMjJZVEEwRXVGT1luc2tuX2NvU2RPaS0xTXNFYzVpUkp3TVdRWmJyZERMUDhpVldmZVFCbGdsVnM?oc=5",
-   "date": "2026-12-17T17:44:00+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
@@ -1112,28 +1134,6 @@
    "source": "Exitosa Noticias",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWXZ0bko0UzExVmJmeFl6NXdqeW5mQjR0RGQ0RUJuOElGZmNidVBOT0NscjJRSllVRGRtUVVYM3VacWpEbFhkTDY1WVBCVktTbXVHMjdiRDJYOVpZaER6TWgyVnI0dFFneXozZnFQTm9xa1UzREU2dFhGMG5ISGloTXNhNkJNbXE1cU8tVEkwRVJjcmoyMGxrekpQZHp4Z1RKRmZYRnJyYl9aVVF3U19USmxCNUlxZG8za1MyQ0dIaW9GM19MUlZkQ25GQWVZQ0VPUFUwdzNhQUdvTlpB?oc=5",
    "date": "2026-12-16T23:25:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "181b4b32e1ec",
-   "title": "Keiko Fujimori llama a la unidad a los partidos políticos frente al fenómeno El Niño: “Nos tiene que encontrar juntos como peruanos”",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYndNYVh0SHV5SFltVWtiYXllYjEwbVVBa3A3b0NwT1k4SjJ0SzRlTHpmTXdvRXA4WS1EY2huNmRHeC1hZXZoT2dLZ3ZLUWprRGNKT25yNnpOQlZ5eWxTdmdwNVNjRmI2S2ttN0lxY2tPdmhvcFI1U3NJRkU5NElUVWd4TWw1S3lrTzRsQ18wTkhJR2c?oc=5",
-   "date": "2026-12-16T22:47:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f5b885f492a9",
-   "title": "Keiko Fujimori pide unidad política para enfrentar el fenómeno El Niño y proteger a miles de peruanos",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcHVuNFJwdFpIXzh5MkZSSTlVdG9FYnNWMVJkaUpaalpmc0tXd09jQ01FaEltbURYLXpHaVIyQlFHOUROdUFEMU1MVDJmc2RkS2d5SmxXS2Y0TjhDdXl2NHdVMGhURW9yemE4cEtWVWdNU3RiT0E5MU1kMkxLOUNTSkdFUlphVDZDdGtwaFQ5UnF5S2JqZTZCLXZlVnRUMUQta2p5UHRyR3NDcFlaUDBPRUNLTnA0Ui03Y1p1MVB3QVJFOGR5MnFuVkVkbw?oc=5",
-   "date": "2026-12-16T22:38:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
