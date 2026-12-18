@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:33:52.900753+00:00",
+ "generated_at": "2026-12-18T18:55:21.970592+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -432,6 +432,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "b4567d59212d",
+   "title": "Keiko Fujimori a nuevos alféreces de la PNP: el crimen organizado es “terrorismo urbano”",
+   "excerpt": "La presidenta de la República, Keiko Fujimori, calificó de “terrorismo urbano” a las organizaciones criminales que operan en el país mediante extorsiones y asesinatos. En ese contexto, sostuvo que el…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/keiko-fujimori-a-nuevos-alfereces-de-la-pnp-el-crimen-organizado-es-terrorismo-urbano-339-oficiales-se-suman-a-la-pnp-noticia/",
+   "date": "2026-12-18T18:50:14+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "552c10352a22",
    "title": "Keiko Fujimori sobre organizaciones criminales: \"Vamos a derrotar esta nueva versión de terrorismo\"",
    "excerpt": "",
@@ -681,7 +692,7 @@
   },
   {
    "id": "f6678345b1a7",
-   "title": "La presidenta Keiko Fujimori y el presidente de Corea del Sur, Lee Jae Myung, firman 12 acuerdos. El aeropuerto Chinchero y los tanques K2 Black Panther en el tapete. – Gato Encerrado",
+   "title": "La presidenta Keiko Fujimori y el presidente de Corea del Sur, Lee Jae Myung, firman 12 acuerdos. El aeropuerto Chinchero y los tanques K2 Black Panther en el tapete.",
    "excerpt": "",
    "source": "Gato Encerrado",
    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNRG5fZjdqVGtybl81N3JkQnJaWkh3OTJyUWlwdXE2aEl1ajhiaXNIT21qMG1zbDhvZEpSSVN1S2hrUnFRSWFvUVlUOTloMDJ2NDBaNjZoNnA4VURZZnJzcU5mZW9Icm5WU2FvblNWYnVqN28zd2h2ZG1fMmlESUpqYUdnM24wM1N1eXh3NHE3Q3Y3bHgyQ05BTWJvR0E0blFmQXFPbGNlODdQbU10SWVKd3daSmNPblRCU3VfcmhnUFFFZWwwSk92bjVHWE9UelRscjBHRHd5bHFVUnE4aXFUVEl6X29SeDV6ZTJyd25JZzQ3UVpLLWkzeHRtMlFuWkptbktMOUNUblF5S0dwN3dkdVM2b2xHbDR6Y2t2MmtB?oc=5",
@@ -1144,17 +1155,6 @@
     "abroad": false,
     "city": "Huancavelica"
    },
-   "next": null
-  },
-  {
-   "id": "152931737455",
-   "title": "Keiko Fujimori se reune con el presidente de Corea del Sur, Lee Jae-myung",
-   "excerpt": "La delegación peruana que acompaña a la presidenta incluye al canciller Carlos Espá y al ministro de Defensa, Rafael Belaúnde. Por su parte, participa también de la reunión el embajador…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/17/keiko-fujimori-se-reune-con-el-presidente-de-corea-del-sur-lee-jaemyung-hnews-430338",
-   "date": "2026-12-17T17:02:28+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
