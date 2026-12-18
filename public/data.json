@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:44:54.138788+00:00",
+ "generated_at": "2026-12-18T17:28:02.880864+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Huancavelica",
-   "lat": -12.787,
-   "lng": -74.976,
+   "name": "Juliaca",
+   "lat": -15.5,
+   "lng": -70.133,
    "abroad": false,
-   "city": "Huancavelica"
+   "city": "Juliaca"
   },
   "source": "La República",
-  "date": "2026-12-18T10:10:58+00:00"
+  "date": "2026-12-18T17:17:28+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
-  "posando": 55
+  "triste": 3,
+  "posando": 54
  },
  "total_7d": 60,
  "silence": {
@@ -121,6 +121,55 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-18T11:18:00-05:00",
+   "end": "2026-12-18T11:54:00-05:00",
+   "minutes": 36,
+   "subject": "Inauguración de la nueva filial de la Universidad Nacional Federico Villarreal (UNFV).",
+   "lugar": "Provincia Constitucional del Callao",
+   "state": "posando",
+   "place": {
+    "name": "Provincia Constitucional del Callao",
+    "full": "Provincia Constitucional del Callao",
+    "city": "Callao",
+    "lat": -12.08646,
+    "lng": -77.22345,
+    "abroad": false
+   }
+  },
+  {
+   "start": "2026-12-18T08:52:00-05:00",
+   "end": "2026-12-18T10:00:00-05:00",
+   "minutes": 68,
+   "subject": "Ceremonia de clausura del año académico 2026 de la Escuela de Oficiales de la Policía Nacional del Perú (PNP) y graduación de 341 alféreces de la promoción Precursores – Decisión 2027 “Teniente PNP Dennys Fernando Castro Alarcón”",
+   "lugar": "Escuela de Educación Superior Técnico Profesional Capitán PNP Alipio Ponce Vásquez (EESTP-PNP), Puente Piedra",
+   "state": "posando",
+   "place": {
+    "name": "Escuela de Educación Superior Técnico Profesional Capitán PNP Alipio Ponce Vásquez (EESTP-PNP)",
+    "full": "Escuela de Educación Superior Técnico Profesional Capitán PNP Alipio Ponce Vásquez (EESTP-PNP), Puente Piedra",
+    "city": null,
+    "lat": -12.046,
+    "lng": -77.043,
+    "abroad": false,
+    "approx": true
+   }
+  },
+  {
+   "start": "2026-12-17T20:29:00-05:00",
+   "end": "2026-12-17T20:34:00-05:00",
+   "minutes": 5,
+   "subject": "Juramentación de la ministra de Desarrollo e Inclusión Social, Martha Lupe Moyano Delgado.",
+   "lugar": "Palacio de Gobierno",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "full": "Palacio de Gobierno",
+    "city": "Lima",
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-17T15:47:00-05:00",
    "end": "2026-12-17T16:38:00-05:00",
@@ -174,6 +223,38 @@
    "end": "2026-12-17T13:11:00-05:00",
    "minutes": 11,
    "subject": "Suscripción de 12 instrumentos de cooperación orientados a fortalecer la Asociación Estratégica Integral entre el Perú y Corea del Sur, impulsar el desarrollo productivo del país y mejorar las capacidades de prevención y respuesta frente al fenómeno EI Niño.",
+   "lugar": "Palacio de Gobierno",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "full": "Palacio de Gobierno",
+    "city": "Lima",
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   }
+  },
+  {
+   "start": "2026-12-17T11:14:00-05:00",
+   "end": "2026-12-17T12:55:00-05:00",
+   "minutes": 101,
+   "subject": "Reunión ampliada de las delegaciones de Perú y Corea del Sur.",
+   "lugar": "Palacio de Gobierno",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "full": "Palacio de Gobierno",
+    "city": "Lima",
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   }
+  },
+  {
+   "start": "2026-12-17T10:52:00-05:00",
+   "end": "2026-12-17T11:12:00-05:00",
+   "minutes": 20,
+   "subject": "Reunión bilateral con su homólogo de Corea del Sur, Lee Jae-Myung.",
    "lugar": "Palacio de Gobierno",
    "state": "posando",
    "place": {
@@ -347,9 +428,37 @@
    }
   }
  ],
- "agenda_minutes_7d": 589,
+ "agenda_minutes_7d": 819,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "ed8ec4d91ac3",
+   "title": "Video de banderazo de hinchas de Universitario se difunde falsamente como protesta contra Keiko Fujimori en Juliaca",
+   "excerpt": "",
+   "source": "La República",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN3dNRzdua0poYUJQeEc3VXpVSGZ2UWdELUxLQmxIQmhkd3h6cTZ5WUNkWHZaYXlsVE5BVWJxajRjYWx4TDNwckJWTXR2TVNLNFVmblJSa0NrZ0lJdURPQ2ZuU1ZqNWdnMEE5aVpSbEU1YzA0c3ZNTlJVWTFZWGVXTzhnckRKUVVUaTgxZWhCVFFSbFMtQ0VnbDllMG5IdF9aRmtyR3JGakFEY1BoRE5vV1pCUWNGV1o3R2d1T1BPdHRCR3dwNEI2YURCTHlYMWc0SnVBQk5hSzNLQnlfaUlrQVlrU09acWRCcjZKSjFQZ3pXUDJZUGV0dF9vLWRNQdIBgwJBVV95cUxOY1d6bUl5c0ozYnJpVDFyTm9Iekt4NlNnNXNOTDNrNlpOdW1SLTZkdkJuSHFHSUxyZElXdnoyZkRYMUlKNXIxMlpVcWFXenRkbEJ5dmVyY2Voa1JfUnhULVdjYUM2S0hsMWdaanh1YnFWUlJIejNrUUUzMHNWQzloNzRnSFZGZVJQaV9BQ09iUHl4c3ZzMGM5YVREcEtJeXQ1NnJ3el9HRzBIZ2xyRWVDTWZwNlA1TXg0cU9UTThrYll6QkV1VUN5NGhHSEkzdU9XZHJFQmVoRGZ1bVpiNGtyZzBCczNYeEM4Wk5rQUo1TVB3dXF3YVlDSWlRY0dTR3lYYWpj?oc=5",
+   "date": "2026-12-18T17:17:28+00:00",
+   "state": "triste",
+   "place": {
+    "name": "Juliaca",
+    "lat": -15.5,
+    "lng": -70.133,
+    "abroad": false,
+    "city": "Juliaca"
+   },
+   "next": null
+  },
+  {
+   "id": "e7d675dbff01",
+   "title": "Presidenta Keiko Fujimori participará en la clausura del Año Académico de la Escuela de Oficiales y Graduación de Alféreces de la PNP",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWHBPaUZ2bHFxSURyaTVua1pjbk15R1BsclhhX3lfbWVyU3hFSDNUc1h1Z3R5RHV6WFFGenNIUGh0SVdtUzF4Um94U19VdXBLZVRoTUxGQm5UWG5mekxaX1ZKTUh2NGQyLW9rdWc2ZEVfaFVKaE42TW1FZlpneGNNR25MN2ZtTVRUUjZ4aTRvVl9iUjZHaXFYelBRdzdKQ1h2WXhvZGtfU21LRG5RdGl2QWNZNldFazRzaVpmNl9hNTZaZzNwMHliTE13MUFXS2F3cU95WE1YbGJ6MmVCS1JJeGx5aFhPbUpCXzhnT0dTekVydVZqM1E?oc=5",
+   "date": "2026-12-18T17:16:19+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "f32853aaebc7",
    "title": "Corea colaborará con el Perú frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
@@ -532,7 +641,7 @@
    "excerpt": "",
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVGJzQWlUV2E4c3UyQUFsNmoxa2RTcWdEbkJsUjVzS280cjA1S241cTR1Vmh1NXp4ODdhLXZCTXptcFBQTW5aNXJ6SjhzeTZQb0hSZElHY0VXX0hNLUdpQzc2NzdtT1V6UUhQaUVzbWlGWFpEVkFDdjFkdHlJdjI0SC1fVVp4ZkdHVy1JbHozY2x4VW1aWjJ2Zg?oc=5",
-   "date": "2026-12-18T11:42:55+00:00",
+   "date": "2026-12-18T11:44:10+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1065,34 +1174,6 @@
     "abroad": false
    },
    "next": null
-  },
-  {
-   "id": "57d7b74bd2e0",
-   "title": "Diputado José Baella respalda enseñanza en colegios de la historia del terrorismo",
-   "excerpt": "El diputado de Renovación Popular José Baella expresó su respaldo al anuncio de la presidenta Keiko Fujimori de incorporar la enseñanza de la historia de la subversión y el terrorismo…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/gobierno/diputado-jose-baella-respalda-ensenanza-en-colegios-de-la-historia-del-terrorismo-para-el-2027-aplaudo-este-anuncio-de-la-presidenta-ultimasa-noticia/",
-   "date": "2026-12-17T16:40:47+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "bc3f832809cb",
-   "title": "Presidenta Keiko Fujimori expresa condolencias por tragedia en Huancavelica",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWHpiQlFnZi04Y0dSeThlVTBFb2p3TnpyM1hEWjBlb1dMZEpQaVRES051MmRhb29ONHR3ejlXSUxNZlVXTUQ0SUF0VHdVTEJwTGJvQ0tNem9MekdWZnlXQnJpc25HS0g2RXhZSU5lMnVFM0dJTWZpcWZxbGRtMVJqNmxnMVk2bU9XSGtKZjlVaFVzVWFzQzBBd2taOXFrVEw5SFNWTEpYT3N3QTB2YzBpVmhRbUR2NjRvQXlj?oc=5",
-   "date": "2026-12-17T15:43:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
-   "next": null
   }
  ],
  "geocache": {
@@ -1313,6 +1394,11 @@
    -76.79571
   ],
   "distrito de lurigancho-chosica, peru": null,
-  "muelle antedique de la base naval del callao, peru": null
+  "muelle antedique de la base naval del callao, peru": null,
+  "provincia constitucional del callao, peru": [
+   -12.08646,
+   -77.22345
+  ],
+  "escuela de educacion superior tecnico profesional capitan pnp alipio ponce vasquez (eestp-pnp), puente piedra, peru": null
  }
 }
