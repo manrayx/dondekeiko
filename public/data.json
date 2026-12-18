@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:10:11.123194+00:00",
+ "generated_at": "2026-12-18T00:31:31.303219+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -382,6 +382,17 @@
  "agenda_minutes_7d": 713,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "f8f622e171c2",
+   "title": "Keiko Fujimori aparece con Roger Astucuri, senador de Obras, que votó a favor de facultades y Ley Mape",
+   "excerpt": "El senador participó en la entrega de una barrera dinámica en la quebrada Quirio, en Chosica, junto con la presidenta Fujimori. Como parte de su actividad parlamentaria, Astacuri votó a…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/16/keiko-fujimori-aparece-con-roger-astucuri-senador-de-obras-que-voto-a-favor-de-facultades-y-ley-mape-hnews-1241504",
+   "date": "2026-12-18T00:27:53+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "3f21ed19dfe5",
    "title": "Keiko Fujimori anuncia modernización del TLC entre Perú y Corea del Sur",
@@ -996,17 +1007,6 @@
    "next": null
   },
   {
-   "id": "f8f622e171c2",
-   "title": "Keiko Fujimori aparece con Roger Astucuri, senador de Obras, que votó a favor de facultades y Ley Mape",
-   "excerpt": "El senador participó en la entrega de una barrera dinámica en la quebrada Quirio, en Chosica, junto con la presidenta Fujimori. Como parte de su actividad parlamentaria, Astacuri votó a…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/16/keiko-fujimori-aparece-con-roger-astucuri-senador-de-obras-que-voto-a-favor-de-facultades-y-ley-mape-hnews-1241504",
-   "date": "2026-12-17T10:12:41+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "911c6701c54b",
    "title": "Keiko Fujimori lleva la historia del terrorismo a las escuelas de Perú entre críticas por el sesgo del relato",
    "excerpt": "",
@@ -1046,6 +1046,17 @@
    "source": "Trujillo en Línea",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR2g1V3o2X2ctRmMzakpYaVU3SEtvU29XMTRKTTFDUlR2VHZjci1pZllNMzJLOHdXTUVFbVd6aXpuZ1ljQWhoQ0F4SDBoRkk4SjlENE1nU0VISUN1VEhmRFk1WC10RTVQVTZIdC1XbHZBVzI3a1ExeEZOaWxicGdHb2I3MjRBT2IxTjk1WXlEVXhidTh0eWhLOFFxM0stSW9pbk8taURiNWtCem03SDZ5LVM3X19mOXYxeUpkNHQ2bHdjSkdDQXEycUJwN3laY0Q2N3NMX0dJTGx1Yzcyd1A5MDNralpVb3p1ZUhfcg?oc=5",
    "date": "2026-12-17T05:17:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "b101d4518694",
+   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzJBOTFVNFJwT28wX3dPMk5uLWNxYmJMZTdJODMyLV8xZDRZaHJOWFF5Qi00OHlQejhsa0lJUGlkNVoyWEhybzJ0VW1ETWR1MU9hSTRmN2VIUU1QQTJlLTctUWdpMURTYzdJWHJBWC1sc1RGbnVmd1QtRldTUFg3Q2Q3Ym45cXZqWC1SbU1QYUtyVGIzRXVXNkVNSGJ3b1Bhak95RTJCMDYyd3U5YTk0bWhjYWJwZFBtbHc?oc=5",
+   "date": "2026-12-17T03:30:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1123,17 +1134,6 @@
    "source": "Crónica Viva",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZERFd1YwZnZKVkxSZk9ZR1lmWHFGODY5NXhvWGI1X0VBaUFWMThWYlowSGlkM3liZXFPb0c3bzBkTFU2alpBaS1IZkRSNXNuREpMUHMwaE1aWF9yWEtFbU1oVFpJbjV6bUcxVlZHR0F3TG1pUzR2cTdmeHpzY0Vma3Z4RFJpNTQ?oc=5",
    "date": "2026-12-16T23:39:56+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2f749ace8ea1",
-   "title": "Presidente de Corea del Sur llegó al Perú para reunirse con Keiko Fujimori y revisar acuerdos de defensa e inversiones",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWXZ0bko0UzExVmJmeFl6NXdqeW5mQjR0RGQ0RUJuOElGZmNidVBOT0NscjJRSllVRGRtUVVYM3VacWpEbFhkTDY1WVBCVktTbXVHMjdiRDJYOVpZaER6TWgyVnI0dFFneXozZnFQTm9xa1UzREU2dFhGMG5ISGloTXNhNkJNbXE1cU8tVEkwRVJjcmoyMGxrekpQZHp4Z1RKRmZYRnJyYl9aVVF3U19USmxCNUlxZG8za1MyQ0dIaW9GM19MUlZkQ25GQWVZQ0VPUFUwdzNhQUdvTlpB?oc=5",
-   "date": "2026-12-16T23:25:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
