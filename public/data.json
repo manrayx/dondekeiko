@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:35:57.714789+00:00",
+ "generated_at": "2026-12-18T01:57:13.501291+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,12 +107,12 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 1,
+  "transmitiendo": 2,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 2,
-  "posando": 57
+  "posando": 56
  },
  "total_7d": 60,
  "silence": {
@@ -383,12 +383,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "f18ef35331f6",
+   "title": "Keiko Fujimori revela por qué Maritza Canales renunció al Midis y expresa su respaldo: “Hoy lo más importante es su recuperación”",
+   "excerpt": "La mandataria se pronunció a través de sus redes sociales luego de conocerse la salida de la titular del Ministerio de Desarrollo e Inclusión Social y le dedicó un mensaje…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/18/keiko-fujimori-revela-por-que-maritza-canales-renuncio-al-midis-y-expresa-su-respaldo-hoy-lo-mas-importante-es-su-recuperacion/",
+   "date": "2026-12-18T01:53:21+00:00",
+   "state": "transmitiendo",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "2b496a47e5d3",
    "title": "Martha Moyano jura como nueva ministra de Desarrollo e Inclusión Social",
    "excerpt": "La presidenta Keiko Fujimori nombró a Moyano como la titular del Midis en reemplazo de Maritza Canales, quien renunció al cargo en horas de la tarde.",
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/17/martha-moyano-jura-como-nueva-ministra-de-desarrollo-e-inclusion-social-hnews-940950",
-   "date": "2026-12-18T01:34:18+00:00",
+   "date": "2026-12-18T01:44:48+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -434,6 +445,17 @@
    "url": "https://larepublica.pe/politica/2026/12/17/especialistas-cuestionan-anuncio-de-keiko-fujimori-sobre-ensenanza-del-terrorismo-se-busca-instalar-una-vision-unica-hnews-1499485",
    "date": "2026-12-17T23:18:07+00:00",
    "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "c9a7a2b9ea99",
+   "title": "Keiko Fujimori y Lee Jae Myung concretan 12 acuerdos de cooperación entre Perú y Corea del Sur",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWnp3LTFmMjUtc2dGaEMtdTZXa1JHMDNCcHlvTER4bVpZVjV2cHNQUFRDVk9LY0JId2ZnN1FaOEVxMThjRWxNU0NnU294OGJMaXJfNWZvM2pXRlBJaEx0bkRicXZYNlk2SHdsbFZFVTJPNXlPM25zQVVDNDhreTFyb3UwcVppbWV3U21leXUwajZkSlhBeHZOQlBabUhKdVAzblFmbExLcXNoY2F5alctcnFlOWlkdjMyWUxhX2w0VVAxcmZ2Q0swWmJuRE9CcTBiZFHSAeYBQVVfeXFMTXNQVlhkc0FLblhNUDYwZkNBUDllWm9laDBrTmdlaDlkZS1GVlh6RkoxaW9KTjFLejRhLTY2d3M4eTVwWnZoRVdvc0xWc3B2c1RWc3ZyQnh1Ty1MMDc0VGJwb1BJa2s3bWt0ckJESjJfc3A0X3FMWkJWUEhzcXI3OFJ4b0VmRjIyRS0zZmRzLUVxQ2lmMW4tdHlla1N3cUFQeDRwYmpfMVVpcm0taGFOemFhdmhqOE55MWIxS3JlM09XRWJMR3pVaWhkM2lJQWZ4LUNQallHbHlKM013SW43enpuR1JzU0E?oc=5",
+   "date": "2026-12-17T23:18:06+00:00",
+   "state": "posando",
    "place": null,
    "next": null
   },
@@ -951,6 +973,17 @@
    "next": null
   },
   {
+   "id": "05f90e47ba38",
+   "title": "Keiko Fujimori: colegios enseñarán historia de la subversión y el terrorismo %",
+   "excerpt": "",
+   "source": "La Razón",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaWpKUVREVVUwcGowMExseVFXcVRvaU5PejROQ21NYlNuTEtUOXk0VjlHemhLYWJ6R0ZOYlpXdkNoRkNnSi1SSG4weHY0Y1NBdmNaX1hXeE82UzNMNHZ6UU9XU0xWbjRsMWlDY3AwTjV1d09qYjBncHBpV056VlA1YWN5TDk3a2dwNnczVWp2YVVvc00zVk93M1F6NA?oc=5",
+   "date": "2026-12-17T13:32:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "933e172d03f5",
    "title": "Presidente de la República de Corea se reúne hoy con Keiko Fujimori en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
    "excerpt": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su…",
@@ -1101,39 +1134,6 @@
    "source": "Trome.com",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNY3NqMVEtdWwwR3NPQ2NCbnA4WkN3TVgtOGxOMm1oU1V3dHo1UG83ZG9nSEVtT01fSFNtdUFLUk1SOVk3RXlMNEdyNXJCNUd3dXRzNDljbWNxSl9YY2o1TFBVRUxTZU0tSGZIdnlZbE1YMi0tTXNQR0J6SFBsYWpOYXNZNGc3R1pHTS04SkFSTzJlOU5nQmttRjlsLVp1eVVnc3NiU3ZMc0dIYlIySXZ0d2JDQ0NYRjk2Zk1Xa1REZ2NZWHBJNHlBc1BiaGVzeEZuV1ZEc0w5Yko5WXJ5N0ZwcEdxcG5qRF9yclhYR1h6bXFsZ01YWWlLT0FlQmY5aVFYZWdjN2JhZ9IBmwJBVV95cUxPS2xQTHVTZ1dZOUpER3J4dDZvNG5SbElmcm1GWGdlQzNIejE2bHM3TUREM2E1WnBxOTFkZkhhMEp1V2xkVWYyRmlMY3dKWHBka1JHMHVjekowYUd4R1d2dktTckRNQW1MbGJlVVZQMHpVZWVwazZONlVtdVlCREtkbnlXRE5zeXhEdEI0VkhkdmRrQ3Iyc2JwLXcwbmo5UzR6QkZaTWtoM25INmtPN2FsQ21pcW1oY0gzQ0RkZVAtRnU2THZaM0pxajB1aldfcll6RUtfLTYzbmtTRmstV0JqSHMxMXZ4YUpHb0hNcW9jX0N3OE1sdHJldUs2NE94S21iOVU1VlVmb3h0NlZTWExRWE9ROU9Ea3dYcmgw?oc=5",
    "date": "2026-12-17T02:38:42+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3932ab45dd93",
-   "title": "Keiko Fujimori no repartió llantas como salvavidas en una calle inundada a causa del fenómeno El Niño: imagen fue generada con IA",
-   "excerpt": "",
-   "source": "La República",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVWI3MFNGLUdqY0duZnF0VHBrNHlQd3dJd1VNNWctZ0V2aWQtMnlQcFFxNy16VmdKZlZ5b3djR2NrYTRpTGo1MzB6Q3JrX2pfZnNvbjlnLWxwMjZOTXRnaGdibjVUcHRMUi1qdWdrTVlaSXRqc3E4cnBzYXZCWGRMMTFiV2EySFdPZl9EV193dHY4QnFnbDRGTUJ3Qjk3TVd6WnpZR0tzUlM4ZkgwdmljajBsR1l3Mmh5cm5IejN2QUpTSmU3bXdTeW1kMU53N0djdC1kc0VyMGwzdF9ScTNQa1ZMRGkzSllFMTJxaWt1YXJ6Yl9KTTlBMHZiMU9oSnVuSDlIb0phQVd3ZEtheV9r0gGUAkFVX3lxTE5ZS3hSX1pJNE5iNF9JSXlqUmFXTjdhcm9PN1dIcjZLcC1GZFRxMldXNlBsRVhCOUJ5Vk5hczYzNmo1RWFZLVlRT2pzVlVpMmpCeThDSFc0YjVGeVg3NkdCQVItT3dRU0JLcE9pcWI2Ym9NYkhqYXNvZVdGa0hnbE1peXZ2UXNaaVA4NTFLZWhmYTIxN2VXa0ZxRlVLZGF4YllGaXhvM3pvYl9Gb1ZITTVRQnhsTkx2RkVYalZjSllJMWl5eEJfX1ROYUNuSlNSa09uYkhUbDFCcmViekJKU0UzTF8xdXFSSmsxVGp5X3kzVkd0X090TGhmRWFDQzZ0QTlmNnhOV00zVUJxaVhxVUxNcENsOQ?oc=5",
-   "date": "2026-12-17T00:25:47+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a7e472bad529",
-   "title": "Presidenta Keiko Fujimori detalla cambios en calificaciones escolares",
-   "excerpt": "",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWWlzNE1fdGRTMWp3WHhNejllaHBaZlczU2tDM2dVWkFpa1lqWVU2QXc3R2lMUW9LVm1aY2JOTVdGTm5iVHpLend6b1FvakM0WHJjR2xYN3QzdDhiQTZSMTlhbEs5OElPWk5DVHZyb0ZGSkZDM0JIc0lTMnFnams4bjU0RndQZm9oaERtb0s4cG9qS01FVXdINFJOYnpNc0dlTmgtekJSeUZWU1FGXzFyTXp1RjFIOHNpa0ZQdw?oc=5",
-   "date": "2026-12-17T00:21:01+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3bc2c1d7a9b3",
-   "title": "Presidente de Corea del Sur, Lee Jae-myung, arribó al Perú para reunirse con Keiko Fujimori",
-   "excerpt": "",
-   "source": "Crónica Viva",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZERFd1YwZnZKVkxSZk9ZR1lmWHFGODY5NXhvWGI1X0VBaUFWMThWYlowSGlkM3liZXFPb0c3bzBkTFU2alpBaS1IZkRSNXNuREpMUHMwaE1aWF9yWEtFbU1oVFpJbjV6bUcxVlZHR0F3TG1pUzR2cTdmeHpzY0Vma3Z4RFJpNTQ?oc=5",
-   "date": "2026-12-16T23:39:56+00:00",
    "state": "posando",
    "place": null,
    "next": null
