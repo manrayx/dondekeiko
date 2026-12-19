@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:14:31.382750+00:00",
+ "generated_at": "2026-12-19T03:35:58.414093+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -475,17 +475,6 @@
    "next": null
   },
   {
-   "id": "98ef7577aec4",
-   "title": "Presidenta Keiko Fujimori: Ley MAPE es un nuevo comienzo para la pequeña minería",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM2F4aUt2V3gzMXpWUkVMd3VDX3dWQVRlU3BVZ0tqeWFKYnVXNnlHcmw2S2tiSUZFZFY0SkhMWkt3M01CblRYYTFUYWE2YkdweEdYRG5JU056dWxmdVYxU2lRWU5meVpZcWdwSHdUR2JzSlFtOGMydVBQR3Q4MHNDX2NVZTZiUHA4eF9VRlYwUlBCX0NiUHJNOTN4WWhKZEpmbXBzcjNkVVJWUVFlR1FjMXYxR0ZzUQ?oc=5",
-   "date": "2026-12-19T01:42:34+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "6d498f446907",
    "title": "Gobierno de Fujimori autoriza a Espá un viaje de cuatro días a EE.UU. para visitar la fábrica de los aviones de combate F-16",
    "excerpt": "El canciller Carlos Espá viajará a EE.UU. del 17 al 20 de diciembre para visitar la fábrica de Lockheed Martin, donde se producen los F-16 adquiridos por Perú.",
@@ -525,6 +514,17 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanduYjRTN2lEWFFPT29Cc1c0YkE1a3VGeVVkeVFzdENnU005VDlrV29TeV9QWk9NSDNrNGR5NXYwQ1lkNjlWOXBnUW1TMXJLaEFoeWF0QldlUjZUSjFzV0F5eWJtbk9jc2o4ZnFoOWpEdWZNUXMzOWE3Y2VjdFpHNEs1NFlmam1CcmdMVkdLaS1LZkZiVWpRcmttRkpqX2hwdk5jVzZuWVFMb3B6Nk9TMnVWUzE5cHlVSVhsSGt4TFc0SHdwZXc?oc=5",
    "date": "2026-12-18T23:05:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "98ef7577aec4",
+   "title": "Presidenta Keiko Fujimori: Ley MAPE es un nuevo comienzo para la pequeña minería",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM2F4aUt2V3gzMXpWUkVMd3VDX3dWQVRlU3BVZ0tqeWFKYnVXNnlHcmw2S2tiSUZFZFY0SkhMWkt3M01CblRYYTFUYWE2YkdweEdYRG5JU056dWxmdVYxU2lRWU5meVpZcWdwSHdUR2JzSlFtOGMydVBQR3Q4MHNDX2NVZTZiUHA4eF9VRlYwUlBCX0NiUHJNOTN4WWhKZEpmbXBzcjNkVVJWUVFlR1FjMXYxR0ZzUQ?oc=5",
+   "date": "2026-12-18T22:40:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -607,6 +607,17 @@
    "next": null
   },
   {
+   "id": "e8f5a2fa8525",
+   "title": "Keiko Fujimori promulga la Ley MAPE que pone fin al Reinfo este 31 de diciembre del 2026 tras cinco prórrogas",
+   "excerpt": "",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcUVUa3NkQk1HSmtLemhoUEhPdEFodU11eEJ6SkV4WkJfek80cEQ2MHUyM0QxSXBoLUhzdDNRY2h4Z091RHNhNG1HUldST2lOc3U2enJkVEhjdGhFb1R2RlBZNVRER0w0V0RyUzI3WmpnYUNGdy1FdTlwV19vVnBQUGdDYnVRU25UMDYwWU5ES2FYSU13UXRrQUl6d1lhTEgzcE9aTEVtR2lhaTNzYkIzZk8zbVhnTl9wT3VPeXJpNUl6Z3NDbVRlMExWVExaekl2Tm1xM3I1blV0a1BIT01UQmx3?oc=5",
+   "date": "2026-12-18T21:41:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "d674f0e62676",
    "title": "MAPE: Presidenta Keiko Fujimori promulga la nueva Ley de la Pequeña Minería y Minería Artesanal",
    "excerpt": "",
@@ -624,17 +635,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdDZvTEZQZ0Z5TV9Md2dWSlZTX0FIZVl0Qy00SXlfYjBZNmtFbEdQYWpYWUV5Qm0tSE05OE52cEVSdVJMblB4Z2o4eHNLVDJxeUZBNjhUSVA1V2ZCSkR0dy1mRUdReUJNMVlwYUdvMERja18zbVBXQkVnbDU0NUNIMHRrMXFRbERzeEQxUTBWcUFoSThNR0E0cUZjeFo0WmtSUGQ4aW0tLW1PaGlQQjVPb2FvY3lBbHhzTzZQWTJ5UVI5UdIB1gFBVV95cUxOQ29VUDdUdVZmcWxUYUJlbkw1a3J4ZlR0Q0VveDZ5alNWM2FyYmx5R05hVWswVVNMWVBHTHBDa2pKdnN3dHZtMDJvMVZjUklCZmhheVJvYlhQeHRzc1FJNXhLY2hGSUVYcDFUSmRweU94MXZjUUZnZDdpb01CcW5iNks1aXpKYk11U3ZXanFSU3dYTDFoNU1aT1JVdm9vZU42cmF3amZBdUY3azg4cGU5MHk4TDh0NTVYT1o5cDMtcTlFbzNCT1UxWXc1MURmUFl0M2hNUTlR?oc=5",
    "date": "2026-12-18T21:33:41+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e8f5a2fa8525",
-   "title": "Keiko Fujimori promulga la Ley MAPE que pone fin al Reinfo este 31 de diciembre del 2026 tras cinco prórrogas",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNzhxV0FnVWlFeTFKQWZBQWRzU2ZMdDFWOTYyMHBsVV9vcDN2RjJEanFhS0FwbmE0cGtLYkNWMmRIY1d4VTg3dHNiUmxGNmx0NVowMXl3d3EtbjN5cXB5LWFNT3R1VldGNjNZemQxUFBXbDczSzVVbEpQZWxyZ3NFOEZTSERYY1ZpNzY1ZzZ0VnMtNWJKMDlGSzJoU01jbXJBaHM1Y0V3MkI0ZXUwd3d3ZjNRbEdfaGRGRGU1ZXMxdzNCUkZiSzRCR3EyMmV0R2QtSS10Wmk2SzFmdk9wcGl2V0U4bG9HZElPSlkxY0V2cw?oc=5",
-   "date": "2026-12-18T21:30:19+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -844,6 +844,17 @@
    "next": null
   },
   {
+   "id": "91d660d9e575",
+   "title": "Julio Rau Rau pide a Keiko Fujimori poner \"mano dura\" contra los criminales que atentan contra la ciudadanía",
+   "excerpt": "",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVGR5MkM5OFd5blFrRG9ScFJkM3l2YnFOdmtpeWt2TENpR3lEaGNYeldhUG5CanVfMU9kQVEzMmhpaDVGekN3Zi04eXppNDd5b3JlM1VFMFFITTNKa29IX1lxZXlqRlZ5V0tDWlhIZ1VqVFlybnNERFRNcl9rX19uT0dvdWZRX19ISVowSDlLZkgwSHFKLWNOTDdaYUJRaTZHdDNldUo0RDVaU0lBd2hnYzljcE5yLWI5OHJPMVFfWlktTXJBUW55cDJZWldYR1B0WXc5UU1tZjJ0V19VWEE?oc=5",
+   "date": "2026-12-18T16:01:58+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6c709bb9c511",
    "title": "Keiko Fujimori califica de “terrorismo urbano” a bandas criminales que extorsionan y asesinan",
    "excerpt": "",
@@ -866,23 +877,12 @@
    "next": null
   },
   {
-   "id": "91d660d9e575",
-   "title": "Julio Rau Rau pide a Keiko Fujimori poner \"mano dura\" contra los criminales que atentan contra la ciudadanía",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV3cxNzZsTV95SENGT2N2b1FKS1dFR1NwSjBVQ2prZWNBTmVyQ3YxMVoxeDVfX3M1NVhBV1piam5yV3VGbXVsUDRNRVRDQXJfSTYtQ2VUWmN2N1RaWi1TRFFPckFJX1dWY2k3enBONjlYalVOTDUzZy0tWmhWU1haWlhYTC1ZdG5rcDFEV2hRVV95b09BMWo2dm9Ra0U4bEJ5QkpqcVB0a19vcWtzbkt0dmxsQU1IOWxHU2dsS3RkaEJaZl9LYzZUNjdhYXQ5azgxODFXTWJIRDZpcExpWmw5NGlTRW5ONlZk?oc=5",
-   "date": "2026-12-18T15:30:26+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "d8bb626ecb64",
    "title": "Keiko Fujimori sobre organizaciones criminales: “Así como derrotamos al terrorismo, vamos a derrotar a esta nueva versión”",
    "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObFRISkdXRmQxN0FHaW8xQi1BdEdURHBwTzY1Rm9uZDFVOERmc2hoVTJ0WjVBcFlxN2d4NWt0QVFlaW5FYlM4Z2xTZ0hqUi05VFpET3MtQU9RX0N2VkVLOC1lRDZrYjYtY1R2YVhHV1NDdW42WjhTUFdNZGRIcHVWSElxMnByOU1ZbXBTVkFhZmk2RVBBeTlYS1lFaFhqQ3FCaGxYQXZib3c3Wl9OZm42NWNOSTB6ZlFtZTBQUWhQNkpNbTB2ckt5QXpoQ1U1ZWJ5dURDVzlfY2lCUnUwa3BPQWN1THJsbXBQSU10Y1czZXJkOW9sWV9nemJxQQ?oc=5",
-   "date": "2026-12-18T15:11:06+00:00",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPXzk5Z0FHOVV0MnptcEppOHVvWmtsdkdPYm1hQXpRaFhwMW1ILXIya0cwUXVsdDBMc3otd1pFN1MxZ0h2YXh2X0tKMDAyZVo4MWl5VnlDRlFiQzctaVdLd3dSYzh1cnh5aXNzMlg5Q2JxTDBkOVgxS2tpWjZvbFBRYzh6VV9xRS05SGhaaWF5WElLeGYtTHl5cVZZNHQtMHk3Sl9oYjRKZzJGeHVCZXVQMjN4X1JMOTRzUUlWcjdXY0h5NmI0RU1WRURySW1RS2NjMFJNeVh4b2cwQTdNbWF1Z1NSdllHOHpnc1Y3Ng?oc=5",
+   "date": "2026-12-18T15:16:58+00:00",
    "state": "posando",
    "place": null,
    "next": null
