@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:52:51.552789+00:00",
+ "generated_at": "2026-12-19T12:14:18.492133+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -448,6 +448,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "616387498392",
+   "title": "Keiko Fujimori promulga la Ley MAPE que pone fin al Reinfo",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXUtbjZSVlI5a0NtMng4NUpBRVFKWjdraXprSy1OblJrMVlkakVleU0wcWNhTGNkQ0tTMGRfcVJMckMzT3pKMXd5bG5OZkp1bzhoR2x4NG1LVVZDVExsb2NOcTN3X2s3Y09Ha0Z2blNyaExNNnprTmJCTUtCTWw4eVl1bk5fbVpqS3lMLWQ2QTBmanVOWEJ2Zk13TlYxXy1RUlHSAbYBQVVfeXFMUDNvc01LMmZwU1pkOWRFekJnMEJkZjNub210anQ3dEVRUG0yRDNoc1RSbjB6bkc2MXNldjFUbmg3NDdIbTJ4MzZXRTRaSHdyZnVzYkhBMFo3cXdtc3BZMmYyR0Y1WnRUQ0EyT0NVMkFpMFVfNXpuZ1JBQ29mUkMtNFdlcmljZ3ZDc0R2MGJRQ281ZFZmMEhsQ2hvVkdXRF9IdEQ1anNwUTJRVk1ILWVSSjMtZldYa2c?oc=5",
+   "date": "2026-12-19T12:00:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "57c23b6c02da",
    "title": "Keiko Fujimori promulga ley que pone fin al Reinfo: norma fue oficializada y establece plazo de adecuación hasta 2027",
    "excerpt": "La presidenta de la República, Keiko Fujimori, promulgará la autógrafa de la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE) en la sede de Palacio de Gobierno. La…",
@@ -464,17 +475,6 @@
    "excerpt": "",
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEx0ZmNVaU9UVGdKWEpkUG5VdTJUM3NJNlY5SV9iUkZWMEZkYVJZVTV4WTNGRnBuTUQzeGg2ellPZHU5VTRraVlBMXhxMURlY1hKZi1CTnhlNTkwNXhmZnZ3WG9UbEFUUUlENXZ2N0xlSW1tRDNBUTRLNFB4bnJXMVY1YXowNzU2M2lTaXVla0dvQ2VCQTBvYjVRd2tSU09VV3RwRWl2Um9leXNYNkk1aXJlNElCTnowVktr?oc=5",
-   "date": "2026-12-19T00:53:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f5da534923ee",
-   "title": "Presidenta Keiko Fujimori inaugura nueva filial de la Universidad Nacional Federico Villarreal",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2RvaDZOUVI4bkd0NTFEcDRXdWZSbkZ0ckNrLWRsZGdmem8tc1g3d2ZSR0JWZnN1ZERYV0NsR0l6ejdjaGxwM1ota2E1eC1WSnBFZGNiU3ZyakpQbFFsVEtadFZBOHkxVFdHNS01SWJiT19lU2psQjBrUlRvOVVtSGtxWERjRFRpRU5pYlBTVFFabjMzYjFWanVDaVJlazg0V1h4Rm9LdnBqVm5OdnZmOHBSMG5LTzJIWEE?oc=5",
    "date": "2026-12-19T00:53:00+00:00",
    "state": "posando",
    "place": null,
@@ -773,6 +773,17 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEd2aEpMSUdibWhodng0aWtNV25sa01hTGdBWjRhelAwNGNtMVhSRlhpNVVZZFMzU21mN2pPamYyU0VjTkdLVE5ySEtXUFVIWnVwWjVvSTdqb2cwS2J4SWxJYjdWbGdOdEkyRFVSM1NHSDVMTmxTX2IyNXFuUXhna0pRUlJockNYWm80VmdfcTlxMzRqelFhOWZERURpTlFPWUxqN0VDdXV3OE9MTU80SF93?oc=5",
    "date": "2026-12-18T18:09:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f5da534923ee",
+   "title": "Presidenta Keiko Fujimori inaugura nueva filial de la Universidad Nacional Federico Villarreal",
+   "excerpt": "",
+   "source": "Radio Nacional",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcFpSRVI1aU9xWkxURGpZaVlIVFpubFlVY3ZqT2hBdnY1eHVvdkVLU25ERFRVRElxSkpMeml4Rm1ZVUNCTjlkamFqa0liS08wRnZlaVNJU3EtcmZYeC1CdFJseVFxV0tNT1lGTWs5NkhXbXpQeGJIY29fYXo3QVJHbWU5TmFfdm9jVHhJYWQyWXMyc3BoRVltNERHTmxtc1V0VG9PV3hKTWJCTk9xbEwtRUlRTFZ1M3ROdmVHQU5RTUhNY2RyRTE3eTI0SVJpMU80WWtjcnB1TUg?oc=5",
+   "date": "2026-12-18T18:07:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1104,17 +1115,6 @@
    "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc21QUTlQZXp2V1BPbXNJYVNwbjc4YzlNV25HY1k0eXBUb1UydlcyMkpIVzVKSjNKRWo1WTl4bUpNNmFyN1BqWFBhenlJeWIxc1U0MkdJRUhkODBSYXE5LTVkeHJ1TTM1bkdBMEtaUWFzcER4NTNCaDNNYk9pdHE4SWlYOG9PR3ZpenNhTFVlbTJXNElsYWJFSUtDa0RmQdIBowFBVV95cUxPekpIRzZzTjBsRGxTMHRVTFJlRGRwakRtbHpxd2tMaTZXRUNkbjg4RGs2Q3Fwa0pna2JWVF8wQ2ZoWk8yN1hoRWJmZ0Y1Q2diU0t3NzNSWUNKWWhQcHBTRTV4OGFzNDRKR3hSV2tKdzFSZ3JmV3ZaMGFnT3VWcHlaYVIzcXlGZTdWd082RWxUbjBPaHZyYzVNTHg1X0R4TGVFS3RB?oc=5",
    "date": "2026-12-17T23:58:13+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "52cdcb843155",
-   "title": "Ministra de Desarrollo e Inclusión Social renuncia: ¿Quiénes están en el bolo para sucederla?",
-   "excerpt": "La ministra de Desarrollo e Inclusión Social, Maritza Canales, presentó su carta de renuncia al cargo ante la presidenta Keiko Fujimori.",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/ministra-de-desarrollo-e-inclusion-social-renuncia-quienes-estan-en-el-bolo-para-sucederla-keiko-fujimori-noticia/",
-   "date": "2026-12-17T23:33:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
