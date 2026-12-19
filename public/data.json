@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T04:40:41.316778+00:00",
+ "generated_at": "2026-12-19T05:02:37.667321+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -442,25 +442,9 @@
     "lng": -70.133,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-12-11T11:05:00-05:00",
-   "end": "2026-12-11T12:22:00-05:00",
-   "minutes": 77,
-   "subject": "Asiste a la ceremonia de clausura del Año Académico 2026 de la Escuela de Oficiales de la Fuerza Aérea del Perú (FAP), en la cual egresan 91 cadetes con el grado de alféreces, integrantes de la promoción “Capitán FAP César Carbajal Valdivia”.",
-   "lugar": "Base Aérea Las Palmas, Santiago de Surco",
-   "state": "posando",
-   "place": {
-    "name": "Base Aérea Las Palmas",
-    "full": "Base Aérea Las Palmas, Santiago de Surco",
-    "city": null,
-    "lat": -12.16056,
-    "lng": -77.00256,
-    "abroad": false
-   }
   }
  ],
- "agenda_minutes_7d": 892,
+ "agenda_minutes_7d": 815,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -761,6 +745,17 @@
    "next": null
   },
   {
+   "id": "f5da534923ee",
+   "title": "Presidenta Keiko Fujimori inaugura nueva filial de la Universidad Nacional Federico Villarreal",
+   "excerpt": "",
+   "source": "Radio Nacional",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcFpSRVI1aU9xWkxURGpZaVlIVFpubFlVY3ZqT2hBdnY1eHVvdkVLU25ERFRVRElxSkpMeml4Rm1ZVUNCTjlkamFqa0liS08wRnZlaVNJU3EtcmZYeC1CdFJseVFxV0tNT1lGTWs5NkhXbXpQeGJIY29fYXo3QVJHbWU5TmFfdm9jVHhJYWQyWXMyc3BoRVltNERHTmxtc1V0VG9PV3hKTWJCTk9xbEwtRUlRTFZ1M3ROdmVHQU5RTUhNY2RyRTE3eTI0SVJpMU80WWtjcnB1TUg?oc=5",
+   "date": "2026-12-18T18:07:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "f4cdf3ebc585",
    "title": "Keiko Fujimori promete acabar con las organizaciones criminales en el Perú: “Así como derrotamos el terrorismo”",
    "excerpt": "",
@@ -795,17 +790,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWHBPaUZ2bHFxSURyaTVua1pjbk15R1BsclhhX3lfbWVyU3hFSDNUc1h1Z3R5RHV6WFFGenNIUGh0SVdtUzF4Um94U19VdXBLZVRoTUxGQm5UWG5mekxaX1ZKTUh2NGQyLW9rdWc2ZEVfaFVKaE42TW1FZlpneGNNR25MN2ZtTVRUUjZ4aTRvVl9iUjZHaXFYelBRdzdKQ1h2WXhvZGtfU21LRG5RdGl2QWNZNldFazRzaVpmNl9hNTZaZzNwMHliTE13MUFXS2F3cU95WE1YbGJ6MmVCS1JJeGx5aFhPbUpCXzhnT0dTekVydVZqM1E?oc=5",
    "date": "2026-12-18T17:16:19+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f5da534923ee",
-   "title": "Presidenta Keiko Fujimori inaugura nueva filial de la Universidad Nacional Federico Villarreal",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2RvaDZOUVI4bkd0NTFEcDRXdWZSbkZ0ckNrLWRsZGdmem8tc1g3d2ZSR0JWZnN1ZERYV0NsR0l6ejdjaGxwM1ota2E1eC1WSnBFZGNiU3ZyakpQbFFsVEtadFZBOHkxVFdHNS01SWJiT19lU2psQjBrUlRvOVVtSGtxWERjRFRpRU5pYlBTVFFabjMzYjFWanVDaVJlazg0V1h4Rm9LdnBqVm5OdnZmOHBSMG5LTzJIWEE?oc=5",
-   "date": "2026-12-18T17:00:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
