@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:34:01.947796+00:00",
+ "generated_at": "2026-12-19T07:55:44.377957+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -470,6 +470,17 @@
    "next": null
   },
   {
+   "id": "f5da534923ee",
+   "title": "Presidenta Keiko Fujimori inaugura nueva filial de la Universidad Nacional Federico Villarreal",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2RvaDZOUVI4bkd0NTFEcDRXdWZSbkZ0ckNrLWRsZGdmem8tc1g3d2ZSR0JWZnN1ZERYV0NsR0l6ejdjaGxwM1ota2E1eC1WSnBFZGNiU3ZyakpQbFFsVEtadFZBOHkxVFdHNS01SWJiT19lU2psQjBrUlRvOVVtSGtxWERjRFRpRU5pYlBTVFFabjMzYjFWanVDaVJlazg0V1h4Rm9LdnBqVm5OdnZmOHBSMG5LTzJIWEE?oc=5",
+   "date": "2026-12-19T00:53:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6d498f446907",
    "title": "Gobierno de Fujimori autoriza a Espá un viaje de cuatro días a EE.UU. para visitar la fábrica de los aviones de combate F-16",
    "excerpt": "El canciller Carlos Espá viajará a EE.UU. del 17 al 20 de diciembre para visitar la fábrica de Lockheed Martin, donde se producen los F-16 adquiridos por Perú.",
@@ -509,17 +520,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanduYjRTN2lEWFFPT29Cc1c0YkE1a3VGeVVkeVFzdENnU005VDlrV29TeV9QWk9NSDNrNGR5NXYwQ1lkNjlWOXBnUW1TMXJLaEFoeWF0QldlUjZUSjFzV0F5eWJtbk9jc2o4ZnFoOWpEdWZNUXMzOWE3Y2VjdFpHNEs1NFlmam1CcmdMVkdLaS1LZkZiVWpRcmttRkpqX2hwdk5jVzZuWVFMb3B6Nk9TMnVWUzE5cHlVSVhsSGt4TFc0SHdwZXc?oc=5",
    "date": "2026-12-18T23:05:59+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "941a0c868ddb",
-   "title": "Presidenta Keiko Fujimori afirma que el Perú saldrá adelante frente al fenómeno El Niño",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPamlTTGJ1aVNBVWx6UWZiZ01OZ3d2TFhibkpBSlM1c3JLbHdHbWFHVS1VQ3hoTVEtLV9yUjZGMWw3cUVabmpVd21adWpWQUE1anNDOXVWUkgyY2ZDNFhpU19Vc0NnTDRacUpwVDJETC10LVo4TVFYYTcxNDZsbUdkRDlpSTNpN3ZPVHFiX1hJWklfVUd1QWRzc0FKeUlkRURGVVBDY1p1dC1tNWdDeFllQklscm1aMzhCd3FR?oc=5",
-   "date": "2026-12-18T22:49:59+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -591,6 +591,17 @@
    "next": null
   },
   {
+   "id": "941a0c868ddb",
+   "title": "Presidenta Keiko Fujimori afirma que el Perú saldrá adelante frente al fenómeno El Niño",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEpDYTN0ZWVtZkd6dTdoZHZZV3RKQ2h6cXNXcGQ1S2doMEg0eUtBT1ZpOWF3WnVrM21iUThfTTRqc3Q3TW9TNXYzN1NyNVp2NWxSSnRKbHlOMGFzeGdzUE9wYlRDOUdUcXZCNDJ2d1BsRV9uaThWOEpMYzhWSE5qRWUwYlg4NHFmRUVQM2U3V2x5cGl1VEJVUWY3c2x6NVRaM3RqNUdUUDM2ZXJ3cjJ4eENBODlMbUhieERwSVRRbUo?oc=5",
+   "date": "2026-12-18T21:52:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "4d36ee1dfcfb",
    "title": "Keiko Fujimori anuncia modernización de universidades públicas: ¿qué cambios plantea?",
    "excerpt": "",
@@ -652,6 +663,17 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/acuerdos-entre-peru-y-corea-del-sur-corea-colaborara-con-el-peru-para-fortalecer-la-respuesta-frente-al-fenomeno-de-el-nino-todos-los-acuerdos-alcanzados-y-su-impacto-keiko-fujimori-lee-jae-myung-visita-el-peru-noticia/",
    "date": "2026-12-18T20:16:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "a72dfed60e7f",
+   "title": "Presidenta Keiko Fujimori promulga la Ley MAPE para impulsar la formalización de la minería artesanal",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVXJqNm41akJSSEpyR2tPc3JMMF9LcDBBR3B6Qnc4YzRPaHl5bXpqQ3VKeHI4ekRPS1Q2TFV0OTg1ZUF0RHdIQkpWQ2VoSDZyODFYczV0U3ItdXpNOUl5OGRRV0NrNG1hd3oyUVdGQ2JvZklyY0xTTjNRa2FCWTVPUGFHSWNzTXpwaTY3dWRKLXMyam9QbS1YTTZhRlNpMVZDNkFrYWNJb1otdkJlemtocmNXMjlUUExHR1BPN2JRMmZyMW5Ga0JPUnFmMVI?oc=5",
+   "date": "2026-12-18T19:54:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -740,17 +762,6 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEd2aEpMSUdibWhodng0aWtNV25sa01hTGdBWjRhelAwNGNtMVhSRlhpNVVZZFMzU21mN2pPamYyU0VjTkdLVE5ySEtXUFVIWnVwWjVvSTdqb2cwS2J4SWxJYjdWbGdOdEkyRFVSM1NHSDVMTmxTX2IyNXFuUXhna0pRUlJockNYWm80VmdfcTlxMzRqelFhOWZERURpTlFPWUxqN0VDdXV3OE9MTU80SF93?oc=5",
    "date": "2026-12-18T18:09:45+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f5da534923ee",
-   "title": "Presidenta Keiko Fujimori inaugura nueva filial de la Universidad Nacional Federico Villarreal",
-   "excerpt": "",
-   "source": "Radio Nacional",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcFpSRVI1aU9xWkxURGpZaVlIVFpubFlVY3ZqT2hBdnY1eHVvdkVLU25ERFRVRElxSkpMeml4Rm1ZVUNCTjlkamFqa0liS08wRnZlaVNJU3EtcmZYeC1CdFJseVFxV0tNT1lGTWs5NkhXbXpQeGJIY29fYXo3QVJHbWU5TmFfdm9jVHhJYWQyWXMyc3BoRVltNERHTmxtc1V0VG9PV3hKTWJCTk9xbEwtRUlRTFZ1M3ROdmVHQU5RTUhNY2RyRTE3eTI0SVJpMU80WWtjcnB1TUg?oc=5",
-   "date": "2026-12-18T18:07:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1104,17 +1115,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWnp3LTFmMjUtc2dGaEMtdTZXa1JHMDNCcHlvTER4bVpZVjV2cHNQUFRDVk9LY0JId2ZnN1FaOEVxMThjRWxNU0NnU294OGJMaXJfNWZvM2pXRlBJaEx0bkRicXZYNlk2SHdsbFZFVTJPNXlPM25zQVVDNDhreTFyb3UwcVppbWV3U21leXUwajZkSlhBeHZOQlBabUhKdVAzblFmbExLcXNoY2F5alctcnFlOWlkdjMyWUxhX2w0VVAxcmZ2Q0swWmJuRE9CcTBiZFHSAeYBQVVfeXFMTXNQVlhkc0FLblhNUDYwZkNBUDllWm9laDBrTmdlaDlkZS1GVlh6RkoxaW9KTjFLejRhLTY2d3M4eTVwWnZoRVdvc0xWc3B2c1RWc3ZyQnh1Ty1MMDc0VGJwb1BJa2s3bWt0ckJESjJfc3A0X3FMWkJWUEhzcXI3OFJ4b0VmRjIyRS0zZmRzLUVxQ2lmMW4tdHlla1N3cUFQeDRwYmpfMVVpcm0taGFOemFhdmhqOE55MWIxS3JlM09XRWJMR3pVaWhkM2lJQWZ4LUNQallHbHlKM013SW43enpuR1JzU0E?oc=5",
    "date": "2026-12-17T23:18:06+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "cf408b6271d1",
-   "title": "Presidenta Fujimori reafirma voluntad de fortalecer la asociación estratégica con Corea",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTzYtcTVoNllEM25PYS03SFRNZ2JCYnVyTzNDODZUdXFvX2lZVnJLRTBCTzJMbnlzOVZlMXJxRktZdnM1ZDZnSEpYakhZTzVyWTJxMjNXWVJkZm92eFQtQ1EycWtLT01vUXNMM05kNy1ab0tlcVRsVW5oNlNBSFUxdzJRZXVwRTIwMjJZVEEwRXVGT1luc2tuX2NvU2RPaS0xTXNFYzVpUkp3TVdRWmJyZERMUDhpVldmZVFCbGdsVnM?oc=5",
-   "date": "2026-12-17T23:10:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
