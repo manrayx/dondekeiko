@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:38:36.162538+00:00",
+ "generated_at": "2026-12-19T22:43:33.682393+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Juliaca",
-   "lat": -15.5,
-   "lng": -70.133,
+   "name": "Huancavelica",
+   "lat": -12.787,
+   "lng": -74.976,
    "abroad": false,
-   "city": "Juliaca"
+   "city": "Huancavelica"
   },
   "source": "La República",
-  "date": "2026-12-18T17:14:05+00:00"
+  "date": "2026-12-19T22:40:06+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -447,6 +447,23 @@
  "agenda_minutes_7d": 815,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "b81b4807a865",
+   "title": "Gobierno de Keiko Fujimori prioriza visita a planta de Backus pese a la emergencia en Huancavelica",
+   "excerpt": "Mientras Huancavelica registra 21 fallecidos y 13 desaparecidos, Palacio priorizó la visita a una planta de Backus en Ate para resaltar un nuevo sistema de enlatado. En el Congreso, senadores…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/19/gobierno-de-keiko-fujimori-prioriza-visita-a-planta-de-backus-pese-a-la-emergencia-en-huancavelica-hnews-1080815",
+   "date": "2026-12-19T22:40:06+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
   {
    "id": "9cf5c2930520",
    "title": "Keiko Fujimori anuncia cambios para universidades públicas",
@@ -1104,17 +1121,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYXlodk94MmpvVGIteHVHZW1SN0FaME43cU0zZl9jWEptZ1BKcE41T0MtUDFDQ1A4cUotSnVDZnNhWFZycnhaakIzakpWQnlaMFFvcnVXMEZtNW4teDhFeE40UXFsZUFOblRsQlJ4T1pnLXRSV0NaZlJqUFVCR0tGWU50UGplU3VCbG5kYzVydGk4Vmkwa1VsVmp3UV9WUElncS00N3JvTm1LN0l0aE9aZHlHX2NUZ2tWRWtZQlB5Yw?oc=5",
    "date": "2026-12-18T01:43:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6e079a4464cd",
-   "title": "Solo un 31.6 % de peruanos aprueba gestión de la presidenta Keiko Fujimori, según CPI -",
-   "excerpt": "",
-   "source": "Perú Informa",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazV1ZmF2TDBOSTVuRzhZd2wzSEhjN1BhMDMxeFRlOVBadG1ZOE9ITk9lTjM4RERLRGhZMWJUb1BBUHhkTlEycmRXZHJRSnNFTnIxV2pBVnpzX29FMzZzbnhVWEtqMEFhYWE2SkE2d05ROG9iN0tRQy1NcTdXVzF4anFOdVJTZ2xkYVhpVlpERlRPNnFKazFwTDlYUGFQQ2FqdnRqdlRHajJfdFpUNkdBMA?oc=5",
-   "date": "2026-12-18T01:11:47+00:00",
    "state": "posando",
    "place": null,
    "next": null
