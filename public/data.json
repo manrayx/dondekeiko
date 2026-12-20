@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:08:26.836900+00:00",
+ "generated_at": "2026-12-20T13:35:14.889096+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,12 +107,12 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 1,
+  "transmitiendo": 0,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 3,
-  "posando": 56
+  "posando": 57
  },
  "total_7d": 60,
  "silence": {
@@ -431,6 +431,17 @@
  "agenda_minutes_7d": 728,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "9b981ff84b5b",
+   "title": "Gobierno de Keiko Fujimori no gastó mil millones de soles para el fenómeno El Niño",
+   "excerpt": "SIN INVERSIÓN. Diez ministerios recibieron S/2.310 millones para enfrentar el fenómeno El Niño, pero solo han comprometido S/1.808 millones. Midagri concentra el mayor monto pendiente, con S/579,9 millones, mientras que…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/20/gobierno-de-keiko-fujimori-no-gasto-mil-millones-de-soles-para-el-fenomeno-el-nino-hnews-1507380",
+   "date": "2026-12-20T13:33:55+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "3275a176af6b",
    "title": "El socio de Fernando Cerimedo, Brad Parscale, hizo visitas secretas al Perú",
@@ -1096,17 +1107,6 @@
     "abroad": false,
     "city": "Huancavelica"
    },
-   "next": null
-  },
-  {
-   "id": "67c9abcc857c",
-   "title": "EN VIVO | Encuesta CPI: ¿Cómo evalúan los peruanos la gestión de Keiko Fujimori y el Congreso?",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZHNSTThPOU5ZNGhxM2dJX2VodWhleTR0Wl9MbnAybm14eTdYRFNBWm44b2JWQnV0RnJOWmFYS2NpUFdWVEFYM1Y0V1NUMWF2RnJLaU5scXM5Y1NGUUYtNGhVam83R1FHQnZpMHh6ZUFOSUlYc253MUZQTHBJMllrajVVWkV4dUlZY2o5NEVPOUk3UVoyMHN2OERMUDBSdkNyOUZwUmV2UkFZYk1GY01xd0drUmtsdnJmbGVoay12VmRGUDRyOHBJ?oc=5",
-   "date": "2026-12-18T06:51:33+00:00",
-   "state": "transmitiendo",
-   "place": null,
    "next": null
   }
  ],
