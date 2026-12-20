@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:43:33.682393+00:00",
+ "generated_at": "2026-12-20T00:10:35.925779+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -448,6 +448,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "6d498f446907",
+   "title": "Gobierno de Fujimori autoriza a Espá un viaje de cuatro días a EE.UU. para visitar la fábrica de los aviones de combate F-16",
+   "excerpt": "El canciller Carlos Espá viajará a EE.UU. del 17 al 20 de diciembre para visitar la fábrica de Lockheed Martin, donde se producen los F-16 adquiridos por Perú.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/18/gobierno-de-fujimori-autoriza-a-espa-un-viaje-de-cuatro-dias-a-eeuu-para-visitar-la-fabrica-de-los-aviones-de-combate-f16-hnews-1099890",
+   "date": "2026-12-20T00:01:09+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "3cac69d04e35",
+   "title": "Ernesto Zunini cuestiona la designación de Martha Moyano: \"Este gobierno prioriza las lealtades políticas sobre la capacidad técnica”",
+   "excerpt": "Tras la segunda baja en el gabinete de Keiko Fujimori en menos de cinco meses, el diputado de Juntos por el Perú exige a la nueva titular del Midis agilizar…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/18/ernesto-zunini-cuestiona-designacion-de-martha-moyano-este-gobierno-prioriza-las-lealtades-politicas-sobre-la-capacidad-tecnica-hnews-180900",
+   "date": "2026-12-19T23:59:59+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "b81b4807a865",
    "title": "Gobierno de Keiko Fujimori prioriza visita a planta de Backus pese a la emergencia en Huancavelica",
    "excerpt": "Mientras Huancavelica registra 21 fallecidos y 13 desaparecidos, Palacio priorizó la visita a una planta de Backus en Ate para resaltar un nuevo sistema de enlatado. En el Congreso, senadores…",
@@ -504,17 +526,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEx0ZmNVaU9UVGdKWEpkUG5VdTJUM3NJNlY5SV9iUkZWMEZkYVJZVTV4WTNGRnBuTUQzeGg2ellPZHU5VTRraVlBMXhxMURlY1hKZi1CTnhlNTkwNXhmZnZ3WG9UbEFUUUlENXZ2N0xlSW1tRDNBUTRLNFB4bnJXMVY1YXowNzU2M2lTaXVla0dvQ2VCQTBvYjVRd2tSU09VV3RwRWl2Um9leXNYNkk1aXJlNElCTnowVktr?oc=5",
    "date": "2026-12-19T00:53:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6d498f446907",
-   "title": "Gobierno de Fujimori autoriza a Espá un viaje de cuatro días a EE.UU. para visitar la fábrica de los aviones de combate F-16",
-   "excerpt": "El canciller Carlos Espá viajará a EE.UU. del 17 al 20 de diciembre para visitar la fábrica de Lockheed Martin, donde se producen los F-16 adquiridos por Perú.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/18/gobierno-de-fujimori-autoriza-a-espa-un-viaje-de-cuatro-dias-a-eeuu-para-visitar-la-fabrica-de-los-aviones-de-combate-f16-hnews-1099890",
-   "date": "2026-12-19T00:31:42+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -973,17 +984,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkx2Tk9ubFF5c2FKRE5yaDNVRHNldjNzSVVlOVhjZGFjNDlJQ0Nrd3JpbmdMYU1Yb1pZS09FRHVnR3hPY1V3cThoRlByRG9LSGtEU0dncDZhQWRZcDY0Zlhpam10bWZxRlVqSWhZNTNndXZYWEdydlB3aDl0X2R1Zk0zVzF3YkNn?oc=5",
    "date": "2026-12-18T14:32:38+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3cac69d04e35",
-   "title": "Ernesto Zunini cuestiona la designación de Martha Moyano: \"Este gobierno prioriza las lealtades políticas sobre la capacidad técnica”",
-   "excerpt": "Tras la segunda baja en el gabinete de Keiko Fujimori en menos de cinco meses, el diputado de Juntos por el Perú exige a la nueva titular del Midis agilizar…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/18/ernesto-zunini-cuestiona-designacion-de-martha-moyano-este-gobierno-prioriza-las-lealtades-politicas-sobre-la-capacidad-tecnica-hnews-180900",
-   "date": "2026-12-18T14:23:30+00:00",
-   "state": "triste",
    "place": null,
    "next": null
   },
