@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:19:09.715751+00:00",
+ "generated_at": "2026-12-20T18:02:50.199703+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,11 +107,11 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 1,
+  "transmitiendo": 0,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
+  "triste": 3,
   "posando": 57
  },
  "total_7d": 60,
@@ -432,6 +432,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "372c0b6a2b7b",
+   "title": "Keiko Fujimori tras firma de contrato en Chavimochic: “Hemos tenido que esperar 10 años de paralización, 10 años de excusas”",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNS2dIeHlwRkMtLUhfTGdKcE93Nk9KVWdZR00tNjF5Q3JGOWhaWnk5b2FpSnh1MUhYNXpPVmlZOWZweDBnbUExZk5TRXZqa1hfb1RRUC04bHQyT09JTl9nbkVYenhoNFktR3h2UTQwSGFjZlMyM3l5MGY3RF9NQk52c1NPODdLOE5UcUhUcUltcGpIaHJicmVra3hpX2NYaWthRkFTc0NyMW5Nbm92bkdweVczQm5ycFBUcXE0Y0dmZkJNbGhPQnhZZmFjMjBtaGhLVGlnVE9FdmJ4UEpBUTR3eGpEbjVObUZ1ZEpRVTVNLTZTZ0tKb0ZDT3Ryd2x4RFloQVlBcG5WSElPQTBNT2c4MXMwc2JIeHJ5Unc?oc=5",
+   "date": "2026-12-20T16:55:36+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "9b981ff84b5b",
    "title": "Gobierno de Keiko Fujimori no gastó mil millones de soles para el fenómeno El Niño",
    "excerpt": "SIN INVERSIÓN. Diez ministerios recibieron S/2.310 millones para enfrentar el fenómeno El Niño, pero solo han comprometido S/1.808 millones. Midagri concentra el mayor monto pendiente, con S/579,9 millones, mientras que…",
@@ -533,6 +544,17 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXUtbjZSVlI5a0NtMng4NUpBRVFKWjdraXprSy1OblJrMVlkakVleU0wcWNhTGNkQ0tTMGRfcVJMckMzT3pKMXd5bG5OZkp1bzhoR2x4NG1LVVZDVExsb2NOcTN3X2s3Y09Ha0Z2blNyaExNNnprTmJCTUtCTWw4eVl1bk5fbVpqS3lMLWQ2QTBmanVOWEJ2Zk13TlYxXy1RUlHSAbYBQVVfeXFMUDNvc01LMmZwU1pkOWRFekJnMEJkZjNub210anQ3dEVRUG0yRDNoc1RSbjB6bkc2MXNldjFUbmg3NDdIbTJ4MzZXRTRaSHdyZnVzYkhBMFo3cXdtc3BZMmYyR0Y1WnRUQ0EyT0NVMkFpMFVfNXpuZ1JBQ29mUkMtNFdlcmljZ3ZDc0R2MGJRQ281ZFZmMEhsQ2hvVkdXRF9IdEQ1anNwUTJRVk1ILWVSSjMtZldYa2c?oc=5",
    "date": "2026-12-19T12:00:00+00:00",
    "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "9c48e3068ad8",
+   "title": "🔴🔵 Keiko Fujimori promulga la autógrafa de la Ley MAPE y cuestiona al Reinfo",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSVRhaUlxZWw1LXYzSUhLMlBiQlktUEJGMnoxSS05akpDUmpvQ1Jxb2RUdWZOQVExVXprdFZlWldhbC1PV3FVVXEwTkdtZHBXTU9OcW5nN1FPNlhEOFI2cF9iVUMwcjk4d2ljbUI0UEVpcFM3N1dxVWtTU29nQnYxTXZSMHFuWXNWWmxPOTloUlk5MmhHNFJBSlFlVzJ4c2VDLWlVbkVmRTVPZ1JoWURsYllB?oc=5",
+   "date": "2026-12-19T06:08:31+00:00",
+   "state": "triste",
    "place": null,
    "next": null
   },
@@ -1078,28 +1100,6 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVGJzQWlUV2E4c3UyQUFsNmoxa2RTcWdEbkJsUjVzS280cjA1S241cTR1Vmh1NXp4ODdhLXZCTXptcFBQTW5aNXJ6SjhzeTZQb0hSZElHY0VXX0hNLUdpQzc2NzdtT1V6UUhQaUVzbWlGWFpEVkFDdjFkdHlJdjI0SC1fVVp4ZkdHVy1JbHozY2x4VW1aWjJ2Zg?oc=5",
    "date": "2026-12-18T11:44:10+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2b496a47e5d3",
-   "title": "Martha Moyano jura como nueva ministra de Desarrollo e Inclusión Social",
-   "excerpt": "La presidenta Keiko Fujimori nombró a Moyano como la titular del Midis en reemplazo de Maritza Canales, quien renunció al cargo en horas de la tarde.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/17/martha-moyano-jura-como-nueva-ministra-de-desarrollo-e-inclusion-social-hnews-940950",
-   "date": "2026-12-18T10:55:45+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "67c9abcc857c",
-   "title": "EN VIVO | Encuesta CPI: ¿Cómo evalúan los peruanos la gestión de Keiko Fujimori y el Congreso?",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZHNSTThPOU5ZNGhxM2dJX2VodWhleTR0Wl9MbnAybm14eTdYRFNBWm44b2JWQnV0RnJOWmFYS2NpUFdWVEFYM1Y0V1NUMWF2RnJLaU5scXM5Y1NGUUYtNGhVam83R1FHQnZpMHh6ZUFOSUlYc253MUZQTHBJMllrajVVWkV4dUlZY2o5NEVPOUk3UVoyMHN2OERMUDBSdkNyOUZwUmV2UkFZYk1GY01xd0drUmtsdnJmbGVoay12VmRGUDRyOHBJ?oc=5",
-   "date": "2026-12-18T06:51:33+00:00",
-   "state": "transmitiendo",
    "place": null,
    "next": null
   }
