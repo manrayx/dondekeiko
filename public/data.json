@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:07:04.355275+00:00",
+ "generated_at": "2026-12-20T19:58:38.116851+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-20T12:10:00-05:00",
+   "end": "2026-12-20T12:38:00-05:00",
+   "minutes": 28,
+   "subject": "Lidera ceremonia de firma del contrato para culminar la construcción de la presa Rafael Quevedo, antes denominada Palo Redondo, obra clave para reactivar, tras una década de paralización, la tercera etapa del proyecto Chavimochic, cuya ejecución permitirá generar 150 000 empleos en el norte del país.",
+   "lugar": "Distrito de Chao, provincia de Virú, región La Libertad",
+   "state": "posando",
+   "place": {
+    "name": "Distrito de Chao",
+    "full": "Distrito de Chao, provincia de Virú, región La Libertad",
+    "city": "La Libertad",
+    "lat": -8.112,
+    "lng": -79.029,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-18T16:09:00-05:00",
    "end": "2026-12-18T16:39:00-05:00",
@@ -428,7 +444,7 @@
    }
   }
  ],
- "agenda_minutes_7d": 728,
+ "agenda_minutes_7d": 756,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -1331,6 +1347,8 @@
   "ate – vitarte, peru": [
    -12.02451,
    -76.91622
-  ]
+  ],
+  "distrito de chao, provincia de viru, region la libertad, peru": null,
+  "distrito de chao, region la libertad, peru": null
  }
 }
