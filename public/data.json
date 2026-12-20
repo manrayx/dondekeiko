@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:35:21.984676+00:00",
+ "generated_at": "2026-12-20T16:57:14.336033+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -1005,6 +1005,17 @@
    "next": null
   },
   {
+   "id": "18ec7dd8c38d",
+   "title": "Keiko Fujimori invita a nuevas autoridades a...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXhnSHNIVml6eDM0QkhZWVdQT3BLT3RwTDd1cUtVYVJOSnFkZlA5ZFpfM3A3c2JsSWxxM0RSTUlzRVVhNXdHT3pJUmNXRnNWYVZYZkhRWm10bUdOaHJWM3NobHJlYnlSZ3dDdXp5dWV3MF9YQ1JyRnFWSHZVZDB0UFplcDZadnpQZEN4OV9QYVUyb2FrcGgtUW5kOTM1OTJO0gGmAUFVX3lxTE1CcjZac1l3Z0FRUHJ3WHBJTFFFNE81WDI3VGpRX1lNdVd2a2xQbGw0dVl3WGR5QXBuTXZ3QjZnTVZLZHZ4cGNldXo5NjRRb0pTWWNDTmRhQ1Jnc2tKaVJ0cDMwaVRYNlJvZTNkalRDTlhmRUJHT0xWWW9ILXhCUzFHWkNyVXlaWDRsbUVsY3JmaUY4dmpQaTdDTUZlX1BONGxzUGxWd1E?oc=5",
+   "date": "2026-12-18T15:03:55+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "86a6c40503a2",
    "title": "Keiko Fujimori: \"Hoy nos enfrentamos a una forma de terrorismo igual de sanguinario, pero distinta. El de las organizaciones criminales y hay que nombrarlos como lo que son, terrorismo urbano\"",
    "excerpt": "",
@@ -1090,23 +1101,6 @@
    "date": "2026-12-18T10:55:45+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "8af3bfe43e55",
-   "title": "Keiko Fujimori tras deslizamientos en Huancavelica que dejó fallecidos y heridos: \"Espero visitarlos pronto\"",
-   "excerpt": "",
-   "source": "La República",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcm5qM21lRUZ2anAzSEJyTUxudUtNN1JtdC1xNEpKM1NTU0xXd1c1YjEtVnQyZG00blVsMW9XTVE5TDc3ZkNDTi1XWTNNbmpRdFhZSk10YXBDcHlwbno3ZEV3elBLbkFRcUJQcExHTnZmeEYzVTI3OWxrU0dub0hILWxjY2c4YXVVZzZ3SXRBM0paSldIQzRoVkNPaVYyTnlCcGF6YjdSU0c4V3N5cnZxWl9ncWNEbVNkaEpBc29haHlZRUg4NjlyTm5uYVJMWFB3ZDk5RnYwVHBOU01DTTdjVHdrTjBhX3FZLWhrVlpXLW9aM3Fy0gH6AUFVX3lxTE1QWl9Ydm52TEU3ME1fWjJOWFd4R1owT1k3dlRJV2hMMVZweUgtdGhNcEd5a2tHZGxEVThRRlEwZ2pIbFg3T3NfSTV5aUhvMy1ub1BPbDQzanVhMkpTeGNIQmd3X0t0MVdfaEtuMmNZbHJucldqZWxNQnRNTUVjR050ZHJka2RIRktjSUdyYjA3OXJTcDFvZ2VBdEgtd2lqcUs4cEk3YjNGZnhnd0xQZ2RnV0o1cGxjcDhacXNhak41OFRQY2sya2ZoOFp6cmJ2aFgzLTJ0dXRVZEFpMHV4aWhVQWhIU3FUWFkxZHVVQzNfdmhoc1o3ZGdtbFE?oc=5",
-   "date": "2026-12-18T10:10:58+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
    "next": null
   }
  ],
