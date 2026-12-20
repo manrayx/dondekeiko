@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:57:14.336033+00:00",
+ "generated_at": "2026-12-20T17:19:09.715751+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,11 +107,11 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 0,
+  "transmitiendo": 1,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 3,
+  "triste": 2,
   "posando": 57
  },
  "total_7d": 60,
@@ -950,17 +950,6 @@
    "next": null
   },
   {
-   "id": "385ed8f853bc",
-   "title": "Especialistas cuestionan anuncio de Keiko Fujimori sobre enseñanza del terrorismo: \"Se busca instalar una visión única\"",
-   "excerpt": "La propuesta de la mandataria de incorporar la enseñanza de la subversión y el terrorismo en los colegios genera cuestionamientos entre especialistas, quienes advierten que podría responder a intereses políticos…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/17/especialistas-cuestionan-anuncio-de-keiko-fujimori-sobre-ensenanza-del-terrorismo-se-busca-instalar-una-vision-unica-hnews-1499485",
-   "date": "2026-12-18T16:03:14+00:00",
-   "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "6c709bb9c511",
    "title": "Keiko Fujimori califica de “terrorismo urbano” a bandas criminales que extorsionan y asesinan",
    "excerpt": "",
@@ -1100,6 +1089,17 @@
    "url": "https://larepublica.pe/politica/2026/12/17/martha-moyano-jura-como-nueva-ministra-de-desarrollo-e-inclusion-social-hnews-940950",
    "date": "2026-12-18T10:55:45+00:00",
    "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "67c9abcc857c",
+   "title": "EN VIVO | Encuesta CPI: ¿Cómo evalúan los peruanos la gestión de Keiko Fujimori y el Congreso?",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZHNSTThPOU5ZNGhxM2dJX2VodWhleTR0Wl9MbnAybm14eTdYRFNBWm44b2JWQnV0RnJOWmFYS2NpUFdWVEFYM1Y0V1NUMWF2RnJLaU5scXM5Y1NGUUYtNGhVam83R1FHQnZpMHh6ZUFOSUlYc253MUZQTHBJMllrajVVWkV4dUlZY2o5NEVPOUk3UVoyMHN2OERMUDBSdkNyOUZwUmV2UkFZYk1GY01xd0drUmtsdnJmbGVoay12VmRGUDRyOHBJ?oc=5",
+   "date": "2026-12-18T06:51:33+00:00",
+   "state": "transmitiendo",
    "place": null,
    "next": null
   }
