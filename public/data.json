@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:15:18.259592+00:00",
+ "generated_at": "2026-12-20T08:09:52.170150+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -432,6 +432,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-20T08:00:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "9cf5c2930520",
    "title": "Keiko Fujimori anuncia cambios para universidades públicas",
    "excerpt": "",
@@ -532,17 +543,6 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVktyWjVPaXJJMUdVT1p4ZFNpcjJ1R2VlazF4VlpXQjFkbmgwcmpQWmJMMGtoem9vY1d5YmtQa1F1ZWQyZDVTRWp0RzhGM0Z6TDQ5Z1BWeVZLYzRxZzJWYUVlRG1MS2E2OEg5T1ZmTHQ3MTZMTloxNEYyemFzNVFlazRGTnQtVmZ0eWRMVGUyc3ZSTmpNVUlKdjBETzVoNWY1bWpZZ1dHb0ZFSDFiQzQ1QWhmc0haUzBTRUp6aWFB?oc=5",
    "date": "2026-12-18T23:45:27+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-18T23:28:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
