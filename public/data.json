@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:45:52.364718+00:00",
+ "generated_at": "2026-12-20T19:07:04.355275+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -432,6 +432,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "c17c206d4b55",
+   "title": "Presidenta Keiko Fujimori impulsa Chavimochic III para fortalecer la agroexportación y generar 150 000 empleos",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN2pZYkVrdFFlTDY3NHNmYXdCTUttX0R0ZHE5SEhtTFBSbGxNVEdyXy1oazNJT2RTSU5GWUtuS2ZOVnhIOC1PWW1RTDRYb29LeDdVQXpvVkNrWndBYWwtbmNOS05jWDd1MGR6QzlfUHZjZm50MW9Kb2txT1gyd2hOYzdCX3dsLTRVb0lCZVZWRkNSdVdGMHZiWE1ob01hSTNWSEhTQW84R0tfa1pmLWd4UmFGdXBncjVfUTQ1Zjl3TnNqU2E3czNiemxsSU1zbk9TWVhHeUFNX1dueU9DQ1p0dmM0RnNiMVE?oc=5",
+   "date": "2026-12-20T18:45:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "166160fd736c",
    "title": "La Libertad: Keiko Fujimori supervisó firma de contrato para ejecución de obras en la presa Rafael Quevedo de Chavimochic",
    "excerpt": "",
@@ -608,17 +619,6 @@
    "excerpt": "",
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLU5rQlhCbEZqYnNkdEJ0ZGVhT09Obk1BV09RbEoxUzN5N1RzWmIwSWZnbFJiS20tdEY5UjBJTi1tOWZHZzVmYmNwU1ZMWmlVWXlvVmx6aGQ3WXVOU1J2aTVaamJubDU5YzJna0I0YlJsV0VhOEc1SFlER3lqeGhJOUY1d3poVlJfZUVnaUM1Zlp2TTZieWcwZWc4T1dtbFhTcExaQTh3N3F1cW1BNEh4Nl9NWE56Uk16Y3c?oc=5",
-   "date": "2026-12-19T00:53:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f5da534923ee",
-   "title": "Presidenta Keiko Fujimori inaugura nueva filial de la Universidad Nacional Federico Villarreal",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2RvaDZOUVI4bkd0NTFEcDRXdWZSbkZ0ckNrLWRsZGdmem8tc1g3d2ZSR0JWZnN1ZERYV0NsR0l6ejdjaGxwM1ota2E1eC1WSnBFZGNiU3ZyakpQbFFsVEtadFZBOHkxVFdHNS01SWJiT19lU2psQjBrUlRvOVVtSGtxWERjRFRpRU5pYlBTVFFabjMzYjFWanVDaVJlazg0V1h4Rm9LdnBqVm5OdnZmOHBSMG5LTzJIWEE?oc=5",
    "date": "2026-12-19T00:53:00+00:00",
    "state": "posando",
    "place": null,
@@ -882,7 +882,7 @@
    "title": "Keiko Fujimori a nuevos alféreces de la PNP: el crimen organizado es “terrorismo urbano”",
    "excerpt": "La presidenta de la República, Keiko Fujimori, calificó de “terrorismo urbano” a las organizaciones criminales que operan en el país mediante extorsiones y asesinatos. En ese contexto, sostuvo que el…",
    "source": "Gestión",
-   "url": "https://gestion.pe/peru/keiko-fujimori-a-nuevos-alfereces-de-la-pnp-el-crimen-organizado-es-terrorismo-urbano-339-oficiales-se-suman-a-la-pnp-noticia/",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeVBWd3YyclcydTZuRmxnN05UNkdqMUJ2UWVKZ1VQWUhWWUNvdFM4amJzWmNsYVRvUTNNVlF2NjJ6VUtONDU5SWczekh6NlQ3QkxTZE03NHFuaFpWQzBmZWF2VVF6RHFic2pBYmdKRWt1VWpCdHhDZWhTUWRkSXhoWnV3SWcteEc3Unc0cjIyWG1LUjhLWEx6RjFFalFnQkJ1NUFRZUxCTHhaR3ItZ3hTOVV3LUlrQlhEa3l3YjZFekg5UF95blczOU92dy1Ed0NoV0FjZVpaMENVZ3lDcGo1TjE2NWQ?oc=5",
    "date": "2026-12-18T18:50:14+00:00",
    "state": "posando",
    "place": null,
@@ -917,6 +917,17 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEd2aEpMSUdibWhodng0aWtNV25sa01hTGdBWjRhelAwNGNtMVhSRlhpNVVZZFMzU21mN2pPamYyU0VjTkdLVE5ySEtXUFVIWnVwWjVvSTdqb2cwS2J4SWxJYjdWbGdOdEkyRFVSM1NHSDVMTmxTX2IyNXFuUXhna0pRUlJockNYWm80VmdfcTlxMzRqelFhOWZERURpTlFPWUxqN0VDdXV3OE9MTU80SF93?oc=5",
    "date": "2026-12-18T18:09:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f5da534923ee",
+   "title": "Presidenta Keiko Fujimori inaugura nueva filial de la Universidad Nacional Federico Villarreal",
+   "excerpt": "",
+   "source": "Radio Nacional",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcFpSRVI1aU9xWkxURGpZaVlIVFpubFlVY3ZqT2hBdnY1eHVvdkVLU25ERFRVRElxSkpMeml4Rm1ZVUNCTjlkamFqa0liS08wRnZlaVNJU3EtcmZYeC1CdFJseVFxV0tNT1lGTWs5NkhXbXpQeGJIY29fYXo3QVJHbWU5TmFfdm9jVHhJYWQyWXMyc3BoRVltNERHTmxtc1V0VG9PV3hKTWJCTk9xbEwtRUlRTFZ1M3ROdmVHQU5RTUhNY2RyRTE3eTI0SVJpMU80WWtjcnB1TUg?oc=5",
+   "date": "2026-12-18T18:07:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1088,17 +1099,6 @@
    "source": "El Montonero",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WM29XZjRmNVZuX1hnZkV0MXVOWkRpanFYeElsTng4cm5zcWJqOGdlR1ZxWU9VQmdJRDJocXRORV9OVTFtb09VZFBid3lQWkNuRHR4SVVlVlJONlpoeC1UYXRkMWFjQWU4UVViLTNrNDFPeHVDZUhqbktWWklvQQ?oc=5",
    "date": "2026-12-18T13:47:38+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a299a70245cd",
-   "title": "Presidenta Keiko Fujimori toma juramento a Martha Moyano como nueva ministra de Desarrollo e Inclusión Social de Perú",
-   "excerpt": "",
-   "source": "Panorama Ecuador",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUdZM0ZGNGZ5SUFZVVNhbWFXaDVHd3FzSXZHY2Q0ZTM5ZS1sTnk3cUtMa1g2ZXBwMlhDeGotRFZvZkRjRm5FRE9vVkxxWTBOZFUxNm04UmNBWENFaDUzemt3VmJ1VUVKa1pGYy1SSHVjeTY4VDJXeFBCU2NJMUxTSnQ5TE9uNTNGQmxiOVlrZUgzM1o0Q1B4My1qZnN4T1FTRnRUcFZDNVlDU1dDM2hR?oc=5",
-   "date": "2026-12-18T12:49:07+00:00",
    "state": "posando",
    "place": null,
    "next": null
