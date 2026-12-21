@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:11:57.218656+00:00",
+ "generated_at": "2026-12-21T18:33:42.943780+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -480,6 +480,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "4957531891e5",
+   "title": "Presidenta Keiko Fujimori participó en la ceremonia de clausura del año lectivo 2026 de la Academia Diplomática del Perú “Javier Pérez de Cuéllar\"",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSHIxTkxDaGdWazhpOFV0SUd2aDc1Xzltb09XYXVOUm5BU0xpeFl6ZUFQRDhxVlprREdVN3RVSHRrQXI1aE1CNnYyck9NLXB3OGU4SXY5eDJMVkt3UUhQQjhxR0hnLTllSEd4dGF4MU5pYWF3Z1dPX3l0dnh4ZWMtUGVremRIWW1ieEVZbWNlREN4aHByRGs1WXVXOFRscUxVQk9qVmg4VjZLSUZzNzNBalJwVnlEUElKMHVQaHJ5RkhXdEI4V0txdEl1ZmJTRXpuc2JFMzBXay1nZ3JVSWZOaDh2cHdIMkNsRWpJVjNqWmJQSFAzRU5wdi1uYzlpS1gxU1ZINHM3X0E?oc=5",
+   "date": "2026-12-21T18:14:34+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "f487b1c01906",
    "title": "Keiko Fujimori destacó la adhesión del Perú al Escudo de las Américas en la lucha contra el crimen organizado",
    "excerpt": "",
@@ -527,6 +538,17 @@
     "abroad": false,
     "city": "Huancavelica"
    },
+   "next": null
+  },
+  {
+   "id": "2fd88caf8f1e",
+   "title": "Keiko Fujimori señala que el país conecta América del Sur y Asia Pacífico en clausura diplomática 2026",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeXpKdm1tbG95c1JkME5kdXg5SHljMnBDNmh4UjZCUU1BTlE4Tk1UeE12ZHhwTUdWVnVZZ0dEYVFUSWJCNEg4RUFIU2pna2xpLUFueWJnbHg2VGkyRXl0ZUlSNzEwdjhndWtBSnFrTC12UV9McnY2M3RJeVpGNjBTMjlpUTk3TU14VkxRa2NxTjQydWVWSmdfOQ?oc=5",
+   "date": "2026-12-21T16:48:07+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -1149,28 +1171,6 @@
    "source": "RCC Media",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQzR5UkxBOENQUW15ZUJXWms0ejRTMElWOFR3V3FCT3BmeEFteWdUeHlpY0lCYUtjOGpoaVpqdlNCOEhxQXlfQmctLW0xXzlGcnlnZDZ4cXB3NkZoMlZsNmdSdHdCaTFGSnJEcVExUXNQczlBZGNENG5MTENsck1Yd3JwQ2d0Q3JianFhMVI0emZxZ9IBmgFBVV95cUxPQWcwV0ZJbEVsS296MmFsVjUtd1ZTaXg0bmVCRGFWclFLcW9YZnhILVVsQlp5R3hGM3pONm8xZW5HZTk0bmViTFhjS29vOGJoaHpoTHNxbktsMWlSLWxJS0xmeDBOMDZjQXNWN2Z2S3VURDNBUWFpVW1zYUJqQklzako5OWl3ajVlUkQ1d29WSzY3MUs1SHNESEl3?oc=5",
    "date": "2026-12-18T19:50:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "5293d114932d",
-   "title": "Keiko Fujimori promulga hoy autógrafa de la nueva Ley MAPE que pone fin al Reinfo este año",
-   "excerpt": "La presidenta de la República, Keiko Fujimori, promulgará la autógrafa de la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE) en la sede de Palacio de Gobierno. La…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-promulga-autografa-de-la-nueva-ley-mape-que-pone-fin-al-reinfo-este-ano-ultimas-noticia/",
-   "date": "2026-12-18T19:42:57+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c9159dad090d",
-   "title": "Keiko Fujimori dice que Perú enfrenta ‘nueva versión del terrorismo’ en embate de criminalidad",
-   "excerpt": "",
-   "source": "El Universo",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGpSZFA4TzA0dDhBLVVLRjhwWUdQMkZXMG4wMWRheV9YaHBDeV9UYXFlSkZ5X3l6NjQ2WHlsaWlIZUY3Z1lsUEFHRUFjb0tTbDI1RkhsNm83ZjFjSHlNMC1YWVhqd2xNcjdldDA2dm5SWnR5dzgtNUJXR1lSS1ZJaldpRGRIYWctS1ZWUGJHaks0Zm5qckF4WG5JRldVYjlvQkttMmdsMU9NUGtZcWtWQnZma1UzRzdtM2FlT01UazJ5RDRQbnFuelZvTFNuX0hlNnlPZnhDNGRsbzRqM3dESjBKRUZqSVlV0gH8AUFVX3lxTFA3aWZwS3N1M1dLRVZmNTdGRzJLdXR0enp5OGdIUDdPZmg4MDdWR3Q5YTAzbmZVbGN2S0VUakJjeTlUSDRxUksyNE9QbDZ5NnBicWROT1UtUWFzRnM5LWxQVFJQWXhMQTVMZFBfd21nQXhRdWNEUDhGZ0NwRUtiVWI3MUhrSFppWDJ5Zk01dTZKOTVpUEJwR3hJUlFLV01qTEtZaVBLZWtQMkFOZUl3dUhIWDJBRVNQRFFDczE1Mkt1QjlvWUdUV2h0d1JWTUJXUzJFc0JkcF93YjdBdDVydmFOWkVCNElCOTBXdDY5MkFRZUxEQ0Ffd3ZsS3BNSw?oc=5",
-   "date": "2026-12-18T19:35:22+00:00",
    "state": "posando",
    "place": null,
    "next": null
