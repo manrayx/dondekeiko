@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:16:52.619519+00:00",
+ "generated_at": "2026-12-21T19:38:35.819433+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -480,6 +480,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "cfd9d54a6a4b",
+   "title": "Desaprobación a Keiko Fujimori aumenta a 57% a solo cinco meses de gestión",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmdTcXkyUnNRV0JPbFd3YlppLURnc2lqM2VTVU40OGtBb0ZzNk1xR0NVQUotZUI0ekhseDNHczJISVJfRXZRbW9rSkxDTW5ORldyM1JNSTJrXzVIblE4LTdPRmNBbW5xS1VJMXZsMlZ4VXBRbE1hdVNYeEl5cEVrRTBNRHRCaWhjalJqM01EREtZY2VLNzVQdFZid3d4Q0dRWUE?oc=5",
+   "date": "2026-12-21T19:18:20+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e4a3e5269c57",
    "title": "Keiko Fujimori: cinco países serán aliados del Perú para enfrentar el fenómeno El Niño",
    "excerpt": "La presidenta de la República, Keiko Fujimori, informó que cinco países se han comprometido a brindar apoyo económico, tecnológico, humanitario y maquinaria pesada al Perú, con el objetivo de fortalecer…",
@@ -610,6 +621,17 @@
     "abroad": false,
     "city": "La Libertad"
    },
+   "next": null
+  },
+  {
+   "id": "6d05d8bbba1f",
+   "title": "Presidenta Keiko Fujimori refuerza estrategia del Comando Unificado contra el terrorismo urbano en graduación de 341 alféreces PNP",
+   "excerpt": "",
+   "source": "Tu Diario Huánuco",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRFV0UTJ2Y2Myckp1OTJ5YmZ4R09XTTBtUUdTdWdfZWt5TkFtaFg5Qkx0dlpwMFRiU0dPZXEtMEloQjBPLUJ4bFEtdkEyNnp3X3BUOVE4cjhWZWRuVEFTeGhjTjc1TlRqbWtXWjgwZE5Nc0JUdjZwMGtrUWZRUnJyWjh4WmVfamZ0aHc0a0sxM1BWX0xZZlpCVVc0anNqakRXbXRUOUZEV1RpdFAzcHVxM0ZXN2kyYXc?oc=5",
+   "date": "2026-12-21T13:27:46+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -1149,28 +1171,6 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/18/hector-flores-leon-asesor-de-la-presidenta-fujimori-no-cuenta-con-titulo-profesional-hnews-388926",
    "date": "2026-12-18T20:59:52+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f4462fd59d7c",
-   "title": "Presidenta Fujimori: Fortaleceremos la universidad pública para impulsar la ciencia y la innovación",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeHQzNEIxRzAzY0dJLUp6NU0tUTlaeVlIOURmd1hUT3c1Q2xWeXBMSG1HaTNQLU5TTS1iV3ptejJPOE9YY0hxdENkcllNX3BZZmVwUkdSWlcxZ3NaSVNfSl84bFlpQmdXaTNNOEJwY0JJcFFDWENoVzlueDdyMlNIOElJWi1TRDhLM0U5R3BsNmIwYzdhOGtiTjhqN1JJNlVZS1JzYnNfZ21FWlozM2ZOcGxWaDJKVGpGdHRrYkNiLW5MdWJISGRWY003M09FRkk?oc=5",
-   "date": "2026-12-18T20:48:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "19cee109500c",
-   "title": "Keiko Fujimori anuncia modernización de universidades públicas tras inaugurar sede de la Villarreal en el Callao",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNaEcyR3hab3dZOXFSdUVzRThiZGJ6TnBmMzZhaFZvVGpnMkJOUldNbGk1MDMtQVZ3WElyTEF3dWYtUERuc1NMNDlJRkRCVlZncms5LUQ3dnk0cTJjS3JyNS1VM3BaMm9iN2J1bHBjY01zMHlQY2J0em1qOEM2aHhOcnZWWHdIVkVpTnR3NURyVUZWSG56SnM4WnFkU0pTMkJBaDBaaGhrQjFtcFd1MUdjLVVub21YbjZnUlM1OUQ5d3BLczdXU3BJNlJ6UDAyeElYU0d3bVE3X09wTVEyZVk3VFkwS29wLVBsWkhyRDU5Y28tN3ZJOU9pb1dKdWNYeTF0NjQ4cVNBa3VDbEd1RXdOc1F6Rlk5WWZIbW9PZWJCUHplUQ?oc=5",
-   "date": "2026-12-18T20:34:18+00:00",
    "state": "posando",
    "place": null,
    "next": null
