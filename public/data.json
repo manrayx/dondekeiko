@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:38:35.819433+00:00",
+ "generated_at": "2026-12-21T20:42:48.529479+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,23 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-21T15:05:00-05:00",
+   "end": "2026-12-21T15:35:00-05:00",
+   "minutes": 30,
+   "subject": "Lidera presentación del “Batallón de la salud contra el dengue”, integrado por profesionales y técnicos de la salud y del Ejército del Perú.",
+   "lugar": "Centro de Operaciones de Emergencia Nacional (COEN), Chorrillos",
+   "state": "posando",
+   "place": {
+    "name": "Centro de Operaciones de Emergencia Nacional (COEN)",
+    "full": "Centro de Operaciones de Emergencia Nacional (COEN), Chorrillos",
+    "city": null,
+    "lat": -12.046,
+    "lng": -77.043,
+    "abroad": false,
+    "approx": true
+   }
+  },
   {
    "start": "2026-12-21T10:57:00-05:00",
    "end": "2026-12-21T11:25:00-05:00",
@@ -476,9 +493,31 @@
    }
   }
  ],
- "agenda_minutes_7d": 805,
+ "agenda_minutes_7d": 835,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "8530b2fe377c",
+   "title": "Keiko Fujimori agradece cooperación de cinco países en la prevención y respuesta frente al Fenómeno El Niño",
+   "excerpt": "La presidenta Keiko Fujimori agradeció la cooperación de diversos países en la prevención y respuesta frente al Fenómeno El Niño y dijo que ese apoyo se logró gracias a las…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/keiko-fujimori-agradece-cooperacion-de-paises-en-la-prevencion-y-respuesta-frente-al-fenomeno-el-nino-ultimas-noticia/",
+   "date": "2026-12-21T20:38:09+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "8e7ee1e04d48",
+   "title": "Dengue en Perú: Keiko Fujimori presenta batallón de salud y Ejército tras reportarse 181 mil contagios",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFdiNnVzRmd1S09CQUg3aHM1NzF1TXJOdUFJSi1EQTFrRE5MYmNDX1UyRnJMRlVQbmRGRHh6bVlYc0ljVDRUYkF4dmtLS0VRUnBXNWprb3FDUXJYUVEwUEZtdG54d3k0MEZyVmhrSTZYQXRkSUlZLUIySHhMNE9HdWx3UEpsTXc?oc=5",
+   "date": "2026-12-21T20:17:49+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "cfd9d54a6a4b",
    "title": "Desaprobación a Keiko Fujimori aumenta a 57% a solo cinco meses de gestión",
@@ -724,6 +763,17 @@
    "next": null
   },
   {
+   "id": "d0ae87920f09",
+   "title": "Datum: aprobación de Keiko Fujimori cae al 34%",
+   "excerpt": "",
+   "source": "América TV",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbTFZTkhCcjNacEVSYkpfb2FoeDNDZVQyeFlKM1lCQmd4M1FGb2loZFk4TlNqWjJPS0F6UGFxdzJMOXl1RUNHZzZacnhMelk5Z1hvQm9zRDV2bW1kMkxKeHk0ZkV1WFpxYWxuMTgtbUdlS1k1ZXJtRWF6dzFRWC1vMVNFeDhOOUtsUDJxX2ZCTEFXbGh1MjFxVU1CY251VUNWMy1xdnFOUVdkZ2RE0gGyAUFVX3lxTE5uN1Zkdm1EV2huZlpSUUVoUVZ3V3otdC1iUmMtTjBuOURSZkJHUEVndHFEQXBzV3VJNm8ybW0xdDJNSzY1V09FZnJIZDlrSHhrZXJ0WmZINU54LTVwckZfd0NBekxkNjZXVUJnQnY1OGxLZzRsY2Vrc0l0X2pGMHVDejRFaUxHb2ZvaEVpTGExVEpJUGdRS2l5U3ZtVHVGMkgwSmd5V2txSjdFWGV6WGRZMVE?oc=5",
+   "date": "2026-12-21T02:54:19+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "5ba8ae7c7c4a",
    "title": "Keiko Fujimori acelera fumigación contra el dengue en 3 mil viviendas de La Libertad: \"Ese es un trabajo en equipo\"",
    "excerpt": "",
@@ -827,8 +877,8 @@
    "id": "086d90bc9c2e",
    "title": "Keiko Fujimori defiende al Escudo de las Américas en la lucha contra la criminalidad: \"Ha logrado capturas muy importantes\"",
    "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRldkRWlyV19wc01fY3l1am91blctV3dRREVjVHZBVkJESTd3YkpwR0RNWjA5YVlMMEZ1WmU3OVRQZDBOdV9hNGdydHNrVjFla2tJN2NrVUliUWgzR3pMc3pwNkxub2U1eldqMGFQYmI5bUZrZkFyY21lYk9sTVhuY25uSHBmdzhaQTg2Qlc2YW84aGJhU2tzUVZITFgzaHNzT2NucHZNZmRGYU5mY2RWWmVFTkloTnBaWjVEb3hsQVhGX1hnM2JYSUtsQTZ1REtiYnB1NFRqR3ZhaS04emRlVy0zZUNxZ3lLeGc?oc=5",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYUI0dmVEUFBtdzlBZDgxQ3E2cjJES1FFWkdMcWhTLTFWYUZ2bXpLSC1FZGVRTjBNU3ZjQ25TS2xZUVA3dC15MkdwTUdXVVpyUFJDQ0kzSnNZMTJTeXhiSm5PU29WVWxvZFpWR2dwdGdQNTNuLWVFV09Mb3ZRTzYyQ1UwVWVlbEJWWV84VERWWHdveW9zRVUtMWpnNGppdVh4YnR4Z1hsM01iMUZfRFRmQjdsR1h4SkJKQXZ2RXFSSXgxZmllVHVyUk0zbzdjY3E1TVpzRzRLdEh4a28w?oc=5",
    "date": "2026-12-20T21:02:00+00:00",
    "state": "posando",
    "place": null,
@@ -1138,39 +1188,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdDZvTEZQZ0Z5TV9Md2dWSlZTX0FIZVl0Qy00SXlfYjBZNmtFbEdQYWpYWUV5Qm0tSE05OE52cEVSdVJMblB4Z2o4eHNLVDJxeUZBNjhUSVA1V2ZCSkR0dy1mRUdReUJNMVlwYUdvMERja18zbVBXQkVnbDU0NUNIMHRrMXFRbERzeEQxUTBWcUFoSThNR0E0cUZjeFo0WmtSUGQ4aW0tLW1PaGlQQjVPb2FvY3lBbHhzTzZQWTJ5UVI5UdIB1gFBVV95cUxOQ29VUDdUdVZmcWxUYUJlbkw1a3J4ZlR0Q0VveDZ5alNWM2FyYmx5R05hVWswVVNMWVBHTHBDa2pKdnN3dHZtMDJvMVZjUklCZmhheVJvYlhQeHRzc1FJNXhLY2hGSUVYcDFUSmRweU94MXZjUUZnZDdpb01CcW5iNks1aXpKYk11U3ZXanFSU3dYTDFoNU1aT1JVdm9vZU42cmF3amZBdUY3azg4cGU5MHk4TDh0NTVYT1o5cDMtcTlFbzNCT1UxWXc1MURmUFl0M2hNUTlR?oc=5",
    "date": "2026-12-18T21:33:41+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "825dcfbe7a9d",
-   "title": "Fin del Reinfo: Presidenta Keiko Fujimori promulga la Ley MAPE",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdDZvTEZQZ0Z5TV9Md2dWSlZTX0FIZVl0Qy00SXlfYjBZNmtFbEdQYWpYWUV5Qm0tSE05OE52cEVSdVJMblB4Z2o4eHNLVDJxeUZBNjhUSVA1V2ZCSkR0dy1mRUdReUJNMVlwYUdvMERja18zbVBXQkVnbDU0NUNIMHRrMXFRbERzeEQxUTBWcUFoSThNR0E0cUZjeFo0WmtSUGQ4aW0tLW1PaGlQQjVPb2FvY3lBbHhzTzZQWTJ5UVI5UdIB1gFBVV95cUxOQ29VUDdUdVZmcWxUYUJlbkw1a3J4ZlR0Q0VveDZ5alNWM2FyYmx5R05hVWswVVNMWVBHTHBDa2pKdnN3dHZtMDJvMVZjUklCZmhheVJvYlhQeHRzc1FJNXhLY2hGSUVYcDFUSmRweU94MXZjUUZnZDdpb01CcW5iNks1aXpKYk11U3ZXanFSU3dYTDFoNU1aT1JVdm9vZU42cmF3amZBdUY3azg4cGU5MHk4TDh0NTVYT1o5cDMtcTlFbzNCT1UxWXc1MURmUFl0M2hNUTlR?oc=5",
-   "date": "2026-12-18T21:33:41+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e8f5a2fa8525",
-   "title": "Keiko Fujimori promulga la Ley MAPE que pone fin al Reinfo este 31 de diciembre del 2026 tras cinco prórrogas",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNzhxV0FnVWlFeTFKQWZBQWRzU2ZMdDFWOTYyMHBsVV9vcDN2RjJEanFhS0FwbmE0cGtLYkNWMmRIY1d4VTg3dHNiUmxGNmx0NVowMXl3d3EtbjN5cXB5LWFNT3R1VldGNjNZemQxUFBXbDczSzVVbEpQZWxyZ3NFOEZTSERYY1ZpNzY1ZzZ0VnMtNWJKMDlGSzJoU01jbXJBaHM1Y0V3MkI0ZXUwd3d3ZjNRbEdfaGRGRGU1ZXMxdzNCUkZiSzRCR3EyMmV0R2QtSS10Wmk2SzFmdk9wcGl2V0U4bG9HZElPSlkxY0V2cw?oc=5",
-   "date": "2026-12-18T21:30:19+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "58cd8a7b948a",
-   "title": "Héctor Flores León: asesor de la presidenta Fujimori no cuenta con título profesional",
-   "excerpt": "En Palacio de Gobierno afirman que tiene “estudios en curso”, pero en la base de datos de la SUNEDU no registra ni grados ni títulos. Flores está obligado a presentar…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/18/hector-flores-leon-asesor-de-la-presidenta-fujimori-no-cuenta-con-titulo-profesional-hnews-388926",
-   "date": "2026-12-18T20:59:52+00:00",
    "state": "posando",
    "place": null,
    "next": null
