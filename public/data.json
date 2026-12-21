@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:44:22.317344+00:00",
+ "generated_at": "2026-12-21T17:06:13.532769+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "La Libertad",
-   "lat": -8.112,
-   "lng": -79.029,
+   "name": "Huancavelica",
+   "lat": -12.787,
+   "lng": -74.976,
    "abroad": false,
-   "city": "La Libertad"
+   "city": "Huancavelica"
   },
-  "source": "Gaceta Perú TV",
-  "date": "2026-12-21T15:19:10+00:00"
+  "source": "Crónica Viva",
+  "date": "2026-12-21T16:55:04+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -479,6 +479,23 @@
  "agenda_minutes_7d": 805,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "85e5cb4aa86a",
+   "title": "Por qué Keiko priorizó Backus en vez de tragedia en Huancavelica",
+   "excerpt": "",
+   "source": "Crónica Viva",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaXpGc0NPZTdYMU5kUzRTQm9kN1JwZFlweFl5TU42cWpPTmZmby1xaGpxSEVCRjdlVUFadHFLZmxtSGwya1FPdFQ4V3FuWURYdjhXemYzbmJ0NVhWLXJ1bzUzMmpxQTNEQk5yZDVoblhlV2ptU1ZrdTBNMVFfOEpiYi1TR0dGaTFhSTI3T3JuSXFEZU5lUDF1eUxmWl8?oc=5",
+   "date": "2026-12-21T16:55:04+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
   {
    "id": "dd4c59f45387",
    "title": "SENADOR DE JUNTOS POR EL PERÚ, LANZA GRAVE ACUSACIÓN CONTRA KEIKO FUJIMORI",
@@ -1144,17 +1161,6 @@
   {
    "id": "c3071d278042",
    "title": "Keiko Fujimori jura que actuó «desde la primera hora» en tragedia de Huancavelica (VIDEO)",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEd2aEpMSUdibWhodng0aWtNV25sa01hTGdBWjRhelAwNGNtMVhSRlhpNVVZZFMzU21mN2pPamYyU0VjTkdLVE5ySEtXUFVIWnVwWjVvSTdqb2cwS2J4SWxJYjdWbGdOdEkyRFVSM1NHSDVMTmxTX2IyNXFuUXhna0pRUlJockNYWm80VmdfcTlxMzRqelFhOWZERURpTlFPWUxqN0VDdXV3OE9MTU80SF93?oc=5",
-   "date": "2026-12-18T18:09:45+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "726353005260",
-   "title": "Keiko Fujimori asegura que actuó \"desde la primera hora\" en tragedia de Huancavelica, pero la desmienten (VIDEO)",
    "excerpt": "",
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEd2aEpMSUdibWhodng0aWtNV25sa01hTGdBWjRhelAwNGNtMVhSRlhpNVVZZFMzU21mN2pPamYyU0VjTkdLVE5ySEtXUFVIWnVwWjVvSTdqb2cwS2J4SWxJYjdWbGdOdEkyRFVSM1NHSDVMTmxTX2IyNXFuUXhna0pRUlJockNYWm80VmdfcTlxMzRqelFhOWZERURpTlFPWUxqN0VDdXV3OE9MTU80SF93?oc=5",
