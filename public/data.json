@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:22:20.490891+00:00",
+ "generated_at": "2026-12-21T16:44:22.317344+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Huancavelica",
-   "lat": -12.787,
-   "lng": -74.976,
+   "name": "La Libertad",
+   "lat": -8.112,
+   "lng": -79.029,
    "abroad": false,
-   "city": "Huancavelica"
+   "city": "La Libertad"
   },
-  "source": "La República",
-  "date": "2026-12-21T12:14:25+00:00"
+  "source": "Gaceta Perú TV",
+  "date": "2026-12-21T15:19:10+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-21T10:57:00-05:00",
+   "end": "2026-12-21T11:25:00-05:00",
+   "minutes": 28,
+   "subject": "Ceremonia de clausura del Año Lectivo 2026 de la Academia Diplomática del Perú “Javier Pérez de Cuéllar”, con la incorporación de 33 graduados de la 64.ª promoción “Embajadora Ana Cecilia Gervasi Díaz” al Servicio Diplomático de la República.",
+   "lugar": "Palacio de Torre Tagle, Cercado de Lima",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Torre Tagle",
+    "full": "Palacio de Torre Tagle, Cercado de Lima",
+    "city": "Lima",
+    "lat": -12.04851,
+    "lng": -77.02918,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-20T15:36:00-05:00",
    "end": "2026-12-20T15:57:00-05:00",
@@ -460,9 +476,48 @@
    }
   }
  ],
- "agenda_minutes_7d": 777,
+ "agenda_minutes_7d": 805,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "dd4c59f45387",
+   "title": "SENADOR DE JUNTOS POR EL PERÚ, LANZA GRAVE ACUSACIÓN CONTRA KEIKO FUJIMORI",
+   "excerpt": "",
+   "source": "Radio y tv Lider",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVi1lRGhyWDlzTjh0WjJsZUw4akpucjBEb2pQV0VtU24yQTN1U2JPV0tYV0tEUHpPT0dYbkIyT1MwblpPME0tQU4ySEd2OGtYMlp0dDMtLWhwUFdwRGN5Y1FVZ3htUVp0NjZ3U2JTNnZtaHBRWjBpWjJBcWlaNVhCcWVSeUNDNTEzSnJ6LTg1aTRjdlZBT0xjTFA0bVgyYWdaVEoxajJKNkE3WkR5aFpBTQ?oc=5",
+   "date": "2026-12-21T16:34:31+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "2835c246e0b3",
+   "title": "Keiko Fujimori visita planta de Backus mientras Huancavelica busca desaparecidos",
+   "excerpt": "",
+   "source": "DIARIO VIRAL",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPREtnQ010VGlHVnJHZkVGc3VKUUFtd0hzS1B5UEI0QWtXcV9STnluRldHREVwOGFxS3lmNm9PaGZVNDZZZ2V2cEZMa1IwbUpuVGVENmFuWEhicDlyWGJnWkpvZW4wMDgwaHBtbVJVWGxHWmktdEIyQXUwZW9VaHJMTUlKUHpKZUVzd3ZnNC1jTGpoRTlia2JHRDN1a3JzcXg0ZjVGZjBEUFhJRVNXOWVzNnNoNXVGbXNfZEE?oc=5",
+   "date": "2026-12-21T16:31:37+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "d01fcd969dac",
+   "title": "Keiko Fujimori supervisa fumigación de viviendas contra el dengue en La Libertad",
+   "excerpt": "",
+   "source": "Gaceta Perú TV",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZEEwSjl3NkNCcEFmSlRXQkJxMmRpYWI0TWk2YlUtX2NJMXp5emQ0b1A3ckJ3eTk0bm5WR1VOY3BQZE9SVFJVcXU3eVFUQWRuTFpNendwQkkwVUZSWjZFWHdHYzRXODZpNWs0N0ZldzUzXzNaQm1NVUF2bVlXNTRsZ0ZzRk50dmJhdVU4cmt0QXZIaEdHQ0RzbU9ZZExEenhnQTJHbmxMX1k4V0dqQ285dHNhc3hLN192?oc=5",
+   "date": "2026-12-21T15:19:10+00:00",
+   "state": "posando",
+   "place": {
+    "name": "La Libertad",
+    "lat": -8.112,
+    "lng": -79.029,
+    "abroad": false,
+    "city": "La Libertad"
+   },
+   "next": null
+  },
   {
    "id": "b81b4807a865",
    "title": "Gobierno de Keiko Fujimori prioriza visita a planta de Backus pese a la emergencia en Huancavelica",
@@ -1107,39 +1162,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "f5da534923ee",
-   "title": "Presidenta Keiko Fujimori inaugura nueva filial de la Universidad Nacional Federico Villarreal",
-   "excerpt": "",
-   "source": "Radio Nacional",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcFpSRVI1aU9xWkxURGpZaVlIVFpubFlVY3ZqT2hBdnY1eHVvdkVLU25ERFRVRElxSkpMeml4Rm1ZVUNCTjlkamFqa0liS08wRnZlaVNJU3EtcmZYeC1CdFJseVFxV0tNT1lGTWs5NkhXbXpQeGJIY29fYXo3QVJHbWU5TmFfdm9jVHhJYWQyWXMyc3BoRVltNERHTmxtc1V0VG9PV3hKTWJCTk9xbEwtRUlRTFZ1M3ROdmVHQU5RTUhNY2RyRTE3eTI0SVJpMU80WWtjcnB1TUg?oc=5",
-   "date": "2026-12-18T18:07:01+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f4cdf3ebc585",
-   "title": "Keiko Fujimori promete acabar con las organizaciones criminales en el Perú: “Así como derrotamos el terrorismo”",
-   "excerpt": "",
-   "source": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlc5WGtFTWs0UU9tNFVQR2J4dVI4Z2RqMkpJZlNiM05MdXdlRWJsamtMR21IeGdpRm1rMjRFZUZBRWdQVXZreGhTekhUZkZZQ001blVUckFDMEQzSGZpNTVxdkU3SmxoR2kxY0NHTFZiUTBSMFhXblFBc182cHU3SEt6d2VCUkFZOUxaaEtxNmlHZFI2dEE?oc=5",
-   "date": "2026-12-18T17:40:55+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e7d675dbff01",
-   "title": "Presidenta Keiko Fujimori participará en la clausura del Año Académico de la Escuela de Oficiales y Graduación de Alféreces de la PNP",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWHBPaUZ2bHFxSURyaTVua1pjbk15R1BsclhhX3lfbWVyU3hFSDNUc1h1Z3R5RHV6WFFGenNIUGh0SVdtUzF4Um94U19VdXBLZVRoTUxGQm5UWG5mekxaX1ZKTUh2NGQyLW9rdWc2ZEVfaFVKaE42TW1FZlpneGNNR25MN2ZtTVRUUjZ4aTRvVl9iUjZHaXFYelBRdzdKQ1h2WXhvZGtfU21LRG5RdGl2QWNZNldFazRzaVpmNl9hNTZaZzNwMHliTE13MUFXS2F3cU95WE1YbGJ6MmVCS1JJeGx5aFhPbUpCXzhnT0dTekVydVZqM1E?oc=5",
-   "date": "2026-12-18T17:16:19+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1373,6 +1395,10 @@
   "distrito de chao, provincia de viru, region la libertad, peru": null,
   "distrito de chao, region la libertad, peru": null,
   "distrito de la esperanza, provincia de trujillo, region la libertad, peru": null,
-  "distrito de la esperanza, region la libertad, peru": null
+  "distrito de la esperanza, region la libertad, peru": null,
+  "palacio de torre tagle, cercado de lima, peru": [
+   -12.04851,
+   -77.02918
+  ]
  }
 }
