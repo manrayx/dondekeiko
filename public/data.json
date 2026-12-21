@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:47:58.915682+00:00",
+ "generated_at": "2026-12-21T22:09:25.343648+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Huancavelica"
   },
-  "source": "Exitosa Noticias",
-  "date": "2026-12-21T21:08:48+00:00"
+  "source": "AP Noticias",
+  "date": "2026-12-21T21:52:08+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -497,6 +497,56 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "4049f7aff8f4",
+   "title": "Jeanette Alonzo pide a Keiko Fujimori declarar catástrofe nacional nivel 5 ante el Niño",
+   "excerpt": "La alcaldesa electa de Lima, Jeanette Alonzo, pidió a la presidenta Keiko Fujimori que declare el estado de catástrofe nacional nivel 5.",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/politica/alcalde-electa-de-lima-jeanette-alonzo-pide-a-keiko-fujimori-declarar-catastrofe-nacional-nivel-5-ante-el-nino-noticia/",
+   "date": "2026-12-21T21:58:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "c4a534b4cb04",
+   "title": "Keiko Fujimori presentó “Batallón de la salud contra el dengue”",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3IxR0VfLUJjRk5vT0s0S0NmRHlCOXFJQnRZdjFHV0FpdTczcG5mRXQ3Rm9SSk5paUtEaE5PZW5tQ0VvOXFRdENORjI0TGkxMFU5WnFkaG4tS1l5bmkyejRQVFk3cng3MnJPN09EVGpWTmxqSF9DTUY2YVpzSEhGdlF6aXpoZkpTVk1iVW1HVFBfRXM?oc=5",
+   "date": "2026-12-21T21:56:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "8530b2fe377c",
+   "title": "Keiko Fujimori agradece cooperación de cinco países en la prevención y respuesta frente al Fenómeno El Niño",
+   "excerpt": "La presidenta Keiko Fujimori agradeció la cooperación de diversos países en la prevención y respuesta frente al Fenómeno El Niño y dijo que ese apoyo se logró gracias a las…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/keiko-fujimori-agradece-cooperacion-de-paises-en-la-prevencion-y-respuesta-frente-al-fenomeno-el-nino-ultimas-noticia/",
+   "date": "2026-12-21T21:54:37+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "0c2444d5d081",
+   "title": "Ministro de Justicia sobre ausencia de Keiko Fujimori en Huancavelica tras deslizamiento: \"Hay prioridades en la agenda\"",
+   "excerpt": "",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNEprcjVOV1RRTkVsZnB5LW9vYV9vb0R5Zk92TFhEekZyMmt3NE8zSkNTd19oZW11QktXMW11dExoZjhiWnExWGRsVTBmWGxDcTctbnM0NlBCeUdUZ19ZaXN1WFpMel85LXJ6U1ZYTHloQ2YwZWJySUNhQzZVOUxVVm1GSFgwRThRR2J0c1dCa0w3SG9acVRZLWt0NVpqczJ5dEFNTl82VnpOcDFHdkJLRFBSOFE3aTJIWmlZQ05OT0tmZ2tSM0hKNUpKUzVIbDFnRGduQkx2ZkVNMUc0WkMwNGh5UWkxQQ?oc=5",
+   "date": "2026-12-21T21:52:08+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
    "id": "19d1c7344949",
    "title": "Presidenta Keiko Fujimori presentó el “Batallón de la salud contra el dengue”",
    "excerpt": "",
@@ -514,34 +564,6 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/21/sutep-sobre-clases-de-terrorismo-si-es-para-levantar-como-heroe-a-fujimori-la-historia-no-estaria-completa-hnews-1218084",
    "date": "2026-12-21T21:10:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0c2444d5d081",
-   "title": "Ministro de Justicia sobre ausencia de Keiko Fujimori en Huancavelica tras deslizamiento: \"Hay prioridades en la agenda\"",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOEFaNWdrZHFCNTU1OFlPbHFkOEZ1b2JvR2RDdFNiVFpoQ05pM0hGMHROSktteHVoSVBCSmstTU1KUGNtQVdkUmZITS0tZzBqZDNuMkZfYTNyVU9NaUpZNHRrcF9FdWI1aXl1aTRpZHB2cktTSWFnVnZIWHJGU05nQk5YbVpkdmhyeEhQc3VrcFl0Q0RuUVRFTDBVZnFuUF9melphV2o5WTRaZ0NnaDFyUjZ4Z3pyNWRMcnVSbTVTRjUwSUNXN3hoUG9LS2JPUloxQjdPR05EMGt4T0FORk5iR2JxVTJDMGc?oc=5",
-   "date": "2026-12-21T21:08:48+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
-   "next": null
-  },
-  {
-   "id": "8530b2fe377c",
-   "title": "Keiko Fujimori agradece cooperación de cinco países en la prevención y respuesta frente al Fenómeno El Niño",
-   "excerpt": "La presidenta Keiko Fujimori agradeció la cooperación de diversos países en la prevención y respuesta frente al Fenómeno El Niño y dijo que ese apoyo se logró gracias a las…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/keiko-fujimori-agradece-cooperacion-de-paises-en-la-prevencion-y-respuesta-frente-al-fenomeno-el-nino-ultimas-noticia/",
-   "date": "2026-12-21T20:41:54+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1172,28 +1194,6 @@
    "source": "El Comercio Perú",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbnJ2Y0c4ckpUUmFIMXFrN1NYSEUwQU0yWE1lcjBDUzk3N2J2VXVfMTg0OUpuTXJiNFd1d3REeDZYWDR4VUwxazI2LWEzM05jdm1VakExeGV6Nl9keng5amRpSnViNUFGTEJlN2ZTM0FMMDFJalZKbjVhYzNPQTlhQUlNTkQ2N3JpSjR6Zk1qMWVrbnNqdm00OWZOcTZlVUY2NlNvSU9zc0VxWXMwa2VWaUZWcEtJYVI1am56VjZ6aVpBX3ZUZUdnUGk4VXN5N2t1c1gxTDREaF9qLXfSAe8BQVVfeXFMTTE0aVhHckxBUWNCYktnZU82RzBLTWF5YTRaSVVsbHQzVnczVHdfN1RybTRMT3NnRzIxajhEVjctZDVLZzc4V25MVW1oZjlubDFaMjhWU1VNNkdYNEEtdEdPOVJyTWJNVlktSjhfZGwxUVFGZzVfYTV2NkdSMGU0ZWh5ckVtXzJndF82OGlaX1AwaG9ObnhkWmc5eEIzMnB3OGRmME1HMi1lM1FhT2tYNWcwMmpfbVU4WVprOWl4OGtFRFB6amtiWTMxd3pNNjNGSi1JUmNseXhld2xsUUhJSWNUTVRUUVB2M3pmeTdiMzg?oc=5",
    "date": "2026-12-18T22:13:28+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8a1f4a070e81",
-   "title": "Keiko Fujimori promulgó la ley MAPE y confirmó el cierre definitivo del Reinfo el 31 de diciembre",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTEdVNW14ZGIwN1MwR1Fzc3RyS3FEMFdjUWJMcEp2OTFjWk5aQ25qNFUzdVRWV0Z0N0xlTk9MMFhTQU5FXzhQSjdXUzVzdFpVLTBNOVZpTl9pUmhJUHRKS2RoUXBfcGJETFVJdFJuTmZlZVBnMTVFbnkyd0tkSXJOV3NpODEzZVpJSzBMTU9ldmo1UmViazhr?oc=5",
-   "date": "2026-12-18T22:07:57+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d861db703776",
-   "title": "Keiko Fujimori promulga la Ley MAPE: Reinfo cerrará definitivamente el 31 de diciembre",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUFVOcmhBTnlMRGl5WHlKRXlKckJOOUZUTUpnRnVNSXZrQkRsWUh3eEJRWFlLZEV1OFdMb3gzeGEwblpEeFF5X3lyVnp6dUFaRDRtZ2N6bnVHNTd5RzVKSC1FTTREblQ3NS1PdTZkckpxVXMyRnl0QjdBZm9nbWtXUUhmWS1HQXpsUmttNA?oc=5",
-   "date": "2026-12-18T22:06:40+00:00",
    "state": "posando",
    "place": null,
    "next": null
