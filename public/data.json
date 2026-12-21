@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:22:32.852783+00:00",
+ "generated_at": "2026-12-21T12:05:12.658505+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -519,17 +519,6 @@
    "next": null
   },
   {
-   "id": "862180e6b1c5",
-   "title": "Presidenta Fujimori exhorta a colaborar en fumigación y reforzar la prevención contra el dengue",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORjQxSVZ5eGdXRmRETGFXWGxUWW5nbGZTdzBEYUNOOUVYaVZhbE1WVFZOV3lxMURfTlBIbTJqS0FjLXZNZW00Zk5Tc09QeWpvcmF5aVcyYk9ZTllSQUp4SDNtcG9SdzNiSnNxYmdUWUQ3QmJvTldwQ3VFWmJtU0QxN2JySmZSQm56MTBiaW1EbE1DaGRJX3IwVE14MmdkcGNSV2VmRWpSTTZHdHJFRjQ2Qm5nX3hpLXVabzhnOQ?oc=5",
-   "date": "2026-12-21T01:03:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "8fa366fd4e66",
    "title": "Dengue en La Libertad: Keiko Fujimori anuncia más unidades de vigilancia clínica para pacientes",
    "excerpt": "",
@@ -605,6 +594,17 @@
     "abroad": false,
     "city": "La Libertad"
    },
+   "next": null
+  },
+  {
+   "id": "862180e6b1c5",
+   "title": "Presidenta Fujimori exhorta a colaborar en fumigación y reforzar la prevención contra el dengue",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORjQxSVZ5eGdXRmRETGFXWGxUWW5nbGZTdzBEYUNOOUVYaVZhbE1WVFZOV3lxMURfTlBIbTJqS0FjLXZNZW00Zk5Tc09QeWpvcmF5aVcyYk9ZTllSQUp4SDNtcG9SdzNiSnNxYmdUWUQ3QmJvTldwQ3VFWmJtU0QxN2JySmZSQm56MTBiaW1EbE1DaGRJX3IwVE14MmdkcGNSV2VmRWpSTTZHdHJFRjQ2Qm5nX3hpLXVabzhnOQ?oc=5",
+   "date": "2026-12-20T22:33:00+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
