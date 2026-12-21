@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:42:48.529479+00:00",
+ "generated_at": "2026-12-21T21:04:53.183882+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -123,8 +123,8 @@
  "agenda": [
   {
    "start": "2026-12-21T15:05:00-05:00",
-   "end": "2026-12-21T15:35:00-05:00",
-   "minutes": 30,
+   "end": "2026-12-21T15:51:00-05:00",
+   "minutes": 46,
    "subject": "Lidera presentación del “Batallón de la salud contra el dengue”, integrado por profesionales y técnicos de la salud y del Ejército del Perú.",
    "lugar": "Centro de Operaciones de Emergencia Nacional (COEN), Chorrillos",
    "state": "posando",
@@ -493,7 +493,7 @@
    }
   }
  ],
- "agenda_minutes_7d": 835,
+ "agenda_minutes_7d": 851,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -502,7 +502,7 @@
    "excerpt": "La presidenta Keiko Fujimori agradeció la cooperación de diversos países en la prevención y respuesta frente al Fenómeno El Niño y dijo que ese apoyo se logró gracias a las…",
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/keiko-fujimori-agradece-cooperacion-de-paises-en-la-prevencion-y-respuesta-frente-al-fenomeno-el-nino-ultimas-noticia/",
-   "date": "2026-12-21T20:38:09+00:00",
+   "date": "2026-12-21T20:41:54+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1094,6 +1094,17 @@
    "next": null
   },
   {
+   "id": "941a0c868ddb",
+   "title": "Presidenta Keiko Fujimori afirma que el Perú saldrá adelante frente al fenómeno El Niño",
+   "excerpt": "",
+   "source": "Radio Nacional",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMERHUVZXZWROVkNHQ011Y1kybHBrdVdTYjdRNXdfd2owT1NNdm4zbFRienBzN01WazlRd2ticExEeHduV3M5bFNLeU94S1d1aUxvejZGbXlCeTZiNTNYZTcwUWlvaER5a2V1WG12dDRXS3p6RG1tZTdfaFYzdVh0ZWcxMXUxMG43OHRRYkp6bzlFaGdXRGQ5a3MyUm16OW0xci1tajAxSjF1MlFMWGppdXpCSkVCM241cGFOeXBVdjluaWFpbDA2SkdPQnhzQUNSRE5vcQ?oc=5",
+   "date": "2026-12-18T22:47:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "98ef7577aec4",
    "title": "Presidenta Keiko Fujimori: Ley MAPE es un nuevo comienzo para la pequeña minería",
    "excerpt": "",
@@ -1155,17 +1166,6 @@
    "source": "Rumbo Minero",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlhhRW9vVUNGVTNXZkRCU3dLWWdNMjJCalQ1YU4xTWtvYzFvcHh1UkNXOGpYRHd0eC1WcTdncEh1Mlcwb1RBZlNRVWNOOWpmM1hWRnBCeTM2UDNzd20wQll2R3V3M2lsMzFjLVA2Zkg1c1RWdzZoUWIzOE85Y2pOMGZtMUd2N05taTFfTlVPTllzSlZzUHBnNzRtLWhBZm5FdVF6UQ?oc=5",
    "date": "2026-12-18T21:57:02+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "941a0c868ddb",
-   "title": "Presidenta Keiko Fujimori afirma que el Perú saldrá adelante frente al fenómeno El Niño",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEpDYTN0ZWVtZkd6dTdoZHZZV3RKQ2h6cXNXcGQ1S2doMEg0eUtBT1ZpOWF3WnVrM21iUThfTTRqc3Q3TW9TNXYzN1NyNVp2NWxSSnRKbHlOMGFzeGdzUE9wYlRDOUdUcXZCNDJ2d1BsRV9uaThWOEpMYzhWSE5qRWUwYlg4NHFmRUVQM2U3V2x5cGl1VEJVUWY3c2x6NVRaM3RqNUdUUDM2ZXJ3cjJ4eENBODlMbUhieERwSVRRbUo?oc=5",
-   "date": "2026-12-18T21:52:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
