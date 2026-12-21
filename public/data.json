@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:09:39.774562+00:00",
+ "generated_at": "2026-12-21T13:52:01.115629+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 3,
-  "posando": 57
+  "triste": 2,
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -478,6 +478,17 @@
     "abroad": false,
     "city": "Huancavelica"
    },
+   "next": null
+  },
+  {
+   "id": "30421824ee1e",
+   "title": "Keiko Fujimori: “Hemos tenido que esperar 10 años por Chavimochic III”",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlFDSURjMUpUaUpYemo2dVhCNGVPZ21tc2RETXFCa1U5VXJpYjRrek5EMS1ZRDRZWEJ4b25PMXRXYWgxd2FCTzRkMEFWRTVrc1VBcEtnQ1NUc2dsNHBpVUk1T2otWEZKUkdGOVVTYm00S2paQkVMbkNHc0lteGkxcHgwRUtYUmJUR2NDZ0NoSy1pTmVEaUhJcmJGeU9Eb2hZdTFja0cydTdlX2ZOOWfSAcIBQVVfeXFMUC1oRUN5QWk0c3NucnFSMWRUTEUtYThwdVA3ekV0NWtLN1RLdnk4YURZV3ItaXhzd3BhZXVZckNkOUlBUDUyeFh2VzF6V1VMS3QtWTJkNU85UEZ3SS1JSjZiREZ3UkFubk5iSkdxN0wwdUpaREp2Zng3UVpySzl0MHFKYUV1UnhFcHB0UkJqZkZvWTA3ZDQ3MzB3TEpsUXE3M0N6WFpNU3dIY2phU0ZNMWFBYWRTRnFUVUJUV3JUOWZfVkE?oc=5",
+   "date": "2026-12-21T12:00:00+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -1128,23 +1139,6 @@
    "date": "2026-12-18T17:16:19+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "ed8ec4d91ac3",
-   "title": "Video de banderazo de hinchas de Universitario se difunde falsamente como protesta contra Keiko Fujimori en Juliaca",
-   "excerpt": "",
-   "source": "La República",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN3dNRzdua0poYUJQeEc3VXpVSGZ2UWdELUxLQmxIQmhkd3h6cTZ5WUNkWHZaYXlsVE5BVWJxajRjYWx4TDNwckJWTXR2TVNLNFVmblJSa0NrZ0lJdURPQ2ZuU1ZqNWdnMEE5aVpSbEU1YzA0c3ZNTlJVWTFZWGVXTzhnckRKUVVUaTgxZWhCVFFSbFMtQ0VnbDllMG5IdF9aRmtyR3JGakFEY1BoRE5vV1pCUWNGV1o3R2d1T1BPdHRCR3dwNEI2YURCTHlYMWc0SnVBQk5hSzNLQnlfaUlrQVlrU09acWRCcjZKSjFQZ3pXUDJZUGV0dF9vLWRNQdIBgwJBVV95cUxOY1d6bUl5c0ozYnJpVDFyTm9Iekt4NlNnNXNOTDNrNlpOdW1SLTZkdkJuSHFHSUxyZElXdnoyZkRYMUlKNXIxMlpVcWFXenRkbEJ5dmVyY2Voa1JfUnhULVdjYUM2S0hsMWdaanh1YnFWUlJIejNrUUUzMHNWQzloNzRnSFZGZVJQaV9BQ09iUHl4c3ZzMGM5YVREcEtJeXQ1NnJ3el9HRzBIZ2xyRWVDTWZwNlA1TXg0cU9UTThrYll6QkV1VUN5NGhHSEkzdU9XZHJFQmVoRGZ1bVpiNGtyZzBCczNYeEM4Wk5rQUo1TVB3dXF3YVlDSWlRY0dTR3lYYWpj?oc=5",
-   "date": "2026-12-18T17:14:05+00:00",
-   "state": "triste",
-   "place": {
-    "name": "Juliaca",
-    "lat": -15.5,
-    "lng": -70.133,
-    "abroad": false,
-    "city": "Juliaca"
-   },
    "next": null
   }
  ],
