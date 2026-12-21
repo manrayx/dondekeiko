@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T01:22:53.428887+00:00",
+ "generated_at": "2026-12-21T01:44:14.315568+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "La Libertad"
   },
-  "source": "Canal N",
-  "date": "2026-12-20T22:33:16+00:00"
+  "source": "Diario Expreso",
+  "date": "2026-12-21T00:11:56+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -464,6 +464,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "5ba8ae7c7c4a",
+   "title": "Keiko Fujimori acelera fumigación contra el dengue en 3 mil viviendas de La Libertad: \"Ese es un trabajo en equipo\"",
+   "excerpt": "",
+   "source": "Willax",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUzluaVFEc0ZoQk14eENwbXk5LUotY3pGUkdkQ0l1U2xKcWloemZhNkU1TlRybGY1UUZWaHRvZ3piQWFvaS1XVDNBQUdmOC1hb3R1TC0wOTF4TzMwTFFzT1hKRUxadlFRZ1ZSWTFDMWgwUjkxNXlteFMtQ2RJYlBXVDJvdlY5Rm5E?oc=5",
+   "date": "2026-12-21T01:28:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "8fa366fd4e66",
+   "title": "Dengue en La Libertad: Keiko Fujimori anuncia más unidades de vigilancia clínica para pacientes",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUVBrY1J0VE9TUy1IaDVBWHZNaWdIOHZZRzh4UHBGTmtoQVZ0cXJHZ3JiaGMwOUlMQ05RejlmTWE1aGRUdGk0SnVmaXN2Y19yTmZqQTNaUkxRQnBxT1otWi12akxuaGlmdHRxa2tmZTZOazZWdWczSkM3WEZuTEdiN2txMTdWZmdRVE1TOXROeGFfR1BlVVZERUpPcmtubFVTR3hnbVZVN0pob0o3d3dOcDRDbWV6OHN2TjFleW1XZGFNMTN6ZWQ1N3pRdmpST1BnbmQ3QnRRX2JWT19VQ19UazRwR0lzWFpwNHNqdmQ3U2RGeDg?oc=5",
+   "date": "2026-12-21T00:11:56+00:00",
+   "state": "posando",
+   "place": {
+    "name": "La Libertad",
+    "lat": -8.112,
+    "lng": -79.029,
+    "abroad": false,
+    "city": "La Libertad"
+   },
+   "next": null
+  },
+  {
    "id": "ab64a69e6d21",
    "title": "Keiko Fujimori: “Formar parte del Escudo de las Américas ha logrado capturas muy importantes de Los Pulpos y La Jauría”",
    "excerpt": "La presidenta Keiko Fujimori destacó los primeros resultados obtenidos por el Comando Unificado en la lucha contra la delincuencia y el crimen organizado, y resaltó que formar parte del Escudo…",
@@ -773,6 +801,17 @@
    "next": null
   },
   {
+   "id": "941a0c868ddb",
+   "title": "Presidenta Keiko Fujimori afirma que el Perú saldrá adelante frente al fenómeno El Niño",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPamlTTGJ1aVNBVWx6UWZiZ01OZ3d2TFhibkpBSlM1c3JLbHdHbWFHVS1VQ3hoTVEtLV9yUjZGMWw3cUVabmpVd21adWpWQUE1anNDOXVWUkgyY2ZDNFhpU19Vc0NnTDRacUpwVDJETC10LVo4TVFYYTcxNDZsbUdkRDlpSTNpN3ZPVHFiX1hJWklfVUd1QWRzc0FKeUlkRURGVVBDY1p1dC1tNWdDeFllQklscm1aMzhCd3FR?oc=5",
+   "date": "2026-12-18T22:49:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "98ef7577aec4",
    "title": "Presidenta Keiko Fujimori: Ley MAPE es un nuevo comienzo para la pequeña minería",
    "excerpt": "",
@@ -834,17 +873,6 @@
    "source": "Rumbo Minero",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlhhRW9vVUNGVTNXZkRCU3dLWWdNMjJCalQ1YU4xTWtvYzFvcHh1UkNXOGpYRHd0eC1WcTdncEh1Mlcwb1RBZlNRVWNOOWpmM1hWRnBCeTM2UDNzd20wQll2R3V3M2lsMzFjLVA2Zkg1c1RWdzZoUWIzOE85Y2pOMGZtMUd2N05taTFfTlVPTllzSlZzUHBnNzRtLWhBZm5FdVF6UQ?oc=5",
    "date": "2026-12-18T21:57:02+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "941a0c868ddb",
-   "title": "Presidenta Keiko Fujimori afirma que el Perú saldrá adelante frente al fenómeno El Niño",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEpDYTN0ZWVtZkd6dTdoZHZZV3RKQ2h6cXNXcGQ1S2doMEg0eUtBT1ZpOWF3WnVrM21iUThfTTRqc3Q3TW9TNXYzN1NyNVp2NWxSSnRKbHlOMGFzeGdzUE9wYlRDOUdUcXZCNDJ2d1BsRV9uaThWOEpMYzhWSE5qRWUwYlg4NHFmRUVQM2U3V2x5cGl1VEJVUWY3c2x6NVRaM3RqNUdUUDM2ZXJ3cjJ4eENBODlMbUhieERwSVRRbUo?oc=5",
-   "date": "2026-12-18T21:52:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1115,28 +1143,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdmQ3MnZ1MmJxck9UM2lwTXR5TC1zVm1iMXp4Wk9MNXEzTE9zY1E3TmNzb1MtRlRKYm5VLUQ0MURwdWRMYlpmYmljVFdGMGVnQ0xUdXY4RnlIUm5HOHVXTGdVYVNrM1dlNzJrem1NTDIyR29qb3ZOanJXY1gyQ3YwSzY4T3pPRzBuYjZGMUJnSTNpd216WEMwVVN1b0JETW1xV3JCMW4tLW44ZTlNT0xONDdCODRUZFZaTGVkeWJyaWprdXlfX2pqN1JiR2tLZ9IB4gFBVV95cUxOYWtYZzg2Rzd2cnVtMExoc1h1T0R5ZnJuellvTk9NMUM5b0t4aWJtVi1UWDdHUTJSbi1VZkdHeTJheGxOSThVbUFoU1VXTVUyOTE5LU0yOVhFNC1jUW9Wa3oxdHpBSFMwX0pzQU94ak05bTAyY1p0aHZNSG8waFFVSlc3dzhmN2kyRTNKN0VSUTV4em9yTzM5RmZvWDQ4VDVCRHdoZW8tQVlXUlpvVDdDbWFTWGxDdmFSMUc2WllpZ2FwbFMzbXVmSjA4TkVfWXd6Z1ZvUHE4d1UyUXdyR25LMEZ3?oc=5",
    "date": "2026-12-18T15:56:51+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6178ee7eb0ea",
-   "title": "Keiko Fujimori: “Hay que nombrar a las organizaciones criminales como lo que son, terrorismo urbano”",
-   "excerpt": "La presidenta de la república, Keiko Fujimori, resaltó la necesidad de llamar a las organizaciones criminales dedicadas a la extorsión y al homicidio como “terrorismo urbano”. Esto, en su discurso…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-hay-que-nombrar-a-las-organizaciones-criminales-como-lo-que-son-terrorismo-urbano-ultimas-noticia/",
-   "date": "2026-12-18T15:46:09+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "91d660d9e575",
-   "title": "Julio Rau Rau pide a Keiko Fujimori poner \"mano dura\" contra los criminales que atentan contra la ciudadanía",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV3cxNzZsTV95SENGT2N2b1FKS1dFR1NwSjBVQ2prZWNBTmVyQ3YxMVoxeDVfX3M1NVhBV1piam5yV3VGbXVsUDRNRVRDQXJfSTYtQ2VUWmN2N1RaWi1TRFFPckFJX1dWY2k3enBONjlYalVOTDUzZy0tWmhWU1haWlhYTC1ZdG5rcDFEV2hRVV95b09BMWo2dm9Ra0U4bEJ5QkpqcVB0a19vcWtzbkt0dmxsQU1IOWxHU2dsS3RkaEJaZl9LYzZUNjdhYXQ5azgxODFXTWJIRDZpcExpWmw5NGlTRW5ONlZk?oc=5",
-   "date": "2026-12-18T15:30:26+00:00",
    "state": "posando",
    "place": null,
    "next": null
