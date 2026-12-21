@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:27:20.058777+00:00",
+ "generated_at": "2026-12-21T09:14:19.018101+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -464,6 +464,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "2795a55d769a",
+   "title": "Presidenta Fujimori destraba Chavimochic III: presa Palo Redondo iniciará obras en febrero de 2027",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZTU4R0FLXzQ5NnoyR08zLVNMMWsyM2dKMzNpSE9jS2dwUFFIRnJUWFphTTRhbng5WW9ydVhKWWxybm51UnVValcyOWtGZVRITU1GcUxKRWw5MmJfN1k2c0V4dTFjZnRFRWMtSlp2NlZWWktGUzBjM3NPbno0akRHMkJCQkMydm5yWWduRHNRVk1YdHpTMC1iR1NGYXlPMDdFWnlNWW5wVVZJWG5kUHJwVkVjMDllVlp2ZHJScWtneUdaZzFnd3MzcGpLNXowWUE5M0E?oc=5",
+   "date": "2026-12-21T07:12:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "d3094fa38abd",
    "title": "🔴🔵 Keiko Fujimori destaca el Escudo de las Américas en la lucha contra la criminalidad",
    "excerpt": "",
@@ -563,7 +574,7 @@
    "excerpt": "",
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUNNSF96STNjajlDYXRnbGFHaFA1OGotNlRzeWVoZGZBRktjeW5lMmNLdnRWWGlTU2s0eFVGdGdGUEdZZVpxVUlnMTc5SFNtWnVLOGlkdTNJbDFhREF2dUhUZm92VUdLMWRST2V2LXZjY2x0ckswYVBNS3ctWnpxWkNwUEpRZTNIS3dXVnN0a2g3aXVMRFpSSA?oc=5",
-   "date": "2026-12-20T22:33:16+00:00",
+   "date": "2026-12-20T22:33:17+00:00",
    "state": "posando",
    "place": {
     "name": "La Libertad",
@@ -823,6 +834,17 @@
    "next": null
   },
   {
+   "id": "941a0c868ddb",
+   "title": "Presidenta Keiko Fujimori afirma que el Perú saldrá adelante frente al fenómeno El Niño",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPamlTTGJ1aVNBVWx6UWZiZ01OZ3d2TFhibkpBSlM1c3JLbHdHbWFHVS1VQ3hoTVEtLV9yUjZGMWw3cUVabmpVd21adWpWQUE1anNDOXVWUkgyY2ZDNFhpU19Vc0NnTDRacUpwVDJETC10LVo4TVFYYTcxNDZsbUdkRDlpSTNpN3ZPVHFiX1hJWklfVUd1QWRzc0FKeUlkRURGVVBDY1p1dC1tNWdDeFllQklscm1aMzhCd3FR?oc=5",
+   "date": "2026-12-18T22:49:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "98ef7577aec4",
    "title": "Presidenta Keiko Fujimori: Ley MAPE es un nuevo comienzo para la pequeña minería",
    "excerpt": "",
@@ -884,17 +906,6 @@
    "source": "Rumbo Minero",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlhhRW9vVUNGVTNXZkRCU3dLWWdNMjJCalQ1YU4xTWtvYzFvcHh1UkNXOGpYRHd0eC1WcTdncEh1Mlcwb1RBZlNRVWNOOWpmM1hWRnBCeTM2UDNzd20wQll2R3V3M2lsMzFjLVA2Zkg1c1RWdzZoUWIzOE85Y2pOMGZtMUd2N05taTFfTlVPTllzSlZzUHBnNzRtLWhBZm5FdVF6UQ?oc=5",
    "date": "2026-12-18T21:57:02+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "941a0c868ddb",
-   "title": "Presidenta Keiko Fujimori afirma que el Perú saldrá adelante frente al fenómeno El Niño",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEpDYTN0ZWVtZkd6dTdoZHZZV3RKQ2h6cXNXcGQ1S2doMEg0eUtBT1ZpOWF3WnVrM21iUThfTTRqc3Q3TW9TNXYzN1NyNVp2NWxSSnRKbHlOMGFzeGdzUE9wYlRDOUdUcXZCNDJ2d1BsRV9uaThWOEpMYzhWSE5qRWUwYlg4NHFmRUVQM2U3V2x5cGl1VEJVUWY3c2x6NVRaM3RqNUdUUDM2ZXJ3cjJ4eENBODlMbUhieERwSVRRbUo?oc=5",
-   "date": "2026-12-18T21:52:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1132,17 +1143,6 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-hay-que-nombrar-a-las-organizaciones-criminales-como-lo-que-son-terrorismo-urbano-ultimas-noticia/",
    "date": "2026-12-18T16:25:54+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7a5cffce29a2",
-   "title": "Ruth Luque exige a Bladimir Soncco responder por expresiones sobre Keiko Fujimori",
-   "excerpt": "",
-   "source": "Pachamama Radio",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaS1rTnExZ0JYV3lWRDdIVTZ3RXhfQ1dRYTZmRVczanRscUFEVU9taXpEczJKYzdIWjFKQ1ZqNTFPcFdxOGk3TGNTVUplcHJud2wyelhaQ0d3MVdGZ1JULVdHcFB3cS04LUlVNFJVMUYwR3VCUkFlS0FuWTZPX0s2aGs2X3ZweEduenZ3dng2NG5jNERzSGZQMkpaNWFCblFOa1JzaldVUVdLRjNQemc?oc=5",
-   "date": "2026-12-18T16:22:55+00:00",
    "state": "posando",
    "place": null,
    "next": null
