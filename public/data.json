@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:14:04.739571+00:00",
+ "generated_at": "2026-12-21T23:35:36.092205+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -497,6 +497,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "786f405e3c64",
+   "title": "Presidenta Fujimori: Enfrentar y vencer al dengue requiere que todos trabajemos unidos",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV2NOQWtpVW9pRVljcXlQYmxfTENOQUlwbWxDMDlZVFVPTENLNXVhXzNnbFE3RFdEZ2RkU2pqRGhwb0hiMC1hajc0cVdmVnBlb25qdWNCd1BiXzhjV3lxTzl6RXdoRzJab3BrOTJXQ2Y0RllxdGRkd2J4RDVuYWFNc2t2ME1hdXN1ZXNmeFcwWUJYdlFTWFFFMmlHLW5uTGpFUzVFVkhsb2JiMmZRQjJuQXhtc1dCa01oQUYxUE1Hcw?oc=5",
+   "date": "2026-12-21T23:14:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f46b71a7e908",
+   "title": "Presidenta Keiko Fujimori presentó la ofensiva nacional contra el dengue",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYVd6azV6M241TDlxblcydV9uNlFtNlhWdVo3TTc2aEdTenBPMXVaTGtNTkFuejRTN3FvUWF5VE42aHFMU3VhQWI4aVJQdVpIdHRrOHZxQkZEWWNmT1RrTFdfMGpDcDRCWTVadTJPczBXaWpFZ1dNRGxBY2ZjaHNvMTVaWFBNaGE5SlhsOHNZYWszVTA?oc=5",
+   "date": "2026-12-21T23:12:36+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e4a3e5269c57",
    "title": "Keiko Fujimori: cinco países serán aliados del Perú para enfrentar el fenómeno El Niño",
    "excerpt": "La presidenta de la República, Keiko Fujimori, informó que cinco países se han comprometido a brindar apoyo económico, tecnológico, humanitario y maquinaria pesada al Perú, con el objetivo de fortalecer…",
@@ -566,6 +588,17 @@
     "abroad": false,
     "city": "Huancavelica"
    },
+   "next": null
+  },
+  {
+   "id": "42bbe42876d5",
+   "title": "Presidenta Fujimori presenta Batallón de salud para reforzar la lucha contra el dengue",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGlTejl1RmFxSXJGYzNfczhiZzAtbGVsZXRERTNiZ3FZbGJOa3ozRDRUcGduYlBOTU9PcmJwa01kUkdqdGdSVURtM0ppSDFRWjhVNEd4eW1qTEZFb01LYlhRQl9xbDFGUXhzNkVTZWdKVkE0VFJ1dmxCb2N4S0RKb2lWam9qQnpUcS1zTm1ZNjlneFhMOGxWSTliaVZIc1YyN3BHRlpXcU1qbnNuMEtOek5hVk52X0hGZkoyYXNJZlE?oc=5",
+   "date": "2026-12-21T21:51:00+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -1167,39 +1200,6 @@
    "source": "RCR Peru",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV1RxRUN5TjlnNk80S3A2NXhoT2RvSlk2YWM3aHVKQXNuSnUxeExQZWNvcU5CWEtYeHNrSnZVaWEyVEJiZ3l2b3pIOFVLc1hQVjBvSU52ZXA0SHdOazFXNlZ0RzJvc01vY0RaR2dvd0tqOEVvbURfejcwYk5iUlBGWS1IUjRvczFyQzA4YVJTeVk2YTJyTzNWbmhBTmdLVTlMdVl4dEFtYmhmck16Z0xKS0VRWnNLSno4cHc?oc=5",
    "date": "2026-12-18T23:17:22+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f23d341ddf9a",
-   "title": "Presidenta Fujimori promulga Ley MAPE que pone fin al Reinfo desde el 31 de diciembre de 2026",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcm1QRXlOM2xUZmlmZXBIZUl0Uk8xTl9BZEVHc2tMM2tLdGhMZTNvV0lDT3FqRkRMOG14S04yeWJKRTNTUDJnYXM2Snd6eXRTek5ZS1l2R2FraVJWSGhaRl9tZV9oc091d1BFdF8xdk5wMEQxNzJkdllfSlZ6WnpPQW8tUWQ2QXJjQVBVRDQ5bTg5azN3Z0VpMFlFdlJUYkJKY0J0Z2dWRm1kUXRtRUNzYlJ5djVvdw?oc=5",
-   "date": "2026-12-18T23:07:16+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "140cb80434d1",
-   "title": "Presidenta Keiko Fujimori promulga Ley de la Pequeña Minería y Minería Artesanal (MAPE)",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanduYjRTN2lEWFFPT29Cc1c0YkE1a3VGeVVkeVFzdENnU005VDlrV29TeV9QWk9NSDNrNGR5NXYwQ1lkNjlWOXBnUW1TMXJLaEFoeWF0QldlUjZUSjFzV0F5eWJtbk9jc2o4ZnFoOWpEdWZNUXMzOWE3Y2VjdFpHNEs1NFlmam1CcmdMVkdLaS1LZkZiVWpRcmttRkpqX2hwdk5jVzZuWVFMb3B6Nk9TMnVWUzE5cHlVSVhsSGt4TFc0SHdwZXc?oc=5",
-   "date": "2026-12-18T23:05:59+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "941a0c868ddb",
-   "title": "Presidenta Keiko Fujimori afirma que el Perú saldrá adelante frente al fenómeno El Niño",
-   "excerpt": "",
-   "source": "Radio Nacional",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMERHUVZXZWROVkNHQ011Y1kybHBrdVdTYjdRNXdfd2owT1NNdm4zbFRienBzN01WazlRd2ticExEeHduV3M5bFNLeU94S1d1aUxvejZGbXlCeTZiNTNYZTcwUWlvaER5a2V1WG12dDRXS3p6RG1tZTdfaFYzdVh0ZWcxMXUxMG43OHRRYkp6bzlFaGdXRGQ5a3MyUm16OW0xci1tajAxSjF1MlFMWGppdXpCSkVCM241cGFOeXBVdjluaWFpbDA2SkdPQnhzQUNSRE5vcQ?oc=5",
-   "date": "2026-12-18T22:47:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
