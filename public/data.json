@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:27:17.549707+00:00",
+ "generated_at": "2026-12-21T18:11:57.218656+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -480,6 +480,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "f487b1c01906",
+   "title": "Keiko Fujimori destacó la adhesión del Perú al Escudo de las Américas en la lucha contra el crimen organizado",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMzNoVm9DbG45MkMyZmhxeWtEbUtxcjFDeDYyTllNTzZrMmIweHNuZnlZUnJKMnNNYW5HcGQtUzBhUlVHeHVJRjIybUxFZ2xSLXNtSjF5c1FTTFptY08xRWpMMnRxeFl0akdFMy1YU29Helkta09xSDNJOHhtWkFJb0V3bTc3aVpFWFBMblhDcDNYZzA3MkxKcFRRdjhXZGlzOXY1T3FhZ3dSb3RBNF9vR192VHhtbU13UXZ6RTI2N193LWZEVlF4V3liZ3hMbUhqemQybkdEWE5GZFJ5QmFQZkxFUnl3b2Nfc05reEc4QQ?oc=5",
+   "date": "2026-12-21T17:52:21+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "4808b7c5c243",
+   "title": "Por tragedia en Perú, la presidenta Keiko Fujimori se ausentará del encuentro fronterizo con Bolivia",
+   "excerpt": "",
+   "source": "El Deber",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTU5KTGd2eC1wOUhSa1VfYkdpQS1jcTBpbmRObTItZVZSWlhncXpZdTh6ai1YdzRMMnRHU3RIdkxKWk9Hc09MalFKZGE2QTR2TjB6Wm9kS3dmNUJOOU5kS1l5M3RLOF9IZS0zNENnQmh5RTdNSUI4aUNRdFFyY3B2ZnRpS2NTXzVROFRnZkE5WEVPdWNpaDMyLU5QeWN3V2YtTUozcVU5RGFkREp3ODNwRjhLdlF0cUxa?oc=5",
+   "date": "2026-12-21T17:41:08+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "32dd32a72944",
    "title": "Keiko Fujimori agradece cooperación de países en la prevención y respuesta frente al Fenómeno El Niño",
    "excerpt": "La presidenta Keiko Fujimori agradeció la cooperación de diversos países en la prevención y respuesta frente al Fenómeno El Niño y dijo que ese apoyo se logró gracias a las…",
@@ -536,6 +558,23 @@
    "source": "Gaceta Perú TV",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZEEwSjl3NkNCcEFmSlRXQkJxMmRpYWI0TWk2YlUtX2NJMXp5emQ0b1A3ckJ3eTk0bm5WR1VOY3BQZE9SVFJVcXU3eVFUQWRuTFpNendwQkkwVUZSWjZFWHdHYzRXODZpNWs0N0ZldzUzXzNaQm1NVUF2bVlXNTRsZ0ZzRk50dmJhdVU4cmt0QXZIaEdHQ0RzbU9ZZExEenhnQTJHbmxMX1k4V0dqQ285dHNhc3hLN192?oc=5",
    "date": "2026-12-21T15:19:10+00:00",
+   "state": "posando",
+   "place": {
+    "name": "La Libertad",
+    "lat": -8.112,
+    "lng": -79.029,
+    "abroad": false,
+    "city": "La Libertad"
+   },
+   "next": null
+  },
+  {
+   "id": "6bf0077e22bc",
+   "title": "Keiko Fujimori despliega fumigación masiva en La Libertad",
+   "excerpt": "",
+   "source": "Revista COSAS Perú",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNU8wc0tCd25WYnJzR09KZUxQVEZodnFtMDFPQXh4cVl3bFl6TEUtdHRFM0ZsYlRWNGoxSTJ3WnZ1bGFMZDRxTm5ZMzN1M21iZnN2ZmpXX1g5SzJkM0I3LUluSkpZNDFMQ0V3NVVJYldDRzR1X1JNUU9Bd05sMlVMZ3ZsM3ZLbHpoVHlmV1lB0gGSAUFVX3lxTE1zbEVjLVBIQlBCU1o5azFNSGRVY2lJMGVVekFvZHpod2xhSHMwQ0p1d3ZYZjJNSld1V1NiOEx2LTZ2emFsY0J1WXNrdmRNRGtXT1hMa3RYcWVZTzY1VlVxZEd0QUNXb3NYWDZWdEF6UkF0UFpIRndYTlJnSzl0bEVTV3dTbm0wdjNhMk1iUnVReHdn?oc=5",
+   "date": "2026-12-21T12:14:39+00:00",
    "state": "posando",
    "place": {
     "name": "La Libertad",
@@ -1132,39 +1171,6 @@
    "source": "El Universo",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGpSZFA4TzA0dDhBLVVLRjhwWUdQMkZXMG4wMWRheV9YaHBDeV9UYXFlSkZ5X3l6NjQ2WHlsaWlIZUY3Z1lsUEFHRUFjb0tTbDI1RkhsNm83ZjFjSHlNMC1YWVhqd2xNcjdldDA2dm5SWnR5dzgtNUJXR1lSS1ZJaldpRGRIYWctS1ZWUGJHaks0Zm5qckF4WG5JRldVYjlvQkttMmdsMU9NUGtZcWtWQnZma1UzRzdtM2FlT01UazJ5RDRQbnFuelZvTFNuX0hlNnlPZnhDNGRsbzRqM3dESjBKRUZqSVlV0gH8AUFVX3lxTFA3aWZwS3N1M1dLRVZmNTdGRzJLdXR0enp5OGdIUDdPZmg4MDdWR3Q5YTAzbmZVbGN2S0VUakJjeTlUSDRxUksyNE9QbDZ5NnBicWROT1UtUWFzRnM5LWxQVFJQWXhMQTVMZFBfd21nQXhRdWNEUDhGZ0NwRUtiVWI3MUhrSFppWDJ5Zk01dTZKOTVpUEJwR3hJUlFLV01qTEtZaVBLZWtQMkFOZUl3dUhIWDJBRVNQRFFDczE1Mkt1QjlvWUdUV2h0d1JWTUJXUzJFc0JkcF93YjdBdDVydmFOWkVCNElCOTBXdDY5MkFRZUxEQ0Ffd3ZsS3BNSw?oc=5",
    "date": "2026-12-18T19:35:22+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3e2d94915365",
-   "title": "Presidenta Keiko Fujimori inauguró nueva filial de la Universidad Nacional Federico Villarreal en beneficio de jóvenes del Callao y Lima Norte",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYWIzRTA1WW5SekRQeW1lMHpHcVV0T3BmWElZTl8xRm5wblhDWnpiYkNLZWNwXzU4Q2Z0ZjlnZTVyZFBHb1k2UXU4NS0wTlVCbWU4MWpFVWVDY1VUTjd2TzJMUk1KRHk0SkVtUnRtU2VqS0FKM0ZFZWk0VzBjLVVxcVFxc0RtTDBVbmwwMmltZ0RvbTNXU0ljWkl2MFQ3YlhVUnc2Sk1WeE4zRTNNSXlIN05LbjBOWlI1UUFQWC1hZXd0VXJiVjFuWTFfcklQai1uYjNxTkpRbE56bTFmMkF6N012U2lWNUoxUUljU04wZ291RW5vd3hPVGlLSDdWTGRZeUVPUHdXUmUyUQ?oc=5",
-   "date": "2026-12-18T18:58:01+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b4567d59212d",
-   "title": "Keiko Fujimori a nuevos alféreces de la PNP: el crimen organizado es “terrorismo urbano”",
-   "excerpt": "La presidenta de la República, Keiko Fujimori, calificó de “terrorismo urbano” a las organizaciones criminales que operan en el país mediante extorsiones y asesinatos. En ese contexto, sostuvo que el…",
-   "source": "Gestión",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeVBWd3YyclcydTZuRmxnN05UNkdqMUJ2UWVKZ1VQWUhWWUNvdFM4amJzWmNsYVRvUTNNVlF2NjJ6VUtONDU5SWczekh6NlQ3QkxTZE03NHFuaFpWQzBmZWF2VVF6RHFic2pBYmdKRWt1VWpCdHhDZWhTUWRkSXhoWnV3SWcteEc3Unc0cjIyWG1LUjhLWEx6RjFFalFnQkJ1NUFRZUxCTHhaR3ItZ3hTOVV3LUlrQlhEa3l3YjZFekg5UF95blczOU92dy1Ed0NoV0FjZVpaMENVZ3lDcGo1TjE2NWQ?oc=5",
-   "date": "2026-12-18T18:50:14+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "552c10352a22",
-   "title": "Keiko Fujimori sobre organizaciones criminales: \"Vamos a derrotar esta nueva versión de terrorismo\"",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1J0cGZNN21EalBsNHRQWWRkTFRNLVpLVGZaakJJN2JjTUVKUFJvQ2ZxN2NCcVdoNGVhTktRaVdBOGpoU1F3bzRWazc3a0dvNHd3b1ItMWszNk9RNVpYNTN6eWxJQmpaR0lVc1FsNmZPRzBxdkM1TF9ic0V3aWVhanVlcWRxZVZiMjVwMlNYSnRYZVRzRm1USThSMkdCUVJXZUtqWTM0TWhrNjk5T3Q4YXRLSnloMVBXb0g3ZENrZw?oc=5",
-   "date": "2026-12-18T18:15:10+00:00",
    "state": "posando",
    "place": null,
    "next": null
