@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:22:27.531478+00:00",
+ "generated_at": "2026-12-22T15:43:48.840873+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -433,6 +433,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "07d003a4a2a0",
+   "title": "Keiko Fujimori visita albergue de familias damnificadas por deslizamiento en Ascensión",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVWFod2NPdGxtd05HQXV1MjFDYmttRmlqNzVtd3VpbUFrUWp5eEgzYTVRbWpPdnYxYkN4NEJJLXpYZEdXQ2dKODFzOVRJYzJPS0liRUd2UkNFSktORld1RGdOQmlxd3NaajFCMDJVbFFlcmVxTmN4RFM5ZDBtUmp3UHEtWDYwUExBUWFCRkxUTzFpNlZ6OEdGSVNfOGNYR1FtM2Z0WXNvZV9MVmh4Z0ZIODByNVg4Z0owYk10MHVubDUwcXRPRmZKMzFHTWQyVkFPTmNnNnBId9IB6wFBVV95cUxNWF9JQU84cXBIbU0wdUxjZDJnRC1sb3JsYjRQMjV0bDdTQmYwWE56YzZna0luSk9hMzRlZE5qdkk2cjNkWlRiQzRpY2FkRTBtQ3hKNWNnRWtoNXVXb3VXcVRWOHQ3TkZWNURiUkJYZlEtaGlRb3M3ZTZfS2ZXaE9fM2NvYkRHZlAtbnUzbnd5cVQ1Vm1uVzlqSXJiUmdfaTVxanhYRE1SVmpaVy1QWnNjRFNFUHNRX1RGc2E1ZUl4YlFrV1E0ZG1WS0l6Yl8yaGcxLTRNZWZQNkVBTm16VW5CR1hyN2ZOT1hvaWp3?oc=5",
+   "date": "2026-12-22T15:37:21+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "69cd3e88b8d8",
    "title": "Presidenta Keiko Fujimori visita albergue temporal en distrito de Ascensión, Huancavelica",
    "excerpt": "",
@@ -791,23 +802,23 @@
    "next": null
   },
   {
-   "id": "f487b1c01906",
-   "title": "Keiko Fujimori destacó la adhesión del Perú al Escudo de las Américas en la lucha contra el crimen organizado",
-   "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd0NKQm1YV2RoWGt3ZEM2MGZ2NkJCUUt0bTcwR0ktVWVSWEs2Z3RzUGM1LVAxbEQtN2k1NTBBY1JMa2o5YUNOREFxUkVwaXZCTFZCLWoyeklKcC1CUzlTeXR4SmR5d2Y5Ri1KVUx0NTNUbFg2RlJFQ1dHQ0g0WE9BM1JYenZIc1V0X2lkWnVsWEd1QWxOam9qQlJTZkt0MVBtc3dKQl9fenZGQlBuWDBrWGRiTUE0ZHdHdFVQT2V5OEgtRWFVRmRXSDk1UVQ0Y25rcWxQTEcwYkZGcndkQlpj?oc=5",
-   "date": "2026-12-21T18:27:55+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "4957531891e5",
    "title": "Presidenta Keiko Fujimori participó en la ceremonia de clausura del año lectivo 2026 de la Academia Diplomática del Perú “Javier Pérez de Cuéllar\"",
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSHIxTkxDaGdWazhpOFV0SUd2aDc1Xzltb09XYXVOUm5BU0xpeFl6ZUFQRDhxVlprREdVN3RVSHRrQXI1aE1CNnYyck9NLXB3OGU4SXY5eDJMVkt3UUhQQjhxR0hnLTllSEd4dGF4MU5pYWF3Z1dPX3l0dnh4ZWMtUGVremRIWW1ieEVZbWNlREN4aHByRGs1WXVXOFRscUxVQk9qVmg4VjZLSUZzNzNBalJwVnlEUElKMHVQaHJ5RkhXdEI4V0txdEl1ZmJTRXpuc2JFMzBXay1nZ3JVSWZOaDh2cHdIMkNsRWpJVjNqWmJQSFAzRU5wdi1uYzlpS1gxU1ZINHM3X0E?oc=5",
    "date": "2026-12-21T18:14:34+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f487b1c01906",
+   "title": "Keiko Fujimori destacó la adhesión del Perú al Escudo de las Américas en la lucha contra el crimen organizado",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMzNoVm9DbG45MkMyZmhxeWtEbUtxcjFDeDYyTllNTzZrMmIweHNuZnlZUnJKMnNNYW5HcGQtUzBhUlVHeHVJRjIybUxFZ2xSLXNtSjF5c1FTTFptY08xRWpMMnRxeFl0akdFMy1YU29Helkta09xSDNJOHhtWkFJb0V3bTc3aVpFWFBMblhDcDNYZzA3MkxKcFRRdjhXZGlzOXY1T3FhZ3dSb3RBNF9vR192VHhtbU13UXZ6RTI2N193LWZEVlF4V3liZ3hMbUhqemQybkdEWE5GZFJ5QmFQZkxFUnl3b2Nfc05reEc4QQ?oc=5",
+   "date": "2026-12-21T17:52:21+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1125,17 +1136,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORjQxSVZ5eGdXRmRETGFXWGxUWW5nbGZTdzBEYUNOOUVYaVZhbE1WVFZOV3lxMURfTlBIbTJqS0FjLXZNZW00Zk5Tc09QeWpvcmF5aVcyYk9ZTllSQUp4SDNtcG9SdzNiSnNxYmdUWUQ3QmJvTldwQ3VFWmJtU0QxN2JySmZSQm56MTBiaW1EbE1DaGRJX3IwVE14MmdkcGNSV2VmRWpSTTZHdHJFRjQ2Qm5nX3hpLXVabzhnOQ?oc=5",
    "date": "2026-12-20T22:33:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "086d90bc9c2e",
-   "title": "Keiko Fujimori defiende al Escudo de las Américas en la lucha contra la criminalidad: \"Ha logrado capturas muy importantes\"",
-   "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRldkRWlyV19wc01fY3l1am91blctV3dRREVjVHZBVkJESTd3YkpwR0RNWjA5YVlMMEZ1WmU3OVRQZDBOdV9hNGdydHNrVjFla2tJN2NrVUliUWgzR3pMc3pwNkxub2U1eldqMGFQYmI5bUZrZkFyY21lYk9sTVhuY25uSHBmdzhaQTg2Qlc2YW84aGJhU2tzUVZITFgzaHNzT2NucHZNZmRGYU5mY2RWWmVFTkloTnBaWjVEb3hsQVhGX1hnM2JYSUtsQTZ1REtiYnB1NFRqR3ZhaS04emRlVy0zZUNxZ3lLeGc?oc=5",
-   "date": "2026-12-20T21:02:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
