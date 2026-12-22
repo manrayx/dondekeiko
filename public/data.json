@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:05:47.480602+00:00",
+ "generated_at": "2026-12-22T16:27:31.664757+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-22T10:53:00-05:00",
+   "end": "2026-12-22T11:14:00-05:00",
+   "minutes": 21,
+   "subject": "Lidera entrega de 10 módulos temporales y ayuda humanitaria para las familias damnificadas por el deslizamiento de tierra.",
+   "lugar": "Estadio del distrito de Ascensión, región Huancavelica",
+   "state": "posando",
+   "place": {
+    "name": "Estadio del distrito de Ascensión",
+    "full": "Estadio del distrito de Ascensión, región Huancavelica",
+    "city": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-22T09:54:00-05:00",
    "end": "2026-12-22T10:23:00-05:00",
@@ -445,9 +461,31 @@
    }
   }
  ],
- "agenda_minutes_7d": 726,
+ "agenda_minutes_7d": 747,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "64038d09f9f4",
+   "title": "Huancavelica: presidenta Keiko Fujimori visita albergue temporal en distrito de Ascensión",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMW9Wb2htN2p0TjhFWWJxaGxXNmhQZk4wbGtkYU1BcTBtdExkUWFwLUJYWkVjYl9zTWJGVXI3LXZkZGlzLVY1b1RxODU3NmVQNmJjZENubVBVYzFSOEFaakFaa083RFI4OEF2c19WS1RpUXE3WGt1SlJhdnpjc0FGZ0Y3N1JrcEZYVUVuUjFUV09LQ2pJbnFEc2tscFhDRDExVHZGR09QemJ5LU5COG1WRi0yQkl0VlpaZnpVTmVVREsyU2M?oc=5",
+   "date": "2026-12-22T16:07:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "8f9e2cee5071",
+   "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
+   "excerpt": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que había una sobre expectativa de la ciudadanía con la presidenta Keiko Fujimori, en el sentido, “de que podría controlar…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
+   "date": "2026-12-22T16:05:02+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "d383b614ca2d",
    "title": "¿Huancavelica no merece la visita de Keiko? | Editorial",
@@ -477,17 +515,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSktVODJRQ2JTOUJ5NGUzMi01U3VOaDRuV2luUzhtNmNOUnhYUzFJbHloekZGRUc4ZFNIUHQzT3l3R01fdEw5TDBRTGJZa08zUmJfc1RPclJRYzRUb2RCN0RETnZ2WV94MTNOb2JadzlhckhIWk4zUklIb0NFUXk2ZjFxWTB0X29oU2JvQVEzajc5SFdDV1VwT29xMnpSbzlUVVRQbzBVSGt4SzMyejRMYmhmRnFtTDlZbWs5Z1h2QmlFYnR6WTJjMQ?oc=5",
    "date": "2026-12-22T15:04:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8f9e2cee5071",
-   "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
-   "excerpt": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que había una sobre expectativa de la ciudadanía con la presidenta Keiko Fujimori, en el sentido, “de que podría controlar…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
-   "date": "2026-12-22T14:41:06+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1138,23 +1165,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "812157e2827c",
-   "title": "Keiko Fujimori supervisó acciones contra el dengue y anunció la fumigación de 3 mil viviendas en La Libertad",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUNNSF96STNjajlDYXRnbGFHaFA1OGotNlRzeWVoZGZBRktjeW5lMmNLdnRWWGlTU2s0eFVGdGdGUEdZZVpxVUlnMTc5SFNtWnVLOGlkdTNJbDFhREF2dUhUZm92VUdLMWRST2V2LXZjY2x0ckswYVBNS3ctWnpxWkNwUEpRZTNIS3dXVnN0a2g3aXVMRFpSSA?oc=5",
-   "date": "2026-12-20T22:33:17+00:00",
-   "state": "posando",
-   "place": {
-    "name": "La Libertad",
-    "lat": -8.112,
-    "lng": -79.029,
-    "abroad": false,
-    "city": "La Libertad"
-   },
-   "next": null
   }
  ],
  "geocache": {
@@ -1393,6 +1403,7 @@
    -12.04851,
    -77.02918
   ],
-  "distrito de ascension, region huancavelica, peru": null
+  "distrito de ascension, region huancavelica, peru": null,
+  "estadio del distrito de ascension, region huancavelica, peru": null
  }
 }
