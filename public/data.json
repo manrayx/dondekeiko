@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:33:41.839928+00:00",
+ "generated_at": "2026-12-22T22:55:06.555684+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -481,6 +481,39 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "25d4ea1552a1",
+   "title": "Primero los negocios, después las víctimas: es el insensible gobierno de Keiko Fujimori",
+   "excerpt": "",
+   "source": "Crónica Viva",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOFQ0Ylp0VGFUNGJwRThWZG93MUwtaENPdnEyOWxROENEdm1QekFFcm9IVDVWd01sb2l1ZUdDRXZOakRFZUt1UWtRelU2ODR5SFNFWU8zV0NtSzlhSmE5dWlWM3IwVENDNTNHRzBwVGxLTV9HMndPZ2c5MThnMXdTRTZSUWRlN2wxYXdKS2xiVy1OX0JwWVlyTGNkMUR3elBJMWJBdXZ4RVhkV3RHbzQ3WDRhRll0ZmFP?oc=5",
+   "date": "2026-12-22T22:53:27+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "3d0a9481fed3",
+   "title": "Gobierno de Fujimori anuncia medidas por el aumento de la demanda eléctrica",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXZzWW9uaEtqdkpJUjZ6SlM0SENGWWY3VExOQW5EVVZqWW9nclBqWXJPUXlSR2RGTGNUa1lJN1R1MGV2ZXc0bDJ2S2M0cFZ6THNFWDV0ZXpBZlRrOHRaMjlYSDlqa2IzY2ljLTNXN1p2TEJOMHBXT00tOHNNTHpIcmR6Ylk2MDEwZFFfYmlOOS1fbWQwWjhMaF83ckRyQVRYMUIxQ1IxV2h4OWp0c3lpY3hwV0I?oc=5",
+   "date": "2026-12-22T22:45:49+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "af1a9bc475e7",
+   "title": "Keiko Fujimori anunció que se declarará en emergencia el sistema elétrico",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNFNPcW9GeFJnQzhab3NmMkI2eTluSloybGhBSHVZNjYtMVM5bHBIamZudnM0NzBXRnZGeWROaWNJcDdyU01Wa2xTQzZOdkRsMmhWRlcyai1fXzI3X3lNX1NLd2pMSjlndXZCcDY1YTJPQjd0SXlwa1R5MmhPUmNQakNlNFpBSE1LQWdLRWNZTnNhQ0xJY1dzaG5XNGlhclM2OWdYUmQzOA?oc=5",
+   "date": "2026-12-22T22:35:35+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "19a0ec0e12ee",
    "title": "Keiko Fujimori llega a Huancavelica luego de 6 días de darse tragedia en la localidad y ofrece bonos a afectados",
    "excerpt": "El Gobierno informó que las 87 familias alojadas en albergues recibirán apoyo. Fujimori indicó que se lotizarán tres hectáreas para entregar viviendas con título de propiedad. Durante la visita, ciudadanos…",
@@ -593,23 +626,23 @@
    "next": null
   },
   {
-   "id": "c526d059fb19",
-   "title": "¿Qué es el \"Batallón de la Salud\"? La nueva medida de Keiko Fujimori frente al avance del dengue (VIDEO)",
+   "id": "3e5cd2befd0a",
+   "title": "Presidenta Keiko Fujimori garantiza apoyo del gobierno a damnificados en Ascensión",
    "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOElZYnh2aGs4dVlBb1lCV1dBMVFicVlXQnNmeWprWGNQTkxyUnhVVFFLeTVaV3FPUi1tc1JoamdMOWItUTNObkRMTFppQ00tUnlGWnBqY1RBUTdyYWlqNjE5dnFJWWdheGIzbWZBdURnT2hTRmNEbUNhVjBTYjBqOEZxMTdZbUdwS1d2UHl4dTV2SDY0dXFLelF3TERZR2d0aEtmd2J1V0pfTzRPb3ZzcHFjQW5neURQSVR6cVE0RVJackk?oc=5",
-   "date": "2026-12-22T16:37:39+00:00",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdVJoOENVSE9ZQi1fR1F5UGItN2NIT3dpYUlmc0R1eUdza08zQklaRGtXNjBnaF9WbFc3NTl4QVM2U0JENGQtWVo5eVVOUXhZV2Rqa3E5a21sc1N2dllRVF9vUzc3dmpaSGtQZG41UElYNFlZSk1OOG9zVjdUMWZkeEpRWi1NeWdCWlBiemZtMmlDWmtsQXo5WmRiTU5jSkVxZ1JmUVA2ZzIzSDIxakdpSGRjc0wxUjJVZm9MWGNOMA?oc=5",
+   "date": "2026-12-22T17:20:20+00:00",
    "state": "posando",
    "place": null,
    "next": null
   },
   {
-   "id": "3e5cd2befd0a",
-   "title": "Presidenta Keiko Fujimori garantiza apoyo del gobierno a damnificados en Ascensión",
+   "id": "c526d059fb19",
+   "title": "¿Qué es el \"Batallón de la Salud\"? La nueva medida de Keiko Fujimori frente al avance del dengue (VIDEO)",
    "excerpt": "",
-   "source": "notiperú",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRy1Ob0tjYkRoOUV5Tko4QTRqUEIyN18tOVNJazd0d1hRcUxwTlZtTkl3ekRhVDJHNzR4Y3dycHZZVVl5Z0RJWUpnLXZYTXdEalhwSFQtVldqV1dqTjAzVkdNU3BQRFdtUWdwMVZ4QnMtSEtKYThKcGtiTmNLT2U3NXhRMXViby03RkZ4T2NMUHZELWlfZ3A0TmRyWmgzZTZKcTltNy1nZ3l5Uktpd19pMFotbWVSS0tUaGpoZ3I3czNJT0c2dEZFSW5QVUVBX25jeVBlRFpB?oc=5",
-   "date": "2026-12-22T16:31:49+00:00",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOElZYnh2aGs4dVlBb1lCV1dBMVFicVlXQnNmeWprWGNQTkxyUnhVVFFLeTVaV3FPUi1tc1JoamdMOWItUTNObkRMTFppQ00tUnlGWnBqY1RBUTdyYWlqNjE5dnFJWWdheGIzbWZBdURnT2hTRmNEbUNhVjBTYjBqOEZxMTdZbUdwS1d2UHl4dTV2SDY0dXFLelF3TERZR2d0aEtmd2J1V0pfTzRPb3ZzcHFjQW5neURQSVR6cVE0RVJackk?oc=5",
+   "date": "2026-12-22T16:44:15+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1165,39 +1198,6 @@
     "abroad": false,
     "city": "Huancavelica"
    },
-   "next": null
-  },
-  {
-   "id": "30421824ee1e",
-   "title": "Keiko Fujimori: “Hemos tenido que esperar 10 años por Chavimochic III”",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlFDSURjMUpUaUpYemo2dVhCNGVPZ21tc2RETXFCa1U5VXJpYjRrek5EMS1ZRDRZWEJ4b25PMXRXYWgxd2FCTzRkMEFWRTVrc1VBcEtnQ1NUc2dsNHBpVUk1T2otWEZKUkdGOVVTYm00S2paQkVMbkNHc0lteGkxcHgwRUtYUmJUR2NDZ0NoSy1pTmVEaUhJcmJGeU9Eb2hZdTFja0cydTdlX2ZOOWfSAcIBQVVfeXFMUC1oRUN5QWk0c3NucnFSMWRUTEUtYThwdVA3ekV0NWtLN1RLdnk4YURZV3ItaXhzd3BhZXVZckNkOUlBUDUyeFh2VzF6V1VMS3QtWTJkNU85UEZ3SS1JSjZiREZ3UkFubk5iSkdxN0wwdUpaREp2Zng3UVpySzl0MHFKYUV1UnhFcHB0UkJqZkZvWTA3ZDQ3MzB3TEpsUXE3M0N6WFpNU3dIY2phU0ZNMWFBYWRTRnFUVUJUV3JUOWZfVkE?oc=5",
-   "date": "2026-12-21T12:00:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "9b981ff84b5b",
-   "title": "Gobierno de Keiko Fujimori no gastó mil millones de soles para el fenómeno El Niño",
-   "excerpt": "SIN INVERSIÓN. Diez ministerios recibieron S/2.310 millones para enfrentar el fenómeno El Niño, pero solo han comprometido S/1.808 millones. Midagri concentra el mayor monto pendiente, con S/579,9 millones, mientras que…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/20/gobierno-de-keiko-fujimori-no-gasto-mil-millones-de-soles-para-el-fenomeno-el-nino-hnews-1507380",
-   "date": "2026-12-21T10:36:50+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b59078d91c54",
-   "title": "Presidenta: fortalezas y debilidades",
-   "excerpt": "Es un error medir la fortaleza o la debilidad de la presidenta Keiko Fujimori tomando como referencia las encuestas; en particular, la desaprobación de su gestión. Esto, considerando que en…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/presidenta-fortalezas-y-debilidades-por-santiago-pedraglio-noticia/",
-   "date": "2026-12-21T10:32:00+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
