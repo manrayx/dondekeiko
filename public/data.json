@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:31:59.589435+00:00",
+ "generated_at": "2026-12-22T04:14:57.436099+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Huancavelica"
   },
   "source": "AP Noticias",
-  "date": "2026-12-21T21:52:08+00:00"
+  "date": "2026-12-21T19:59:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 59
+  "triste": 0,
+  "posando": 60
  },
  "total_7d": 60,
  "silence": {
@@ -629,23 +629,6 @@
    "next": null
   },
   {
-   "id": "0c2444d5d081",
-   "title": "Ministro de Justicia sobre ausencia de Keiko Fujimori en Huancavelica tras deslizamiento: \"Hay prioridades en la agenda\"",
-   "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNEprcjVOV1RRTkVsZnB5LW9vYV9vb0R5Zk92TFhEekZyMmt3NE8zSkNTd19oZW11QktXMW11dExoZjhiWnExWGRsVTBmWGxDcTctbnM0NlBCeUdUZ19ZaXN1WFpMel85LXJ6U1ZYTHloQ2YwZWJySUNhQzZVOUxVVm1GSFgwRThRR2J0c1dCa0w3SG9acVRZLWt0NVpqczJ5dEFNTl82VnpOcDFHdkJLRFBSOFE3aTJIWmlZQ05OT0tmZ2tSM0hKNUpKUzVIbDFnRGduQkx2ZkVNMUc0WkMwNGh5UWkxQQ?oc=5",
-   "date": "2026-12-21T21:52:08+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
-   "next": null
-  },
-  {
    "id": "42bbe42876d5",
    "title": "Presidenta Fujimori presenta Batallón de salud para reforzar la lucha contra el dengue",
    "excerpt": "",
@@ -701,6 +684,23 @@
    "next": null
   },
   {
+   "id": "0c2444d5d081",
+   "title": "Ministro de Justicia sobre ausencia de Keiko Fujimori en Huancavelica tras deslizamiento: \"Hay prioridades en la agenda\"",
+   "excerpt": "",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNEprcjVOV1RRTkVsZnB5LW9vYV9vb0R5Zk92TFhEekZyMmt3NE8zSkNTd19oZW11QktXMW11dExoZjhiWnExWGRsVTBmWGxDcTctbnM0NlBCeUdUZ19ZaXN1WFpMel85LXJ6U1ZYTHloQ2YwZWJySUNhQzZVOUxVVm1GSFgwRThRR2J0c1dCa0w3SG9acVRZLWt0NVpqczJ5dEFNTl82VnpOcDFHdkJLRFBSOFE3aTJIWmlZQ05OT0tmZ2tSM0hKNUpKUzVIbDFnRGduQkx2ZkVNMUc0WkMwNGh5UWkxQQ?oc=5",
+   "date": "2026-12-21T19:59:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
    "id": "7116874ddb89",
    "title": "Bolivia y Perú habilitarán paso fronterizo en Pando pese a la ausencia de Keiko Fujimori",
    "excerpt": "",
@@ -729,6 +729,17 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmdTcXkyUnNRV0JPbFd3YlppLURnc2lqM2VTVU40OGtBb0ZzNk1xR0NVQUotZUI0ekhseDNHczJISVJfRXZRbW9rSkxDTW5ORldyM1JNSTJrXzVIblE4LTdPRmNBbW5xS1VJMXZsMlZ4VXBRbE1hdVNYeEl5cEVrRTBNRHRCaWhjalJqM01EREtZY2VLNzVQdFZid3d4Q0dRWUE?oc=5",
    "date": "2026-12-21T19:21:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "18ec7dd8c38d",
+   "title": "Keiko Fujimori invita a nuevas autoridades a...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXhnSHNIVml6eDM0QkhZWVdQT3BLT3RwTDd1cUtVYVJOSnFkZlA5ZFpfM3A3c2JsSWxxM0RSTUlzRVVhNXdHT3pJUmNXRnNWYVZYZkhRWm10bUdOaHJWM3NobHJlYnlSZ3dDdXp5dWV3MF9YQ1JyRnFWSHZVZDB0UFplcDZadnpQZEN4OV9QYVUyb2FrcGgtUW5kOTM1OTJO0gGmAUFVX3lxTE1CcjZac1l3Z0FRUHJ3WHBJTFFFNE81WDI3VGpRX1lNdVd2a2xQbGw0dVl3WGR5QXBuTXZ3QjZnTVZLZHZ4cGNldXo5NjRRb0pTWWNDTmRhQ1Jnc2tKaVJ0cDMwaVRYNlJvZTNkalRDTlhmRUJHT0xWWW9ILXhCUzFHWkNyVXlaWDRsbUVsY3JmaUY4dmpQaTdDTUZlX1BONGxzUGxWd1E?oc=5",
+   "date": "2026-12-21T18:49:11+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1190,17 +1201,6 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWtPMmdLbnVrd2ljY0xZZnE4aWxmeFREbUlLZ1dxSzhVWmR0SlNuWnR2MlIzZnhzX0E0S19FRjNUS1ZhelNBdGNwZFJlLTFuVXNkbU5GUE4ydTFfeEFhUlBlMjNrd0NVTkZZUTNFWUlEYXFUR1YwN0hrNXk1c240VkhNXzJWSUFkTklxR2dhSG54SWZURlBLUzNIWQ?oc=5",
    "date": "2026-12-20T00:47:50+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3cac69d04e35",
-   "title": "Ernesto Zunini cuestiona la designación de Martha Moyano: \"Este gobierno prioriza las lealtades políticas sobre la capacidad técnica”",
-   "excerpt": "Tras la segunda baja en el gabinete de Keiko Fujimori en menos de cinco meses, el diputado de Juntos por el Perú exige a la nueva titular del Midis agilizar…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/18/ernesto-zunini-cuestiona-designacion-de-martha-moyano-este-gobierno-prioriza-las-lealtades-politicas-sobre-la-capacidad-tecnica-hnews-180900",
-   "date": "2026-12-19T23:59:59+00:00",
-   "state": "triste",
    "place": null,
    "next": null
   }
