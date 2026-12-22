@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:58:32.422097+00:00",
+ "generated_at": "2026-12-22T05:20:02.432842+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -427,75 +427,22 @@
     "lng": -77.01414,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-12-14T12:26:00-05:00",
-   "end": "2026-12-14T13:05:00-05:00",
-   "minutes": 39,
-   "subject": "Ceremonia de afirmado del Pabellón Nacional de los buques de apoyo logístico B.A.P. “Chimbote” y B.A.P. “Talara”, que se incorporan a la Marina de Guerra del Perú para fortalecer sus capacidades operativas y de respuesta frente a los posibles efectos del fenómeno El Niño.",
-   "lugar": "Base Naval, Callao",
-   "state": "posando",
-   "place": {
-    "name": "Base Naval",
-    "full": "Base Naval, Callao",
-    "city": "Callao",
-    "lat": -12.03303,
-    "lng": -77.13791,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-14T11:02:00-05:00",
-   "end": "2026-12-14T11:57:00-05:00",
-   "minutes": 55,
-   "subject": "Lidera ceremonia de zarpe del BAP Carrasco - Trigésima Tercera Campaña Científica del Perú a la Antártida – Antar XXXIII.",
-   "lugar": "Base Naval, Callao",
-   "state": "posando",
-   "place": {
-    "name": "Base Naval",
-    "full": "Base Naval, Callao",
-    "city": "Callao",
-    "lat": -12.03303,
-    "lng": -77.13791,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-14T09:43:00-05:00",
-   "end": "2026-12-14T10:10:00-05:00",
-   "minutes": 27,
-   "subject": "Ceremonia de graduación 2026 de la Escuela Nacional de Marina Mercante \"Almirante Miguel Grau\".",
-   "lugar": "Escuela Nacional de Marina Mercante \"Almirante Miguel Grau\", Chucuito, Callao",
-   "state": "posando",
-   "place": {
-    "name": "Escuela Nacional de Marina Mercante \"Almirante Miguel Grau\"",
-    "full": "Escuela Nacional de Marina Mercante \"Almirante Miguel Grau\", Chucuito, Callao",
-    "city": "Callao",
-    "lat": -12.06591,
-    "lng": -77.15097,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-14T08:40:00-05:00",
-   "end": "2026-12-14T09:13:00-05:00",
-   "minutes": 33,
-   "subject": "Ceremonia de graduación de los alféreces de fragata de la Escuela Naval del Perú.",
-   "lugar": "Escuela Naval del Perú, La Punta, Callao",
-   "state": "posando",
-   "place": {
-    "name": "Escuela Naval del Perú",
-    "full": "Escuela Naval del Perú, La Punta, Callao",
-    "city": "Callao",
-    "lat": -12.07237,
-    "lng": -77.16799,
-    "abroad": false
-   }
   }
  ],
- "agenda_minutes_7d": 851,
+ "agenda_minutes_7d": 697,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "8f9e2cee5071",
+   "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
+   "excerpt": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que había una sobre expectativa de la ciudadanía con la presidenta Keiko Fujimori, en el sentido, “de que podría controlar…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
+   "date": "2026-12-22T05:01:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "2d28243f2b9e",
    "title": "Urpi Torrado sobre caída en la aprobación de Keiko Fujimori: Si se reitera en enero, hablamos de una tendencia",
@@ -756,23 +703,23 @@
    "next": null
   },
   {
+   "id": "f487b1c01906",
+   "title": "Keiko Fujimori destacó la adhesión del Perú al Escudo de las Américas en la lucha contra el crimen organizado",
+   "excerpt": "",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd0NKQm1YV2RoWGt3ZEM2MGZ2NkJCUUt0bTcwR0ktVWVSWEs2Z3RzUGM1LVAxbEQtN2k1NTBBY1JMa2o5YUNOREFxUkVwaXZCTFZCLWoyeklKcC1CUzlTeXR4SmR5d2Y5Ri1KVUx0NTNUbFg2RlJFQ1dHQ0g0WE9BM1JYenZIc1V0X2lkWnVsWEd1QWxOam9qQlJTZkt0MVBtc3dKQl9fenZGQlBuWDBrWGRiTUE0ZHdHdFVQT2V5OEgtRWFVRmRXSDk1UVQ0Y25rcWxQTEcwYkZGcndkQlpj?oc=5",
+   "date": "2026-12-21T18:27:55+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "4957531891e5",
    "title": "Presidenta Keiko Fujimori participó en la ceremonia de clausura del año lectivo 2026 de la Academia Diplomática del Perú “Javier Pérez de Cuéllar\"",
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSHIxTkxDaGdWazhpOFV0SUd2aDc1Xzltb09XYXVOUm5BU0xpeFl6ZUFQRDhxVlprREdVN3RVSHRrQXI1aE1CNnYyck9NLXB3OGU4SXY5eDJMVkt3UUhQQjhxR0hnLTllSEd4dGF4MU5pYWF3Z1dPX3l0dnh4ZWMtUGVremRIWW1ieEVZbWNlREN4aHByRGs1WXVXOFRscUxVQk9qVmg4VjZLSUZzNzNBalJwVnlEUElKMHVQaHJ5RkhXdEI4V0txdEl1ZmJTRXpuc2JFMzBXay1nZ3JVSWZOaDh2cHdIMkNsRWpJVjNqWmJQSFAzRU5wdi1uYzlpS1gxU1ZINHM3X0E?oc=5",
    "date": "2026-12-21T18:14:34+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f487b1c01906",
-   "title": "Keiko Fujimori destacó la adhesión del Perú al Escudo de las Américas en la lucha contra el crimen organizado",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMzNoVm9DbG45MkMyZmhxeWtEbUtxcjFDeDYyTllNTzZrMmIweHNuZnlZUnJKMnNNYW5HcGQtUzBhUlVHeHVJRjIybUxFZ2xSLXNtSjF5c1FTTFptY08xRWpMMnRxeFl0akdFMy1YU29Helkta09xSDNJOHhtWkFJb0V3bTc3aVpFWFBMblhDcDNYZzA3MkxKcFRRdjhXZGlzOXY1T3FhZ3dSb3RBNF9vR192VHhtbU13UXZ6RTI2N193LWZEVlF4V3liZ3hMbUhqemQybkdEWE5GZFJ5QmFQZkxFUnl3b2Nfc05reEc4QQ?oc=5",
-   "date": "2026-12-21T17:52:21+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1120,9 +1067,9 @@
    "id": "166160fd736c",
    "title": "La Libertad: Keiko Fujimori supervisó firma de contrato para ejecución de obras en la presa Rafael Quevedo de Chavimochic",
    "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNW9BWWhsVmM0LVFXd0hDOGpyS1M1QlRzVXFYT3o1ZTRRZlpSN1RqaGd5Y0lxb2VWbW5OSE5CckY2NUdTQjd1YjBoSGVjUUJYMFR6SmZ2MC1mTmxmakV5VWdJQzJhXy1IcWhXSXkxWnNxRkphemxQQnRhYV82blU2TUh3ejU4aHNJMUphUGZyc0V3NnVtV2owSGpPUUE2TEc3LUkyMGtPSGhhWVJYOUNFZXlqY1lRbHR4RHo2NWRCOE95aE1fTVg2dlJPQkhFS2JiTFhucDQ0aUZieVBtNGQ0SDVzNExKUTQ0LXdveE1KTHBpeVQ1RjZJMmR5cw?oc=5",
-   "date": "2026-12-20T18:29:32+00:00",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNUZTb1NDbDM0bEpyRkFIcWp0QlpEbFMtNXhsZEh4OUhQYXI5ZVM0YU04T3ptUUgzRTQ1OEI2NGRtWDkzbXNfdzNsSy14dXFSQUViUzNUc3FydUQwNWJwS3BwcnpKN1hPZ3pZU241Y0xJejRzbVlqQWxSeGpiXzJGWHctNW4xOEw1U3BNdTFETjgyU0pkWGxmbXlMR1BRejBnU3dibFVwTlJNNDJBdDlnMmRDQ01ZV1Q5bVVHUXFZUFNHOU8yOW1jOF94emJOcW1KT19oMW5vLUJ1LUFBUUF0X3VFMGltb2NfcmpVekZoMA?oc=5",
+   "date": "2026-12-20T18:37:45+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1189,17 +1136,6 @@
    "source": "Catholic.net",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbDBKcFpnN1Q1UTRMeGg0WmJZaFMzX2gzUGF6TU8xdjduLXJOOC1aQ3RJdnNLTFAtU2YyTkp6RW52TnN1b3F6NGQ0Q0luNC1JRTk4cURuTkVSemd4emZrbWRDUXVQY0F3SXRpbE52N2pic2hmdFBLbXh2S3NwVUFKUklhNGozTWhKMHJ5UVJCaHBFVmtwTEVtekNLaXFVRDkzZzRxaV9YU1pGQUU1ZkdkcE5LYnIzMTRXT0lBdWZUYVlCdl9tQ1V3N0dKVlFNcnEtRnB0Y1dUWkc4QQ?oc=5",
    "date": "2026-12-20T06:43:19+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "9cf5c2930520",
-   "title": "Keiko Fujimori anuncia cambios para universidades públicas",
-   "excerpt": "",
-   "source": "Gaceta Perú TV",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWtPMmdLbnVrd2ljY0xZZnE4aWxmeFREbUlLZ1dxSzhVWmR0SlNuWnR2MlIzZnhzX0E0S19FRjNUS1ZhelNBdGNwZFJlLTFuVXNkbU5GUE4ydTFfeEFhUlBlMjNrd0NVTkZZUTNFWUlEYXFUR1YwN0hrNXk1c240VkhNXzJWSUFkTklxR2dhSG54SWZURlBLUzNIWQ?oc=5",
-   "date": "2026-12-20T00:47:50+00:00",
    "state": "posando",
    "place": null,
    "next": null
