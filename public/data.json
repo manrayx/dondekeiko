@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:50:24.199741+00:00",
+ "generated_at": "2026-12-22T22:12:02.277045+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Puno",
-   "lat": -15.84,
-   "lng": -70.022,
+   "name": "Huancavelica",
+   "lat": -12.787,
+   "lng": -74.976,
    "abroad": false,
-   "city": "Puno"
+   "city": "Huancavelica"
   },
-  "source": "RPP",
-  "date": "2026-12-22T19:18:37+00:00"
+  "source": "La República",
+  "date": "2026-12-22T22:11:21+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -481,6 +481,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "19a0ec0e12ee",
+   "title": "Keiko Fujimori llega a Huancavelica luego de 6 días de darse tragedia en la localidad y ofrece bonos a afectados",
+   "excerpt": "El Gobierno informó que las 87 familias alojadas en albergues recibirán apoyo. Fujimori indicó que se lotizarán tres hectáreas para entregar viviendas con título de propiedad. Durante la visita, ciudadanos…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/22/keiko-fujimori-llega-a-huancavelica-luego-de-6-dias-de-darse-tragedia-en-la-localidad-y-ofrece-bonos-a-afectados-hnews-830742",
+   "date": "2026-12-22T22:11:21+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
    "id": "69cd3e88b8d8",
    "title": "Presidenta Keiko Fujimori visita albergue temporal en distrito de Ascensión, Huancavelica",
    "excerpt": "",
@@ -514,23 +531,12 @@
    "next": null
   },
   {
-   "id": "8f9e2cee5071",
-   "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
-   "excerpt": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que había una sobre expectativa de la ciudadanía con la presidenta Keiko Fujimori, en el sentido, “de que podría controlar…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
-   "date": "2026-12-22T19:20:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "2ae57a2fd99f",
    "title": "Keiko Fujimori lamenta tragedia en Puno y dispone traslado de helicóptero y maquinaria para atender emergencia",
    "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTU1qNFJ0YVUyMlNOTEVoTUZyZ1VUdFN4S2JOYnR6R0c1c3ZhcE01eGt5bVlzSjdGQzJHM0tMakV4c3VudWFXS0JsMVI0bUFOdXZmZWV5U1V0TzJsVnVXdDU2d0dzTmNXNGRvYXdMR2thZjMwendCUE4tT0ljRVl2TlE2clFEYUp3QlR6VGFaalFjZTdfRmdZazE2R1ZoNjZsT1BSelkyLVd3NHBrVGFqdVZJbkd0TG95Q3V5dWNZTm9TcmpfNEN5SzFhSHg1cW1Kd2VlbUYyTS1vWGJhRHN1Wi1MTQ?oc=5",
-   "date": "2026-12-22T19:18:37+00:00",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTDRtZUd6dU9WWmlhOFhNRWVQT3gwYjFVZHNJQVFzUVpQSi1kVUQteFJ2SGlUTy15d1RBazVyR3pOSEt0cDZrZXFGc18xaWNMSldwM0Exbmh0UmFXR2VxcllRWDZlWjNvcDRQYVpPOEdFb2tfZU5WRDdzMTloNDZseWxqNmF2MTB4S0FJTDZ0Y0N1OEczS2FxR0pUSzFUMHZ5ZG5wdzEya29fcFpmQjJLU3JScE1ZU2wxUHBIUGNsclpoc0xpLXlQYlFUaW1MSE92a2FWOXFkR3ZXd3lp?oc=5",
+   "date": "2026-12-22T19:33:19+00:00",
    "state": "posando",
    "place": {
     "name": "Puno",
@@ -539,6 +545,17 @@
     "abroad": false,
     "city": "Puno"
    },
+   "next": null
+  },
+  {
+   "id": "8f9e2cee5071",
+   "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
+   "excerpt": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que había una sobre expectativa de la ciudadanía con la presidenta Keiko Fujimori, en el sentido, “de que podría controlar…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
+   "date": "2026-12-22T19:20:00+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -989,23 +1006,23 @@
    "next": null
   },
   {
+   "id": "f487b1c01906",
+   "title": "Keiko Fujimori destacó la adhesión del Perú al Escudo de las Américas en la lucha contra el crimen organizado",
+   "excerpt": "",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd0NKQm1YV2RoWGt3ZEM2MGZ2NkJCUUt0bTcwR0ktVWVSWEs2Z3RzUGM1LVAxbEQtN2k1NTBBY1JMa2o5YUNOREFxUkVwaXZCTFZCLWoyeklKcC1CUzlTeXR4SmR5d2Y5Ri1KVUx0NTNUbFg2RlJFQ1dHQ0g0WE9BM1JYenZIc1V0X2lkWnVsWEd1QWxOam9qQlJTZkt0MVBtc3dKQl9fenZGQlBuWDBrWGRiTUE0ZHdHdFVQT2V5OEgtRWFVRmRXSDk1UVQ0Y25rcWxQTEcwYkZGcndkQlpj?oc=5",
+   "date": "2026-12-21T18:27:55+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "4957531891e5",
    "title": "Presidenta Keiko Fujimori participó en la ceremonia de clausura del año lectivo 2026 de la Academia Diplomática del Perú “Javier Pérez de Cuéllar\"",
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSHIxTkxDaGdWazhpOFV0SUd2aDc1Xzltb09XYXVOUm5BU0xpeFl6ZUFQRDhxVlprREdVN3RVSHRrQXI1aE1CNnYyck9NLXB3OGU4SXY5eDJMVkt3UUhQQjhxR0hnLTllSEd4dGF4MU5pYWF3Z1dPX3l0dnh4ZWMtUGVremRIWW1ieEVZbWNlREN4aHByRGs1WXVXOFRscUxVQk9qVmg4VjZLSUZzNzNBalJwVnlEUElKMHVQaHJ5RkhXdEI4V0txdEl1ZmJTRXpuc2JFMzBXay1nZ3JVSWZOaDh2cHdIMkNsRWpJVjNqWmJQSFAzRU5wdi1uYzlpS1gxU1ZINHM3X0E?oc=5",
    "date": "2026-12-21T18:14:34+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f487b1c01906",
-   "title": "Keiko Fujimori destacó la adhesión del Perú al Escudo de las Américas en la lucha contra el crimen organizado",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMzNoVm9DbG45MkMyZmhxeWtEbUtxcjFDeDYyTllNTzZrMmIweHNuZnlZUnJKMnNNYW5HcGQtUzBhUlVHeHVJRjIybUxFZ2xSLXNtSjF5c1FTTFptY08xRWpMMnRxeFl0akdFMy1YU29Helkta09xSDNJOHhtWkFJb0V3bTc3aVpFWFBMblhDcDNYZzA3MkxKcFRRdjhXZGlzOXY1T3FhZ3dSb3RBNF9vR192VHhtbU13UXZ6RTI2N193LWZEVlF4V3liZ3hMbUhqemQybkdEWE5GZFJ5QmFQZkxFUnl3b2Nfc05reEc4QQ?oc=5",
-   "date": "2026-12-21T17:52:21+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1179,17 +1196,6 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/opinion/columnistas/presidenta-fortalezas-y-debilidades-por-santiago-pedraglio-noticia/",
    "date": "2026-12-21T10:32:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2795a55d769a",
-   "title": "Presidenta Fujimori destraba Chavimochic III: presa Palo Redondo iniciará obras en febrero de 2027",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZTU4R0FLXzQ5NnoyR08zLVNMMWsyM2dKMzNpSE9jS2dwUFFIRnJUWFphTTRhbng5WW9ydVhKWWxybm51UnVValcyOWtGZVRITU1GcUxKRWw5MmJfN1k2c0V4dTFjZnRFRWMtSlp2NlZWWktGUzBjM3NPbno0akRHMkJCQkMydm5yWWduRHNRVk1YdHpTMC1iR1NGYXlPMDdFWnlNWW5wVVZJWG5kUHJwVkVjMDllVlp2ZHJScWtneUdaZzFnd3MzcGpLNXowWUE5M0E?oc=5",
-   "date": "2026-12-21T07:12:57+00:00",
    "state": "posando",
    "place": null,
    "next": null
