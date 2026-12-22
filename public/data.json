@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:56:05.281591+00:00",
+ "generated_at": "2026-12-22T14:18:05.455918+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -433,23 +433,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "8f9e2cee5071",
+   "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
+   "excerpt": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que había una sobre expectativa de la ciudadanía con la presidenta Keiko Fujimori, en el sentido, “de que podría controlar…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
+   "date": "2026-12-22T14:12:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "103d57b719e8",
+   "title": "\"Solo vienen para la foto\": la furia de los damnificados en Ascensión y Piura frente a la visita de ministros de Keiko Fujimori (VIDEO)",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaDdhSllrYXRLbjdBNjZKanE4WkF5dEF5Y1FTVnhHSFg2T0RsN1dYdFZEeGg0UmU3bWZqX2U5bGdRcEpjeGhPYksxMHJXVGI4UzUwWGU2VllPd1VxR2ZXekZVNXc0ZWItc1VkcXQ0SnVZSFRHTXpqbmtUTUpEM29hQVpuX2pLOGNpMjYtLWhmYWZSTWF1b1cwdk5nM3JiMWdWUjlzcTNveTc3Y1ZUMkdTRmhFdC0xM21YaUR2TEN3dVdnLUZub2VfMThuaWdrLW1yako2TlQ5ZGl4aExFUnZIU2g4NWgxMktLeVhyaFR3?oc=5",
+   "date": "2026-12-22T14:03:11+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "dc892400edbf",
    "title": "Keiko Fujimori destacó la adhesión del Perú al Escudo de las Américas %",
    "excerpt": "",
    "source": "larazon.pe",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWXYyN0g5NVJMcFgxRXdCOGtzSWlDMGdhdTgzVzFROXYwR3Q4NWNmX0JLMHNBaTliR3RxWnRNNVB4Q2laMDNsUmpWQ2V5UlVvZU5zOEx3Q3lqUjNHbGhtU3MzRTNWMGRPWDVQbDRrYWk4eVphaXJKVGIzTFBXbi1ONzFlSFpfeXBnbUI4Snd2ZzlHcGc?oc=5",
    "date": "2026-12-22T13:30:48+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8f9e2cee5071",
-   "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
-   "excerpt": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que había una sobre expectativa de la ciudadanía con la presidenta Keiko Fujimori, en el sentido, “de que podría controlar…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
-   "date": "2026-12-22T12:12:43+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1011,7 +1022,7 @@
    "id": "8fa366fd4e66",
    "title": "Dengue en La Libertad: Keiko Fujimori anuncia más unidades de vigilancia clínica para pacientes",
    "excerpt": "",
-   "source": "Expreso",
+   "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUVBrY1J0VE9TUy1IaDVBWHZNaWdIOHZZRzh4UHBGTmtoQVZ0cXJHZ3JiaGMwOUlMQ05RejlmTWE1aGRUdGk0SnVmaXN2Y19yTmZqQTNaUkxRQnBxT1otWi12akxuaGlmdHRxa2tmZTZOazZWdWczSkM3WEZuTEdiN2txMTdWZmdRVE1TOXROeGFfR1BlVVZERUpPcmtubFVTR3hnbVZVN0pob0o3d3dOcDRDbWV6OHN2TjFleW1XZGFNMTN6ZWQ1N3pRdmpST1BnbmQ3QnRRX2JWT19VQ19UazRwR0lzWFpwNHNqdmQ3U2RGeDg?oc=5",
    "date": "2026-12-21T00:11:56+00:00",
    "state": "posando",
@@ -1125,17 +1136,6 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNW9BWWhsVmM0LVFXd0hDOGpyS1M1QlRzVXFYT3o1ZTRRZlpSN1RqaGd5Y0lxb2VWbW5OSE5CckY2NUdTQjd1YjBoSGVjUUJYMFR6SmZ2MC1mTmxmakV5VWdJQzJhXy1IcWhXSXkxWnNxRkphemxQQnRhYV82blU2TUh3ejU4aHNJMUphUGZyc0V3NnVtV2owSGpPUUE2TEc3LUkyMGtPSGhhWVJYOUNFZXlqY1lRbHR4RHo2NWRCOE95aE1fTVg2dlJPQkhFS2JiTFhucDQ0aUZieVBtNGQ0SDVzNExKUTQ0LXdveE1KTHBpeVQ1RjZJMmR5cw?oc=5",
    "date": "2026-12-20T18:29:32+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b73c6a568602",
-   "title": "Keiko Fujimori enfirma contrato etapa proyecto Chavimochic",
-   "excerpt": "",
-   "source": "América TV",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeDBtLTh5ZGpzNzV4MnRuN1ZQaXhXWmgtUnR3bmRVUndIbWJCS09sdW1Gb3QyMU5wWl9qSENSeWJfTVRqa0hWQVAzeER1MFVURVBBU1hMS3Z0ZlNBcWdZYWxHWHAtcHQ2XzZueWpkM0tXS3NkZlA1YWhBS1p2X3I2T3lSWmlaLUgtbVBIODhNMkhOYVFBOEo3eG9MUlpfbzhzemlDVnlHWC0xSFY3SDY0R01NcTkyakhjN0FVTTJoNllMRld3dWZWcW9Ua9IB0AFBVV95cUxOUm9pbk5feGUzeFh6M0pXb25IN3NxM0VVQ19SMGE1SkV5ajlRM1hqdlh0MmVwRzJpMmJGWERqSnNROWJmRGZTTjVIYWF2Ykw2SFV4N1h1UHFIYTVTbE9xdXZZbmhDZHVZYVJ0a0VJdVJTY1RCTUt6M1JOVFZLRFJ3dUxqdUR3TTZ0RTg3OThzZlNCeU1reWFneTFXd0NMQ2UyZjJWU0djYl9UdUVtMkJHMGRHdHZJb3JwZXJCMFhtdUV1dVpaN0kyR2xSdHItRDdC?oc=5",
-   "date": "2026-12-20T18:26:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
