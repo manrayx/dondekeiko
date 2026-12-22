@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:27:33.185456+00:00",
+ "generated_at": "2026-12-22T03:31:59.589435+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
-  "posando": 58
+  "triste": 1,
+  "posando": 59
  },
  "total_7d": 60,
  "silence": {
@@ -657,6 +657,17 @@
    "next": null
   },
   {
+   "id": "00cbdc32f455",
+   "title": "Presidenta Fujimori lanza \"ofensiva nacional\" contra el dengue con más brigadas, fumigación y 8000 camas de vigilancia clínica",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOE5XcTR1QzB3SzZ6cllkaGRvZkZfVURLTXktbFVUejRydnJNTkJlMFUySVFFaUlYQjA5SE14ZVFvZ05SQWdCRTVUMmNEYUFaYUFBNlNSTG5kclZnazdmMmFfczNVMHJseXFuX2o0YnhGWGgyN2lZY0hFVnpla043UkNGQThaZV9DbWRrZ2ZkOVpWVHNhM0UyeE11S2ZWcFJ1RTBuczZPTVdXYjllLTVSRzdwTjQ4LUhwV095TjZR?oc=5",
+   "date": "2026-12-21T21:51:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "19d1c7344949",
    "title": "Presidenta Keiko Fujimori presentó el “Batallón de la salud contra el dengue”",
    "excerpt": "",
@@ -973,6 +984,17 @@
    "next": null
   },
   {
+   "id": "b101d4518694",
+   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzJBOTFVNFJwT28wX3dPMk5uLWNxYmJMZTdJODMyLV8xZDRZaHJOWFF5Qi00OHlQejhsa0lJUGlkNVoyWEhybzJ0VW1ETWR1MU9hSTRmN2VIUU1QQTJlLTctUWdpMURTYzdJWHJBWC1sc1RGbnVmd1QtRldTUFg3Q2Q3Ym45cXZqWC1SbU1QYUtyVGIzRXVXNkVNSGJ3b1Bhak95RTJCMDYyd3U5YTk0bWhjYWJwZFBtbHc?oc=5",
+   "date": "2026-12-21T01:03:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "8fa366fd4e66",
    "title": "Dengue en La Libertad: Keiko Fujimori anuncia más unidades de vigilancia clínica para pacientes",
    "excerpt": "",
@@ -1178,28 +1200,6 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/18/ernesto-zunini-cuestiona-designacion-de-martha-moyano-este-gobierno-prioriza-las-lealtades-politicas-sobre-la-capacidad-tecnica-hnews-180900",
    "date": "2026-12-19T23:59:59+00:00",
-   "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "616387498392",
-   "title": "Keiko Fujimori promulga la Ley MAPE que pone fin al Reinfo",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXUtbjZSVlI5a0NtMng4NUpBRVFKWjdraXprSy1OblJrMVlkakVleU0wcWNhTGNkQ0tTMGRfcVJMckMzT3pKMXd5bG5OZkp1bzhoR2x4NG1LVVZDVExsb2NOcTN3X2s3Y09Ha0Z2blNyaExNNnprTmJCTUtCTWw4eVl1bk5fbVpqS3lMLWQ2QTBmanVOWEJ2Zk13TlYxXy1RUlHSAbYBQVVfeXFMUDNvc01LMmZwU1pkOWRFekJnMEJkZjNub210anQ3dEVRUG0yRDNoc1RSbjB6bkc2MXNldjFUbmg3NDdIbTJ4MzZXRTRaSHdyZnVzYkhBMFo3cXdtc3BZMmYyR0Y1WnRUQ0EyT0NVMkFpMFVfNXpuZ1JBQ29mUkMtNFdlcmljZ3ZDc0R2MGJRQ281ZFZmMEhsQ2hvVkdXRF9IdEQ1anNwUTJRVk1ILWVSSjMtZldYa2c?oc=5",
-   "date": "2026-12-19T12:00:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "9c48e3068ad8",
-   "title": "🔴🔵 Keiko Fujimori promulga la autógrafa de la Ley MAPE y cuestiona al Reinfo",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSVRhaUlxZWw1LXYzSUhLMlBiQlktUEJGMnoxSS05akpDUmpvQ1Jxb2RUdWZOQVExVXprdFZlWldhbC1PV3FVVXEwTkdtZHBXTU9OcW5nN1FPNlhEOFI2cF9iVUMwcjk4d2ljbUI0UEVpcFM3N1dxVWtTU29nQnYxTXZSMHFuWXNWWmxPOTloUlk5MmhHNFJBSlFlVzJ4c2VDLWlVbkVmRTVPZ1JoWURsYllB?oc=5",
-   "date": "2026-12-19T06:08:31+00:00",
    "state": "triste",
    "place": null,
    "next": null
