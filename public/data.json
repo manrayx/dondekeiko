@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:43:48.840873+00:00",
+ "generated_at": "2026-12-22T16:05:47.480602+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-22T09:54:00-05:00",
+   "end": "2026-12-22T10:23:00-05:00",
+   "minutes": 29,
+   "subject": "Supervisa en albergue temporal las acciones de atención a las familias damnificadas por el deslizamiento de tierra.",
+   "lugar": "Distrito de Ascensión, región Huancavelica",
+   "state": "posando",
+   "place": {
+    "name": "Distrito de Ascensión",
+    "full": "Distrito de Ascensión, región Huancavelica",
+    "city": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-21T15:05:00-05:00",
    "end": "2026-12-21T15:51:00-05:00",
@@ -429,9 +445,20 @@
    }
   }
  ],
- "agenda_minutes_7d": 697,
+ "agenda_minutes_7d": 726,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "d383b614ca2d",
+   "title": "¿Huancavelica no merece la visita de Keiko? | Editorial",
+   "excerpt": "",
+   "source": "jornada.com.pe",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlR2REpaS0t4ak1LX0ZvUWZ3RmVTWmZKSFFrTVljTFNrNlVfWE0zT3JyTDlCbUM0eWtTZE1wMHRXR3lVb1ZiY0tpQkNoVTJVTGwwRWZ1djBqR2pVOUJ6cFRiVXdMY3g4QlNzYXhQN3dZcEY5LTN3UWFyQ1VzdHItLQ?oc=5",
+   "date": "2026-12-22T15:51:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "07d003a4a2a0",
    "title": "Keiko Fujimori visita albergue de familias damnificadas por deslizamiento en Ascensión",
@@ -1128,17 +1155,6 @@
     "city": "La Libertad"
    },
    "next": null
-  },
-  {
-   "id": "862180e6b1c5",
-   "title": "Presidenta Fujimori exhorta a colaborar en fumigación y reforzar la prevención contra el dengue",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORjQxSVZ5eGdXRmRETGFXWGxUWW5nbGZTdzBEYUNOOUVYaVZhbE1WVFZOV3lxMURfTlBIbTJqS0FjLXZNZW00Zk5Tc09QeWpvcmF5aVcyYk9ZTllSQUp4SDNtcG9SdzNiSnNxYmdUWUQ3QmJvTldwQ3VFWmJtU0QxN2JySmZSQm56MTBiaW1EbE1DaGRJX3IwVE14MmdkcGNSV2VmRWpSTTZHdHJFRjQ2Qm5nX3hpLXVabzhnOQ?oc=5",
-   "date": "2026-12-20T22:33:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1376,6 +1392,7 @@
   "palacio de torre tagle, cercado de lima, peru": [
    -12.04851,
    -77.02918
-  ]
+  ],
+  "distrito de ascension, region huancavelica, peru": null
  }
 }
