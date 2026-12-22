@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:49:05.346043+00:00",
+ "generated_at": "2026-12-22T17:53:45.565107+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Huancavelica"
   },
-  "source": "AP Noticias",
-  "date": "2026-12-21T19:59:00+00:00"
+  "source": "tvperu.gob.pe",
+  "date": "2026-12-22T17:06:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-22T12:00:00-05:00",
+   "end": "2026-12-22T12:26:00-05:00",
+   "minutes": 26,
+   "subject": "Participa de entrega de ayuda humanitaria para las familias damnificadas por el deslizamiento de tierra.",
+   "lugar": "Distrito de Ascensión, región Huancavelica",
+   "state": "posando",
+   "place": {
+    "name": "Distrito de Ascensión",
+    "full": "Distrito de Ascensión, región Huancavelica",
+    "city": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-22T10:53:00-05:00",
    "end": "2026-12-22T11:14:00-05:00",
@@ -461,9 +477,26 @@
    }
   }
  ],
- "agenda_minutes_7d": 747,
+ "agenda_minutes_7d": 773,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "7129abca75f0",
+   "title": "Presidenta Fujimori anuncia bonos y viviendas temporales para damnificados en Huancavelica",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc29IVnk1N252cXdUc0FxRmFjUUxZcDNGUEI5RElxZTlwU3pKME1nNkRkSnVibW5MbWNuOUQ3RUpfazdGQ1RSbzIzVE42VFV5Tl9scFVleXZjWlFxZ0NueDJaRXAwTU1nVUM4Z001ZW5jbW90SjJKTWRHQ3JFT2NkMVBaX3pnd19LdDhFM2NHZGVYYi1Yb18wN1J2NTFENVMzU0xHNWFVd25qLUlFMV96aTFEYVlXZDh2andhMWd3?oc=5",
+   "date": "2026-12-22T17:06:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
   {
    "id": "3e5cd2befd0a",
    "title": "Presidenta Keiko Fujimori garantiza apoyo del gobierno a damnificados en Ascensión",
@@ -501,7 +534,7 @@
    "id": "d383b614ca2d",
    "title": "¿Huancavelica no merece la visita de Keiko? | Editorial",
    "excerpt": "",
-   "source": "jornada.com.pe",
+   "source": "Jornada",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlR2REpaS0t4ak1LX0ZvUWZ3RmVTWmZKSFFrTVljTFNrNlVfWE0zT3JyTDlCbUM0eWtTZE1wMHRXR3lVb1ZiY0tpQkNoVTJVTGwwRWZ1djBqR2pVOUJ6cFRiVXdMY3g4QlNzYXhQN3dZcEY5LTN3UWFyQ1VzdHItLQ?oc=5",
    "date": "2026-12-22T15:51:24+00:00",
    "state": "posando",
@@ -1151,17 +1184,6 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-formar-parte-del-escudo-de-las-americas-ha-logrado-capturas-muy-importantes-de-los-pulpos-y-la-jauria-ultimas-noticia/",
    "date": "2026-12-20T23:16:27+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f32853aaebc7",
-   "title": "Corea colaborará con el Perú frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
-   "excerpt": "La presidenta Keiko Fujimori y su homólogo Lee Jae Myung suscribieron 12 instrumentos para impulsar la cooperación bilateral y evaluar la modernización del TLC.",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/acuerdos-entre-peru-y-corea-del-sur-corea-colaborara-con-el-peru-para-fortalecer-la-respuesta-frente-al-fenomeno-de-el-nino-todos-los-acuerdos-alcanzados-y-su-impacto-keiko-fujimori-lee-jae-myung-visita-el-peru-noticia/",
-   "date": "2026-12-20T23:15:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
