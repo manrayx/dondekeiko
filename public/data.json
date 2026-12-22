@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:58:28.995183+00:00",
+ "generated_at": "2026-12-22T19:42:12.759077+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Huancavelica",
-   "lat": -12.787,
-   "lng": -74.976,
+   "name": "Puno",
+   "lat": -15.84,
+   "lng": -70.022,
    "abroad": false,
-   "city": "Huancavelica"
+   "city": "Puno"
   },
-  "source": "tvperu.gob.pe",
-  "date": "2026-12-22T16:39:00+00:00"
+  "source": "RPP",
+  "date": "2026-12-22T19:18:37+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -486,9 +486,43 @@
    "excerpt": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que había una sobre expectativa de la ciudadanía con la presidenta Keiko Fujimori, en el sentido, “de que podría controlar…",
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
-   "date": "2026-12-22T18:20:46+00:00",
+   "date": "2026-12-22T19:20:00+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "2ae57a2fd99f",
+   "title": "Keiko Fujimori lamenta tragedia en Puno y dispone traslado de helicóptero y maquinaria para atender emergencia",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTU1qNFJ0YVUyMlNOTEVoTUZyZ1VUdFN4S2JOYnR6R0c1c3ZhcE01eGt5bVlzSjdGQzJHM0tMakV4c3VudWFXS0JsMVI0bUFOdXZmZWV5U1V0TzJsVnVXdDU2d0dzTmNXNGRvYXdMR2thZjMwendCUE4tT0ljRVl2TlE2clFEYUp3QlR6VGFaalFjZTdfRmdZazE2R1ZoNjZsT1BSelkyLVd3NHBrVGFqdVZJbkd0TG95Q3V5dWNZTm9TcmpfNEN5SzFhSHg1cW1Kd2VlbUYyTS1vWGJhRHN1Wi1MTQ?oc=5",
+   "date": "2026-12-22T19:18:37+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Puno",
+    "lat": -15.84,
+    "lng": -70.022,
+    "abroad": false,
+    "city": "Puno"
+   },
+   "next": null
+  },
+  {
+   "id": "d1f318e39405",
+   "title": "Keiko Fujimori se pronuncia tras tragedia en Puno: \"Expreso mis más sentidas condolencias a las familias\"",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenItV3Fpa0pLYW1CSWFRN3lwSFJnbWdmWnVwTFcwWnI2ZWZMc1ZpNUxDU2E4dWNsVE9EY2NIQVY1Q05wazFFQVcxTVlDU2VrR20xMDVhRC1OSHJMU2ZUeTcxdFN4NVZJRlVoWDh4U0ZpRGQ5TU9CMHZzYnpTX3BEb19KOENDR3JaUGlOcUxrYXF6dXpfYmNjdzVlTUpEaGhST0E?oc=5",
+   "date": "2026-12-22T19:14:06+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Puno",
+    "lat": -15.84,
+    "lng": -70.022,
+    "abroad": false,
+    "city": "Puno"
+   },
    "next": null
   },
   {
@@ -589,7 +623,7 @@
    "id": "c0b054c62813",
    "title": "El equilibrio frágil: cinco meses del gobierno de Keiko Fujimori",
    "excerpt": "",
-   "source": "Expreso",
+   "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQajZVb0F0TTFyOGFfODNPMVpxblFGbng1cVllcU91RjNMb0VCS09ETzlYTUZlZWVMMFhKN2Z3ZDU0WTRtT1RPbjh3Vmx6NmtGSHpLSUdOcFBNX2lRaE1wV3czT0NUSmRJUlUtb3ZfMmpPcHJfM2w3Ni1Gd0JNT2hKazBrd1ZOaVBSWnp2VkRLRFJ6dzlXajZfZ3o5WEU3eEI2dG9sX1p6amotQTdRbC1EOTI1MUUwd2s?oc=5",
    "date": "2026-12-22T14:00:56+00:00",
    "state": "posando",
@@ -614,6 +648,17 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/20/el-socio-de-fernando-cerimedo-brad-parscale-hizo-visitas-secretas-al-peru-keiko-fujimori-ojo-de-condor-hnews-812744",
    "date": "2026-12-22T11:49:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "d4de61b74a66",
+   "title": "Keiko Fujimori Y La Farsa De Gobernar Como En Los Años Noventa",
+   "excerpt": "",
+   "source": "Pata Amarilla",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5NzJHOWtxS3Vyc3M3VkFKdGhIaG1KRFp2V1ZuU0hVOHNiTDlDa1k3eThKdEY1aEVabmJUSzBOQ2RSVDRLb210V1dpUTRGTURCU0h0VTJlVTVSMXZxTnlaTzJSM2N5U2NmVG9VZXJxb1hrbVhjSUFvX19NSzQ2RjQ?oc=5",
+   "date": "2026-12-22T11:05:56+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1145,45 +1190,6 @@
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUzluaVFEc0ZoQk14eENwbXk5LUotY3pGUkdkQ0l1U2xKcWloemZhNkU1TlRybGY1UUZWaHRvZ3piQWFvaS1XVDNBQUdmOC1hb3R1TC0wOTF4TzMwTFFzT1hKRUxadlFRZ1ZSWTFDMWgwUjkxNXlteFMtQ2RJYlBXVDJvdlY5Rm5E?oc=5",
    "date": "2026-12-21T01:28:24+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b101d4518694",
-   "title": "Presidenta Keiko Fujimori destaca captura de Óscar Cruz y espera su pronta extradición al Perú",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzJBOTFVNFJwT28wX3dPMk5uLWNxYmJMZTdJODMyLV8xZDRZaHJOWFF5Qi00OHlQejhsa0lJUGlkNVoyWEhybzJ0VW1ETWR1MU9hSTRmN2VIUU1QQTJlLTctUWdpMURTYzdJWHJBWC1sc1RGbnVmd1QtRldTUFg3Q2Q3Ym45cXZqWC1SbU1QYUtyVGIzRXVXNkVNSGJ3b1Bhak95RTJCMDYyd3U5YTk0bWhjYWJwZFBtbHc?oc=5",
-   "date": "2026-12-21T01:03:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8fa366fd4e66",
-   "title": "Dengue en La Libertad: Keiko Fujimori anuncia más unidades de vigilancia clínica para pacientes",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUVBrY1J0VE9TUy1IaDVBWHZNaWdIOHZZRzh4UHBGTmtoQVZ0cXJHZ3JiaGMwOUlMQ05RejlmTWE1aGRUdGk0SnVmaXN2Y19yTmZqQTNaUkxRQnBxT1otWi12akxuaGlmdHRxa2tmZTZOazZWdWczSkM3WEZuTEdiN2txMTdWZmdRVE1TOXROeGFfR1BlVVZERUpPcmtubFVTR3hnbVZVN0pob0o3d3dOcDRDbWV6OHN2TjFleW1XZGFNMTN6ZWQ1N3pRdmpST1BnbmQ3QnRRX2JWT19VQ19UazRwR0lzWFpwNHNqdmQ3U2RGeDg?oc=5",
-   "date": "2026-12-21T00:11:56+00:00",
-   "state": "posando",
-   "place": {
-    "name": "La Libertad",
-    "lat": -8.112,
-    "lng": -79.029,
-    "abroad": false,
-    "city": "La Libertad"
-   },
-   "next": null
-  },
-  {
-   "id": "2cf091d801a1",
-   "title": "Keiko Fujimori anuncia más presupuesto para EsSalud y Minsa ante aumento de casos de dengue",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcFEtakhGbGZtNWllM3lyWWtOS1R0NUhianVnRkFDc0N1UHcxc1dHSFNzeG5MaG85d2l4V2ZpTEdmR193XzlUcHU2QzFaR2hoRXVVOFFzV1VqajlleHRiaW1kTlFFWXUwczNXQW15U0RJSE4wWlgtVnFuQWwwYnROV3lpSWpGZ2U3aFlyY19ITEVLV3R6UEdVcmxZeWNxUDhiaDF6YUxiTkp4U3p5eTUtZnNERkt4RXBiSW9UaE8yMkctc01tVTRtSzd6VmliSERWT3J3c2VYODDSAewBQVVfeXFMTzlrTEpaU2VOblc2b2Z1UEwtcXQxXzB0MHBWTEVpdUZZeXdZVGhxVkFrU3o0VTU2a2Y0NEpRbmI3TmZSRF95bW90VHlBRlEtb1hscktBdjYxLVM1Wk5qR2xGOG1qX1c2akFYTjlhdGx6Y2RGUG9VMHBoQmF1YWc1UTJsLXdzal83cEc4bXQ1QzVwN1I0dkE4SlpmSW45MXZIc0FHNncxemdfT2JqdlJoXzZuQ1FHaHpfMFAzUTNUZ1RqTmJnSldsLVI1R3JOY3lZOXI3bTBnQjhDLVFFQTJ4ZUZUcnRGQjBpbWxCMWI?oc=5",
-   "date": "2026-12-20T23:59:03+00:00",
    "state": "posando",
    "place": null,
    "next": null
