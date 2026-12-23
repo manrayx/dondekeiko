@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:14:04.085714+00:00",
+ "generated_at": "2026-12-23T04:41:21.219230+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Huancavelica"
   },
-  "source": "tvperu.gob.pe",
-  "date": "2026-12-22T22:50:00+00:00"
+  "source": "www.apnoticias.pe",
+  "date": "2026-12-23T04:23:04+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -497,6 +497,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "907c2832af0b",
+   "title": "Keiko llega a Huancavelica tras deslizamiento que dejó 25 muertos: “No están solos” | El Comercio",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUZVQ0JjQWVpbGJSZVFYTUs5ZEJpT2NXV1lzVVQtNE9ld2ZEU0hhb1BfakEwV1MwZnI4b2RpQlRHZGRPS28xQW1UaGRQQlViN3RlN1FHYS13ek9GWjgyRXVEaXBZS2JMeE9URDFoZVFYTUtNLTVhQWpMVHp2WXQ4aU5MV25zWUg2N2pBX2oydmRwRWZ4MnFPZkRJRGxqZlRnRG9fVXJaZlo3cmtUY2tjMUJyUWZmNWJrcXdEN3pZQ3VpZWdUQzVNWldEOA?oc=5",
+   "date": "2026-12-23T04:23:04+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
    "id": "69cd3e88b8d8",
    "title": "Presidenta Keiko Fujimori visita albergue temporal en distrito de Ascensión, Huancavelica",
    "excerpt": "",
@@ -594,7 +611,7 @@
    "id": "3d0a9481fed3",
    "title": "Gobierno de Fujimori anuncia medidas por el aumento de la demanda eléctrica",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXZzWW9uaEtqdkpJUjZ6SlM0SENGWWY3VExOQW5EVVZqWW9nclBqWXJPUXlSR2RGTGNUa1lJN1R1MGV2ZXc0bDJ2S2M0cFZ6THNFWDV0ZXpBZlRrOHRaMjlYSDlqa2IzY2ljLTNXN1p2TEJOMHBXT00tOHNNTHpIcmR6Ylk2MDEwZFFfYmlOOS1fbWQwWjhMaF83ckRyQVRYMUIxQ1IxV2h4OWp0c3lpY3hwV0I?oc=5",
    "date": "2026-12-22T22:45:49+00:00",
    "state": "posando",
@@ -711,9 +728,26 @@
    "id": "d1f318e39405",
    "title": "Keiko Fujimori se pronuncia tras tragedia en Puno: \"Expreso mis más sentidas condolencias a las familias\"",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenItV3Fpa0pLYW1CSWFRN3lwSFJnbWdmWnVwTFcwWnI2ZWZMc1ZpNUxDU2E4dWNsVE9EY2NIQVY1Q05wazFFQVcxTVlDU2VrR20xMDVhRC1OSHJMU2ZUeTcxdFN4NVZJRlVoWDh4U0ZpRGQ5TU9CMHZzYnpTX3BEb19KOENDR3JaUGlOcUxrYXF6dXpfYmNjdzVlTUpEaGhST0E?oc=5",
    "date": "2026-12-22T19:14:06+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Puno",
+    "lat": -15.84,
+    "lng": -70.022,
+    "abroad": false,
+    "city": "Puno"
+   },
+   "next": null
+  },
+  {
+   "id": "d50b8da502e7",
+   "title": "Keiko Fujimori lamenta tragedia en Puno tras huaico en San Gabán y anuncia envío de maquinaria pesada",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTmZYVXlYcTlpMlFFUlJTOWdsN0pKTFFvYnJ3NDZTeDljMHgzYmN2WUY0eV8yM3RyZVVJYk9tSE5IQ0kzMDZEVjdLQTZEbzVwSk53RnEzMDliLXdMd3Q0cTgxN3RjYmp6WXB3VVU0RG4zV19sWGRQNFQ0SWV2aFlwSmwzMkx0MDFkSXViWGlJaFlTUkxxRy1DWW1UOG5XLUJ5MnNXQ1lKQWsxTENPck5ZMnpQeXBPZF9VUzA2UkVKVzV1emcxTkcyYmxxSHRYckRnamRvakNKa0hMdw?oc=5",
+   "date": "2026-12-22T18:54:00+00:00",
    "state": "posando",
    "place": {
     "name": "Puno",
@@ -759,6 +793,17 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOElZYnh2aGs4dVlBb1lCV1dBMVFicVlXQnNmeWprWGNQTkxyUnhVVFFLeTVaV3FPUi1tc1JoamdMOWItUTNObkRMTFppQ00tUnlGWnBqY1RBUTdyYWlqNjE5dnFJWWdheGIzbWZBdURnT2hTRmNEbUNhVjBTYjBqOEZxMTdZbUdwS1d2UHl4dTV2SDY0dXFLelF3TERZR2d0aEtmd2J1V0pfTzRPb3ZzcHFjQW5neURQSVR6cVE0RVJackk?oc=5",
    "date": "2026-12-22T16:44:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f462295a58e5",
+   "title": "Perú.- Presidenta Keiko Fujimori garantiza apoyo del gobierno a damnificados en Ascensión",
+   "excerpt": "",
+   "source": "notiperú",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRy1Ob0tjYkRoOUV5Tko4QTRqUEIyN18tOVNJazd0d1hRcUxwTlZtTkl3ekRhVDJHNzR4Y3dycHZZVVl5Z0RJWUpnLXZYTXdEalhwSFQtVldqV1dqTjAzVkdNU3BQRFdtUWdwMVZ4QnMtSEtKYThKcGtiTmNLT2U3NXhRMXViby03RkZ4T2NMUHZELWlfZ3A0TmRyWmgzZTZKcTltNy1nZ3l5Uktpd19pMFotbWVSS0tUaGpoZ3I3czNJT0c2dEZFSW5QVUVBX25jeVBlRFpB?oc=5",
+   "date": "2026-12-22T16:31:49+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -874,6 +919,17 @@
    "next": null
   },
   {
+   "id": "786f405e3c64",
+   "title": "Presidenta Fujimori: enfrentar y vencer al dengue requiere que todos trabajemos unidos",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQlNyeWZZUFJPbXJWZ0hUNm5oZy1CSFlSX1BlLXhIRVlWWl9Yc2NYdHRhWjh4eWtpeTR2TTlhSmZsQXZoMV9pUU93N29XMkxLenY3cnMxbGxqbVBaRnpscVhkWEVIbFpwdE9HQWtYUW52YzdnQkhRcnNtY1dSaUxGc3hPNnZxcEloZF9DLVVTS3lwenNNRzJtLUdJQjZXcXJqbmdwM25Eb1ktM1NUeUdCaG9ubUNHRUVSTkQ1bGxLUV9aeDB4NkNZ?oc=5",
+   "date": "2026-12-22T08:54:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "7ab76a97a9b6",
    "title": "Presidenta Keiko Fujimori anuncia 8000 camas de vigilancia clínica y más brigadas contra el dengue",
    "excerpt": "",
@@ -935,17 +991,6 @@
    "source": "El Peruano",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVm9rTkgwRjlGZFYwcGEwckFidm9Wc1YzeXkyUTJNWWI0enFWeHAyQ1FSOGxZQ0JFSEl5bHpJeUVTbE5Ca2FWbHBKOXUwTEhnODYxSXN1eFZ1d3NXVlY1dUtLR3ZSRC1kWGxYYWl5YTF3dWs5YVZCU2hzWlVYaEc0V3c3RUIwbzY5U2hxMlFwYU9CQVVobUFtaHJXR01acGtRaUNnWWhYQlU?oc=5",
    "date": "2026-12-21T23:46:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "786f405e3c64",
-   "title": "Presidenta Fujimori: Enfrentar y vencer al dengue requiere que todos trabajemos unidos",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV2NOQWtpVW9pRVljcXlQYmxfTENOQUlwbWxDMDlZVFVPTENLNXVhXzNnbFE3RFdEZ2RkU2pqRGhwb0hiMC1hajc0cVdmVnBlb25qdWNCd1BiXzhjV3lxTzl6RXdoRzJab3BrOTJXQ2Y0RllxdGRkd2J4RDVuYWFNc2t2ME1hdXN1ZXNmeFcwWUJYdlFTWFFFMmlHLW5uTGpFUzVFVkhsb2JiMmZRQjJuQXhtc1dCa01oQUYxUE1Hcw?oc=5",
-   "date": "2026-12-21T23:14:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1075,7 +1120,7 @@
    "id": "8e7ee1e04d48",
    "title": "Dengue en Perú: Keiko Fujimori presenta batallón de salud y Ejército tras reportarse 181 mil contagios",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFdiNnVzRmd1S09CQUg3aHM1NzF1TXJOdUFJSi1EQTFrRE5MYmNDX1UyRnJMRlVQbmRGRHh6bVlYc0ljVDRUYkF4dmtLS0VRUnBXNWprb3FDUXJYUVEwUEZtdG54d3k0MEZyVmhrSTZYQXRkSUlZLUIySHhMNE9HdWx3UEpsTXc?oc=5",
    "date": "2026-12-21T20:17:49+00:00",
    "state": "posando",
@@ -1161,39 +1206,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSHIxTkxDaGdWazhpOFV0SUd2aDc1Xzltb09XYXVOUm5BU0xpeFl6ZUFQRDhxVlprREdVN3RVSHRrQXI1aE1CNnYyck9NLXB3OGU4SXY5eDJMVkt3UUhQQjhxR0hnLTllSEd4dGF4MU5pYWF3Z1dPX3l0dnh4ZWMtUGVremRIWW1ieEVZbWNlREN4aHByRGs1WXVXOFRscUxVQk9qVmg4VjZLSUZzNzNBalJwVnlEUElKMHVQaHJ5RkhXdEI4V0txdEl1ZmJTRXpuc2JFMzBXay1nZ3JVSWZOaDh2cHdIMkNsRWpJVjNqWmJQSFAzRU5wdi1uYzlpS1gxU1ZINHM3X0E?oc=5",
    "date": "2026-12-21T18:14:34+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "661bacb567bd",
-   "title": "Presidenta Fujimori destaca gestiones de Cancillería para reforzar respuesta del Perú ante El Niño",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZExBWUdCVnlGZ25ldTdXWG1BVG5hZm5LaTlXWXM4aFFlZTdScGJmWU5OSzJRdlR5d0ZsVW5XeE9YV0FuY2JEcU9wWVRhaHg3SHZMRE9nOXNRNUFtUjMtZDdLMlNweS1iM3pMYjhDWDFGVzYybXFBMXpQeDZhLVZ1dHEwUHdIOFJub2h3UmhjMFFQeV9NTmpzYXh0SXZxWnJfVWtIWm9xcDQ5RFIybEVpQWFkOHhiT3dRQ3J5RW1OS0w3UQ?oc=5",
-   "date": "2026-12-21T18:00:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f487b1c01906",
-   "title": "Keiko Fujimori destacó la adhesión del Perú al Escudo de las Américas en la lucha contra el crimen organizado",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMzNoVm9DbG45MkMyZmhxeWtEbUtxcjFDeDYyTllNTzZrMmIweHNuZnlZUnJKMnNNYW5HcGQtUzBhUlVHeHVJRjIybUxFZ2xSLXNtSjF5c1FTTFptY08xRWpMMnRxeFl0akdFMy1YU29Helkta09xSDNJOHhtWkFJb0V3bTc3aVpFWFBMblhDcDNYZzA3MkxKcFRRdjhXZGlzOXY1T3FhZ3dSb3RBNF9vR192VHhtbU13UXZ6RTI2N193LWZEVlF4V3liZ3hMbUhqemQybkdEWE5GZFJ5QmFQZkxFUnl3b2Nfc05reEc4QQ?oc=5",
-   "date": "2026-12-21T17:52:21+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "4808b7c5c243",
-   "title": "Por tragedia en Perú, la presidenta Keiko Fujimori se ausentará del encuentro fronterizo con Bolivia",
-   "excerpt": "",
-   "source": "El Deber",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTU5KTGd2eC1wOUhSa1VfYkdpQS1jcTBpbmRObTItZVZSWlhncXpZdTh6ai1YdzRMMnRHU3RIdkxKWk9Hc09MalFKZGE2QTR2TjB6Wm9kS3dmNUJOOU5kS1l5M3RLOF9IZS0zNENnQmh5RTdNSUI4aUNRdFFyY3B2ZnRpS2NTXzVROFRnZkE5WEVPdWNpaDMyLU5QeWN3V2YtTUozcVU5RGFkREp3ODNwRjhLdlF0cUxa?oc=5",
-   "date": "2026-12-21T17:41:08+00:00",
    "state": "posando",
    "place": null,
    "next": null
