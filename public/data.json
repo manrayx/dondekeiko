@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:22:04.967526+00:00",
+ "generated_at": "2026-12-23T00:43:29.067481+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -480,6 +480,17 @@
  "agenda_minutes_7d": 773,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "3de959d417e1",
+   "title": "La presidenta Keiko Fujimori, junto con los ministros de Trabajo y Promoción del Empleo, Juan Sheput y de Energía y Minas, Guillermo Shinno, anunció medidas del Gobierno frente al fenómeno El Niño",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPcDFQc2RtbUxTTUU0NmpjeUItYUNZR05wME9jandoRWdoRG1CUGVWS0FYbWFkX0JaOTlZR1F5dExvYVFVSHlyWFBGOS10YkNHdlkzNWZfZnB3QkJ3eGQxRno4T0pxb3phaHc2dzdhMW1GRTN5dzBuWmh1elczR2JRdGN3d0xCX0NIdDhBaV93U09kWVZpa3VfZ2VHWVpvM3NhUll2ZnlPOEczYzhVbnhCbDBHUmRPeHRYMi1NRXNibEI3NllJS01OVUlzdGhfUmdhUDZ3UFhPUWZBVUdXSjdHWnJaeEEydDVQMHBiT0JTNURmbFNjcVJlRWNyQU1uS1hqSjR4Rk9hUTdSc21BOGpOYS1zREhzLXBiTlFHcl9KT2c0QVBpTWFYaXBfSFA5SDMtdE5CV0dwbk1LeUpPZzRnY0lhcmg4NXM?oc=5",
+   "date": "2026-12-23T00:11:10+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "25d4ea1552a1",
    "title": "Primero los negocios, después las víctimas: es el insensible gobierno de Keiko Fujimori",
@@ -1089,6 +1100,17 @@
    "next": null
   },
   {
+   "id": "661bacb567bd",
+   "title": "Presidenta Fujimori destaca gestiones de Cancillería para reforzar respuesta del Perú ante El Niño",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZExBWUdCVnlGZ25ldTdXWG1BVG5hZm5LaTlXWXM4aFFlZTdScGJmWU5OSzJRdlR5d0ZsVW5XeE9YV0FuY2JEcU9wWVRhaHg3SHZMRE9nOXNRNUFtUjMtZDdLMlNweS1iM3pMYjhDWDFGVzYybXFBMXpQeDZhLVZ1dHEwUHdIOFJub2h3UmhjMFFQeV9NTmpzYXh0SXZxWnJfVWtIWm9xcDQ5RFIybEVpQWFkOHhiT3dRQ3J5RW1OS0w3UQ?oc=5",
+   "date": "2026-12-21T18:00:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "f487b1c01906",
    "title": "Keiko Fujimori destacó la adhesión del Perú al Escudo de las Américas en la lucha contra el crimen organizado",
    "excerpt": "",
@@ -1164,34 +1186,6 @@
    "date": "2026-12-21T16:48:07+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "dd4c59f45387",
-   "title": "SENADOR DE JUNTOS POR EL PERÚ, LANZA GRAVE ACUSACIÓN CONTRA KEIKO FUJIMORI",
-   "excerpt": "",
-   "source": "Radio y tv Lider",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVi1lRGhyWDlzTjh0WjJsZUw4akpucjBEb2pQV0VtU24yQTN1U2JPV0tYV0tEUHpPT0dYbkIyT1MwblpPME0tQU4ySEd2OGtYMlp0dDMtLWhwUFdwRGN5Y1FVZ3htUVp0NjZ3U2JTNnZtaHBRWjBpWjJBcWlaNVhCcWVSeUNDNTEzSnJ6LTg1aTRjdlZBT0xjTFA0bVgyYWdaVEoxajJKNkE3WkR5aFpBTQ?oc=5",
-   "date": "2026-12-21T16:34:31+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d01fcd969dac",
-   "title": "Keiko Fujimori supervisa fumigación de viviendas contra el dengue en La Libertad",
-   "excerpt": "",
-   "source": "Gaceta Perú TV",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZEEwSjl3NkNCcEFmSlRXQkJxMmRpYWI0TWk2YlUtX2NJMXp5emQ0b1A3ckJ3eTk0bm5WR1VOY3BQZE9SVFJVcXU3eVFUQWRuTFpNendwQkkwVUZSWjZFWHdHYzRXODZpNWs0N0ZldzUzXzNaQm1NVUF2bVlXNTRsZ0ZzRk50dmJhdVU4cmt0QXZIaEdHQ0RzbU9ZZExEenhnQTJHbmxMX1k4V0dqQ285dHNhc3hLN192?oc=5",
-   "date": "2026-12-21T15:19:10+00:00",
-   "state": "posando",
-   "place": {
-    "name": "La Libertad",
-    "lat": -8.112,
-    "lng": -79.029,
-    "abroad": false,
-    "city": "La Libertad"
-   },
    "next": null
   }
  ],
