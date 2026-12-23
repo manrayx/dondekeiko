@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:51:47.848800+00:00",
+ "generated_at": "2026-12-23T21:56:23.163494+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -481,6 +481,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "6758dcc99b69",
+   "title": "Keiko Fujimori declina cita con Trump por El Niño",
+   "excerpt": "",
+   "source": "Panorama Ecuador",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTZZcmNBdDVrYlgycllXVGcyYnVINUxIOG81OHgyeWpvby0yVWhKdGxTNGgyWjZJSWViRV9IbnFBX3pncHd1Umh4UFpmb2ZwbE0yeW9uYUlMWkJmSkhPdFpsUmtJdXMwV2dYb2RUblI1d2tOc3lUemRrNVhxOW13MW1mNmpxUWJtX1Bwc1ZMbnI0bzJqcEpwSXhwWExEWEJGbkxFamVzOTVCRHlCVWM0?oc=5",
+   "date": "2026-12-23T21:49:09+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6476f6fc6be0",
    "title": "Keiko Fujimori no asistirá a la cena de Donald Trump y enviará a su vicepresidente",
    "excerpt": "",
@@ -529,7 +540,7 @@
    "title": "Keiko Fujimori no asistirá a encuentro con Donald Trump: Atenderá emergencia por El Niño",
    "excerpt": "",
    "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzF2bmpBM2sxZFlnZVhEakEwVmh2MC04b3VuakJndGJLWTQ1dWgwX1VuRWZmUU5YNXQzTWNsa0hJYjlTVjhOcDRSbVFJQjZsWFQ4bWphWUZZS3ljdUpOeENGUDFmc0dNeDAzZ2cwX09RT18yc1RNTlluNWxOZjBZTENCWXpwNFBIMUpjM2dQVXo0cHgtOWVTNGhFTXJrLURSb1V1UURpWHlUQUlhYXpScVhrUzJ4WHFMaW5URXZjaEtidUNTT0xHT0JxUzliM1E2Qml0Y1JXMUJtNmRUbHp3ck9n?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzF2bmpBM2sxZFlnZVhEakEwVmh2MC04b3VuakJndGJLWTQ1dWgwX1VuRWZmUU5YNXQzTWNsa0hJYjlTVjhOcDRSbVFJQjZsWFQ4bWphWUZZS3ljdUpOeENGUDFmc0dNeDAzZ2cwX09RT18yc1RNTlluNWxOZjBZTENCWXpwNFBIMUpjM2dQVXo0cHgtOWVTNGhFTXJrLURSb1V1UURpWHlUQUlhYXpScVhrUzJ4WHFMaW5URXZjaEtidUNTT0xHT0JxUzliM1E2Qml0Y1JXMUJtNmRUbHp3ck9n0gH2AUFVX3lxTE1XYnZDUlM1SEFCaG5WRmxHUHhoQzJJQ0FzeENTVU1kM0plei1NbkZpOXcxamtEMXZtLVA5Y3dGMjVJZkZ4bm94QzYtNk5kamlMNHlVcVRsY0U3WUdWVThpS29tYlRmdmdtZnE5SWJIX1FOUWJGa0phUnJPdFBZRGU0N2dCcHB5UDFKUDh2LVY2eURCUVpGOXNkblBPcW1sNDBuV29FZWRlamprNm1CX3dWNzdUV05UWndEQm45Wm15UF9SRHRySmpxaWVQLXB3UlV2UktiY0d4YmthQjhSVFlpTUlub19tYTQ4R1BYdmliTFgtbk9EUQ?oc=5",
    "date": "2026-12-23T18:56:00+00:00",
    "state": "posando",
    "place": null,
@@ -1179,17 +1190,6 @@
    "source": "Gestión",
    "url": "https://gestion.pe/peru/politica/keiko-fujimori-cinco-paises-seran-aliados-del-peru-para-enfrentar-el-fenomeno-el-nino-noticia/",
    "date": "2026-12-21T22:54:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "40647014696a",
-   "title": "Keiko Fujimori presenta batallón de salud para reforzar lucha contra el dengue",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEl1U0xoeFpMY1Q2X2p0Tk5kZkFhSm5taGhDbWh5eXkzY3Y2RGs5MHNZX2FUQ2hYTGc3U2ZXcm9sa2tmdHdHbkE3YVpfeE5udldEV3YzMkYzSFdsdDkwd2dDNUpoTkFGRFJSRlNrcXdrQlZkUElKcmRhLTZaTGM4ZGtabWlHdm11RFdaOXE4NUh6TVBiQTItZkdnbERkZWkzaEFkbjFFYWhkS21FVmV4bFlqRVJWV3k0RzdxN2tNSndlQdIB1gFBVV95cUxPaHpMTFhibklvRzItYjZWR0ZoN2tERmp5X0dpaUViR2FiN3JvaE5XbUU2b2N3VW5VSWRneXRQSENhSHJjS1d1TkhSNFdwY3hxNWs3OWNqWUJ0elpuTGdrcF9MZHpzRmtyQ2VHQ0RNbDZ2clVlTFIwNzZVTkNaTDlrSnp0eVZ2UDhfbk5qRDVMVmpfTE05M2MxaDJHeGxvQ2xpNk5aMndVOFNVWGp0MUhEbGhaMkFjUHdTNGRsbFBwX1JCZzZtcXV3RkN2cDYzalpOOVZTU093?oc=5",
-   "date": "2026-12-21T22:20:44+00:00",
    "state": "posando",
    "place": null,
    "next": null
