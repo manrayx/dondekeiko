@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:38:40.145435+00:00",
+ "generated_at": "2026-12-23T00:00:30.399440+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -515,6 +515,28 @@
    "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXZzWW9uaEtqdkpJUjZ6SlM0SENGWWY3VExOQW5EVVZqWW9nclBqWXJPUXlSR2RGTGNUa1lJN1R1MGV2ZXc0bDJ2S2M0cFZ6THNFWDV0ZXpBZlRrOHRaMjlYSDlqa2IzY2ljLTNXN1p2TEJOMHBXT00tOHNNTHpIcmR6Ylk2MDEwZFFfYmlOOS1fbWQwWjhMaF83ckRyQVRYMUIxQ1IxV2h4OWp0c3lpY3hwV0I?oc=5",
    "date": "2026-12-22T22:45:49+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "e4622736650f",
+   "title": "Presidenta Fujimori anuncia que se declarará en emergencia el sistema eléctrico",
+   "excerpt": "",
+   "source": "América TV",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTHBXdFBLa3c1X1pfN3lhUHZjeVlxd2lYM2o4aW8xRWd2LXFlWWl4T2VwWHdSQ1R0ak5fUmRhU1hWOW5wc2ZNQmNKTmw3aXhuSW9qRXNzazRGNXozaU04ZEl1dnF5Ri04UFE2OE14bGRjYS1JUm9WdWI1YzI0RkhfeHVZNHcxN25ZOTZ6QzhZWG9ZbF92TmZ2WUJBZkdOZ1duU3RQX3JSMzlVYXJFVDg3akhOV1BCYVVWcXczRXk2SG9nUdIBxwFBVV95cUxPZm5NSnVfSW1BWmV2czdDNGQxXzI1aGN3b25jXy13bEpwQUw0V251eVY3a1JJSklRNnJKRDFnc0hTaUh6ODdRVGdZU0JkLThCbjRZVjFuSFZ4RERqZDh4TVlHZkNrdGN2VFZJTlk4ODFTMEdScWZfOFhMcndHNDZibFFiNDNWbUtaSmVaY0dHQkloN2JqNWF5c0lsYXlHVTFTWHNqMWdKSW1uN2dDNXpEaVlDbnljN2VZa01JdF9vRHhBZFRMWGI0?oc=5",
+   "date": "2026-12-22T22:42:30+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "2975e04a6d31",
+   "title": "Keiko Fujimori anuncia que el sistema eléctrico será declarado en emergencia",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFpURjBSSWdUMkJSZzZ0VEZtUmdhZGJnRGdHWjJhZHdzRzdHVHpVNl9CSjEyNVUtTmNyRV9NSFY1OEFKSVpRMnRxQ3JjSDNWRVFLZ2lER21WajN6SlZhclM2cl8yaGRKM05oeVBHNGRYWGFhSDhOd05hbDI2aWg0ZnpYT0FxNVRfczAtdDBTOVFnYlhqV0xJdGdqZHAwVm04MGhWMG10VHRHNzd1Tkt6eFFFTGdZZ0XSAcsBQVVfeXFMTXdBNTRfLURHUi1wUHVjVjFBd1dNZ2tvR3o0TDFuQ3FWTm9nbmFMcTlpakRQaW9sNlJaN0lzQW9xV1Z6SFlGNDExMlBzT0xqQVdSRUpqVnlkR3RVOTVMTW5vVG1TMGxJNC1KZXpZOXN2MDA0Z2l4dnBLeHJneUJmdXliNDdUd3RwRVpQY2hxRlM2a3hOaTUxX2tTb0ppUENGU0ZwanFlcDh2SFJKb3hGZm5vcnNBXzdDNXN5UHU0MGlCOEVjME5ycVAxeTQ?oc=5",
+   "date": "2026-12-22T22:40:41+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1164,40 +1186,6 @@
    "date": "2026-12-21T13:27:46+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "6bf0077e22bc",
-   "title": "Keiko Fujimori despliega fumigación masiva en La Libertad",
-   "excerpt": "",
-   "source": "Revista COSAS Perú",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNU8wc0tCd25WYnJzR09KZUxQVEZodnFtMDFPQXh4cVl3bFl6TEUtdHRFM0ZsYlRWNGoxSTJ3WnZ1bGFMZDRxTm5ZMzN1M21iZnN2ZmpXX1g5SzJkM0I3LUluSkpZNDFMQ0V3NVVJYldDRzR1X1JNUU9Bd05sMlVMZ3ZsM3ZLbHpoVHlmV1lB0gGSAUFVX3lxTE1zbEVjLVBIQlBCU1o5azFNSGRVY2lJMGVVekFvZHpod2xhSHMwQ0p1d3ZYZjJNSld1V1NiOEx2LTZ2emFsY0J1WXNrdmRNRGtXT1hMa3RYcWVZTzY1VlVxZEd0QUNXb3NYWDZWdEF6UkF0UFpIRndYTlJnSzl0bEVTV3dTbm0wdjNhMk1iUnVReHdn?oc=5",
-   "date": "2026-12-21T12:14:39+00:00",
-   "state": "posando",
-   "place": {
-    "name": "La Libertad",
-    "lat": -8.112,
-    "lng": -79.029,
-    "abroad": false,
-    "city": "La Libertad"
-   },
-   "next": null
-  },
-  {
-   "id": "b81b4807a865",
-   "title": "Gobierno de Keiko Fujimori prioriza visita a planta de Backus pese a la emergencia en Huancavelica",
-   "excerpt": "Mientras Huancavelica registra 21 fallecidos y 13 desaparecidos, Palacio priorizó la visita a una planta de Backus en Ate para resaltar un nuevo sistema de enlatado. En el Congreso, senadores…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/19/gobierno-de-keiko-fujimori-prioriza-visita-a-planta-de-backus-pese-a-la-emergencia-en-huancavelica-hnews-1080815",
-   "date": "2026-12-21T12:14:25+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
    "next": null
   }
  ],
