@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:26:25.125029+00:00",
+ "generated_at": "2026-12-23T01:48:05.019735+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -508,6 +508,17 @@
    "next": null
   },
   {
+   "id": "998cc6760248",
+   "title": "Keiko Fujimori anuncia decreto supremo para declarar en emergencia el sistema eléctrico por El Niño",
+   "excerpt": "",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQdDdYbzFLTWwzOE1jbkQ4c014VXZyUWZTUUhuV1kzd2dsUU4zc1hjSDA0b3pPOU13UUJkZm84Mll5SlpKU2lwUjVWQ2gzdTY5eGZZd3l5SFhoaGZWNjZoNmJDNE5JVEhsVGhoTnc1cWdYeGdLbWdCTS1uZG9EX2w0aXJKc0M1c3Q1ZVNoMm1IRlA0SHdWaTVVU1JlVnpxN2kwMnFNekNXNng1Wm45aF85bGVXaUdSYkk4cmg5OFFMeGRKQ09XTmVfQWlUai1qN1gtU3Zad3QwVFkxSUxoejUyLS1VMVRWSkstUmZCRHR1MHp3bTFWZnRhVzNoSkZZYmVBNmhFNzE2SHNYWGI5U0RIU3R3LWJzREpIQlRj0gGvAkFVX3lxTFBjQTVfeGpmd0RNeE8zbEYyeVAyZGc0TXFhbERtSHF4ZmNsLVdfZjJGSUdOTWd5bHNWWGNBMnRJTnVmVmJ1ZWwxX1hPVWVNVFoxdGR1ZVRHMXhfRW5sbGxTZWpBRUItd3BvQXQtQkdfZk1CeEd2ZnpOZjh0bXdCMjYwOXRkU1hLVXdrR01fRXVWdG5wbjhDQW11bi1DY3NWeU9VdlJBMlZoTG1Sb0tsY202WWJhV19BeVJiV29ZTUthNkJDdUJ3RVlnaEpsUjBveXVUczZ6bEwtcFBUVkF0TlJxMHNPZUpZdlRLbVNvbjNoNE1QLURwcjhOa3gzejdGbXRWUzdnS2EzdG01VlhPU3U3Rjh3NjluQTdfWHMwWl9MR3NJX1QyenFwMEF3aC1kUQ?oc=5",
+   "date": "2026-12-22T23:26:44+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "25d4ea1552a1",
    "title": "Primero los negocios, después las víctimas: es el insensible gobierno de Keiko Fujimori",
    "excerpt": "",
@@ -627,6 +638,23 @@
    "date": "2026-12-22T21:36:56+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "2f98eddacebf",
+   "title": "Keiko Fujimori lamenta huaico en Puno y dispone despliegue de helicóptero y maquinaria pesada",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaXB5OE56enpfbXlWWGN6VkM4NFBqUC1PNnExTFQ0QjVwRC00S0MzdGlpalplUzJXazhWUkJBdUE2UEE2RTRlYmliWDJIY0VxX2dYYXVRLXBiOTlSTTk0clB5YUdWZC1zMGdmVzBXblJmemtsQ19QYWVRbnlMQldkT0RFRURBOWZoLXViLVJSVzcyWGc0UWdIQi1ZU0RNOVVzUC1wWko0dDlWZXU5d3hCWmNVemo4eUVLWElr?oc=5",
+   "date": "2026-12-22T19:23:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Puno",
+    "lat": -15.84,
+    "lng": -70.022,
+    "abroad": false,
+    "city": "Puno"
+   },
    "next": null
   },
   {
@@ -1174,34 +1202,6 @@
     "abroad": false,
     "city": "Huancavelica"
    },
-   "next": null
-  },
-  {
-   "id": "e69335f1f1b6",
-   "title": "Por qué Keiko Fujimori priorizó a Backus en vez de la tragedia ocurrida en Huancavelica",
-   "excerpt": "",
-   "source": "Crónica Viva",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaXpGc0NPZTdYMU5kUzRTQm9kN1JwZFlweFl5TU42cWpPTmZmby1xaGpxSEVCRjdlVUFadHFLZmxtSGwya1FPdFQ4V3FuWURYdjhXemYzbmJ0NVhWLXJ1bzUzMmpxQTNEQk5yZDVoblhlV2ptU1ZrdTBNMVFfOEpiYi1TR0dGaTFhSTI3T3JuSXFEZU5lUDF1eUxmWl8?oc=5",
-   "date": "2026-12-21T16:55:04+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
-   "next": null
-  },
-  {
-   "id": "2fd88caf8f1e",
-   "title": "Keiko Fujimori señala que el país conecta América del Sur y Asia Pacífico en clausura diplomática 2026",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeXpKdm1tbG95c1JkME5kdXg5SHljMnBDNmh4UjZCUU1BTlE4Tk1UeE12ZHhwTUdWVnVZZ0dEYVFUSWJCNEg4RUFIU2pna2xpLUFueWJnbHg2VGkyRXl0ZUlSNzEwdjhndWtBSnFrTC12UV9McnY2M3RJeVpGNjBTMjlpUTk3TU14VkxRa2NxTjQydWVWSmdfOQ?oc=5",
-   "date": "2026-12-21T16:48:07+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
