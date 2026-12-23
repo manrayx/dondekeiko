@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:01:14.674727+00:00",
+ "generated_at": "2026-12-23T23:22:25.460693+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -481,6 +481,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "114f403934ac",
+   "title": "Keiko Fujimori declina invitación de encuentro convocado por Trump en EE.UU.",
+   "excerpt": "La presidenta, Keiko Fujimori, rechazó la invitación del mandatario estadounidense, Donald Trump, para participar en la cena de líderes del Escudo de las Américas, prevista para el próximo 29 de…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/politica/keiko-fujimori-declina-invitacion-de-encuentro-convocado-por-trump-en-eeuu-noticia/",
+   "date": "2026-12-23T23:08:43+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "8dacff2d53bf",
    "title": "Keiko Fujimori renuncia a reunirse con Trump por la emergencia de El Niño",
    "excerpt": "",
@@ -494,6 +505,17 @@
   {
    "id": "6758dcc99b69",
    "title": "Keiko Fujimori declina cita con Trump por El Niño",
+   "excerpt": "",
+   "source": "Panorama Ecuador",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTZZcmNBdDVrYlgycllXVGcyYnVINUxIOG81OHgyeWpvby0yVWhKdGxTNGgyWjZJSWViRV9IbnFBX3pncHd1Umh4UFpmb2ZwbE0yeW9uYUlMWkJmSkhPdFpsUmtJdXMwV2dYb2RUblI1d2tOc3lUemRrNVhxOW13MW1mNmpxUWJtX1Bwc1ZMbnI0bzJqcEpwSXhwWExEWEJGbkxFamVzOTVCRHlCVWM0?oc=5",
+   "date": "2026-12-23T21:49:09+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "c837f9b07420",
+   "title": "Keiko Fujimori declina invitación de Donald Trump por emergencia de El Niño",
    "excerpt": "",
    "source": "Panorama Ecuador",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTZZcmNBdDVrYlgycllXVGcyYnVINUxIOG81OHgyeWpvby0yVWhKdGxTNGgyWjZJSWViRV9IbnFBX3pncHd1Umh4UFpmb2ZwbE0yeW9uYUlMWkJmSkhPdFpsUmtJdXMwV2dYb2RUblI1d2tOc3lUemRrNVhxOW13MW1mNmpxUWJtX1Bwc1ZMbnI0bzJqcEpwSXhwWExEWEJGbkxFamVzOTVCRHlCVWM0?oc=5",
@@ -1168,28 +1190,6 @@
    "source": "Brújula Digital",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONjhDa0FjbFY0OHZQVlVUQzhnWVllMmdkUVNRZURuNUNVWklOblVYSzFwSThPQmprRF9GZzNFS0thRlIwd3IzQVpVdE1JTS1LRjQ3SVBlMVZaZXJjWElTZlk0YnhkeUtqT0xLcDBHY1VQMXlCYTNWVzltY3IxZWpzS0tmS2d5Z0JOM3dKbXZlNk1TalRYQ1BFVTZueXJjWGdEN1BNTFFUSlVxTXpHR2dlQUJ1TDZYYklXRnNGekRGdnhZTG9YQkNzUWxlYWFrTmNZckdBa04wTl9DaTNJcGNFUEVtZlJZUUJHb0JVcg?oc=5",
    "date": "2026-12-22T00:43:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "85fdab9dea37",
-   "title": "Keiko Fujimori presenta batallón contra el dengue y anuncia más brigadas de fumigación",
-   "excerpt": "",
-   "source": "Latina Noticias",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSmRPTWFaR0VoOGJHT1hkM0s3MHdjS3BjdDRFYnJrdnl0VV81a0JiRzZBRWxndXNQQmdGek5Xd0JfQng3Uk9mdFp2MVpZOHNMU25xZU5hcmFBNmNoYmE1Q0d6YWx4R0wwRWlFYzMycktuZlp6ekVtZ1YtNGhoa2pxTGZyWXVnSUNyd092aVVtQmtFdlVmdGQ4UThCbE9uWjg5Q0gyY1N1Z1M2SmRUSGNPajhxbjVoTl96MXFMZXRiWEN5dzFGRzFGQVFmWQ?oc=5",
-   "date": "2026-12-21T23:47:03+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "49a502d2c7a0",
-   "title": "Presidenta Keiko Fujimori presenta ofensiva de salud contra el dengue",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVm9rTkgwRjlGZFYwcGEwckFidm9Wc1YzeXkyUTJNWWI0enFWeHAyQ1FSOGxZQ0JFSEl5bHpJeUVTbE5Ca2FWbHBKOXUwTEhnODYxSXN1eFZ1d3NXVlY1dUtLR3ZSRC1kWGxYYWl5YTF3dWs5YVZCU2hzWlVYaEc0V3c3RUIwbzY5U2hxMlFwYU9CQVVobUFtaHJXR01acGtRaUNnWWhYQlU?oc=5",
-   "date": "2026-12-21T23:46:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
