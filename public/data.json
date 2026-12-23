@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:42:46.742676+00:00",
+ "generated_at": "2026-12-23T19:04:00.727580+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -481,12 +481,67 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "d3d1aded8d73",
+   "title": "Keiko Fujimori declina invitación de Donald Trump por emergencia de El Niño y delega representación a Luis Galarreta",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNakY1Y0xVZGhjMEZ0T25KMGc0b0hNcWdrNHIzNDUyYU5oaVpiblFVTGZsSmxLWGRvYWROZFQtZXRKVE12cV9yb19OWDM4NFpQR3FEOFlwdEZuQzZBRWE0ckFMUmdJdG02Ym5WbkVEaDREdlVKUkR1TFBGdnh6b2hJbHVWbTZNa2VqR2NVMFJDRU5JQ2p2dlRuSmtPeENwM1pzNUtfcnE0bEdOSHBRSXBGVUlHaVpnS3h0Um5JQWVsSmNvZHlwUjZqblNUMjd3RS1YTHJSMEdfaWpyeFNvYVN2RXVkQjhqVFJpRTkzZkNmM2FjT3BPbTNhMw?oc=5",
+   "date": "2026-12-23T19:00:44+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "1a191b6ba844",
+   "title": "Keiko Fujimori se queda en Perú para liderar acciones contra El Niño y no asistirá a cena de Donald Trump",
+   "excerpt": "La mandataria peruana permanecerá en el país para dirigir la respuesta ante la emergencia climática y encargó al premier Luis Galarreta la representación del Perú en la reunión de mandatarios…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/23/keiko-fujimori-se-queda-en-peru-para-liderar-acciones-contra-el-nino-y-no-asistira-a-cena-de-donald-trump/",
+   "date": "2026-12-23T18:58:58+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "5f1699e8573a",
+   "title": "Keiko Fujimori agradece invitación de Trump a Cena de Líderes del Escudo de las Américas, pero no acudirá por atender efectos de El Niño",
+   "excerpt": "La presidenta Keiko Fujimori agradeció la invitación de su homólogo de Estados Unidos, Donald Trump, a la Cena de Líderes del Escudo de las Américas, prevista para el 29 de…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-agradece-invitacion-de-donald-trump-a-cena-de-lideres-del-escudo-de-las-americas-pero-no-acudira-por-atender-efectos-de-el-nino-ultimas-noticia/",
+   "date": "2026-12-23T18:51:27+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "1cbb124f0228",
+   "title": "Keiko Fujimori no viajará a EE. UU. para encuentro con Trump: presidenta delega representación a premier Galarreta",
+   "excerpt": "La mandataria justificó su decisión por la emergencia que atraviesa el país debido al Fenómeno El Niño. En una carta dirigida al presidente estadounidense, también agradeció el apoyo de su…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/23/keiko-fujimori-no-viajara-a-ee-uu-para-encuentro-con-donald-trump-presidenta-delega-representacion-a-premier-luis-galarreta-hnews-724845",
+   "date": "2026-12-23T18:41:07+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "798d6f22e3eb",
    "title": "Keiko Fujimori rechaza invitación de Trump para viajar a EE.UU. y encarga a Galarreta asistir en su representación",
    "excerpt": "",
    "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM25UWEtYNmdWZy1aYlhqamtfdjZUdGhVblFqODAxTU1lMzNlS3RiWEtWVWVLTzVVZk1HWGExLVVOSENwdFYyeEszdFp3SGNJUjlTemJpOGJxX2tPR1diUnZnZldhN3g0cFI5VExDSEhYMi1PeGlvcC1SNWhGQkU5a3NMLUVBQUpyT0l1aU5zYlF3dw?oc=5",
    "date": "2026-12-23T18:22:25+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "9de2273e8358",
+   "title": "Presidenta Fujimori no asistirá a cena de líderes en EE. UU. para atender emergencia por El Niño",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSm1IVUlHX3NVcW0wQ2RqWnBkRHhEbnZBUTJIRmJLOUR0aXpjd2tpeG5kNnl6REExeExlcGtsSUx5VDgzNzFyN1IwbzB1S1VSN1d2bk1lcmhvWmhkOEN6VjlaWk55T1Q5bXJ5VjdKa1Z3bGtPVGZOZmdBUGVSSVEtbDBfaDg0LWFXUW5tbFAyZy1mQklzRHZuU3RyVnFxc3MxMThSdExNYXo3NlFjNTkzWFcxZmxiWkExT1hJSw?oc=5",
+   "date": "2026-12-23T18:18:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1135,61 +1190,6 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/keiko-fujimori-agradece-cooperacion-de-paises-en-la-prevencion-y-respuesta-frente-al-fenomeno-el-nino-ultimas-noticia/",
    "date": "2026-12-21T21:54:37+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "42bbe42876d5",
-   "title": "Presidenta Fujimori presenta Batallón de salud para reforzar la lucha contra el dengue",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGlTejl1RmFxSXJGYzNfczhiZzAtbGVsZXRERTNiZ3FZbGJOa3ozRDRUcGduYlBOTU9PcmJwa01kUkdqdGdSVURtM0ppSDFRWjhVNEd4eW1qTEZFb01LYlhRQl9xbDFGUXhzNkVTZWdKVkE0VFJ1dmxCb2N4S0RKb2lWam9qQnpUcS1zTm1ZNjlneFhMOGxWSTliaVZIc1YyN3BHRlpXcU1qbnNuMEtOek5hVk52X0hGZkoyYXNJZlE?oc=5",
-   "date": "2026-12-21T21:51:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "00cbdc32f455",
-   "title": "Presidenta Fujimori lanza \"ofensiva nacional\" contra el dengue con más brigadas, fumigación y 8000 camas de vigilancia clínica",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOE5XcTR1QzB3SzZ6cllkaGRvZkZfVURLTXktbFVUejRydnJNTkJlMFUySVFFaUlYQjA5SE14ZVFvZ05SQWdCRTVUMmNEYUFaYUFBNlNSTG5kclZnazdmMmFfczNVMHJseXFuX2o0YnhGWGgyN2lZY0hFVnpla043UkNGQThaZV9DbWRrZ2ZkOVpWVHNhM0UyeE11S2ZWcFJ1RTBuczZPTVdXYjllLTVSRzdwTjQ4LUhwV095TjZR?oc=5",
-   "date": "2026-12-21T21:51:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "19d1c7344949",
-   "title": "Presidenta Keiko Fujimori presentó el “Batallón de la salud contra el dengue”",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRmFtSkstd1o3QmxJSXVtd0dZSGtKZ01uT2FEZk4xQnJZOFRNc2ZadFdQRzYtcVFLZ0lmTnZsVGZVYTlLMnlpMmVxMkdQUWowR0FTS25PbUFzUnU0MF9aSW5IX0pZVzJja3ljLURORUJCZ3dyVkwwU3lybk51TnZ3R05pbjJSWHBPYmctMGlLNFZ5NUhCbDZOVjlMUlF0emlPX2lBai1mR1JOX3F1NDBPTA?oc=5",
-   "date": "2026-12-21T21:39:12+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "abe71385b074",
-   "title": "SUTEP sobre clases de terrorismo: “Si es para levantar como héroe a Fujimori, la historia no estaría completa”",
-   "excerpt": "Más representantes educativos se pronuncian sobre el anuncio de la presidenta, que aún no tiene detalles. Secretario del SUTEP Arequipa pidió impulsar una comisión para analizar los contenidos que se…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/21/sutep-sobre-clases-de-terrorismo-si-es-para-levantar-como-heroe-a-fujimori-la-historia-no-estaria-completa-hnews-1218084",
-   "date": "2026-12-21T21:10:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8e7ee1e04d48",
-   "title": "Dengue en Perú: Keiko Fujimori presenta batallón de salud y Ejército tras reportarse 181 mil contagios",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFdiNnVzRmd1S09CQUg3aHM1NzF1TXJOdUFJSi1EQTFrRE5MYmNDX1UyRnJMRlVQbmRGRHh6bVlYc0ljVDRUYkF4dmtLS0VRUnBXNWprb3FDUXJYUVEwUEZtdG54d3k0MEZyVmhrSTZYQXRkSUlZLUIySHhMNE9HdWx3UEpsTXc?oc=5",
-   "date": "2026-12-21T20:17:49+00:00",
    "state": "posando",
    "place": null,
    "next": null
