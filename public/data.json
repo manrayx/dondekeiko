@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:13:06.599326+00:00",
+ "generated_at": "2026-12-23T16:34:25.927569+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -481,6 +481,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "8f9e2cee5071",
+   "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
+   "excerpt": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que había una sobre expectativa de la ciudadanía con la presidenta Keiko Fujimori, en el sentido, “de que podría controlar…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
+   "date": "2026-12-23T16:19:39+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "30bba9559a32",
    "title": "Keiko Fujimori anunció que se declarará en emergencia el sistema eléctrico",
    "excerpt": "",
@@ -739,17 +750,6 @@
     "abroad": false,
     "city": "Puno"
    },
-   "next": null
-  },
-  {
-   "id": "8f9e2cee5071",
-   "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
-   "excerpt": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que había una sobre expectativa de la ciudadanía con la presidenta Keiko Fujimori, en el sentido, “de que podría controlar…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
-   "date": "2026-12-22T19:20:00+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
