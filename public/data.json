@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:21:35.355956+00:00",
+ "generated_at": "2026-12-23T18:42:46.742676+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -480,6 +480,17 @@
  "agenda_minutes_7d": 721,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "798d6f22e3eb",
+   "title": "Keiko Fujimori rechaza invitación de Trump para viajar a EE.UU. y encarga a Galarreta asistir en su representación",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM25UWEtYNmdWZy1aYlhqamtfdjZUdGhVblFqODAxTU1lMzNlS3RiWEtWVWVLTzVVZk1HWGExLVVOSENwdFYyeEszdFp3SGNJUjlTemJpOGJxX2tPR1diUnZnZldhN3g0cFI5VExDSEhYMi1PeGlvcC1SNWhGQkU5a3NMLUVBQUpyT0l1aU5zYlF3dw?oc=5",
+   "date": "2026-12-23T18:22:25+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "8f9e2cee5071",
    "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
@@ -1181,23 +1192,6 @@
    "date": "2026-12-21T20:17:49+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "0c2444d5d081",
-   "title": "Ministro de Justicia sobre ausencia de Keiko Fujimori en Huancavelica tras deslizamiento: \"Hay prioridades en la agenda\"",
-   "excerpt": "",
-   "source": "AP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNEprcjVOV1RRTkVsZnB5LW9vYV9vb0R5Zk92TFhEekZyMmt3NE8zSkNTd19oZW11QktXMW11dExoZjhiWnExWGRsVTBmWGxDcTctbnM0NlBCeUdUZ19ZaXN1WFpMel85LXJ6U1ZYTHloQ2YwZWJySUNhQzZVOUxVVm1GSFgwRThRR2J0c1dCa0w3SG9acVRZLWt0NVpqczJ5dEFNTl82VnpOcDFHdkJLRFBSOFE3aTJIWmlZQ05OT0tmZ2tSM0hKNUpKUzVIbDFnRGduQkx2ZkVNMUc0WkMwNGh5UWkxQQ?oc=5",
-   "date": "2026-12-21T19:59:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
    "next": null
   }
  ],
