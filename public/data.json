@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:52:44.436334+00:00",
+ "generated_at": "2026-12-23T03:14:04.085714+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -497,6 +497,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "69cd3e88b8d8",
+   "title": "Presidenta Keiko Fujimori visita albergue temporal en distrito de Ascensión, Huancavelica",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSktVODJRQ2JTOUJ5NGUzMi01U3VOaDRuV2luUzhtNmNOUnhYUzFJbHloekZGRUc4ZFNIUHQzT3l3R01fdEw5TDBRTGJZa08zUmJfc1RPclJRYzRUb2RCN0RETnZ2WV94MTNOb2JadzlhckhIWk4zUklIb0NFUXk2ZjFxWTB0X29oU2JvQVEzajc5SFdDV1VwT29xMnpSbzlUVVRQbzBVSGt4SzMyejRMYmhmRnFtTDlZbWs5Z1h2QmlFYnR6WTJjMQ?oc=5",
+   "date": "2026-12-23T03:05:36+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "af1a9bc475e7",
    "title": "Keiko Fujimori anunció que se declarará en emergencia el sistema elétrico",
    "excerpt": "",
@@ -627,17 +638,6 @@
     "abroad": false,
     "city": "Huancavelica"
    },
-   "next": null
-  },
-  {
-   "id": "69cd3e88b8d8",
-   "title": "Presidenta Keiko Fujimori visita albergue temporal en distrito de Ascensión, Huancavelica",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSktVODJRQ2JTOUJ5NGUzMi01U3VOaDRuV2luUzhtNmNOUnhYUzFJbHloekZGRUc4ZFNIUHQzT3l3R01fdEw5TDBRTGJZa08zUmJfc1RPclJRYzRUb2RCN0RETnZ2WV94MTNOb2JadzlhckhIWk4zUklIb0NFUXk2ZjFxWTB0X29oU2JvQVEzajc5SFdDV1VwT29xMnpSbzlUVVRQbzBVSGt4SzMyejRMYmhmRnFtTDlZbWs5Z1h2QmlFYnR6WTJjMQ?oc=5",
-   "date": "2026-12-22T21:43:54+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
