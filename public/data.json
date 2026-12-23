@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:00:30.399440+00:00",
+ "generated_at": "2026-12-23T00:22:04.967526+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -648,6 +648,23 @@
    "next": null
   },
   {
+   "id": "d955c91d8a7e",
+   "title": "Keiko Fujimori visita albergue en Huancavelica: 87 familias recibirán bono y terreno",
+   "excerpt": "",
+   "source": "Diario Altavoz",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGxHSXhNVEo3SkpydjdVSEV3V1psNmFGUEU1UDBJV1ZUQnFORmo1LXozbTZkeXFFWGl5UlRZZFRqM0drLVdJOTFkcnhpSEd1MDNhM0l3QndPNHcyS0V0WTNoT1RFZHNLR0JoM2hvd3ZRWVc2Z0dTQ2FIWEFQSVV0TGthaEdsQVVzRnZrclIxNTN3MU1GVExCMkd1Qks2U3lPd1FwOGk2Qjk2bi1rY3IxbVBB?oc=5",
+   "date": "2026-12-22T18:12:16+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Huancavelica",
+    "lat": -12.787,
+    "lng": -74.976,
+    "abroad": false,
+    "city": "Huancavelica"
+   },
+   "next": null
+  },
+  {
    "id": "3e5cd2befd0a",
    "title": "Presidenta Keiko Fujimori garantiza apoyo del gobierno a damnificados en Ascensión",
    "excerpt": "",
@@ -1175,17 +1192,6 @@
     "abroad": false,
     "city": "La Libertad"
    },
-   "next": null
-  },
-  {
-   "id": "6d05d8bbba1f",
-   "title": "Presidenta Keiko Fujimori refuerza estrategia del Comando Unificado contra el terrorismo urbano en graduación de 341 alféreces PNP",
-   "excerpt": "",
-   "source": "Tu Diario Huánuco",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRFV0UTJ2Y2Myckp1OTJ5YmZ4R09XTTBtUUdTdWdfZWt5TkFtaFg5Qkx0dlpwMFRiU0dPZXEtMEloQjBPLUJ4bFEtdkEyNnp3X3BUOVE4cjhWZWRuVEFTeGhjTjc1TlRqbWtXWjgwZE5Nc0JUdjZwMGtrUWZRUnJyWjh4WmVfamZ0aHc0a0sxM1BWX0xZZlpCVVc0anNqakRXbXRUOUZEV1RpdFAzcHVxM0ZXN2kyYXc?oc=5",
-   "date": "2026-12-21T13:27:46+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
