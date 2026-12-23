@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:41:21.219230+00:00",
+ "generated_at": "2026-12-23T05:02:34.601924+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -475,25 +475,9 @@
     "lng": -76.79571,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-12-15T11:25:00-05:00",
-   "end": "2026-12-15T12:25:00-05:00",
-   "minutes": 60,
-   "subject": "Ceremonia de graduación de nuevos alféreces y subtenientes de la Escuela Militar de Chorrillos “Coronel Francisco Bolognesi”.",
-   "lugar": "Escuela Militar de Chorrillos",
-   "state": "posando",
-   "place": {
-    "name": "Escuela Militar de Chorrillos",
-    "full": "Escuela Militar de Chorrillos",
-    "city": null,
-    "lat": -12.16507,
-    "lng": -77.01414,
-    "abroad": false
-   }
   }
  ],
- "agenda_minutes_7d": 781,
+ "agenda_minutes_7d": 721,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -561,9 +545,9 @@
    "id": "2e899f0baf09",
    "title": "“Por segunda vez nos dejó plantados”: alcalde de Huayucachi arremete contra Keiko Fujimori",
    "excerpt": "",
-   "source": "Pachamama Radio",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTGVqX01Jc19PVUtaQjM1R2dNZF9MZjhoajktb0tEREd0bjZkWEtKdm1XS1pHX05RMkZGeE52TlByZzRtaGc5cGE0WGs5QmpleFpDM0MtTEdEeE9feUx0T2F3U1FXZF9GelhhcHJNek1WQVpyZTBIa3M4VTZFTWRlR1laWDJPcXdnM3dIWlY1YkRKd2pQWFVZT2pEeFMtdVE1TGVpX0Z3VzRSSUJvczE0dGUtbkJCdw?oc=5",
-   "date": "2026-12-22T23:45:44+00:00",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVTdrYmExNTlNSEVMMGlzTXRrS3FRUzRKaWkybEdDT09WM0d1X1lvSGZJRHpYU3hrTm0wdVlubzlzamNnWVc3VWZ6U1BraThQZm5TMHI0N2U3eDFnSXhiWk9pUzJlcDNUdVloRzM0VmNfNkpPVFk5MEp5bnhtQWpBNmctSTBqeHhSZFJnSjBNRGhtUFBrNnJUOHp2ZjdtSkZsN09oTnlZT2hVdXNhS2F0UkFPQzc?oc=5",
+   "date": "2026-12-22T23:45:55+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -611,7 +595,7 @@
    "id": "3d0a9481fed3",
    "title": "Gobierno de Fujimori anuncia medidas por el aumento de la demanda eléctrica",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXZzWW9uaEtqdkpJUjZ6SlM0SENGWWY3VExOQW5EVVZqWW9nclBqWXJPUXlSR2RGTGNUa1lJN1R1MGV2ZXc0bDJ2S2M0cFZ6THNFWDV0ZXpBZlRrOHRaMjlYSDlqa2IzY2ljLTNXN1p2TEJOMHBXT00tOHNNTHpIcmR6Ylk2MDEwZFFfYmlOOS1fbWQwWjhMaF83ckRyQVRYMUIxQ1IxV2h4OWp0c3lpY3hwV0I?oc=5",
    "date": "2026-12-22T22:45:49+00:00",
    "state": "posando",
@@ -728,7 +712,7 @@
    "id": "d1f318e39405",
    "title": "Keiko Fujimori se pronuncia tras tragedia en Puno: \"Expreso mis más sentidas condolencias a las familias\"",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenItV3Fpa0pLYW1CSWFRN3lwSFJnbWdmWnVwTFcwWnI2ZWZMc1ZpNUxDU2E4dWNsVE9EY2NIQVY1Q05wazFFQVcxTVlDU2VrR20xMDVhRC1OSHJMU2ZUeTcxdFN4NVZJRlVoWDh4U0ZpRGQ5TU9CMHZzYnpTX3BEb19KOENDR3JaUGlOcUxrYXF6dXpfYmNjdzVlTUpEaGhST0E?oc=5",
    "date": "2026-12-22T19:14:06+00:00",
    "state": "posando",
@@ -1120,7 +1104,7 @@
    "id": "8e7ee1e04d48",
    "title": "Dengue en Perú: Keiko Fujimori presenta batallón de salud y Ejército tras reportarse 181 mil contagios",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFdiNnVzRmd1S09CQUg3aHM1NzF1TXJOdUFJSi1EQTFrRE5MYmNDX1UyRnJMRlVQbmRGRHh6bVlYc0ljVDRUYkF4dmtLS0VRUnBXNWprb3FDUXJYUVEwUEZtdG54d3k0MEZyVmhrSTZYQXRkSUlZLUIySHhMNE9HdWx3UEpsTXc?oc=5",
    "date": "2026-12-21T20:17:49+00:00",
    "state": "posando",
