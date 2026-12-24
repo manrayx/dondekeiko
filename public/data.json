@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:23:57.507589+00:00",
+ "generated_at": "2026-12-24T22:45:08.013710+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 0,
-  "posando": 60
+  "triste": 1,
+  "posando": 59
  },
  "total_7d": 60,
  "silence": {
@@ -447,6 +447,17 @@
  "agenda_minutes_7d": 599,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "c73f25238041",
+   "title": "Indira Huilca cuestiona la visita de Keiko Fujimori a Backus: “Debe dejar de comportarse como una impulsadora de marcas”",
+   "excerpt": "La diputada de Ahora Nación señaló que Backus tiene un amplio historial contra los derechos laborales y advirtió que el Estado no puede legitimar \"malas prácticas empresariales\". Además, cuestionó que…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/24/indira-huilca-cuestiona-la-visita-de-keiko-fujimori-a-backus-debe-dejar-de-comportarse-como-una-impulsadora-de-marcas-hnews-318696",
+   "date": "2026-12-24T22:33:45+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
   {
    "id": "792c9d8f5c2d",
    "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
@@ -1146,17 +1157,6 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaDdhSllrYXRLbjdBNjZKanE4WkF5dEF5Y1FTVnhHSFg2T0RsN1dYdFZEeGg0UmU3bWZqX2U5bGdRcEpjeGhPYksxMHJXVGI4UzUwWGU2VllPd1VxR2ZXekZVNXc0ZWItc1VkcXQ0SnVZSFRHTXpqbmtUTUpEM29hQVpuX2pLOGNpMjYtLWhmYWZSTWF1b1cwdk5nM3JiMWdWUjlzcTNveTc3Y1ZUMkdTRmhFdC0xM21YaUR2TEN3dVdnLUZub2VfMThuaWdrLW1yako2TlQ5ZGl4aExFUnZIU2g4NWgxMktLeVhyaFR3?oc=5",
    "date": "2026-12-22T14:03:37+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c0b054c62813",
-   "title": "El equilibrio frágil: cinco meses del gobierno de Keiko Fujimori",
-   "excerpt": "",
-   "source": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQajZVb0F0TTFyOGFfODNPMVpxblFGbng1cVllcU91RjNMb0VCS09ETzlYTUZlZWVMMFhKN2Z3ZDU0WTRtT1RPbjh3Vmx6NmtGSHpLSUdOcFBNX2lRaE1wV3czT0NUSmRJUlUtb3ZfMmpPcHJfM2w3Ni1Gd0JNT2hKazBrd1ZOaVBSWnp2VkRLRFJ6dzlXajZfZ3o5WEU3eEI2dG9sX1p6amotQTdRbC1EOTI1MUUwd2s?oc=5",
-   "date": "2026-12-22T14:00:56+00:00",
    "state": "posando",
    "place": null,
    "next": null
