@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:29:19.998010+00:00",
+ "generated_at": "2026-12-24T15:12:27.664142+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -448,6 +448,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "792c9d8f5c2d",
+   "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
+   "excerpt": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
+   "date": "2026-12-24T15:04:40+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "329ad82e8900",
    "title": "KEIKO FUJIMORI NO IRÁ con DONALD TRUMP y se queda en Perú diciendo que atiende El Niño (VIDEO)",
    "excerpt": "",
@@ -465,17 +476,6 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYjZia0taMlMzSjRUbmdYblh3WkpYY3F4azNhTGlraHZSQUItZ2JGR2pWQk1hZzQ2ZVlfa3NqUENuNUVHdW81ekxPbkQzUzNtbm9BX1lxM0JCX2xSRWhURTlfZHRHS2dMbkE0NERRMVFUS0Q3Wm5ZLUFaQzE3WXJhUFZ0RV85OXVPdTR0TlFTWDFscVVYcTZ2dzRkWm9FUUlXd2JLOW02Q0QxSmZsRUpkQ1h6NVRKNGMyT09kQ1k5bw?oc=5",
    "date": "2026-12-24T14:11:53+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "792c9d8f5c2d",
-   "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
-   "excerpt": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
-   "date": "2026-12-24T12:03:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
