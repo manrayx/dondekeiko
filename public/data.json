@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:25:45.182789+00:00",
+ "generated_at": "2026-12-24T05:09:16.964706+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -442,42 +442,9 @@
     "lng": -77.0298,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-12-16T10:55:00-05:00",
-   "end": "2026-12-16T11:52:00-05:00",
-   "minutes": 57,
-   "subject": "Entrega barrera dinámica en la quebrada Quirio, la cual brindará protección directa a más de 120 mil personas.",
-   "lugar": "Distrito de Lurigancho-Chosica",
-   "state": "posando",
-   "place": {
-    "name": "Distrito de Lurigancho-Chosica",
-    "full": "Distrito de Lurigancho-Chosica",
-    "city": null,
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "approx": true
-   }
-  },
-  {
-   "start": "2026-12-16T08:55:00-05:00",
-   "end": "2026-12-16T10:00:00-05:00",
-   "minutes": 65,
-   "subject": "Lidera la presentación de la norma técnica que regulará el Año Escolar 2027.",
-   "lugar": "Institución Educativa 1188 Juan Pablo II, Chaclacayo",
-   "state": "posando",
-   "place": {
-    "name": "Institución Educativa 1188 Juan Pablo II",
-    "full": "Institución Educativa 1188 Juan Pablo II, Chaclacayo",
-    "city": null,
-    "lat": -11.98087,
-    "lng": -76.79571,
-    "abroad": false
-   }
   }
  ],
- "agenda_minutes_7d": 721,
+ "agenda_minutes_7d": 599,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
