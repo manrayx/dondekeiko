@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:02:33.190644+00:00",
+ "generated_at": "2026-12-24T22:23:57.507589+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -448,23 +448,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "792c9d8f5c2d",
+   "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
+   "excerpt": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
+   "date": "2026-12-24T22:11:11+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "135569462b78",
    "title": "Gas de Camisea: Congresistas exigen concurso público y rechazan ampliar hasta 2044 el contrato de TGP",
    "excerpt": "Los parlamentarios pidieron a Keiko Fujimori rechazar la ampliación directa de TGP, evaluar escenarios con energía solar y transparentar las sanciones tras la deflagración en Camisea.",
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/24/gas-de-camisea-congresistas-exigen-concurso-publico-y-rechazan-ampliar-hasta-2044-el-contrato-de-tgp-hnews-1421688",
    "date": "2026-12-24T18:05:02+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "792c9d8f5c2d",
-   "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
-   "excerpt": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
-   "date": "2026-12-24T18:01:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -909,8 +909,8 @@
    "title": "Keiko Fujimori llega a Huancavelica luego de 6 días de darse tragedia en la localidad y ofrece bonos a afectados",
    "excerpt": "El Gobierno informó que las 87 familias alojadas en albergues recibirán apoyo. Fujimori indicó que se lotizarán tres hectáreas para entregar viviendas con título de propiedad. Durante la visita, ciudadanos…",
    "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/22/keiko-fujimori-llega-a-huancavelica-luego-de-6-dias-de-darse-tragedia-en-la-localidad-y-ofrece-bonos-a-afectados-hnews-830742",
-   "date": "2026-12-22T22:11:21+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcTl2T1BiSXRjbUJLbk11MWc1X19wWW93c2c0cndNZ2hvdzFjOUJWOUkxOWZ6NWh5UURjUFFBVFItLXJjV0ZWN1Qxel9ZWXlSMDFiOF9oZy1TenBMaHpZNS1mNVFJNl91eFpEbVQxcDFOQXFzVjFubUh1dEhwOG5uODdaMkUxS0hQYktvZVhoQmEtY203SVR5M2pNMnJ0R2k3emFvMm5fQjJaY3VsYVdnX1FmVFk5cHJkUkJTU0JhTDVUelVwOWRyTmk5clpyUkxaR0FKS2pCYWlTWWlYd1lPeEpiT2tiYnpIQzFvMGlfQXE0RVJ0NHZmV21sdzLSAYICQVVfeXFMTm01VDZxWVlOMFpOcWJhaWt3RG90MnBVRXl4c2FhM1RHUnF0TGpMeVZoUjlBTmJydmZQRmswbWZXRjNuVTZ1Y2ZVSE5nZWdjczVrc2VFMnpDT0F0MFNoNkQ2MG9wZkY0ekpuS2ExQ1NuWWFadVNWdUN2eE5aNG9fMDgxZDZBR3lYMzRacFo4V0lmNmJzazdJVFVQSTZDb0t3ZUEyOGlndnk4dldJd1cxSUo1bmJxVWZ4S1Q1VzJIYjBFLTB3emt1WkVRZGxRbzBCamx0ckJwenU4WmJpbzgxYUtkZ2R2ZWVtWGJRcUJqNGFKRDlYOVZjUGtoSWtpLUVuSVNn?oc=5",
+   "date": "2026-12-22T22:11:19+00:00",
    "state": "posando",
    "place": {
     "name": "Huancavelica",
