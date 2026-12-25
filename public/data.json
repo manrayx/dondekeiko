@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:41:27.296156+00:00",
+ "generated_at": "2026-12-25T05:12:21.318061+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Piura",
-   "lat": -5.194,
-   "lng": -80.632,
-   "abroad": false,
-   "city": "Piura"
+   "name": "Palacio de Gobierno",
+   "city": null,
+   "lat": -12.04491,
+   "lng": -77.0298,
+   "abroad": false
   },
-  "source": "Exitosa Noticias",
-  "date": "2026-12-24T23:36:00+00:00"
+  "source": "Diario Expreso",
+  "date": "2026-12-25T00:31:20+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -330,137 +330,9 @@
     "abroad": false,
     "approx": true
    }
-  },
-  {
-   "start": "2026-12-17T20:29:00-05:00",
-   "end": "2026-12-17T20:34:00-05:00",
-   "minutes": 5,
-   "subject": "Juramentación de la ministra de Desarrollo e Inclusión Social, Martha Lupe Moyano Delgado.",
-   "lugar": "Palacio de Gobierno",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "full": "Palacio de Gobierno",
-    "city": "Lima",
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-17T15:47:00-05:00",
-   "end": "2026-12-17T16:38:00-05:00",
-   "minutes": 51,
-   "subject": "Suscripción de acuerdos de cooperación industrial y naval.",
-   "lugar": "Muelle antedique de la Base Naval del Callao",
-   "state": "posando",
-   "place": {
-    "name": "Muelle antedique de la Base Naval del Callao",
-    "full": "Muelle antedique de la Base Naval del Callao",
-    "city": "Callao",
-    "lat": -12.056,
-    "lng": -77.118,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-17T15:15:00-05:00",
-   "end": "2026-12-17T15:17:00-05:00",
-   "minutes": 2,
-   "subject": "Despedida a su homólogo de Corea del Sur, Lee Jae-Myung",
-   "lugar": "Palacio de Gobierno",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "full": "Palacio de Gobierno",
-    "city": "Lima",
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-17T13:12:00-05:00",
-   "end": "2026-12-17T13:30:00-05:00",
-   "minutes": 18,
-   "subject": "Declaración conjunta con su homólogo de Corea del Sur, Lee Jae-Myung.",
-   "lugar": "Palacio de Gobierno",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "full": "Palacio de Gobierno",
-    "city": "Lima",
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-17T13:00:00-05:00",
-   "end": "2026-12-17T13:11:00-05:00",
-   "minutes": 11,
-   "subject": "Suscripción de 12 instrumentos de cooperación orientados a fortalecer la Asociación Estratégica Integral entre el Perú y Corea del Sur, impulsar el desarrollo productivo del país y mejorar las capacidades de prevención y respuesta frente al fenómeno EI Niño.",
-   "lugar": "Palacio de Gobierno",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "full": "Palacio de Gobierno",
-    "city": "Lima",
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-17T11:14:00-05:00",
-   "end": "2026-12-17T12:55:00-05:00",
-   "minutes": 101,
-   "subject": "Reunión ampliada de las delegaciones de Perú y Corea del Sur.",
-   "lugar": "Palacio de Gobierno",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "full": "Palacio de Gobierno",
-    "city": "Lima",
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-17T10:52:00-05:00",
-   "end": "2026-12-17T11:12:00-05:00",
-   "minutes": 20,
-   "subject": "Reunión bilateral con su homólogo de Corea del Sur, Lee Jae-Myung.",
-   "lugar": "Palacio de Gobierno",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "full": "Palacio de Gobierno",
-    "city": "Lima",
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-17T10:38:00-05:00",
-   "end": "2026-12-17T10:45:00-05:00",
-   "minutes": 7,
-   "subject": "Recibe a su homólogo de Corea del Sur, Lee Jae-Myung.",
-   "lugar": "Palacio de Gobierno",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "full": "Palacio de Gobierno",
-    "city": "Lima",
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   }
   }
  ],
- "agenda_minutes_7d": 604,
+ "agenda_minutes_7d": 389,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -483,6 +355,23 @@
    "date": "2026-12-25T00:33:25+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "fc3d1befacb0",
+   "title": "Keiko Fujimori llama a la unidad y la esperanza en su mensaje de Navidad desde Palacio: esto dijo la presidenta",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNazRKTUtiNzhCcXFfbWowUFplRzlqeXBZYTZmMnVYU1lQWmJ0UC1HV212SmxldGZHdTQ4Tk54ZG1NT0VJbU9Vc0RjTlVQVGRkb3IyT2EwM2tuT2Y1MUJDbUJmX3F2Y1ZVLTYtMXNIR2V3UWFoUnR4T1MxMDB0ZEptM1FSMUIzXzZ4bkpFMGVoU1hNNkh1c0poQUJYSHFUMzdGcHR3RWJsc1ZTdE5Ia2h5Vm9xWXFiUFZ5TlBEazFldGhuU1NTcHB0S2I5aVlaaEtIbkJqTEpiTEZKRS1PZVVpYVRVTFlQOHJBSGwwQmdBM0F6Sy14NFJLMw?oc=5",
+   "date": "2026-12-25T00:31:20+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "city": null,
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   },
    "next": null
   },
   {
@@ -608,6 +497,17 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/24/gas-de-camisea-congresistas-exigen-concurso-publico-y-rechazan-ampliar-hasta-2044-el-contrato-de-tgp-hnews-1421688",
    "date": "2026-12-24T18:05:02+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "07a70de9b385",
+   "title": "Keiko no se reunirá con Donald Trump",
+   "excerpt": "",
+   "source": "El Men",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TbkRwODdleWlfbkFSbFN2MkRyS245M2s1Z3dsenJYN1FhWmZlbDJrNVMtanFYQmtPdHRUNGxyTlRrWXdkMUV3ZklBX1lLUTAtTXlKa1pLSEd3ODkzdk9aaDRGTkQ?oc=5",
+   "date": "2026-12-24T14:52:49+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -745,23 +645,23 @@
    "next": null
   },
   {
+   "id": "d3d1aded8d73",
+   "title": "Keiko Fujimori declina invitación de Donald Trump por emergencia de El Niño y delega representación a Luis Galarreta",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNakY1Y0xVZGhjMEZ0T25KMGc0b0hNcWdrNHIzNDUyYU5oaVpiblFVTGZsSmxLWGRvYWROZFQtZXRKVE12cV9yb19OWDM4NFpQR3FEOFlwdEZuQzZBRWE0ckFMUmdJdG02Ym5WbkVEaDREdlVKUkR1TFBGdnh6b2hJbHVWbTZNa2VqR2NVMFJDRU5JQ2p2dlRuSmtPeENwM1pzNUtfcnE0bEdOSHBRSXBGVUlHaVpnS3h0Um5JQWVsSmNvZHlwUjZqblNUMjd3RS1YTHJSMEdfaWpyeFNvYVN2RXVkQjhqVFJpRTkzZkNmM2FjT3BPbTNhMw?oc=5",
+   "date": "2026-12-23T19:01:31+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "a6c2f23e31a9",
    "title": "Keiko cancela viaje para reunirse con Trump y se queda en Perú por emergencia de El Niño",
    "excerpt": "",
    "source": "Howl.link",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9xR3JSY2FRVkhjRjlVVmdOaDRSSVJuc2lrUVpENU5TYmNKSC1uaGdQZTRURUswV2JKWUVv?oc=5",
    "date": "2026-12-23T19:01:07+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d3d1aded8d73",
-   "title": "Keiko Fujimori declina invitación de Donald Trump por emergencia de El Niño y delega representación a Luis Galarreta",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNakY1Y0xVZGhjMEZ0T25KMGc0b0hNcWdrNHIzNDUyYU5oaVpiblFVTGZsSmxLWGRvYWROZFQtZXRKVE12cV9yb19OWDM4NFpQR3FEOFlwdEZuQzZBRWE0ckFMUmdJdG02Ym5WbkVEaDREdlVKUkR1TFBGdnh6b2hJbHVWbTZNa2VqR2NVMFJDRU5JQ2p2dlRuSmtPeENwM1pzNUtfcnE0bEdOSHBRSXBGVUlHaVpnS3h0Um5JQWVsSmNvZHlwUjZqblNUMjd3RS1YTHJSMEdfaWpyeFNvYVN2RXVkQjhqVFJpRTkzZkNmM2FjT3BPbTNhMw?oc=5",
-   "date": "2026-12-23T19:00:44+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1127,40 +1027,6 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTU1qNFJ0YVUyMlNOTEVoTUZyZ1VUdFN4S2JOYnR6R0c1c3ZhcE01eGt5bVlzSjdGQzJHM0tMakV4c3VudWFXS0JsMVI0bUFOdXZmZWV5U1V0TzJsVnVXdDU2d0dzTmNXNGRvYXdMR2thZjMwendCUE4tT0ljRVl2TlE2clFEYUp3QlR6VGFaalFjZTdfRmdZazE2R1ZoNjZsT1BSelkyLVd3NHBrVGFqdVZJbkd0TG95Q3V5dWNZTm9TcmpfNEN5SzFhSHg1cW1Kd2VlbUYyTS1vWGJhRHN1Wi1MTQ?oc=5",
    "date": "2026-12-22T19:18:37+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Puno",
-    "lat": -15.84,
-    "lng": -70.022,
-    "abroad": false,
-    "city": "Puno"
-   },
-   "next": null
-  },
-  {
-   "id": "d1f318e39405",
-   "title": "Keiko Fujimori se pronuncia tras tragedia en Puno: \"Expreso mis más sentidas condolencias a las familias\"",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenItV3Fpa0pLYW1CSWFRN3lwSFJnbWdmWnVwTFcwWnI2ZWZMc1ZpNUxDU2E4dWNsVE9EY2NIQVY1Q05wazFFQVcxTVlDU2VrR20xMDVhRC1OSHJMU2ZUeTcxdFN4NVZJRlVoWDh4U0ZpRGQ5TU9CMHZzYnpTX3BEb19KOENDR3JaUGlOcUxrYXF6dXpfYmNjdzVlTUpEaGhST0E?oc=5",
-   "date": "2026-12-22T19:14:06+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Puno",
-    "lat": -15.84,
-    "lng": -70.022,
-    "abroad": false,
-    "city": "Puno"
-   },
-   "next": null
-  },
-  {
-   "id": "d50b8da502e7",
-   "title": "Keiko Fujimori lamenta tragedia en Puno tras huaico en San Gabán y anuncia envío de maquinaria pesada",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTmZYVXlYcTlpMlFFUlJTOWdsN0pKTFFvYnJ3NDZTeDljMHgzYmN2WUY0eV8yM3RyZVVJYk9tSE5IQ0kzMDZEVjdLQTZEbzVwSk53RnEzMDliLXdMd3Q0cTgxN3RjYmp6WXB3VVU0RG4zV19sWGRQNFQ0SWV2aFlwSmwzMkx0MDFkSXViWGlJaFlTUkxxRy1DWW1UOG5XLUJ5MnNXQ1lKQWsxTENPck5ZMnpQeXBPZF9VUzA2UkVKVzV1emcxTkcyYmxxSHRYckRnamRvakNKa0hMdw?oc=5",
-   "date": "2026-12-22T18:54:00+00:00",
    "state": "posando",
    "place": {
     "name": "Puno",
