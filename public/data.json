@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:12:21.318061+00:00",
+ "generated_at": "2026-12-25T06:38:24.764696+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -408,17 +408,6 @@
    "next": null
   },
   {
-   "id": "be06ae58ab88",
-   "title": "Presidenta Keiko Fujimori: “Que el nacimiento del Niño Jesús haga renacer la esperanza en el Perú”",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZHV3MVc4YlB5U0V0cXU1ZFpyaWw2QzVXUjJrUk9FdzVtTUo3ZUtGcnh6Ynllbkl6dk9BVWt3d0s0RzYxNzF2TEtxUmw1cHh6TmhDX2ZTbm9yUHh2Szg1SXp3MzQ3ejd4ZVlSb0Q5NUdjWmdiSnR2bTNwaFkzSjNQUXg5RXBqVi1KVl9WMkRiTVR2N0Jtb19nZ0RhS1Z6LUJEbVZCQjF1OFg5T0NaaGtqcGVjbGUzaDJyM3RUWQ?oc=5",
-   "date": "2026-12-25T00:02:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "9b6096594a04",
    "title": "“Sé que no serán tiempos fáciles”: Keiko Fujimori envía saludo de Navidad | VIDEO",
    "excerpt": "",
@@ -436,6 +425,28 @@
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzd3X2h2dFp1Q0RKeWZXQjhWVGtxMWZVVjA1bmM4bUQwNjdaR1JhVGoyTUZWbXFEZThSdVVxa2lzMnFKUlF3M1poU09Ba1lCQnFvdzgyLVh2MENLZkNwV2d6d1FsMlBoQnJEakxTOFVmNTVDR0NGbS1wVFI4SlVOM2c1OGRibWc?oc=5",
    "date": "2026-12-24T23:48:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f7c24bfbffc9",
+   "title": "Keiko Fujimori envía mensaje a la población por Navidad",
+   "excerpt": "",
+   "source": "América TV",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1RSTWt6UGpKa3RGTE1JYnZKaG9lSHpROTE0ZGloZ3VpWERwOTRWQmFta1RsVnNTV1pZcDZucDhCdnhka21SMHZwWU5CUUx5TUYxM3lzOUM2VWNaSEhSaDBEcFcyUVgzVEZENndwWkNsSzVDUC1pTXlhZW1oSG9aRkFaUW5aV01GQ3Ryc1psLWJXSEgyT2JPbmRhY2U0VXB3bmfSAacBQVVfeXFMTUowTUJzUlh0c2VpUHlwRGJ6ZW5iWExjWXlNTGdkdkdWLVZ6NndkU2JmSTRYdzd2T1pCazk0TEpzTjg0ZGdYRzJoOC1tTlRCbVhEd1libTg2QVJYVjlXQnVUS1JTNi1zdnAxME13aGlIYmZOaFRwbUJraVg3YVpBV2dGbWhtazVtUmVuRkpLR0g4R2Ffb09VcVhsYlB1QmstejdrRTBSSVk?oc=5",
+   "date": "2026-12-24T23:46:55+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "be06ae58ab88",
+   "title": "Presidenta Keiko Fujimori: “Que el nacimiento del Niño Jesús haga renacer la esperanza en el Perú”",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZHV3MVc4YlB5U0V0cXU1ZFpyaWw2QzVXUjJrUk9FdzVtTUo3ZUtGcnh6Ynllbkl6dk9BVWt3d0s0RzYxNzF2TEtxUmw1cHh6TmhDX2ZTbm9yUHh2Szg1SXp3MzQ3ejd4ZVlSb0Q5NUdjWmdiSnR2bTNwaFkzSjNQUXg5RXBqVi1KVl9WMkRiTVR2N0Jtb19nZ0RhS1Z6LUJEbVZCQjF1OFg5T0NaaGtqcGVjbGUzaDJyM3RUWQ?oc=5",
+   "date": "2026-12-24T23:38:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1010,23 +1021,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaXB5OE56enpfbXlWWGN6VkM4NFBqUC1PNnExTFQ0QjVwRC00S0MzdGlpalplUzJXazhWUkJBdUE2UEE2RTRlYmliWDJIY0VxX2dYYXVRLXBiOTlSTTk0clB5YUdWZC1zMGdmVzBXblJmemtsQ19QYWVRbnlMQldkT0RFRURBOWZoLXViLVJSVzcyWGc0UWdIQi1ZU0RNOVVzUC1wWko0dDlWZXU5d3hCWmNVemo4eUVLWElr?oc=5",
    "date": "2026-12-22T19:23:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Puno",
-    "lat": -15.84,
-    "lng": -70.022,
-    "abroad": false,
-    "city": "Puno"
-   },
-   "next": null
-  },
-  {
-   "id": "2ae57a2fd99f",
-   "title": "Keiko Fujimori lamenta tragedia en Puno y dispone traslado de helicóptero y maquinaria para atender emergencia",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTU1qNFJ0YVUyMlNOTEVoTUZyZ1VUdFN4S2JOYnR6R0c1c3ZhcE01eGt5bVlzSjdGQzJHM0tMakV4c3VudWFXS0JsMVI0bUFOdXZmZWV5U1V0TzJsVnVXdDU2d0dzTmNXNGRvYXdMR2thZjMwendCUE4tT0ljRVl2TlE2clFEYUp3QlR6VGFaalFjZTdfRmdZazE2R1ZoNjZsT1BSelkyLVd3NHBrVGFqdVZJbkd0TG95Q3V5dWNZTm9TcmpfNEN5SzFhSHg1cW1Kd2VlbUYyTS1vWGJhRHN1Wi1MTQ?oc=5",
-   "date": "2026-12-22T19:18:37+00:00",
    "state": "posando",
    "place": {
     "name": "Puno",
