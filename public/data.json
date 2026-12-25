@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:43:19.189563+00:00",
+ "generated_at": "2026-12-25T08:27:01.030578+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -336,6 +336,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "6b49d49d0f96",
+   "title": "🔴🔵 Presidenta Keiko Fujimori envía Mensaje a la Nación por Navidad",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUl83a3dHZE5Ubm1zZm5Rakc3ZERYVkUwcjl5TUgtRWN1d2hmeUczZ1pqSnFXVU42RFZnOFk0RDJlNEFIb1l1ZGh4U2NlbkZLQVFlODhmR2xrXzRsRTF5Q1VKbVRSRnVFaW5HSXN0c1JwM0xKUUdRS2VqVXJlQmdBd2w1V1ItMjQ3aFF2b25yYmZnMUxrWTR4OHlGVzdHWVZjZnRvZA?oc=5",
+   "date": "2026-12-25T07:29:43+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6e9494be5ff5",
    "title": "🔴🔵 Presidente de junta vecinal de El Rosal cuestiona mensaje de Keiko Fujimori por Navidad",
    "excerpt": "",
@@ -343,6 +354,17 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTDlqR012VzF5akxKN2I5S0VxT1p0ZXZab3dRNUx5dkFRVTFqd200dWpya3o3ckhtRlUtNllRNmlYZlQ3OFQyWmhmZzVnWE52ZXIxX1pmeVo2MHc5eWJLYVBnallxMFIxQWxkMlRBWkFUelkwMVVaakhnQkd0aEJiUF9zUTB3anNJeXl4ZjdqOEVQaVA1R2VJQjcwNVRQMWZZNjNZRnk2cGtHQnNMdFJBRzZXZVZqUWFjX1VkUkpkanF3blRR?oc=5",
    "date": "2026-12-25T07:27:31+00:00",
    "state": "triste",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ab4fe7370fbf",
+   "title": "Presidenta Keiko Fujimori brinda mensaje de Navidad y llama a los peruanos a mantenerse unidos",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUXpBOXdIRlVOTzBIcWJNLU9EcFRGV1hhNWdweVNPOV91QVdKZUY5MWpuR29NMndUaHMyTTJ5X05yMTVibFh6Ulh0UTE3N05QNmEtSktpTWNTd3BEUXcwdHRqZnhGdE1yelZ2c2d6bVBEQXZQMEZVS3lNMVQ4THZBdWlJUXhadUtUWUVhcmo1elVCQUlYYm1Yc0Q1Y1FJSk45blhza1VieGpXYVpXVXFyNkpqeUM1OGpjZ1VJNkRGZmZsaVZDVE1fZGZBVmROQQ?oc=5",
+   "date": "2026-12-25T07:18:45+00:00",
+   "state": "posando",
    "place": null,
    "next": null
   },
@@ -995,34 +1017,6 @@
    "date": "2026-12-22T21:43:07+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "041feaf98f15",
-   "title": "Huancavelica: Keiko Fujimori anuncia bonos y terrenos para reubicar a familias que perdieron sus viviendas tras huaico",
-   "excerpt": "La mandataria visitó albergues en instituciones educativas y agradeció el trabajo de las Fuerzas Armadas y la Policía Nacional",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaGJtS2E1NGthaFdCQ2l6V3l6Ql9hODJocmszNkhSeXFLNElnYjRUaGMwcW5oNmt5ZFRIY3hUTDR6NVVFRWRjaDBGYVVXLVIwUGdndUZBV2dNb215X0FDZktpUVVfY1l4eWZNTU9jRVFqcE9oUTJCMW80RmN6aWE0V3pfRk5aNmhzYjJ5WnVkWkRXUGMtMGxTSEg5SDNZWjk2WE1lallISFN0cE9Zd1JxV1lheFZQa3VtTWg1Sm55VzNuSmhGSkhHMnlKT2doSzdUUWxYNjBlMmpRd2E0LUVoaVN2a3N4M2JnQTZ4Y0RxTdIBigJBVV95cUxNcG5fbDJBb1pHZzdKdU1YUmE2Nm96V3FYWVBfazBfd3QxRlBUNHhsclVCU0NWNGQweEd0aTdsOFdzMm1FNmtoM19YdVhFdUc2cmFrbUl5dHFPWlhUbDVLaWlXMXlvNm9sYUtpZE1fMHZGS1N3UEtLSm13RHdOQUNxOWVZa3VQRkVNWk5WUnAyckpkb1ppam9LbUNOTG41STduWUJzUzZnNlQ3cmgwc2c5X3J4dDgwQVlkV0tyX3VoQ1hyVGx1YVR1LUg5ZU9LU3p2NnBNQXh0bS1yVU1sN1h5ZW1lUTlKRkxjcHpiRmtxNkM2UzUzWkJWaGo0X2E4dnVrajRWWmNvQjZUZw?oc=5",
-   "date": "2026-12-22T21:36:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d01fcd969dac",
-   "title": "Keiko Fujimori supervisa fumigación de viviendas contra el dengue en La Libertad",
-   "excerpt": "",
-   "source": "Gaceta Perú TV",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZEEwSjl3NkNCcEFmSlRXQkJxMmRpYWI0TWk2YlUtX2NJMXp5emQ0b1A3ckJ3eTk0bm5WR1VOY3BQZE9SVFJVcXU3eVFUQWRuTFpNendwQkkwVUZSWjZFWHdHYzRXODZpNWs0N0ZldzUzXzNaQm1NVUF2bVlXNTRsZ0ZzRk50dmJhdVU4cmt0QXZIaEdHQ0RzbU9ZZExEenhnQTJHbmxMX1k4V0dqQ285dHNhc3hLN192?oc=5",
-   "date": "2026-12-22T21:22:40+00:00",
-   "state": "posando",
-   "place": {
-    "name": "La Libertad",
-    "lat": -8.112,
-    "lng": -79.029,
-    "abroad": false,
-    "city": "La Libertad"
-   },
    "next": null
   }
  ],
