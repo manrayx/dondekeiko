@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:16:20.595293+00:00",
+ "generated_at": "2026-12-25T02:20:05.242403+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -525,6 +525,17 @@
    "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU05EVkJ0d1lLc1BMd1liRlEzb0czZVhDMW53RkxNSS1GSkxRaEVKU2haSE12dkdVTE9peVRObFpyOFdCbEptODR1aDJpRTJvLUlKVnRxQzB4WlNXUndHQWZ1SklMZ210OWlzUlg1a3FYLXBPMmRNUzV2aUJrcW9iaXRXbTBIdWRWX1FmQUpiZlp1YlFnQ3pGZTZFVkE5WjVrRzhBUmpyaw?oc=5",
    "date": "2026-12-24T23:50:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "964c7fcd71a1",
+   "title": "Keiko Fujimori envía mensaje por Navidad y expresa su solidaridad con las familias afectadas por las lluvias",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzd3X2h2dFp1Q0RKeWZXQjhWVGtxMWZVVjA1bmM4bUQwNjdaR1JhVGoyTUZWbXFEZThSdVVxa2lzMnFKUlF3M1poU09Ba1lCQnFvdzgyLVh2MENLZkNwV2d6d1FsMlBoQnJEakxTOFVmNTVDR0NGbS1wVFI4SlVOM2c1OGRibWc?oc=5",
+   "date": "2026-12-24T23:48:01+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1157,23 +1168,6 @@
     "lng": -70.022,
     "abroad": false,
     "city": "Puno"
-   },
-   "next": null
-  },
-  {
-   "id": "7129abca75f0",
-   "title": "Presidenta Fujimori anuncia bonos y viviendas temporales para damnificados en Huancavelica",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc29IVnk1N252cXdUc0FxRmFjUUxZcDNGUEI5RElxZTlwU3pKME1nNkRkSnVibW5MbWNuOUQ3RUpfazdGQ1RSbzIzVE42VFV5Tl9scFVleXZjWlFxZ0NueDJaRXAwTU1nVUM4Z001ZW5jbW90SjJKTWRHQ3JFT2NkMVBaX3pnd19LdDhFM2NHZGVYYi1Yb18wN1J2NTFENVMzU0xHNWFVd25qLUlFMV96aTFEYVlXZDh2andhMWd3?oc=5",
-   "date": "2026-12-22T18:39:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
    },
    "next": null
   }
