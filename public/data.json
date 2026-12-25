@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:50:03.117908+00:00",
+ "generated_at": "2026-12-25T00:11:27.720256+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -121,6 +121,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-24T18:30:00-05:00",
+   "end": "2026-12-24T18:35:00-05:00",
+   "minutes": 5,
+   "subject": "Mensaje a la Nación por Navidad.",
+   "lugar": "Palacio de Gobierno",
+   "state": "posando",
+   "place": {
+    "name": "Palacio de Gobierno",
+    "full": "Palacio de Gobierno",
+    "city": "Lima",
+    "lat": -12.04491,
+    "lng": -77.0298,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-22T17:16:00-05:00",
    "end": "2026-12-22T17:24:00-05:00",
@@ -444,9 +460,20 @@
    }
   }
  ],
- "agenda_minutes_7d": 599,
+ "agenda_minutes_7d": 604,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "b82ff0a16bb0",
+   "title": "Presidenta Keiko Fujimori envía mensaje por Navidad y promete apoyo a las familias afectadas: “Perú puede y va a levantarse”",
+   "excerpt": "La mandataria también reconoció a policías, militares, médicos y rescatistas que permanecerán en funciones durante la Nochebuena para atender emergencias",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/25/presidenta-keiko-fujimori-envia-mensaje-por-navidad-y-promete-apoyo-a-las-familias-afectadas-peru-puede-y-va-a-levantarse/",
+   "date": "2026-12-25T00:10:22+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "c73f25238041",
    "title": "Indira Huilca cuestiona la visita de Keiko Fujimori a Backus: “Debe dejar de comportarse como una impulsadora de marcas”",
@@ -624,23 +651,23 @@
    "next": null
   },
   {
-   "id": "d3d1aded8d73",
-   "title": "Keiko Fujimori declina invitación de Donald Trump por emergencia de El Niño y delega representación a Luis Galarreta",
-   "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONjlLbk42QllZNXVDZnItZ1FWZ3BsLTVFcW1uWUNvVXZFQ1pBZkQySjh3YUphX2ZYdHFHY1ZLYTBtMjNDMzY0dGQ5RUw3ZVdyRGVZN21DYWIzMGFNcWVxSThZOXYtYVN0anNObmEwemg4MTlTa21Ob2o4YkluM2c2TDExN3RxbnlOOHNITlBqNzF4dzdJem5JS2JqaXprQ3hGbHI5dFRoMWpWYnBPSDhFUUtpOUNybjNIM0o5QXUzSl9GN19DR296MElCbGNQV3pVTklvOExzekFWZWFodnowWm5Ua2RqNkVtQ1Rz?oc=5",
-   "date": "2026-12-23T19:08:26+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "a6c2f23e31a9",
    "title": "Keiko cancela viaje para reunirse con Trump y se queda en Perú por emergencia de El Niño",
    "excerpt": "",
    "source": "Howl.link",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9xR3JSY2FRVkhjRjlVVmdOaDRSSVJuc2lrUVpENU5TYmNKSC1uaGdQZTRURUswV2JKWUVv?oc=5",
    "date": "2026-12-23T19:01:07+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "d3d1aded8d73",
+   "title": "Keiko Fujimori declina invitación de Donald Trump por emergencia de El Niño y delega representación a Luis Galarreta",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNakY1Y0xVZGhjMEZ0T25KMGc0b0hNcWdrNHIzNDUyYU5oaVpiblFVTGZsSmxLWGRvYWROZFQtZXRKVE12cV9yb19OWDM4NFpQR3FEOFlwdEZuQzZBRWE0ckFMUmdJdG02Ym5WbkVEaDREdlVKUkR1TFBGdnh6b2hJbHVWbTZNa2VqR2NVMFJDRU5JQ2p2dlRuSmtPeENwM1pzNUtfcnE0bEdOSHBRSXBGVUlHaVpnS3h0Um5JQWVsSmNvZHlwUjZqblNUMjd3RS1YTHJSMEdfaWpyeFNvYVN2RXVkQjhqVFJpRTkzZkNmM2FjT3BPbTNhMw?oc=5",
+   "date": "2026-12-23T19:00:44+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -693,7 +720,7 @@
    "id": "798d6f22e3eb",
    "title": "Keiko Fujimori rechaza invitación de Trump para viajar a EE.UU. y encarga a Galarreta asistir en su representación",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM25UWEtYNmdWZy1aYlhqamtfdjZUdGhVblFqODAxTU1lMzNlS3RiWEtWVWVLTzVVZk1HWGExLVVOSENwdFYyeEszdFp3SGNJUjlTemJpOGJxX2tPR1diUnZnZldhN3g0cFI5VExDSEhYMi1PeGlvcC1SNWhGQkU5a3NMLUVBQUpyT0l1aU5zYlF3dw?oc=5",
    "date": "2026-12-23T18:22:25+00:00",
    "state": "posando",
@@ -897,7 +924,7 @@
    "id": "3d0a9481fed3",
    "title": "Gobierno de Fujimori anuncia medidas por el aumento de la demanda eléctrica",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXZzWW9uaEtqdkpJUjZ6SlM0SENGWWY3VExOQW5EVVZqWW9nclBqWXJPUXlSR2RGTGNUa1lJN1R1MGV2ZXc0bDJ2S2M0cFZ6THNFWDV0ZXpBZlRrOHRaMjlYSDlqa2IzY2ljLTNXN1p2TEJOMHBXT00tOHNNTHpIcmR6Ylk2MDEwZFFfYmlOOS1fbWQwWjhMaF83ckRyQVRYMUIxQ1IxV2h4OWp0c3lpY3hwV0I?oc=5",
    "date": "2026-12-22T22:45:49+00:00",
    "state": "posando",
@@ -983,23 +1010,6 @@
    "next": null
   },
   {
-   "id": "2ae57a2fd99f",
-   "title": "Keiko Fujimori lamenta tragedia en Puno y dispone traslado de helicóptero y maquinaria para atender emergencia",
-   "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTDRtZUd6dU9WWmlhOFhNRWVQT3gwYjFVZHNJQVFzUVpQSi1kVUQteFJ2SGlUTy15d1RBazVyR3pOSEt0cDZrZXFGc18xaWNMSldwM0Exbmh0UmFXR2VxcllRWDZlWjNvcDRQYVpPOEdFb2tfZU5WRDdzMTloNDZseWxqNmF2MTB4S0FJTDZ0Y0N1OEczS2FxR0pUSzFUMHZ5ZG5wdzEya29fcFpmQjJLU3JScE1ZU2wxUHBIUGNsclpoc0xpLXlQYlFUaW1MSE92a2FWOXFkR3ZXd3lp?oc=5",
-   "date": "2026-12-22T19:33:19+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Puno",
-    "lat": -15.84,
-    "lng": -70.022,
-    "abroad": false,
-    "city": "Puno"
-   },
-   "next": null
-  },
-  {
    "id": "2f98eddacebf",
    "title": "Keiko Fujimori lamenta huaico en Puno y dispone despliegue de helicóptero y maquinaria pesada",
    "excerpt": "",
@@ -1017,10 +1027,27 @@
    "next": null
   },
   {
+   "id": "2ae57a2fd99f",
+   "title": "Keiko Fujimori lamenta tragedia en Puno y dispone traslado de helicóptero y maquinaria para atender emergencia",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTU1qNFJ0YVUyMlNOTEVoTUZyZ1VUdFN4S2JOYnR6R0c1c3ZhcE01eGt5bVlzSjdGQzJHM0tMakV4c3VudWFXS0JsMVI0bUFOdXZmZWV5U1V0TzJsVnVXdDU2d0dzTmNXNGRvYXdMR2thZjMwendCUE4tT0ljRVl2TlE2clFEYUp3QlR6VGFaalFjZTdfRmdZazE2R1ZoNjZsT1BSelkyLVd3NHBrVGFqdVZJbkd0TG95Q3V5dWNZTm9TcmpfNEN5SzFhSHg1cW1Kd2VlbUYyTS1vWGJhRHN1Wi1MTQ?oc=5",
+   "date": "2026-12-22T19:18:37+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Puno",
+    "lat": -15.84,
+    "lng": -70.022,
+    "abroad": false,
+    "city": "Puno"
+   },
+   "next": null
+  },
+  {
    "id": "d1f318e39405",
    "title": "Keiko Fujimori se pronuncia tras tragedia en Puno: \"Expreso mis más sentidas condolencias a las familias\"",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenItV3Fpa0pLYW1CSWFRN3lwSFJnbWdmWnVwTFcwWnI2ZWZMc1ZpNUxDU2E4dWNsVE9EY2NIQVY1Q05wazFFQVcxTVlDU2VrR20xMDVhRC1OSHJMU2ZUeTcxdFN4NVZJRlVoWDh4U0ZpRGQ5TU9CMHZzYnpTX3BEb19KOENDR3JaUGlOcUxrYXF6dXpfYmNjdzVlTUpEaGhST0E?oc=5",
    "date": "2026-12-22T19:14:06+00:00",
    "state": "posando",
@@ -1146,17 +1173,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVWFod2NPdGxtd05HQXV1MjFDYmttRmlqNzVtd3VpbUFrUWp5eEgzYTVRbWpPdnYxYkN4NEJJLXpYZEdXQ2dKODFzOVRJYzJPS0liRUd2UkNFSktORld1RGdOQmlxd3NaajFCMDJVbFFlcmVxTmN4RFM5ZDBtUmp3UHEtWDYwUExBUWFCRkxUTzFpNlZ6OEdGSVNfOGNYR1FtM2Z0WXNvZV9MVmh4Z0ZIODByNVg4Z0owYk10MHVubDUwcXRPRmZKMzFHTWQyVkFPTmNnNnBId9IB6wFBVV95cUxNWF9JQU84cXBIbU0wdUxjZDJnRC1sb3JsYjRQMjV0bDdTQmYwWE56YzZna0luSk9hMzRlZE5qdkk2cjNkWlRiQzRpY2FkRTBtQ3hKNWNnRWtoNXVXb3VXcVRWOHQ3TkZWNURiUkJYZlEtaGlRb3M3ZTZfS2ZXaE9fM2NvYkRHZlAtbnUzbnd5cVQ1Vm1uVzlqSXJiUmdfaTVxanhYRE1SVmpaVy1QWnNjRFNFUHNRX1RGc2E1ZUl4YlFrV1E0ZG1WS0l6Yl8yaGcxLTRNZWZQNkVBTm16VW5CR1hyN2ZOT1hvaWp3?oc=5",
    "date": "2026-12-22T15:37:21+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6dcaac5c551d",
-   "title": "Perú.- Presidenta Keiko Fujimori visita albergue temporal en distrito de Ascensión, Huancavelica",
-   "excerpt": "",
-   "source": "notiperú",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOalM4Vk9COUoxT2JIbHZZS3p6eHpUdjlvbTE3aU90TEp5ZDlXc0ZuRVhSWFRoX1psR2J4bER3SVNIVUhYWUttOTJyNTM1MEx6RlNrQ0Q0WVRwUC1YeEktRGFvMHFjX2toRzhlOVZqSTk2dkJzcGRvWjJ2OW1TNnA2Rm5PWE5sYVhGOHJpcHNsalEtcVlaazdWWVM3RHozb2ZjQm4wcGNWRUluYkRYSDJSd1QxQ2p5ZnBXYU1aVHBmTkFJbUstcGZwblFMVTBlTm9fS2NGaGNaQl9UdEc1TDE1THhB?oc=5",
-   "date": "2026-12-22T15:11:37+00:00",
    "state": "posando",
    "place": null,
    "next": null
