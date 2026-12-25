@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:59:48.784247+00:00",
+ "generated_at": "2026-12-25T07:43:19.189563+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -111,8 +111,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 59
+  "triste": 2,
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -335,6 +335,17 @@
  "agenda_minutes_7d": 389,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "6e9494be5ff5",
+   "title": "🔴🔵 Presidente de junta vecinal de El Rosal cuestiona mensaje de Keiko Fujimori por Navidad",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTDlqR012VzF5akxKN2I5S0VxT1p0ZXZab3dRNUx5dkFRVTFqd200dWpya3o3ckhtRlUtNllRNmlYZlQ3OFQyWmhmZzVnWE52ZXIxX1pmeVo2MHc5eWJLYVBnallxMFIxQWxkMlRBWkFUelkwMVVaakhnQkd0aEJiUF9zUTB3anNJeXl4ZjdqOEVQaVA1R2VJQjcwNVRQMWZZNjNZRnk2cGtHQnNMdFJBRzZXZVZqUWFjX1VkUkpkanF3blRR?oc=5",
+   "date": "2026-12-25T07:27:31+00:00",
+   "state": "triste",
+   "place": null,
+   "next": null
+  },
   {
    "id": "357a05397eb3",
    "title": "Keiko Fujimori envía mensaje de Navidad solidario al Perú",
@@ -896,9 +907,9 @@
    "id": "2e899f0baf09",
    "title": "“Por segunda vez nos dejó plantados”: alcalde de Huayucachi arremete contra Keiko Fujimori",
    "excerpt": "",
-   "source": "Pachamama Radio",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTGVqX01Jc19PVUtaQjM1R2dNZF9MZjhoajktb0tEREd0bjZkWEtKdm1XS1pHX05RMkZGeE52TlByZzRtaGc5cGE0WGs5QmpleFpDM0MtTEdEeE9feUx0T2F3U1FXZF9GelhhcHJNek1WQVpyZTBIa3M4VTZFTWRlR1laWDJPcXdnM3dIWlY1YkRKd2pQWFVZT2pEeFMtdVE1TGVpX0Z3VzRSSUJvczE0dGUtbkJCdw?oc=5",
-   "date": "2026-12-22T23:45:44+00:00",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVTdrYmExNTlNSEVMMGlzTXRrS3FRUzRKaWkybEdDT09WM0d1X1lvSGZJRHpYU3hrTm0wdVlubzlzamNnWVc3VWZ6U1BraThQZm5TMHI0N2U3eDFnSXhiWk9pUzJlcDNUdVloRzM0VmNfNkpPVFk5MEp5bnhtQWpBNmctSTBqeHhSZFJnSjBNRGhtUFBrNnJUOHp2ZjdtSkZsN09oTnlZT2hVdXNhS2F0UkFPQzc?oc=5",
+   "date": "2026-12-22T23:45:55+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1011,23 +1022,6 @@
     "lng": -79.029,
     "abroad": false,
     "city": "La Libertad"
-   },
-   "next": null
-  },
-  {
-   "id": "2f98eddacebf",
-   "title": "Keiko Fujimori lamenta huaico en Puno y dispone despliegue de helicóptero y maquinaria pesada",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaXB5OE56enpfbXlWWGN6VkM4NFBqUC1PNnExTFQ0QjVwRC00S0MzdGlpalplUzJXazhWUkJBdUE2UEE2RTRlYmliWDJIY0VxX2dYYXVRLXBiOTlSTTk0clB5YUdWZC1zMGdmVzBXblJmemtsQ19QYWVRbnlMQldkT0RFRURBOWZoLXViLVJSVzcyWGc0UWdIQi1ZU0RNOVVzUC1wWko0dDlWZXU5d3hCWmNVemo4eUVLWElr?oc=5",
-   "date": "2026-12-22T19:23:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Puno",
-    "lat": -15.84,
-    "lng": -70.022,
-    "abroad": false,
-    "city": "Puno"
    },
    "next": null
   }
