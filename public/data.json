@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:33:16.307511+00:00",
+ "generated_at": "2026-12-25T00:54:43.853941+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Huancavelica",
-   "lat": -12.787,
-   "lng": -74.976,
+   "name": "Piura",
+   "lat": -5.194,
+   "lng": -80.632,
    "abroad": false,
-   "city": "Huancavelica"
+   "city": "Piura"
   },
-  "source": "www.apnoticias.pe",
-  "date": "2026-12-23T04:23:04+00:00"
+  "source": "Exitosa Noticias",
+  "date": "2026-12-24T23:36:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -464,6 +464,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "76c3063c06cb",
+   "title": "Keiko Fujimori expresa su apoyo a las regiones de Piura, Huancavelica y Puno en saludo por Navidad",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVmJ1VnpwTlFJTTBEUktwcldKZm5VRmYxaTdvR3J3XzBTN1dmRnVIeHpncExVVjVJeTBxT2tQTjE0aHpyd3k0RS1FZzhDbnkyZWZpd2ZJMlNnSEF3WlItOWk4MmFHNTVEZFlvbDVVRV9vUG9Kb3VPRWprS2xRNmFEWUM0TVJPMWg1ci00eGJnMUNFOTBqczN0NXVpcExaRVRIdzNvYmE0VDFOUmp2ODd3dFkyNDJyQTZYTUgwU1otV0Z4UE9qMUFXdGZPUW5FZFhnemtkS1J30gHqAUFVX3lxTE9nTHRzVjBBRWhyNFNtMTJXbTA1bV8zV0V1Rks5QVFxX19ULV9oVko1VkJZaTNwdG5pOFN5a0d5VXRsMzJsdlF4Zm1xTEE3TjJvaHBkamhpOVFqRl82elA1VjI1SlBzbTNaUXNpVEluWWlORFhFM3dXczhzTUQ0b0s3UEF1RVEyeUFKcW5sMTNSREhZck1aa3V5VzBzbkpiVFVjRjdPejlVd3VFcWVzc0NBb3B4aHV0NnpMOEwxMGYzS3Q5U2hfMy14b2RKTjEzSm10X2dtNG1nbXVPQjBqOVpLOEJ2Q3BEUTh4UQ?oc=5",
+   "date": "2026-12-25T00:33:25+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "7b5ad78fdf1d",
    "title": "Keiko Fujimori en mensaje por Navidad: “Sé que no serán tiempos fáciles, pero también sé de lo que somos capaces los peruanos”",
    "excerpt": "La presidenta Keiko Fujimori se dirigió a la ciudadanía a través de un mensaje a la Nación por Navidad y afirmó que si bien los próximos meses “no serán tiempos…",
@@ -497,6 +508,17 @@
    "next": null
   },
   {
+   "id": "9b6096594a04",
+   "title": "“Sé que no serán tiempos fáciles”: Keiko Fujimori envía saludo de Navidad | VIDEO",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU05EVkJ0d1lLc1BMd1liRlEzb0czZVhDMW53RkxNSS1GSkxRaEVKU2haSE12dkdVTE9peVRObFpyOFdCbEptODR1aDJpRTJvLUlKVnRxQzB4WlNXUndHQWZ1SklMZ210OWlzUlg1a3FYLXBPMmRNUzV2aUJrcW9iaXRXbTBIdWRWX1FmQUpiZlp1YlFnQ3pGZTZFVkE5WjVrRzhBUmpyaw?oc=5",
+   "date": "2026-12-24T23:50:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "be06ae58ab88",
    "title": "Presidenta Keiko Fujimori: “Que el nacimiento del Niño Jesús haga renacer la esperanza en el Perú”",
    "excerpt": "",
@@ -505,6 +527,23 @@
    "date": "2026-12-24T23:38:00+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "655f9eabdb35",
+   "title": "Presidenta Keiko Fujimori envía mensaje por Navidad y recuerda a familias afectadas en Piura, Huancavelica y Puno",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSlFIUjhkdW5PWHc0NUl1X29UV0J2QWxmcFAwNEZWTEZrOVRuSmxLd3hkeEh5SnNuVXhUWUhBaTFqLTluQmprcUN5dXpoZXRpRUdnTlV4VFZFTUY5eTBlU013Y1NuZVJXRUs2cENMV04tTG1PS3IzMnlWQnFrWTVYemtPNm40aXRSTW8zaWRSc0R5SUpLRkRTV3VpT0d2amxlLUV1b3M1eFlyZTE2YnNCUEdSLVlTcHdEVEZKVy1HQXBTWEdRWHN6emRFNlVjcmVWVTJIVDhiVUQ5ZlJwT0txak5SZw?oc=5",
+   "date": "2026-12-24T23:36:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Piura",
+    "lat": -5.194,
+    "lng": -80.632,
+    "abroad": false,
+    "city": "Piura"
+   },
    "next": null
   },
   {
@@ -1142,39 +1181,6 @@
     "abroad": false,
     "city": "Huancavelica"
    },
-   "next": null
-  },
-  {
-   "id": "08c18ebcb8d8",
-   "title": "Huancavelica: presidenta Fujimori supervisa atención a familias damnificadas por deslizamiento",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYldVNFM1TTZZbUJWalNJYkJtUWxvSG5oaS1YWmN6YmtKdUo4OVR0cG9mcEpfbG10LTBRZlhrd1RwMWVSM0NlY3BUTWRlUEZEd1c1UXRjcXpwNVdUMUt1NjNJbDhVaXZYTTk5SEk3ZC1jWUgwVUhxRkNGVU1PTjFJRUw0ZWZqRkl2T2V1bXJCZURVcEptbFNXOGl3WUxyQU5nNFVQQ0I0UXllNHk5U0xjeU9SRzMtRFNjMUtxLWJvZUNONWN2TVVVbmQ3WjVoMjg?oc=5",
-   "date": "2026-12-22T18:10:53+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c526d059fb19",
-   "title": "¿Qué es el \"Batallón de la Salud\"? La nueva medida de Keiko Fujimori frente al avance del dengue (VIDEO)",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOElZYnh2aGs4dVlBb1lCV1dBMVFicVlXQnNmeWprWGNQTkxyUnhVVFFLeTVaV3FPUi1tc1JoamdMOWItUTNObkRMTFppQ00tUnlGWnBqY1RBUTdyYWlqNjE5dnFJWWdheGIzbWZBdURnT2hTRmNEbUNhVjBTYjBqOEZxMTdZbUdwS1d2UHl4dTV2SDY0dXFLelF3TERZR2d0aEtmd2J1V0pfTzRPb3ZzcHFjQW5neURQSVR6cVE0RVJackk?oc=5",
-   "date": "2026-12-22T16:44:15+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "f462295a58e5",
-   "title": "Perú.- Presidenta Keiko Fujimori garantiza apoyo del gobierno a damnificados en Ascensión",
-   "excerpt": "",
-   "source": "notiperú",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRy1Ob0tjYkRoOUV5Tko4QTRqUEIyN18tOVNJazd0d1hRcUxwTlZtTkl3ekRhVDJHNzR4Y3dycHZZVVl5Z0RJWUpnLXZYTXdEalhwSFQtVldqV1dqTjAzVkdNU3BQRFdtUWdwMVZ4QnMtSEtKYThKcGtiTmNLT2U3NXhRMXViby03RkZ4T2NMUHZELWlfZ3A0TmRyWmgzZTZKcTltNy1nZ3l5Uktpd19pMFotbWVSS0tUaGpoZ3I3czNJT0c2dEZFSW5QVUVBX25jeVBlRFpB?oc=5",
-   "date": "2026-12-22T16:31:49+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
