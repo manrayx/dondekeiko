@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:26:52.577555+00:00",
+ "generated_at": "2026-12-25T17:48:17.674510+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -350,7 +350,18 @@
    "excerpt": "En su mensaje de Navidad, la presidenta defendió la respuesta del Ejecutivo ante el crimen. Las cifras del Sinadef muestran el promedio diario de asesinatos más alto de la última…",
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/25/keiko-asegura-firmeza-contra-la-delincuencia-pese-a-mas-de-6-homicidios-diarios-en-su-gobierno-hnews-1567225",
-   "date": "2026-12-25T17:19:10+00:00",
+   "date": "2026-12-25T17:46:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "792c9d8f5c2d",
+   "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
+   "excerpt": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
+   "date": "2026-12-25T17:44:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -401,17 +412,6 @@
     "name": "Estados Unidos",
     "abroad": true
    }
-  },
-  {
-   "id": "792c9d8f5c2d",
-   "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
-   "excerpt": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
-   "date": "2026-12-25T13:44:10+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   },
   {
    "id": "be06ae58ab88",
@@ -986,7 +986,7 @@
    "title": "Presidenta Fujimori anuncia decreto supremo para declarar en emergencia el sistema eléctrico",
    "excerpt": "",
    "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaFRQVkdwVTJ3TVY4WEFTVEQtNDdLWHdhOWZyMlQ2bGZaQVNBeElHWmFFT0ZNSmMtSXZiU20wVkFnaHctLXh0cHNZQllPeHZYdWR6RkkteTl3VGoxeUpsMExlV0J4bXVmSFVRdGtEZHBPd3M4bGFqMlNIcHJjd2loX2d4d2NmMnF5Vlo2TGdNb2ZyX2VxTnIwMmdaZjQxbE1rR3ZoaW9qSTJsMkhoSlNlV1BuVndzdHFxdDJycllMa3FuNVdaeUpn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeTBBWjZINHNUQnBHN1Q2Uk45N3hWMDJhaGZmRm9qbmpzOXhtbnRSaVNwVkRleHVVZ1VtLVpFa3dLV1FnNW9SNUhGdVlUT1M4cHpJaFV5R0pVZ2VBNEE5S1lRaHUzYldrMldqX0lUcVRDVWloV1hrUzk5aUkwNW9rem5fbTJTMVB2b0NTek5sRDdxVmt6R2dnLWJZWDVkdmtfRTFBazA5OW9QWV9vWDktU2Z6bjFLZEJack00NkRzWXlFajdEdFFCZ0pvTzA?oc=5",
    "date": "2026-12-22T23:50:00+00:00",
    "state": "posando",
    "place": null,
