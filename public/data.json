@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:50:35.775022+00:00",
+ "generated_at": "2026-12-25T14:12:03.741225+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -105,7 +105,16 @@
   "source": "Diario Expreso",
   "date": "2026-12-25T00:31:20+00:00"
  },
- "next": null,
+ "next": {
+  "place": {
+   "name": "Estados Unidos",
+   "abroad": true
+  },
+  "source": "El Comercio Perú",
+  "date": "2026-12-25T13:54:39+00:00",
+  "title": "Luis Galarreta viaja a Estados Unidos en representación de Keiko Fujimori tras su declinación a participar en evento por el fenómeno El Niño",
+  "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZU9pb3N0Z1FndXFoM2Z0VU5oeGQ0ZXV1cXBrWC14NU9NS0lMSjk1dzlzSl9Bb0ZhRWNab04zS1VweGhrSlNBdVprbzQzM2ZxejR2SHk5SzBoRjVHVjQ2bnU2SE9JQWl3TG12SGFrRFlrNHdiNDBua2l2aVJ0R0R1LTI4NFc3OXIxYUN3ZTZLQWNmVkpUQ0FBMUloaUl2d1BqazFvM1QzYnFOYThNZGZHQ0NNcXJVVG1HaFVNYkRpTmtfWGtPMEgzQllPTURoR2pCU3FyblFpSlZXdm1qUkV5UDl0QlBubTkwTDRWRXUyVHJfLXhGTl8zdEJmdk5uLU5Zek1qcHZBYjRqT2lxMi04M2R0dUphU2Y0Mlppd1huUFdGbXPSAbcCQVVfeXFMTXlFOHdIMnhnRUF6bDFNMUYzZlZHNXphS3NhMjdaWHRWTDdFdWY2NTNLUXBDZDFKajFqeVNtUEtfWHlHZW1HSzItdUU2Y0tFN0FBLVM0QjExdmpZY0dHNE93UWkxQU1TaVk0UEoyODFLZG5ucUdxOS1RazIxOU9UZjlmUXFsNDlUWnY2UnNYNV8tc0NDYXFwNlpCbFl0LS1FaFdwQmJMd3dTeUdCdHFFTEtIUHg0RXVSWHI1UFh3RkRHdTMtOE1IYWhDdzUtNEtCVUpHNHQ2a3pVS3hmX3pWbWI3OVM1dGpCbERRUXF4azhnczh6REV4RzZZR0pUY0VQSGtoRmxSUmJlSzE2SzZNczU0bWh6d3pxNmNwMWZIc29yVWdDZDZldWtEV0FhSU5NWkVTSUFYQlU?oc=5"
+ },
  "counts_7d": {
   "transmitiendo": 0,
   "entrevista": 0,
@@ -335,6 +344,31 @@
  "agenda_minutes_7d": 389,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "55d9d9696500",
+   "title": "Luis Galarreta viaja a EE.UU. para participar en evento del Escudo de las Américas en representación de Keiko Fujimori",
+   "excerpt": "El Presidente del Consejo de Ministros y Primer Vicepresidente de la República, Luis Galarreta, viajará a la ciudad de Palm Beach, Estados Unidos, del 29 al 30 de diciembre para…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/luis-galarreta-viaja-a-estados-unidos-en-representacion-de-keiko-fujimori-tras-su-declinacion-a-participar-en-evento-por-el-fenomeno-el-nino-ultimas-noticia/",
+   "date": "2026-12-25T13:58:50+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "2a62c896303e",
+   "title": "Luis Galarreta viaja a Estados Unidos en representación de Keiko Fujimori tras su declinación a participar en evento por el fenómeno El Niño",
+   "excerpt": "",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZU9pb3N0Z1FndXFoM2Z0VU5oeGQ0ZXV1cXBrWC14NU9NS0lMSjk1dzlzSl9Bb0ZhRWNab04zS1VweGhrSlNBdVprbzQzM2ZxejR2SHk5SzBoRjVHVjQ2bnU2SE9JQWl3TG12SGFrRFlrNHdiNDBua2l2aVJ0R0R1LTI4NFc3OXIxYUN3ZTZLQWNmVkpUQ0FBMUloaUl2d1BqazFvM1QzYnFOYThNZGZHQ0NNcXJVVG1HaFVNYkRpTmtfWGtPMEgzQllPTURoR2pCU3FyblFpSlZXdm1qUkV5UDl0QlBubTkwTDRWRXUyVHJfLXhGTl8zdEJmdk5uLU5Zek1qcHZBYjRqT2lxMi04M2R0dUphU2Y0Mlppd1huUFdGbXPSAbcCQVVfeXFMTXlFOHdIMnhnRUF6bDFNMUYzZlZHNXphS3NhMjdaWHRWTDdFdWY2NTNLUXBDZDFKajFqeVNtUEtfWHlHZW1HSzItdUU2Y0tFN0FBLVM0QjExdmpZY0dHNE93UWkxQU1TaVk0UEoyODFLZG5ucUdxOS1RazIxOU9UZjlmUXFsNDlUWnY2UnNYNV8tc0NDYXFwNlpCbFl0LS1FaFdwQmJMd3dTeUdCdHFFTEtIUHg0RXVSWHI1UFh3RkRHdTMtOE1IYWhDdzUtNEtCVUpHNHQ2a3pVS3hmX3pWbWI3OVM1dGpCbERRUXF4azhnczh6REV4RzZZR0pUY0VQSGtoRmxSUmJlSzE2SzZNczU0bWh6d3pxNmNwMWZIc29yVWdDZDZldWtEV0FhSU5NWkVTSUFYQlU?oc=5",
+   "date": "2026-12-25T13:54:39+00:00",
+   "state": "posando",
+   "place": null,
+   "next": {
+    "name": "Estados Unidos",
+    "abroad": true
+   }
+  },
   {
    "id": "792c9d8f5c2d",
    "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
@@ -987,34 +1021,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFpURjBSSWdUMkJSZzZ0VEZtUmdhZGJnRGdHWjJhZHdzRzdHVHpVNl9CSjEyNVUtTmNyRV9NSFY1OEFKSVpRMnRxQ3JjSDNWRVFLZ2lER21WajN6SlZhclM2cl8yaGRKM05oeVBHNGRYWGFhSDhOd05hbDI2aWg0ZnpYT0FxNVRfczAtdDBTOVFnYlhqV0xJdGdqZHAwVm04MGhWMG10VHRHNzd1Tkt6eFFFTGdZZ0XSAcsBQVVfeXFMTXdBNTRfLURHUi1wUHVjVjFBd1dNZ2tvR3o0TDFuQ3FWTm9nbmFMcTlpakRQaW9sNlJaN0lzQW9xV1Z6SFlGNDExMlBzT0xqQVdSRUpqVnlkR3RVOTVMTW5vVG1TMGxJNC1KZXpZOXN2MDA0Z2l4dnBLeHJneUJmdXliNDdUd3RwRVpQY2hxRlM2a3hOaTUxX2tTb0ppUENGU0ZwanFlcDh2SFJKb3hGZm5vcnNBXzdDNXN5UHU0MGlCOEVjME5ycVAxeTQ?oc=5",
    "date": "2026-12-22T22:40:41+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "19a0ec0e12ee",
-   "title": "Keiko Fujimori llega a Huancavelica luego de 6 días de darse tragedia en la localidad y ofrece bonos a afectados",
-   "excerpt": "El Gobierno informó que las 87 familias alojadas en albergues recibirán apoyo. Fujimori indicó que se lotizarán tres hectáreas para entregar viviendas con título de propiedad. Durante la visita, ciudadanos…",
-   "source": "La República",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcTl2T1BiSXRjbUJLbk11MWc1X19wWW93c2c0cndNZ2hvdzFjOUJWOUkxOWZ6NWh5UURjUFFBVFItLXJjV0ZWN1Qxel9ZWXlSMDFiOF9oZy1TenBMaHpZNS1mNVFJNl91eFpEbVQxcDFOQXFzVjFubUh1dEhwOG5uODdaMkUxS0hQYktvZVhoQmEtY203SVR5M2pNMnJ0R2k3emFvMm5fQjJaY3VsYVdnX1FmVFk5cHJkUkJTU0JhTDVUelVwOWRyTmk5clpyUkxaR0FKS2pCYWlTWWlYd1lPeEpiT2tiYnpIQzFvMGlfQXE0RVJ0NHZmV21sdzLSAYICQVVfeXFMTm01VDZxWVlOMFpOcWJhaWt3RG90MnBVRXl4c2FhM1RHUnF0TGpMeVZoUjlBTmJydmZQRmswbWZXRjNuVTZ1Y2ZVSE5nZWdjczVrc2VFMnpDT0F0MFNoNkQ2MG9wZkY0ekpuS2ExQ1NuWWFadVNWdUN2eE5aNG9fMDgxZDZBR3lYMzRacFo4V0lmNmJzazdJVFVQSTZDb0t3ZUEyOGlndnk4dldJd1cxSUo1bmJxVWZ4S1Q1VzJIYjBFLTB3emt1WkVRZGxRbzBCamx0ckJwenU4WmJpbzgxYUtkZ2R2ZWVtWGJRcUJqNGFKRDlYOVZjUGtoSWtpLUVuSVNn?oc=5",
-   "date": "2026-12-22T22:11:19+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
-   "next": null
-  },
-  {
-   "id": "2e7cdb3e471c",
-   "title": "Galarreta dice que “no hay nada turbio” en que asesor de Keiko Fujimori haya trabajado sin contrato",
-   "excerpt": "Una investigación de Punto Final señala que Flores acompañó a Keiko Fujimori desde el 7 de agosto y se presentó ante otras entidades como integrante del Despacho Presidencial.",
-   "source": "La República",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSW5qTFFFTWZSbFpYb2dLZDFwWGExSGN4SmswWlVQUEVRMERLY3ZwUVdoTVk0WnpJeVVGM0h2TjM4aDNLNXVQbml5NUxvZmJoYmtnbjNMZWZ3TDZEZjhuME1Wd1ZoRFd0RFFlQkVWQ3JKdzc5VjBFOVRCazZkOVQ4RzBKM2hiU3RzaXpRYUktNFJjbTdIZk40cGdZVHdJUEMzTjQ3dDdSMlo5RGZGNS1xMlJEMmlDekI1V3B6LUVkMDJsYUgycmw4aWVnQ2o4YWxiV01DUTMyUHFIaTltd2g0Vlc3aWRYVV9P0gHuAUFVX3lxTE5TZ1RPYVZzYWlmMXlpVy1aTVVoT2hQc3o3azk1akl6alNGQkRUUXdiNWdiVkFJc0dacXd0ZmJtQzBrc3FHZnZYNnN5MG9TSTNtbUxZSUVvRHJTMHloRXRRTF9IbmxuMmhablQxd1JJQXdTM3BuQ2tDU1YyNVhQU1BaQWJsVVlua3lfYm0tUm1yNzhKM0gzeEF5dUg1Nmt4cThaY2kxYlgteVpZUUstQnNBcmdQbXc1QzNEUTUyS29xamx3MEZob0JFT0dGRU1UX0U5NUZoZ2ZoQzdTYlphZGYzMUxSd3BEcWFzVjJtNUE?oc=5",
-   "date": "2026-12-22T21:43:07+00:00",
    "state": "posando",
    "place": null,
    "next": null
