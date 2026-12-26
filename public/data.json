@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:15:49.782448+00:00",
+ "generated_at": "2026-12-26T14:58:50.328228+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -279,6 +279,17 @@
  "agenda_minutes_7d": 212,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "9acf690460b7",
+   "title": "Gobierno autoriza viaje de Luis Galarreta a EE.UU. en plena emergencia por El Niño",
+   "excerpt": "El premier irá a la cena convocada por Donald Trump en reemplazo de Keiko Fujimori. Pasaje y viáticos costarán US$2.284 a la PCM.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/26/gobierno-autoriza-viaje-de-luis-galarreta-a-eeuu-en-plena-emergencia-por-el-nino-hnews-1725750",
+   "date": "2026-12-26T14:42:47+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "9af8344c7df6",
    "title": "Estos son los únicos tres distritos de Lima Metropolitana que reciben bono de S/200 ante el FEN",
@@ -889,6 +900,17 @@
    "next": null
   },
   {
+   "id": "5ea7d3a87dd7",
+   "title": "Keiko Fujimori declara emergencia eléctrica ante el aumento de la demanda por El Niño",
+   "excerpt": "",
+   "source": "El Informador Venezuela",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaGExXzFSUXVaM3RydU5VNmZ3V1REel9PaXU2MmRraXNZUGx4RmlrdTJXTm1VUjlsM2lUaG9jdHdWZGkyLVJ2X2dFcWJQQ1ZiM3VKVTB1eXNyRGloNmZNTEZndzJOUmw3NXZtZUpaMXRZMWVJT1JJMVRoZEdIWnlnenVPV1JaQ0VSSm1mLTFidmJlWFU2blJkUC1PVzRwSGZ2Nm85RmRveC00V0ZCRDVuNU95N2kxVnRXdmFiTF82SE82YTBza0NmdFVWV3lFeE5C?oc=5",
+   "date": "2026-12-23T15:17:54+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "f48a1d1884b2",
    "title": "Keiko Fujimori viajaría a EE. UU. para reunirse con Donald Trump por el Escudo de las Américas",
    "excerpt": "",
@@ -928,34 +950,6 @@
    "source": "La República",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEpDbHlVbXhFRkFNMGVleElSQXRROW9CZzNGemR5aFBFdGRtRE5CcGd0OWFTYmsya2xTWEhvNzk5V0JCaUFtMzVTczg0aWNtemFNVm9XZlpMQUtXVUhrTFc0TnZHLTF5RmdlLS00NzQ5S25tUHhYNUFUMWdSOUxmb0puZzNDYktZS1lrcjRPeEZtRHpuMURtU0l1Mk12NDZCeklNQk0xd24zb1c20gGyAUFVX3lxTE10Q0VjYThPMmx6MVZGVEE2UDlIR3NHVlRvb3VwTUtQYmlZbkQtTnFrbE81elBpX3h1WDE2X1BWenFKbXVJTzYzYnlKTjVteURaSnN2ZGRwV3gyTF9DVUo5eENDQUFQMHpVbUswWnRJV1lIc0JOUHJEYlhVNDFXTlZya0U4S2dLY2VMQm1qc2hHMl9ha01oVm9NX2V6ZDkxMlBlYkVwUHQ3dnJjaVZKUkdKbGc?oc=5",
    "date": "2026-12-23T06:21:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "907c2832af0b",
-   "title": "Keiko llega a Huancavelica tras deslizamiento que dejó 25 muertos: “No están solos” | El Comercio",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUZVQ0JjQWVpbGJSZVFYTUs5ZEJpT2NXV1lzVVQtNE9ld2ZEU0hhb1BfakEwV1MwZnI4b2RpQlRHZGRPS28xQW1UaGRQQlViN3RlN1FHYS13ek9GWjgyRXVEaXBZS2JMeE9URDFoZVFYTUtNLTVhQWpMVHp2WXQ4aU5MV25zWUg2N2pBX2oydmRwRWZ4MnFPZkRJRGxqZlRnRG9fVXJaZlo3cmtUY2tjMUJyUWZmNWJrcXdEN3pZQ3VpZWdUQzVNWldEOA?oc=5",
-   "date": "2026-12-23T04:23:04+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Huancavelica",
-    "lat": -12.787,
-    "lng": -74.976,
-    "abroad": false,
-    "city": "Huancavelica"
-   },
-   "next": null
-  },
-  {
-   "id": "69cd3e88b8d8",
-   "title": "Presidenta Keiko Fujimori visita albergue temporal en distrito de Ascensión, Huancavelica",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSktVODJRQ2JTOUJ5NGUzMi01U3VOaDRuV2luUzhtNmNOUnhYUzFJbHloekZGRUc4ZFNIUHQzT3l3R01fdEw5TDBRTGJZa08zUmJfc1RPclJRYzRUb2RCN0RETnZ2WV94MTNOb2JadzlhckhIWk4zUklIb0NFUXk2ZjFxWTB0X29oU2JvQVEzajc5SFdDV1VwT29xMnpSbzlUVVRQbzBVSGt4SzMyejRMYmhmRnFtTDlZbWs5Z1h2QmlFYnR6WTJjMQ?oc=5",
-   "date": "2026-12-23T03:05:36+00:00",
    "state": "posando",
    "place": null,
    "next": null
