@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:23:24.732364+00:00",
+ "generated_at": "2026-12-26T11:45:04.768725+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -279,6 +279,17 @@
  "agenda_minutes_7d": 212,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "9af8344c7df6",
+   "title": "Estos son los únicos tres distritos de Lima Metropolitana que reciben bono de S/200 ante el FEN",
+   "excerpt": "El bono preventivo FEN irá solo a los peruanos pobres y en pobreza extrema en 344 distritos priorizados. El gobierno de Keiko Fujimori solo considera a ciudadanos en tres en…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/25/estos-son-los-unicos-tres-distritos-de-lima-metropolitana-que-recibiran-bono-de-s200-ante-el-fen/",
+   "date": "2026-12-26T11:33:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "89445166f543",
    "title": "Lucho se va a la guerra, una crónica de Fernando Vivas sobre Galarreta y la cita del ‘Escudo de las Américas’",
@@ -945,17 +956,6 @@
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSktVODJRQ2JTOUJ5NGUzMi01U3VOaDRuV2luUzhtNmNOUnhYUzFJbHloekZGRUc4ZFNIUHQzT3l3R01fdEw5TDBRTGJZa08zUmJfc1RPclJRYzRUb2RCN0RETnZ2WV94MTNOb2JadzlhckhIWk4zUklIb0NFUXk2ZjFxWTB0X29oU2JvQVEzajc5SFdDV1VwT29xMnpSbzlUVVRQbzBVSGt4SzMyejRMYmhmRnFtTDlZbWs5Z1h2QmlFYnR6WTJjMQ?oc=5",
    "date": "2026-12-23T03:05:36+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "af1a9bc475e7",
-   "title": "Keiko Fujimori anunció que se declarará en emergencia el sistema elétrico",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNFNPcW9GeFJnQzhab3NmMkI2eTluSloybGhBSHVZNjYtMVM5bHBIamZudnM0NzBXRnZGeWROaWNJcDdyU01Wa2xTQzZOdkRsMmhWRlcyai1fXzI3X3lNX1NLd2pMSjlndXZCcDY1YTJPQjd0SXlwa1R5MmhPUmNQakNlNFpBSE1LQWdLRWNZTnNhQ0xJY1dzaG5XNGlhclM2OWdYUmQzOA?oc=5",
-   "date": "2026-12-23T02:03:24+00:00",
    "state": "posando",
    "place": null,
    "next": null
