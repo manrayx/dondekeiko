@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T04:55:16.673349+00:00",
+ "generated_at": "2026-12-26T05:17:20.553941+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -274,74 +274,9 @@
     "lng": -79.029,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-12-18T16:09:00-05:00",
-   "end": "2026-12-18T16:39:00-05:00",
-   "minutes": 30,
-   "subject": "Promulga autógrafa de la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE).",
-   "lugar": "Palacio de Gobierno",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "full": "Palacio de Gobierno",
-    "city": "Lima",
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-18T13:45:00-05:00",
-   "end": "2026-12-18T14:28:00-05:00",
-   "minutes": 43,
-   "subject": "Ceremonia de inauguración de la nueva línea de envasado de la empresa Backus.",
-   "lugar": "Ate – Vitarte",
-   "state": "posando",
-   "place": {
-    "name": "Ate – Vitarte",
-    "full": "Ate – Vitarte",
-    "city": null,
-    "lat": -12.02451,
-    "lng": -76.91622,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-18T11:18:00-05:00",
-   "end": "2026-12-18T11:54:00-05:00",
-   "minutes": 36,
-   "subject": "Inauguración de la nueva filial de la Universidad Nacional Federico Villarreal (UNFV).",
-   "lugar": "Provincia Constitucional del Callao",
-   "state": "posando",
-   "place": {
-    "name": "Provincia Constitucional del Callao",
-    "full": "Provincia Constitucional del Callao",
-    "city": "Callao",
-    "lat": -12.08646,
-    "lng": -77.22345,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-18T08:52:00-05:00",
-   "end": "2026-12-18T10:00:00-05:00",
-   "minutes": 68,
-   "subject": "Ceremonia de clausura del año académico 2026 de la Escuela de Oficiales de la Policía Nacional del Perú (PNP) y graduación de 341 alféreces de la promoción Precursores – Decisión 2027 “Teniente PNP Dennys Fernando Castro Alarcón”",
-   "lugar": "Escuela de Educación Superior Técnico Profesional Capitán PNP Alipio Ponce Vásquez (EESTP-PNP), Puente Piedra",
-   "state": "posando",
-   "place": {
-    "name": "Escuela de Educación Superior Técnico Profesional Capitán PNP Alipio Ponce Vásquez (EESTP-PNP)",
-    "full": "Escuela de Educación Superior Técnico Profesional Capitán PNP Alipio Ponce Vásquez (EESTP-PNP), Puente Piedra",
-    "city": null,
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "approx": true
-   }
   }
  ],
- "agenda_minutes_7d": 389,
+ "agenda_minutes_7d": 212,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
