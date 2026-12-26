@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T05:17:20.553941+00:00",
+ "generated_at": "2026-12-26T05:38:51.370099+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -279,6 +279,17 @@
  "agenda_minutes_7d": 212,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "dd5f406288fb",
+   "title": "Keiko Fujimori cancela viaje a EE.UU. para la Cena del Escudos de las Américas: ¿Qué pasó? | Correo",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbWdNeEhhSnN3X21XZGNVQ1QyM1F2Q1pXWm0zYlNTNURsb1I3MzhKSUl4RHhYbUJkX0NPTk1va2RJT0J3RkplZW40NmRpWHgwcFluSmJvM0NSRmkzWmtqcmhuQzJOMWExYXluaTF5SFZob0pfUGw4TmFDQ1gwcEhBZjBBMTlpMnJodkNZOE9kMFZBVzRhcjMyb0Ywa1FQVENTbjFFQlZDc3RQb2J4X0NZY21QX3BwR3lkeEZKVzVoX3NPVkxGSk1vQ2tZWQ?oc=5",
+   "date": "2026-12-26T03:47:12+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "70d8a5be31ff",
    "title": "Nombre del año 2027 en Perú: ¿cuándo se anunciará la denominación oficial y quién la elegirá?",
@@ -837,8 +848,8 @@
    "id": "e9640ad0f6c9",
    "title": "Keiko Fujimori no viajará a EE. UU. para asistir a cena de Donald Trump ante la emergencia por El Niño",
    "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ1liRnZsWWJ2WmhwcnhHMXV1M25HUV9IUDQwZGJYMTZUbkU4NVl0bkF4bnJlSVJ6UFg2TjlEa19jNzRzZ002NmtBM2pYbWU0dWx2Q2J1ZWlJSnVHLUdiX2tIaTVHTG44eWNlajA1NWNYZ3Y1OU5vQVRfUmIzM1dGc0tUVGxhckhybGVIZGwxV1ZNUklhX3lTQ0pxUDlRTk5ta3Y2Smg4RFJZYzhOMnl5Y0VHYzZja1RURG5MbQ?oc=5",
+   "source": "AP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcHRBdGVJcjVHTnEydXQ5YlhtNUJUbU4yUVZDQVJ4ajYtQUJsSC1qT2NRaEthcTJMRzg0b1pPMF9OSFdLWmdlek1VZVJEVXdUaC0xODZQWURXLU4xYjJWQkZOMFBHSUM4YW9fdTJkaG5PcF9sQWQyQUdtY3gwZmhZaEhSNk5ucU1qM3lkdk5vOXBsYnJuNHh2VHM2Ml9MeU95OFVBbGZXQ2ZCSVhESXZCeGU4LWFQX2VmWU10ZWNGRXBwRDQ3bUEzVUFsb2szTVU?oc=5",
    "date": "2026-12-23T18:04:00+00:00",
    "state": "posando",
    "place": null,
@@ -859,7 +870,7 @@
    "id": "f48a1d1884b2",
    "title": "Keiko Fujimori viajaría a EE. UU. para reunirse con Donald Trump por el Escudo de las Américas",
    "excerpt": "",
-   "source": "Expreso",
+   "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUk9kNjRHVVRCM09CZzNkQWZRc21BR2dfdTVzRHI3WmpHN0VWSlVjalRyUHI5SWhQNkRBSjBqdGd0akZ5Y0dEVWpaci1najBPV1dCd09hX1BwZ3U5TkhfWXN5S3dOVTNWSVAzV0o3bnZrNzBFQ3RYbUdYN2JrRmtzX19GVGwtN0VLNUJvdllKREhxTFJRaWM4ZWF4VmdrRkNHdEFSOVNWNEgtYnJ3bUhPZVR3RFIzemswNXpuNDlUYTVQdUFEU29YclVIRkxUOTZSZi1mMUk5UGJLdzVnRHZUMDItM0xBMkhzOHNEcjQ0ckMyMlVjVjFQampmX3dHZ1lROGVhcXhR?oc=5",
    "date": "2026-12-23T15:17:10+00:00",
    "state": "posando",
@@ -945,17 +956,6 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/23/emergencia-del-sistema-electrico-en-peru-conoce-cuanto-cuesta-instalar-paneles-solares-como-fuente-de-energia-alterna/",
    "date": "2026-12-23T01:54:47+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c25e8e2152d6",
-   "title": "Emergencia del sistema eléctrico en Perú: Las medidas del gobierno de Keiko Fujimori para afrontar esta situación",
-   "excerpt": "",
-   "source": "Trome.com",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZm5GVnVrSmowM2o1NDFQei1BMTRiWEpPY0FFSEIzb014aF96UHkwR0VTRlB2WW1uUUFJQ3VLYjJvcEl6UDEyVkcyZVFyNGZJeElHSE5FUzVJRkw0bTdMS0ZUUE9zRXQ5TVpaVENEaEpXYlBKNjk4MXVGM1d6MVMwRkdkNkZzb2dtNWlHbXpHWVBlQVVIMUQ3SkFQUmFfQlkycHU5bXVQbVNlVXNOUTROMERLLWJUQXc2YWVObmlueDBRcG1FQ3lua0Vmc0dPdDJhQThrQnNkUnpCbEt4ZkhnSnhxT2ZscXJXUnBReG9QZEnSAYQCQVVfeXFMT1h3S2x6elVocEpFOHFWVnlrbVR4bEFDdklwQ0VSVGdlRnEzQkQ3NmYzbFEtYlZWeExBQzJMSEVzakxFT3hZdGUwQ0tRLW1iOTlGazEySlVjbF82OUotMmhiQzVNdEV4aU11elFGWEcyakljWEowd3BlRmtKbVVPdFFmWS1EM3l5MUVoZHBFTjB4US1HdElDOEY0UkhJM3FWZDRnbFpoQ2JsNWZlUHIyMjBlZWk4QTVQSElSYy1SeVJIYk9saHJnYVA2dGkxM3U0SkNDMFFaSGY0eVdPbmVOSTJuT0pVNy1Ea2ppV0VNZUd6VGI0ZTlOMmlaMXVlM0ZtdnYybTU?oc=5",
-   "date": "2026-12-23T00:25:12+00:00",
    "state": "posando",
    "place": null,
    "next": null
