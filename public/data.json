@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:32:58.033406+00:00",
+ "generated_at": "2026-12-26T13:54:48.371382+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -933,17 +933,6 @@
    "next": null
   },
   {
-   "id": "3e5cd2befd0a",
-   "title": "Presidenta Keiko Fujimori garantiza apoyo del Gobierno a damnificados en Ascensión",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZG82YjdJX24xbTNzclo5R0RKR1c0NGlPWWdmbVZwWjVVQ185MW8tYTJUd2FwZDYwaDRzeFdsWmVJVnhvVFgtcVptZWpDa0Y0X1p3Y0M0NkQxUHhxcWZ5SmQ3NElSWnFpTGFCS3oweUxLX2cwSHBNMlBmWG9fMWxHaFNpS3h1eEpXQjFXWFZkUGFURWJ4SzROVHJFMEwwd0gxWllRMi1DLTNlLUV6UkZTbjd5eDFQUXl2YTZYVTZHeThQTlV2?oc=5",
-   "date": "2026-12-23T04:30:53+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "907c2832af0b",
    "title": "Keiko llega a Huancavelica tras deslizamiento que dejó 25 muertos: “No están solos” | El Comercio",
    "excerpt": "",
@@ -958,6 +947,17 @@
     "abroad": false,
     "city": "Huancavelica"
    },
+   "next": null
+  },
+  {
+   "id": "69cd3e88b8d8",
+   "title": "Presidenta Keiko Fujimori visita albergue temporal en distrito de Ascensión, Huancavelica",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSktVODJRQ2JTOUJ5NGUzMi01U3VOaDRuV2luUzhtNmNOUnhYUzFJbHloekZGRUc4ZFNIUHQzT3l3R01fdEw5TDBRTGJZa08zUmJfc1RPclJRYzRUb2RCN0RETnZ2WV94MTNOb2JadzlhckhIWk4zUklIb0NFUXk2ZjFxWTB0X29oU2JvQVEzajc5SFdDV1VwT29xMnpSbzlUVVRQbzBVSGt4SzMyejRMYmhmRnFtTDlZbWs5Z1h2QmlFYnR6WTJjMQ?oc=5",
+   "date": "2026-12-23T03:05:36+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   }
  ],
