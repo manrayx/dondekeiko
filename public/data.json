@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:58:17.546440+00:00",
+ "generated_at": "2026-12-27T20:41:29.539717+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,24 +96,26 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Loreto",
-   "lat": -3.749,
-   "lng": -73.253,
-   "abroad": false,
-   "city": "Loreto"
+   "name": "Villa María",
+   "city": null,
+   "lat": -12.16879,
+   "lng": -76.95061,
+   "abroad": false
   },
-  "source": "tvperu.gob.pe",
-  "date": "2026-12-27T16:15:00+00:00"
+  "source": "Infobae Perú",
+  "date": "2026-12-27T20:37:11+00:00"
  },
  "next": {
   "place": {
-   "name": "Estados Unidos",
-   "abroad": true
+   "name": "Arequipa",
+   "lat": -16.409,
+   "lng": -71.537,
+   "abroad": false
   },
-  "source": "El Comercio Perú",
-  "date": "2026-12-25T13:54:39+00:00",
-  "title": "Luis Galarreta viaja a Estados Unidos en representación de Keiko Fujimori tras su declinación a participar en evento por el fenómeno El Niño",
-  "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZU9pb3N0Z1FndXFoM2Z0VU5oeGQ0ZXV1cXBrWC14NU9NS0lMSjk1dzlzSl9Bb0ZhRWNab04zS1VweGhrSlNBdVprbzQzM2ZxejR2SHk5SzBoRjVHVjQ2bnU2SE9JQWl3TG12SGFrRFlrNHdiNDBua2l2aVJ0R0R1LTI4NFc3OXIxYUN3ZTZLQWNmVkpUQ0FBMUloaUl2d1BqazFvM1QzYnFOYThNZGZHQ0NNcXJVVG1HaFVNYkRpTmtfWGtPMEgzQllPTURoR2pCU3FyblFpSlZXdm1qUkV5UDl0QlBubTkwTDRWRXUyVHJfLXhGTl8zdEJmdk5uLU5Zek1qcHZBYjRqT2lxMi04M2R0dUphU2Y0Mlppd1huUFdGbXPSAbcCQVVfeXFMTXlFOHdIMnhnRUF6bDFNMUYzZlZHNXphS3NhMjdaWHRWTDdFdWY2NTNLUXBDZDFKajFqeVNtUEtfWHlHZW1HSzItdUU2Y0tFN0FBLVM0QjExdmpZY0dHNE93UWkxQU1TaVk0UEoyODFLZG5ucUdxOS1RazIxOU9UZjlmUXFsNDlUWnY2UnNYNV8tc0NDYXFwNlpCbFl0LS1FaFdwQmJMd3dTeUdCdHFFTEtIUHg0RXVSWHI1UFh3RkRHdTMtOE1IYWhDdzUtNEtCVUpHNHQ2a3pVS3hmX3pWbWI3OVM1dGpCbERRUXF4azhnczh6REV4RzZZR0pUY0VQSGtoRmxSUmJlSzE2SzZNczU0bWh6d3pxNmNwMWZIc29yVWdDZDZldWtEV0FhSU5NWkVTSUFYQlU?oc=5"
+  "source": "Diario Correo",
+  "date": "2026-12-27T20:21:36+00:00",
+  "title": "Keiko Fujimori viaja a Arequipa para trasladar a Lima a personas varadas por huaicos",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNFZZS0ctQ1c1dXJZZ2dGandBV2pKTm9vR0x0VnRkaGRnb3B4aTgxcU5pTHUwWS1Ta014VmEzbmxGQmRpS2o1Si1kMnNMejFIUUhDWEVISmFxWnJUcTFDZjhCbGN6d3NubUV6WXh3UF9jbnJiaUNOVlJzQmhiOEFKOTFIZWptU2Zva2NnWWdDZllYY1E5Tms3Ty16R1dBempLV2h1a2ozVFJOWWl4MUVXWXFndTZKa1BUb1RBVm5RR2FqWEVwWWJLOC1Fc09OcEXSAeMBQVVfeXFMT1pDMDVYalhaM084S1FWc2tOWGlRZ1gwNk8zWU1UN01pZ3JSVllBRmdJc1V0bXZ2TjVWN1B2bUZuZks1V21RWkhDZkhMQjRyM0dpcGRRd3pLdGtfQlE3aWxHTVNfWWJkMm5UZmdfbkl3VjZfN0dVc3ZKNlJvZlFlSHR6MHY5aHc0ODBXV3hfMzNnS0VRU1RYMm9jZklKQk1PTlVNem52b3RyNjlhMWdaVnhwTmpndVBGNlVsX0tNS1c4RjljOVdURm91b2NLRVBvd0dhOFlkbkpIOXFfOEZOeWtvUlE?oc=5"
  },
  "counts_7d": {
   "transmitiendo": 0,
@@ -279,6 +281,56 @@
  "agenda_minutes_7d": 212,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "8a1eed7b0f20",
+   "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
+   "excerpt": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir de 19 a…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/",
+   "date": "2026-12-27T20:37:11+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Villa María",
+    "city": null,
+    "lat": -12.16879,
+    "lng": -76.95061,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
+   "id": "291b9c8c79be",
+   "title": "Keiko Fujimori atiende emergencia en Arequipa: avión presidencial trasladará a Lima a personas varadas",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ3U4QnJVOXhmdGlsYi14V1VYN0pfVVZRWDdWSnMtcmRjVzV2SUc4V1hxblE4dDZSc3hzY25jQjhRTDFnUVFZNldfTVhYNURpR3o3ZVNla1REaHR5Q3oybUhfRG42bUxpMGtad202NGItRmtZMER5RC00ZzhmTXNnRGkxLXJlN2FncTJOQUlTN0s?oc=5",
+   "date": "2026-12-27T20:23:21+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false,
+    "city": "Arequipa"
+   },
+   "next": null
+  },
+  {
+   "id": "862305bdcf9b",
+   "title": "Keiko Fujimori viaja a Arequipa para trasladar a Lima a personas varadas por huaicos",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNFZZS0ctQ1c1dXJZZ2dGandBV2pKTm9vR0x0VnRkaGRnb3B4aTgxcU5pTHUwWS1Ta014VmEzbmxGQmRpS2o1Si1kMnNMejFIUUhDWEVISmFxWnJUcTFDZjhCbGN6d3NubUV6WXh3UF9jbnJiaUNOVlJzQmhiOEFKOTFIZWptU2Zva2NnWWdDZllYY1E5Tms3Ty16R1dBempLV2h1a2ozVFJOWWl4MUVXWXFndTZKa1BUb1RBVm5RR2FqWEVwWWJLOC1Fc09OcEXSAeMBQVVfeXFMT1pDMDVYalhaM084S1FWc2tOWGlRZ1gwNk8zWU1UN01pZ3JSVllBRmdJc1V0bXZ2TjVWN1B2bUZuZks1V21RWkhDZkhMQjRyM0dpcGRRd3pLdGtfQlE3aWxHTVNfWWJkMm5UZmdfbkl3VjZfN0dVc3ZKNlJvZlFlSHR6MHY5aHc0ODBXV3hfMzNnS0VRU1RYMm9jZklKQk1PTlVNem52b3RyNjlhMWdaVnhwTmpndVBGNlVsX0tNS1c4RjljOVdURm91b2NLRVBvd0dhOFlkbkpIOXFfOEZOeWtvUlE?oc=5",
+   "date": "2026-12-27T20:21:36+00:00",
+   "state": "posando",
+   "place": null,
+   "next": {
+    "name": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false
+   }
+  },
   {
    "id": "1a80f5a490d8",
    "title": "Keiko Fujimori exhorta a los padres de Loreto a vacunar a sus hijos contra el dengue",
@@ -926,39 +978,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "c837f9b07420",
-   "title": "Keiko Fujimori declina invitación de Donald Trump por emergencia de El Niño",
-   "excerpt": "",
-   "source": "Panorama Ecuador",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTZZcmNBdDVrYlgycllXVGcyYnVINUxIOG81OHgyeWpvby0yVWhKdGxTNGgyWjZJSWViRV9IbnFBX3pncHd1Umh4UFpmb2ZwbE0yeW9uYUlMWkJmSkhPdFpsUmtJdXMwV2dYb2RUblI1d2tOc3lUemRrNVhxOW13MW1mNmpxUWJtX1Bwc1ZMbnI0bzJqcEpwSXhwWExEWEJGbkxFamVzOTVCRHlCVWM0?oc=5",
-   "date": "2026-12-23T21:49:09+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6476f6fc6be0",
-   "title": "Keiko Fujimori no asistirá a la cena de Donald Trump y enviará a su vicepresidente",
-   "excerpt": "",
-   "source": "El Comercio",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYTZsR29MOHg1ZU9nUGhpMU9BblI1S1dqcXhDaWhGUEhPOThXNmZGZ2J2Vmd5YTBIV1RrUGRScWREeWpQNlRhREJ5NV9XQkFkMUMtTk9wNDdWSHRZeFRfX1NzcVhzQ0VuSTllVXRuc09hZTVXVzBkRVh0Z25ockVYS2RISXlGcU1tWHFGcXR5dk9ubnVrV09PRktaRzRhYTZLeGJWXzJaZW5KeUk1bUdZNTJR?oc=5",
-   "date": "2026-12-23T20:39:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "648f1e64d2ca",
-   "title": "President Keiko Fujimori will not travel to the USA because El Niño emergency",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQTZ2TkZDZmdWc1o2WlNYdzJsbXJKRVgxMm03LUJwSzVlS1BaaWRpbmdXQzliR1pIdlVLaU1FX0xvY1hNZEZoT3IwZ2sxMFlGZFN4Z1F3QjYweGlDS2ROa3pZcHNJZFAxUWNSaF9WMnFuejRRc19RQ3ZULUc5ay1aakRwYUQ4WWFocG5pakRnaHZnWlVGSGlCX1FJb1ctRFFYaUxGMjVQSnZVRHNNUlltYlpMTjQzNWg5VFhabFRB?oc=5",
-   "date": "2026-12-23T19:38:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1198,6 +1217,10 @@
    -77.02918
   ],
   "distrito de ascension, region huancavelica, peru": null,
-  "estadio del distrito de ascension, region huancavelica, peru": null
+  "estadio del distrito de ascension, region huancavelica, peru": null,
+  "villa maria, peru": [
+   -12.16879,
+   -76.95061
+  ]
  }
 }
