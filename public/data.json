@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:02:57.897766+00:00",
+ "generated_at": "2026-12-27T21:24:10.806756+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -132,6 +132,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-27T10:00:00-05:00",
+   "end": "2026-12-27T10:40:00-05:00",
+   "minutes": 40,
+   "subject": "Inaugura la carretera Quistococha–Zungarococha–Llanchama, que conectará a 154 696 personas, y anunció que 22 000 mototaxistas de la región ya recibieron el bono extraordinario de S/ 200 para afrontar el incremento del precio de los combustibles.",
+   "lugar": "Distrito de San Juan Bautista, región Loreto",
+   "state": "posando",
+   "place": {
+    "name": "Distrito de San Juan Bautista",
+    "full": "Distrito de San Juan Bautista, región Loreto",
+    "city": "Loreto",
+    "lat": -3.749,
+    "lng": -73.253,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-24T18:30:00-05:00",
    "end": "2026-12-24T18:35:00-05:00",
@@ -278,7 +294,7 @@
    }
   }
  ],
- "agenda_minutes_7d": 212,
+ "agenda_minutes_7d": 252,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
@@ -1221,6 +1237,7 @@
   "villa maria, peru": [
    -12.16879,
    -76.95061
-  ]
+  ],
+  "distrito de san juan bautista, region loreto, peru": null
  }
 }
