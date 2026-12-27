@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:07:52.050010+00:00",
+ "generated_at": "2026-12-27T22:29:09.589139+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Arequipa",
-   "lat": -16.409,
-   "lng": -71.537,
+   "name": "Loreto",
+   "lat": -3.749,
+   "lng": -73.253,
    "abroad": false,
-   "city": "Arequipa"
+   "city": "Loreto"
   },
-  "source": "Trome.com",
-  "date": "2026-12-27T21:32:04+00:00"
+  "source": "lalupa.pe",
+  "date": "2026-12-27T22:18:12+00:00"
  },
  "next": {
   "place": {
@@ -298,6 +298,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "cd7a3967f0c8",
+   "title": "Keiko Fujimori: salud ante el dengue en Loreto depende de gobernadores",
+   "excerpt": "",
+   "source": "lalupa.pe",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXIzZVk5Xy0tXzhPX0UwSGZHQ0F4RVI1eU5xaVgyQ3VyOGt2bjNWVU9nSXpkOWwxcFMzUkdPeWhWTTJuNWhnbUNTUU9xWWxHMzJDODJFTHZpcmVSR1dnRWdfWEpWMTl3SVo0aldJRkRwdmZrclJWN0o4SXMxaXhkUHNnVVVtY3ZKLWRpLVgySjFaRXhtSWRZUk1hWTJ5T3IzQ1RZYV9R?oc=5",
+   "date": "2026-12-27T22:18:12+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Loreto",
+    "lat": -3.749,
+    "lng": -73.253,
+    "abroad": false,
+    "city": "Loreto"
+   },
+   "next": null
+  },
+  {
    "id": "5fe7805f70f1",
    "title": "Keiko Fujimori responsabiliza a los gobiernos regionales ante crisis por dengue",
    "excerpt": "La mandataria señaló que la gestión de los servicios de salud está descentralizada y anunció coordinaciones con las futuras autoridades regionales. Hasta el momento, se registran más de 600 fallecidos…",
@@ -334,6 +351,17 @@
     "abroad": false,
     "city": "Arequipa"
    },
+   "next": null
+  },
+  {
+   "id": "93232233c6bc",
+   "title": "Presidenta Fujimori lidera evacuación de 75 personas varadas de Arequipa a Lima",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbGtUZ0xHWnFQUWVMTXVLYlBIYS1sbjY5S0lFZWszZnAzMUlMVk9QNndHbWNLLXlFYWhVdWEyaFZuYlFvN3JHVUxFbVRuYXQxUWVlNl9COTNraVFkVXRCWGM1N0RvWG12YmpVcUx0cldOS29QRmhkblVwVzZfQUVHZHFhV2JnZkpKeVJUOWJyVWVvbUFLNTdjRzA4cG05cFdaZFAtcWVLdWJmVXdjXzdKdWpuejVUcldNcWFWeGt3?oc=5",
+   "date": "2026-12-27T21:15:00+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -975,28 +1003,6 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkFWSlE0dE1rZkJxOHRrZmFHbmFhdm9wNUJKRndBQjliRFJqcllpbjVuaTlEUGFFaWRSMkhrN2d4UjhRUlhWV1dfcTVLY0duR3VRZ3psSWlmYjQ5NVhmNmtncDcwdGRvbTJCcFUxMEp3WnNLRFZ5UzJMMzZlTEViNGEwYjJuVEkxOXlXY2RRTlJrbnBXTWZmSlVDWGFnamZHRWNleWJHdm8xTl9xaGtfVE9RZEs?oc=5",
    "date": "2026-12-24T07:54:42+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "14437ef546f2",
-   "title": "Presidenta Fujimori prioriza atención de emergencia por FEN y descarta viajar a EE. UU.",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMDRlM3UtVHMwZWc5NzlOOFZzc19vUTVtbElQeDlVMEtVODNzQzJlNzUxM3o3dG9tNzJVU2RzM3Z0aURBeHZ4aEZnVWVSd3MwMm9CQU9DRXJzUUdERDJpdFdTaWxDNDlGTTBfdERMNzVXZWUzOTBBU0twakliNzJZeGZqc0wtMEZ0WTNRQ2tlUGdtamtoVkR3aEFkMldoXzJvRVdzNTFjcDBQWnU1TUxsVXMwZGJfYXFEZTVIcnh1R00zQQ?oc=5",
-   "date": "2026-12-24T07:52:31+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8b135f79d4e0",
-   "title": "Keiko no irá a cena del Escudo de las Américas y encarga a vicepresidente representarla",
-   "excerpt": "",
-   "source": "La República EC",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSk5fbldRQWJVb3BDdjBQWkZyLUY2dUM3Yml6YTBpVlNiLVZ1Z2tJSERoanNpcUN5eFppVUxOTU5ZLUZUcnkycUd6OUdKOE4tdWRXci1nNml1eDJKYTBxX0RrUWl2VlpPdG9rVXVjT0JVMEJHOFgwcGZiU0dNVVRQam40ZWtDUjRQYzgyaUVtTmRwZzBrblVWTnlkWV9qSm1jNE8wYW1yRWFtaU5VMExya1dwaFRYX29kdERNYl9lQXJSUUdVOVRqanZNbw?oc=5",
-   "date": "2026-12-24T02:39:15+00:00",
    "state": "posando",
    "place": null,
    "next": null
