@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T17:49:41.263283+00:00",
+ "generated_at": "2026-12-27T18:32:32.338420+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -279,6 +279,28 @@
  "agenda_minutes_7d": 212,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "5cdc5cf9ab2d",
+   "title": "Loreto: Keiko Fujimori pidió a los padres llevar a sus hijos a vacunarse contra el dengue ante el aumento de casos",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMW1EWnMxcWw2VlRfRkNQS0pDLTFNTlpUbHhfM2tDSlcwMDlVYWVQcDVfZHVnRHpXYlV6LXhDczNVdUxwZGhfN2JQS2h0N1FVd2tmX2xJNDloNm1BekpDZi1rdEp2a013Um5wM2VoSDc1NjA3dnVqQTJvRy1WSlBIVmhVUkJyVDhURXU3Ulk1RDBYWXcwMHJLOG8tVGZndDFsQnhJbVZuN1ZGQTgxX21DbHE4ZHJuS3E4ZERLakRuNUM3ZkoxTk8wNDY0UFpyaTdC?oc=5",
+   "date": "2026-12-27T18:24:18+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "faa8a9bd787c",
+   "title": "Loreto: Keiko Fujimori anuncia bono para transportistas fluviales ante alza de combustibles",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTm43LUFuUHFXS1V3TkV1S29zbWF5VUx0TTNtaXNYNXJxb1FOMnBmNkt5Tm1YX0FKZHJvbi1TT3dVN1ZiWWlZbURmTXFUUG9PWW5oVHpheHJ1UjEzenpXeGVGWGctU2NiZVR3QnFhNy1RcURyRDI5U2ZpX3ZRbUhzalFyRGFyajRJZmtfMDh2NEhJQWN0ZS1WbmNUczVtd3JzY3hTbmFkN1ZURlJ4Q0J3YVBITkMxcXJsN2NEMGhPU203a2JoQTBBMFZlQ23SAeABQVVfeXFMUHRKeEo3YjVzY1FMTWxqNkdwVS1YS2R6MmV6bE9NVl9tRDJEN3dYcFF1Tk1zUTNDNUJHZXlsT2hYRk55OTBENWFpZTNRaEl6RHZfMzl1WDlVNDdILUpid2l1OTFjVU84QWpjNmhieWRTMnd0WkFmXzYzSFdQNE5uVFBhSWxHbVpGSkhfbTEzSHk2WG16Q1ZlVEluWjVPX1VBYjUxaWxqZ0RwSUh3Wk9PUnpsYmdHTWF1dktPSVIyOVc0MFRQanFReWJfUjNMUjZ5VHdrek00U3Q4MFc1Rl80X1k?oc=5",
+   "date": "2026-12-27T18:09:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "89445166f543",
    "title": "Lucho se va a la guerra, una crónica de Fernando Vivas sobre Galarreta y la cita del ‘Escudo de las Américas’",
@@ -934,28 +956,6 @@
    "source": "Howl.link",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9xR3JSY2FRVkhjRjlVVmdOaDRSSVJuc2lrUVpENU5TYmNKSC1uaGdQZTRURUswV2JKWUVv?oc=5",
    "date": "2026-12-23T19:01:07+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "1a191b6ba844",
-   "title": "Keiko Fujimori se queda en Perú para liderar acciones contra El Niño y no asistirá a cena de Donald Trump",
-   "excerpt": "La mandataria peruana permanecerá en el país para dirigir la respuesta ante la emergencia climática y encargó al premier Luis Galarreta la representación del Perú en la reunión de mandatarios…",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ3o3UTExZFlhRWxab0ZjMURMTFJjSUxpNVA4b0pOYk13M0czd3dtbVFUUndSSEsxcTNkOVgxcFp2eXdDdWRQWmZPaW1rVmw1aEFmamxlRVEybGRYUEk2SGZJSTQyQjg4YlZlZkZWeEo1VjZ5SUh1bFVmdkZrTWQ4T1dkdldnLWV4VXRHQUJnS3M0Vkpsdl9mVUljT1RqRElqMmNNTlRfRnN5X3hqSjNSUDhNS0Z1M1NtMFlQYVUtTDNqaG4xZVZjdG9faTJUMWpFUDZfQWJyYUlnSjR2QWZF0gH6AUFVX3lxTE55WXFYc3JNZzM2Y0F3c21wWHRkT2lyTTBuMHRvWDdCM0xUV1c5cGlhNXN5VTBYdVFGbVYyQjdWQmI4V1lFMVFvWEg0UFNDTXk4T3ZWb2d2bFhOd0NvY2dkM01TQ193T0xGYzh2VGFXQ2U0dExfZ1ppNVp1YnlvakkxN1diQkJvYjFyR1N5OVlTOVF0UVVVTXZpQnlhOEF5NzdSczBxeTVpRkFxSUhDbEhpYWxoNzhSXy1wU2JyLXE0bjZwbkE2Mk43dC1TVVZUZnNVS2hzM3hJTktvampYT3hZOW5MR0FRZF9vbVFOOTBCOVZVc3JkZ2JJeFE?oc=5",
-   "date": "2026-12-23T18:58:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "de24e955c7a0",
-   "title": "Keiko Fujimori no asistirá a encuentro con Donald Trump: Atenderá emergencia por El Niño",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzF2bmpBM2sxZFlnZVhEakEwVmh2MC04b3VuakJndGJLWTQ1dWgwX1VuRWZmUU5YNXQzTWNsa0hJYjlTVjhOcDRSbVFJQjZsWFQ4bWphWUZZS3ljdUpOeENGUDFmc0dNeDAzZ2cwX09RT18yc1RNTlluNWxOZjBZTENCWXpwNFBIMUpjM2dQVXo0cHgtOWVTNGhFTXJrLURSb1V1UURpWHlUQUlhYXpScVhrUzJ4WHFMaW5URXZjaEtidUNTT0xHT0JxUzliM1E2Qml0Y1JXMUJtNmRUbHp3ck9n0gH2AUFVX3lxTE1XYnZDUlM1SEFCaG5WRmxHUHhoQzJJQ0FzeENTVU1kM0plei1NbkZpOXcxamtEMXZtLVA5Y3dGMjVJZkZ4bm94QzYtNk5kamlMNHlVcVRsY0U3WUdWVThpS29tYlRmdmdtZnE5SWJIX1FOUWJGa0phUnJPdFBZRGU0N2dCcHB5UDFKUDh2LVY2eURCUVpGOXNkblBPcW1sNDBuV29FZWRlamprNm1CX3dWNzdUV05UWndEQm45Wm15UF9SRHRySmpxaWVQLXB3UlV2UktiY0d4YmthQjhSVFlpTUlub19tYTQ4R1BYdmliTFgtbk9EUQ?oc=5",
-   "date": "2026-12-23T18:56:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
