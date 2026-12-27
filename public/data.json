@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:02:56.515618+00:00",
+ "generated_at": "2026-12-27T16:45:41.012308+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Palacio de Gobierno",
-   "city": null,
-   "lat": -12.04491,
-   "lng": -77.0298,
-   "abroad": false
+   "name": "Loreto",
+   "lat": -3.749,
+   "lng": -73.253,
+   "abroad": false,
+   "city": "Loreto"
   },
-  "source": "Diario Expreso",
-  "date": "2026-12-25T00:31:20+00:00"
+  "source": "tvperu.gob.pe",
+  "date": "2026-12-27T16:15:00+00:00"
  },
  "next": {
   "place": {
@@ -279,6 +279,23 @@
  "agenda_minutes_7d": 212,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "7e01017b20b6",
+   "title": "Presidenta Keiko Fujimori inaugura carretera de S/154 millones en Loreto",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUM3YWJBekt0TFNUYWtSREFmM282LUQ3YVNQNmxxQ0k0WVpjbEZGUloxZW1lRUY0Qms0VC1jMlRQUzVINU9wUmJHeW45dVpZeWtoa0ZTTG53dFhrb3lXNWFOWldwZDJ5bTRITVFjeDE4bW93MFV0V0pJT1g4Ql9YNjFDd21xZkFxb0Fsajg1LW9MTU80ODRETE5PUjc4bGdiS1hReV9zc2I1d0Vwczd1dTRyQkUyUQ?oc=5",
+   "date": "2026-12-27T16:15:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Loreto",
+    "lat": -3.749,
+    "lng": -73.253,
+    "abroad": false,
+    "city": "Loreto"
+   },
+   "next": null
+  },
   {
    "id": "3ca96ae2aadb",
    "title": "Gobierno de Keiko Fujimori designa a exministra Maritza Canales como agregada de consulado en Italia",
@@ -939,17 +956,6 @@
    "source": "Canal N",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPakUteFZtS1A2ZEVJZlJnbHJtWjhNQlZ0OVpyWVhXMkNIbWp3X3VQeGhiZDFsOE5sNVp6Z1hPcmRUR0tCN2tGZzkxX3RSR1Q4Y3VvNXFTWFItSTd3NENITjdiNTJJenVqSHViYXhLNTBVSmRHNHZ1cTdlX0YzeW16MjdXd1dFNWJteldsZ0ZTajdUdw?oc=5",
    "date": "2026-12-23T18:48:10+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6c3da3a28463",
-   "title": "Keiko declina invitación de Trump por El Niño",
-   "excerpt": "",
-   "source": "América TV",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWtmTUFKR2VxdmYtd1ZzYmZNbnlkMHRzUkxvbEY3c0pYZzM1QmROZE95TkFSbWktQV9MWFhFSkJQT05QNE1lSS1EekRkVHFncWJLeWVZQjFaS1U1QzRHSzlhZEpmQlZyeHR1RWM2SDVGWFJ5aGtQc296SW42SGE2d2VCQ1VxbEdQN0V1c1NfU0Q4MUVsbmhpdnh6OFh6OWxqTjJzaEowWjhSMDlN0gGyAUFVX3lxTFBtSFZTeU54dFBqQlF3UGM4YzM5Zk9kc0FWcGUxN0ROMXA3MzRubGJTRllxVFpndFVoazVxakVCTXVlNHJYVVRPd01lc1U5QWxra1ktcHA2SkdpQTJPb2VvWUVuZXpaemdVSG9tUXhBOTUzUnVXOWNodl9zRkxta2NyOFFnSUhGZE9CNVpXOG0ta041SEI5ajNPWTJDZlp4d1JzSjZfbGlZcVEyTllFcktqeUE?oc=5",
-   "date": "2026-12-23T18:46:46+00:00",
    "state": "posando",
    "place": null,
    "next": null
