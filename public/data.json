@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:50:53.228009+00:00",
+ "generated_at": "2026-12-27T23:34:08.527544+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Loreto",
-   "lat": -3.749,
-   "lng": -73.253,
+   "name": "Arequipa",
+   "lat": -16.409,
+   "lng": -71.537,
    "abroad": false,
-   "city": "Loreto"
+   "city": "Arequipa"
   },
-  "source": "La Lupa",
-  "date": "2026-12-27T22:18:12+00:00"
+  "source": "Diario Correo",
+  "date": "2026-12-27T23:11:52+00:00"
  },
  "next": {
   "place": {
@@ -297,6 +297,34 @@
  "agenda_minutes_7d": 252,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "7c7c6e6d496a",
+   "title": "Arequipa: Keiko Fujimori anuncia cierre de la carretera Atico-Ocoña por 15 días y habilita ruta alterna hacia el sur",
+   "excerpt": "El buque BAP Paita y el avión presidencial se suman a las labores de traslado y evacuación de 75 personas afectadas por los derrumbes en la zona",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/27/arequipa-keiko-fujimori-anuncia-cierre-de-la-carretera-atico-ocona-por-15-dias-y-habilita-ruta-alterna-hacia-el-sur/",
+   "date": "2026-12-27T23:15:04+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "8f9accedc21a",
+   "title": "Keiko Fujimori anuncia cierre de la Panamericana Sur por 15 días entre Atico y Ocoña, en Arequipa",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM3R0OV9NcW5lNG5ydzUyRmxOekVqQlFzU3U0Y25zYTlscndzS0lodjd1VHQ0VUtJQUFobWYxNGxzNDZTNkNIWWJ0aTNIcXdaazdXQVFYOHJDZXFPcVBsMnBLa0pwU2tBeURYZ3B6SGFkd1ktLTNhY0VJc05ST2xocnU4SGo0Wi1zVEpvQlhYY1BsbWNsS21XZ3RwdVBUYm9SV3l6VlkwX3hsWGpPcUVuVndFTUgyNU1rdGVydkZhNHB2ZDI0cVRhV2VlU3htd1Vud1R3MdIB6AFBVV95cUxNellXUV9VdTRYSTB4UXZVZzhaSFR0QlIwVHZyY2lVaXpMdDhMTFBBOUFXdEktaHFtam95MTVGemNJTi1GRUZISVcwem9TU3d6c1p4S1VDcVNRNVotNkdja29WaFBhbE1oWk5VYlhVNTE4T3VDV3hvclRyb2ZkR2JGSy0xa21VRXJTRUdHcU0wRTlUUUJYUWJ2MGJ6OFg0SVZQbThob2RlUXpDRjdoRi1XT2Y3QnVORGk5RTJtamJmM0dvcW13elU2dkhvRmZmUGhHaXZfR25pTEJ5dnZSSDRYWG9hSkNGSUVC?oc=5",
+   "date": "2026-12-27T23:11:52+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false,
+    "city": "Arequipa"
+   },
+   "next": null
+  },
   {
    "id": "cd7a3967f0c8",
    "title": "Keiko Fujimori: salud ante el dengue en Loreto depende de gobernadores",
@@ -981,28 +1009,6 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYjZia0taMlMzSjRUbmdYblh3WkpYY3F4azNhTGlraHZSQUItZ2JGR2pWQk1hZzQ2ZVlfa3NqUENuNUVHdW81ekxPbkQzUzNtbm9BX1lxM0JCX2xSRWhURTlfZHRHS2dMbkE0NERRMVFUS0Q3Wm5ZLUFaQzE3WXJhUFZ0RV85OXVPdTR0TlFTWDFscVVYcTZ2dzRkWm9FUUlXd2JLOW02Q0QxSmZsRUpkQ1h6NVRKNGMyT09kQ1k5bw?oc=5",
    "date": "2026-12-24T14:11:53+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7f2295cb5e93",
-   "title": "Keiko Fujimori cae a 30.3% y su desaprobación alcanza 59.7%: encuesta de CIT también revela fuerte rechazo al Congreso",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVkpqSHBqanFreUhud0dXTWhQR3o0Sk1mb0JJdktZamVWeEkzVERhQWN5eW5OQXlSUmlVWDhJcHRZQldsU1d6MEVIQXl3eGQ0ZWJNUXE4NEVjRXEtTVJiTVFyX0NQVjBOLTRvRUR2LWM0alo2bGJCNDFvOTNlZF9BWDlkVWVmQmpQWWpta1YtTUxyVTFHZmNRTlNMQW9tRmZsMExya1J3UFZuekN3YkVJcUJoQUExejJud2l1LXU3VVVlX0lHeDJTSFc0QTRNdFZqa1VVUUl3a05UUEFUTkdpSHkyUFVTR2hNLW1jOXIwalRHYnlueHdmVllSWVY1SVU?oc=5",
-   "date": "2026-12-24T10:42:31+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "0eda367f20a9",
-   "title": "🚨 Keiko Fujimori declina invitación de Donald Trump por emergencia de El Niño",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkFWSlE0dE1rZkJxOHRrZmFHbmFhdm9wNUJKRndBQjliRFJqcllpbjVuaTlEUGFFaWRSMkhrN2d4UjhRUlhWV1dfcTVLY0duR3VRZ3psSWlmYjQ5NVhmNmtncDcwdGRvbTJCcFUxMEp3WnNLRFZ5UzJMMzZlTEViNGEwYjJuVEkxOXlXY2RRTlJrbnBXTWZmSlVDWGFnamZHRWNleWJHdm8xTl9xaGtfVE9RZEs?oc=5",
-   "date": "2026-12-24T07:54:42+00:00",
    "state": "posando",
    "place": null,
    "next": null
