@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T12:27:14.994372+00:00",
+ "generated_at": "2026-12-27T12:48:40.557184+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -280,6 +280,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ef693408db7d",
+   "title": "JP rechaza posible intervención de EE. UU. en Cuba: “Ninguna potencia tiene derecho a vulnerar la integridad territorial”",
+   "excerpt": "Mediante un pronunciamiento, Juntos por el Perú pidió al Gobierno de Keiko Fujimori mantener una política exterior independiente, alineada con el derecho internacional, y evitar \"cualquier respaldo o silencio cómplice…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/26/jp-rechaza-posible-intervencion-de-ee-uu-en-cuba-ninguna-potencia-tiene-derecho-a-vulnerar-la-integridad-territorial-hnews-306930",
+   "date": "2026-12-27T12:27:29+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "c73f25238041",
    "title": "Indira Huilca cuestiona la visita de Keiko Fujimori a Backus: “Debe dejar de comportarse como una impulsadora de marcas”",
    "excerpt": "La diputada de Ahora Nación señaló que Backus tiene un amplio historial contra los derechos laborales y advirtió que el Estado no puede legitimar \"malas prácticas empresariales\". Además, cuestionó que…",
@@ -297,17 +308,6 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/26/la-visita-presidencial-a-backus-en-medio-de-un-arbitraje-internacional-hnews-1069799",
    "date": "2026-12-27T12:26:23+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ef693408db7d",
-   "title": "JP rechaza posible intervención de EE. UU. en Cuba: “Ninguna potencia tiene derecho a vulnerar la integridad territorial”",
-   "excerpt": "Mediante un pronunciamiento, Juntos por el Perú pidió al Gobierno de Keiko Fujimori mantener una política exterior independiente, alineada con el derecho internacional, y evitar \"cualquier respaldo o silencio cómplice…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/26/jp-rechaza-posible-intervencion-de-ee-uu-en-cuba-ninguna-potencia-tiene-derecho-a-vulnerar-la-integridad-territorial-hnews-306930",
-   "date": "2026-12-27T03:59:10+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -889,6 +889,17 @@
    "next": null
   },
   {
+   "id": "6c3da3a28463",
+   "title": "Keiko declina invitación de Trump por El Niño",
+   "excerpt": "",
+   "source": "América TV",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWtmTUFKR2VxdmYtd1ZzYmZNbnlkMHRzUkxvbEY3c0pYZzM1QmROZE95TkFSbWktQV9MWFhFSkJQT05QNE1lSS1EekRkVHFncWJLeWVZQjFaS1U1QzRHSzlhZEpmQlZyeHR1RWM2SDVGWFJ5aGtQc296SW42SGE2d2VCQ1VxbEdQN0V1c1NfU0Q4MUVsbmhpdnh6OFh6OWxqTjJzaEowWjhSMDlN0gGyAUFVX3lxTFBtSFZTeU54dFBqQlF3UGM4YzM5Zk9kc0FWcGUxN0ROMXA3MzRubGJTRllxVFpndFVoazVxakVCTXVlNHJYVVRPd01lc1U5QWxra1ktcHA2SkdpQTJPb2VvWUVuZXpaemdVSG9tUXhBOTUzUnVXOWNodl9zRkxta2NyOFFnSUhGZE9CNVpXOG0ta041SEI5ajNPWTJDZlp4d1JzSjZfbGlZcVEyTllFcktqeUE?oc=5",
+   "date": "2026-12-23T18:46:46+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "1cbb124f0228",
    "title": "Keiko Fujimori no viajará a EE. UU. para encuentro con Trump: presidenta delega representación a premier Galarreta",
    "excerpt": "La mandataria justificó su decisión por la emergencia que atraviesa el país debido al Fenómeno El Niño. En una carta dirigida al presidente estadounidense, también agradeció el apoyo de su…",
@@ -939,17 +950,6 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
    "date": "2026-12-23T16:19:39+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "5ea7d3a87dd7",
-   "title": "Keiko Fujimori declara emergencia eléctrica ante el aumento de la demanda por El Niño",
-   "excerpt": "",
-   "source": "El Informador Venezuela",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaGExXzFSUXVaM3RydU5VNmZ3V1REel9PaXU2MmRraXNZUGx4RmlrdTJXTm1VUjlsM2lUaG9jdHdWZGkyLVJ2X2dFcWJQQ1ZiM3VKVTB1eXNyRGloNmZNTEZndzJOUmw3NXZtZUpaMXRZMWVJT1JJMVRoZEdIWnlnenVPV1JaQ0VSSm1mLTFidmJlWFU2blJkUC1PVzRwSGZ2Nm85RmRveC00V0ZCRDVuNU95N2kxVnRXdmFiTF82SE82YTBza0NmdFVWV3lFeE5C?oc=5",
-   "date": "2026-12-23T15:17:54+00:00",
    "state": "posando",
    "place": null,
    "next": null
