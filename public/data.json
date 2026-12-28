@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:24:29.259380+00:00",
+ "generated_at": "2026-12-28T16:07:12.963490+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -296,6 +296,17 @@
     "lng": -76.95061,
     "abroad": false
    },
+   "next": null
+  },
+  {
+   "id": "910ca710c6fa",
+   "title": "Diputado Miguel Huamán exige a Keiko Fujimori declarar emergencia de nivel 5",
+   "excerpt": "",
+   "source": "Congreso",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX2Q3U1VENjU4b2NLc3dySnZOVVRTMzRXUTh2V1NDWjhDNHZQX2N5OEFmWkhXYktxY1RudUlQUVlZUVUtRXY0dWVOSkVoV0JfWTRmdXZCNXZkZ3ZEUWs4UVJVYlh2bC1mMlZvWWgtcTlnMG9jMkltNGd0bmgyb3BRSE5wenhNaTh0dDFBVnZTQnVubExRaS1FamZIZWJmcGlBSjQ1Mk5vNi1SOFZOc2Z6RnpWZloza2ZfNk11QzRCWUs1RS1fbjFMc1BTREFfUQ?oc=5",
+   "date": "2026-12-28T14:33:22+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -1021,17 +1032,6 @@
    "source": "RCR Peru",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdVB1U0RnNDBvOWl0TjF5OWVrVlE4UnZFYzRqXy03aEE4ZWc2bnRDeHg3WXpyRDh1cEpaZV90U3RrN1I1TzBfeEdoa1p3Ui1OQzNDSU1CbWVpU3RrS2o2LWo1SWRxeUNyeEpfUldaU2hjZWlSWTN5NjNHT3BuQWVOS3FrNkx4RzhWTGZmWjJQSGl5dWxxSGJwUFA3eExtUldTWVVnUEJvbkVaOWNTLWtnQVlXa25lSjJneXRzZHpRcmlhQ3JZQ0d3bDhGQm1FLUNQQVUteDd4NkF3ZEFHMTktSEF2c3c?oc=5",
    "date": "2026-12-26T18:32:47+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "9acf690460b7",
-   "title": "Gobierno autoriza viaje de Luis Galarreta a EE.UU. en plena emergencia por El Niño",
-   "excerpt": "El premier irá a la cena convocada por Donald Trump en reemplazo de Keiko Fujimori. Pasaje y viáticos costarán US$2.284 a la PCM.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/26/gobierno-autoriza-viaje-de-luis-galarreta-a-eeuu-en-plena-emergencia-por-el-nino-hnews-1725750",
-   "date": "2026-12-26T14:42:47+00:00",
    "state": "posando",
    "place": null,
    "next": null
