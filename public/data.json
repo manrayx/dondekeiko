@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T04:57:01.242641+00:00",
+ "generated_at": "2026-12-28T05:18:27.580698+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -276,41 +276,9 @@
     "lng": -77.02918,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-12-20T15:36:00-05:00",
-   "end": "2026-12-20T15:57:00-05:00",
-   "minutes": 21,
-   "subject": "Supervisa el despliegue de las brigadas de fumigación para proteger a las familias y enfrentar el dengue.",
-   "lugar": "Distrito de La Esperanza, provincia de Trujillo, región La Libertad",
-   "state": "posando",
-   "place": {
-    "name": "Distrito de La Esperanza",
-    "full": "Distrito de La Esperanza, provincia de Trujillo, región La Libertad",
-    "city": "La Libertad",
-    "lat": -8.112,
-    "lng": -79.029,
-    "abroad": false
-   }
-  },
-  {
-   "start": "2026-12-20T12:10:00-05:00",
-   "end": "2026-12-20T12:38:00-05:00",
-   "minutes": 28,
-   "subject": "Lidera ceremonia de firma del contrato para culminar la construcción de la presa Rafael Quevedo, antes denominada Palo Redondo, obra clave para reactivar, tras una década de paralización, la tercera etapa del proyecto Chavimochic, cuya ejecución permitirá generar 150 000 empleos en el norte del país.",
-   "lugar": "Distrito de Chao, provincia de Virú, región La Libertad",
-   "state": "posando",
-   "place": {
-    "name": "Distrito de Chao",
-    "full": "Distrito de Chao, provincia de Virú, región La Libertad",
-    "city": "La Libertad",
-    "lat": -8.112,
-    "lng": -79.029,
-    "abroad": false
-   }
   }
  ],
- "agenda_minutes_7d": 259,
+ "agenda_minutes_7d": 210,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
