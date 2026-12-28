@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:00:53.618796+00:00",
+ "generated_at": "2026-12-28T02:05:45.099962+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -297,6 +297,28 @@
  "agenda_minutes_7d": 252,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "37df4a902a97",
+   "title": "Keiko Fujimori anuncia que premier Galarreta no asistirá a cena convocada por Donald Trump",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWkF0MTVKSTFUa083TG9helB0MVMxMDFSa05pZE9IMHV4VmY3Rnhsb25Hek5vZzFNODJFVzlxaEgxUDJ6ZE1pV3N1Um5DX2ZzZE9Zalc5djMzd3M4U3A0UUpPaXlxdUFvVHUxeDFxODBLYjNlY2FEaHUtUWI4TTl6SFZwWmI?oc=5",
+   "date": "2026-12-28T01:50:53+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "d7e86f6eaf60",
+   "title": "Keiko Fujimori informa que Luis Galarreta no viajará a la Cena de Líderes del Escudo de las Américas con Donald Trump",
+   "excerpt": "",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-informa-que-luis-galarreta-no-viajara-a-la-cena-de-lideres-del-escudo-de-las-americas-con-donald-trump-fenomeno-el-nino-ultimas-noticia/",
+   "date": "2026-12-28T01:48:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "8a1eed7b0f20",
    "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
@@ -993,28 +1015,6 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/24/gas-de-camisea-congresistas-exigen-concurso-publico-y-rechazan-ampliar-hasta-2044-el-contrato-de-tgp-hnews-1421688",
    "date": "2026-12-24T18:05:02+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c30c398b764c",
-   "title": "Afinidad entre Daniel Noboa y Keiko Fujimori abre ‘nueva era de cooperación’ entre Ecuador y Perú",
-   "excerpt": "",
-   "source": "El Universo",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQek1SQ3RaSThuS2QyWjMyTWVGMW5uMjl4WkQ1NlFMVUJiOVlONkhCLVIxcFAwcDZmOG1pcm9kN2djQVZ1ZXUzUUlxX25iZFJBWmtGYllMenByNXplVldKbWhyR1R4Tmw1MTkzYXdSSDE2aFJ4MkxxVFU1QlBsTUc1Z1RqX0lwbktMN3JGUnI4eUNlaTA4NVp0TkR2MlNoRW40bWFnTlNOWlhNamNac3l6Sy1nYVgwVlZfQ19wNU5wV29WUkpJNVVvVWhQQkw3SFBtNXUwYlZ2eE8waFhvd095bNIB9AFBVV95cUxQemVnUll4S3J3eHJDanNfcVRpN0NBT1oxMlhfazROcDRGUmhxWTdZTEJicTZYQkVSaWR1T19tdVdEXzRhV0RueHQ5WUJYcUJXSlJHVlg3Tk01QUhEWGxjaWs0SFEwSjZLYVhkSTdIYjVycFJBUmhnZXFpem50LUJZZmJjTU9BaWx2LWRySkRmdm1MNTBKcW5wWW1KVktreEx5eHFhVmlFSjhSdUVQVDIxSWd5MExFX3dDQTFhTlo1dl81WGo2eDZhXzg1czB4YXE0ZTBsRVQ3UWdPSFpGOXdxQjdwN2ExWElnbDNxbFo0UkVaVDc2?oc=5",
-   "date": "2026-12-24T17:21:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "114f403934ac",
-   "title": "Keiko Fujimori declina invitación de encuentro convocado por Trump en EE.UU.",
-   "excerpt": "La presidenta, Keiko Fujimori, rechazó la invitación del mandatario estadounidense, Donald Trump, para participar en la cena de líderes del Escudo de las Américas, prevista para el próximo 29 de…",
-   "source": "LaRepublica.co",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc1pTeXVaWkxmN1hpbktHZUFIbTlTLVZiVzdZcHNLUGNzVWZrX3FjWkNDc005aktpR0MtbU1neGxHajN1ZlFReFR6azEtV1FpTFIzR25qWk45QTFtaldTdkF4Z3c5WHY5WGMtNmk3bkV2NkZZMFFNS05EVmZyS0dYMjRMTVlYaTJEcW5VcExvRmRxRzNsaVowQ3AyOVp1MGdCZ3ZWOV85NDBEaG1lN2NNdDRSQU96dlNsLUNULW5KUXpaQdIBwgFBVV95cUxQZkxadjdoV3YzZ0pxVE54UGNUMjVYYUhXWkZaRlVnb1dDemRZYVQ2X2RqQ3FpNm1iSFlYZzhZTGpuV0lhX0xaT2ZHdG1RM0N2emNHVlRsNFlZVUNLek1ySDB3cmZwaWcyWnI2Qm16US16dEtNYVdHM2tXSlUybkFyeUJVUFlZY3J6eU1jeDJTSnVEeHc2MWo0YUcwcUZLSkdCWEtoNlBjUUxaNGF1U3BsZk1wSHIzMGFWQjZwOWVKbktWQQ?oc=5",
-   "date": "2026-12-24T15:35:22+00:00",
    "state": "posando",
    "place": null,
    "next": null
