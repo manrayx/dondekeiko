@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T00:39:11.758780+00:00",
+ "generated_at": "2026-12-28T01:00:53.618796+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Arequipa",
-   "lat": -16.409,
-   "lng": -71.537,
-   "abroad": false,
-   "city": "Arequipa"
+   "name": "Villa María",
+   "city": null,
+   "lat": -12.16879,
+   "lng": -76.95061,
+   "abroad": false
   },
-  "source": "Agencia Andina",
-  "date": "2026-12-28T00:14:19+00:00"
+  "source": "Infobae Perú",
+  "date": "2026-12-28T00:47:44+00:00"
  },
  "next": {
   "place": {
@@ -298,12 +298,29 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "8a1eed7b0f20",
+   "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
+   "excerpt": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir de 19 a…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/",
+   "date": "2026-12-28T00:47:44+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Villa María",
+    "city": null,
+    "lat": -12.16879,
+    "lng": -76.95061,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
    "id": "03b80139b90c",
    "title": "Declaraciones de la presidenta Keiko Fujimori y el Ministro de transporte en la base de la Joya en Arequipa",
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNemNjNlZmSUkyNmozZ2dtUHFKTFB4aDh4dUxZY0dFazNBUXo1d3pYd2hYblFtNmVOTC02cWJaRy1LaEM5bGZHMVRNVzJvVmt5dVQ2ZVdWanY0N3lvWHg2d083eWdBaXJNMjFReXpIQzN5c3Y2VmxWemxoMWRxVlo4TC1KNUJ0WHEtNzdCVU5HWXF3MjhsNTRvWkkxNUpYekRyWmxWQ2dveUttOVFuUllYWnNvZ3FYT0ZGbFBNRWVQOG9SeFJfNERBLXdRcWtLc00?oc=5",
-   "date": "2026-12-28T00:14:19+00:00",
+   "date": "2026-12-28T00:14:49+00:00",
    "state": "posando",
    "place": {
     "name": "Arequipa",
@@ -454,23 +471,6 @@
    "next": null
   },
   {
-   "id": "8a1eed7b0f20",
-   "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
-   "excerpt": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir de 19 a…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/",
-   "date": "2026-12-27T20:37:11+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Villa María",
-    "city": null,
-    "lat": -12.16879,
-    "lng": -76.95061,
-    "abroad": false
-   },
-   "next": null
-  },
-  {
    "id": "291b9c8c79be",
    "title": "Keiko Fujimori atiende emergencia en Arequipa: avión presidencial trasladará a Lima a personas varadas",
    "excerpt": "",
@@ -520,7 +520,7 @@
    "excerpt": "",
    "source": "Willax",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSGx6dVpLc2pKanRyb3BTQzM2NFhmRndDOG8tcmZHcUJtNWpTNnlhdTVZRDdXdGllYnVsaVpJdzQycUZiX2Z1S0xLTHhLbDJ4a3lfcFNIMTNRdnI2WHRJQmRsSWpBX0xXaGNKRThfSXJpelJEb0FoeEJuRkRodjZxdzhjamUtS0dNZ2RiMkNNWEFoZw?oc=5",
-   "date": "2026-12-27T18:55:30+00:00",
+   "date": "2026-12-27T18:56:11+00:00",
    "state": "posando",
    "place": null,
    "next": null
