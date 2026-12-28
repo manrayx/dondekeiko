@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:53:09.905371+00:00",
+ "generated_at": "2026-12-28T22:14:36.026142+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -281,6 +281,17 @@
  "agenda_minutes_7d": 210,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "2ed1a053b62a",
+   "title": "Oposición peruana condena ataque de EE. UU. a Cuba y rechaza postura de Keiko Fujimori: \"América Latina no es el patio trasero de nadie\"",
+   "excerpt": "",
+   "source": "Revista Caretas",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZGp6dWk1Q1pYSmxNUHFScmh4ejREc0F1WnpVeUVXclN6U1duQncta05vWWRlbzhfcS1qalZZRDNfMnFmOWoxaldzR2E2ZXl6RTlJUXJhdTFzX0p4SzctNm5EZHBoLTg0ZXJsYTNza1hXSlM2aURWWG5mZlpvbVVQWFRvNHgtcElpV3B0Y2NPQzdIYm8zVVRjS2YtdzdYSWtLQzZiY0IzRXR0UEVWU2R1bjFFZUM5VnF6bFVzNE1XZHFMLXFWVG9JSFdtdmloMWpiWjl6cmwwaU4yOTQzdU1PTDlvTzJiRXNLU2pRTmZ4M20zdw?oc=5",
+   "date": "2026-12-28T21:43:16+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "8a1eed7b0f20",
    "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
@@ -1016,17 +1027,6 @@
    "url": "https://larepublica.pe/politica/2026/12/24/indira-huilca-cuestiona-la-visita-de-keiko-fujimori-a-backus-debe-dejar-de-comportarse-como-una-impulsadora-de-marcas-hnews-318696",
    "date": "2026-12-27T12:26:47+00:00",
    "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6529143c39e6",
-   "title": "La visita presidencial a Backus, en medio de un arbitraje internacional",
-   "excerpt": "Keiko Fujimori participó en la inauguración de una línea de envasado de latas de Backus. Su relación con la compañía generó cuestionamientos por el arbitraje que mantiene la empresa con…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/26/la-visita-presidencial-a-backus-en-medio-de-un-arbitraje-internacional-hnews-1069799",
-   "date": "2026-12-27T12:26:23+00:00",
-   "state": "posando",
    "place": null,
    "next": null
   }
