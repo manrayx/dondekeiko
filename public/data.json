@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:06:51.330312+00:00",
+ "generated_at": "2026-12-28T07:28:54.715524+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -115,7 +115,7 @@
   "source": "Diario Correo",
   "date": "2026-12-27T20:21:36+00:00",
   "title": "Keiko Fujimori viaja a Arequipa para trasladar a Lima a personas varadas por huaicos",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNFZZS0ctQ1c1dXJZZ2dGandBV2pKTm9vR0x0VnRkaGRnb3B4aTgxcU5pTHUwWS1Ta014VmEzbmxGQmRpS2o1Si1kMnNMejFIUUhDWEVISmFxWnJUcTFDZjhCbGN6d3NubUV6WXh3UF9jbnJiaUNOVlJzQmhiOEFKOTFIZWptU2Zva2NnWWdDZllYY1E5Tms3Ty16R1dBempLV2h1a2ozVFJOWWl4MUVXWXFndTZKa1BUb1RBVm5RR2FqWEVwWWJLOC1Fc09OcEU?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNFZZS0ctQ1c1dXJZZ2dGandBV2pKTm9vR0x0VnRkaGRnb3B4aTgxcU5pTHUwWS1Ta014VmEzbmxGQmRpS2o1Si1kMnNMejFIUUhDWEVISmFxWnJUcTFDZjhCbGN6d3NubUV6WXh3UF9jbnJiaUNOVlJzQmhiOEFKOTFIZWptU2Zva2NnWWdDZllYY1E5Tms3Ty16R1dBempLV2h1a2ozVFJOWWl4MUVXWXFndTZKa1BUb1RBVm5RR2FqWEVwWWJLOC1Fc09OcEXSAeMBQVVfeXFMT1pDMDVYalhaM084S1FWc2tOWGlRZ1gwNk8zWU1UN01pZ3JSVllBRmdJc1V0bXZ2TjVWN1B2bUZuZks1V21RWkhDZkhMQjRyM0dpcGRRd3pLdGtfQlE3aWxHTVNfWWJkMm5UZmdfbkl3VjZfN0dVc3ZKNlJvZlFlSHR6MHY5aHc0ODBXV3hfMzNnS0VRU1RYMm9jZklKQk1PTlVNem52b3RyNjlhMWdaVnhwTmpndVBGNlVsX0tNS1c4RjljOVdURm91b2NLRVBvd0dhOFlkbkpIOXFfOEZOeWtvUlE?oc=5"
  },
  "counts_7d": {
   "transmitiendo": 0,
@@ -471,6 +471,23 @@
    "next": null
   },
   {
+   "id": "7e754fbdab5e",
+   "title": "Keiko Fujimori cerrará tramos colapsados de Panamericana Sur en Arequipa: ¿Cuál es la ruta alterna y cuánto durará el cierre?",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORFVzWUdGYUltNmpUcUFZMnBpaTdMZWdKOVhKTVRMY01jV0xudUZ4SVFlYV96YWdMTW5UUEhxQUVkRjR3cWRMQ25WdEdrT0pSNUM0S3RUYUtoWVl5b042MGVSYXRvNkE5ZUgwaFBvakdzM3JYeThZVXhCYkhLMm9idWpUeXJQOUNsT0M4ZmZlVHcxdzdnT1paSGdPQURhVlNTanFjVUxnQVlXVzFUXzhQOF9PSm94emxZdEd6MmJMc04ya2g1WWV1c2FyUTVYRk5LMDJWUTdkQWJZRjdKQjUtVG9IYw?oc=5",
+   "date": "2026-12-28T01:26:02+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false,
+    "city": "Arequipa"
+   },
+   "next": null
+  },
+  {
    "id": "8a1eed7b0f20",
    "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
    "excerpt": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir de 19 a…",
@@ -552,6 +569,17 @@
     "abroad": false,
     "city": "Arequipa"
    },
+   "next": null
+  },
+  {
+   "id": "879ebdb735e4",
+   "title": "KEIKO Y FERNANDO MELÉNDEZ DESTRABARÁN HOSPITAL IQUITOS",
+   "excerpt": "",
+   "source": "ProyContra",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbU9RbjdGTHM0Q3NJX1pxYk9pdmVIZW4yc0Z0Tl95TzgteUxlTVdMMTZMNnhxRUVfT3JoVlNfbnF4eDF2RTBOT3gzQldPOWtKTXhPbEI2c1dmNEFyVW5fa1YxTjZ5X0d6cUdJSHNuTERjWGJtZC1kclUtUE1ZZ2RBenVCVnNOZ01TZ0VmQU5lZExzblg4OEtR?oc=5",
+   "date": "2026-12-27T22:50:00+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -682,7 +710,7 @@
    "title": "Keiko Fujimori viaja a Arequipa para trasladar a Lima a personas varadas por huaicos",
    "excerpt": "",
    "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNFZZS0ctQ1c1dXJZZ2dGandBV2pKTm9vR0x0VnRkaGRnb3B4aTgxcU5pTHUwWS1Ta014VmEzbmxGQmRpS2o1Si1kMnNMejFIUUhDWEVISmFxWnJUcTFDZjhCbGN6d3NubUV6WXh3UF9jbnJiaUNOVlJzQmhiOEFKOTFIZWptU2Zva2NnWWdDZllYY1E5Tms3Ty16R1dBempLV2h1a2ozVFJOWWl4MUVXWXFndTZKa1BUb1RBVm5RR2FqWEVwWWJLOC1Fc09OcEU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNFZZS0ctQ1c1dXJZZ2dGandBV2pKTm9vR0x0VnRkaGRnb3B4aTgxcU5pTHUwWS1Ta014VmEzbmxGQmRpS2o1Si1kMnNMejFIUUhDWEVISmFxWnJUcTFDZjhCbGN6d3NubUV6WXh3UF9jbnJiaUNOVlJzQmhiOEFKOTFIZWptU2Zva2NnWWdDZllYY1E5Tms3Ty16R1dBempLV2h1a2ozVFJOWWl4MUVXWXFndTZKa1BUb1RBVm5RR2FqWEVwWWJLOC1Fc09OcEXSAeMBQVVfeXFMT1pDMDVYalhaM084S1FWc2tOWGlRZ1gwNk8zWU1UN01pZ3JSVllBRmdJc1V0bXZ2TjVWN1B2bUZuZks1V21RWkhDZkhMQjRyM0dpcGRRd3pLdGtfQlE3aWxHTVNfWWJkMm5UZmdfbkl3VjZfN0dVc3ZKNlJvZlFlSHR6MHY5aHc0ODBXV3hfMzNnS0VRU1RYMm9jZklKQk1PTlVNem52b3RyNjlhMWdaVnhwTmpndVBGNlVsX0tNS1c4RjljOVdURm91b2NLRVBvd0dhOFlkbkpIOXFfOEZOeWtvUlE?oc=5",
    "date": "2026-12-27T20:21:36+00:00",
    "state": "posando",
    "place": null,
@@ -1001,31 +1029,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "55d9d9696500",
-   "title": "Luis Galarreta viaja a EE.UU. para participar en evento del Escudo de las Américas en representación de Keiko Fujimori",
-   "excerpt": "El Presidente del Consejo de Ministros y Primer Vicepresidente de la República, Luis Galarreta, viajará a la ciudad de Palm Beach, Estados Unidos, del 29 al 30 de diciembre para…",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZU9pb3N0Z1FndXFoM2Z0VU5oeGQ0ZXV1cXBrWC14NU9NS0lMSjk1dzlzSl9Bb0ZhRWNab04zS1VweGhrSlNBdVprbzQzM2ZxejR2SHk5SzBoRjVHVjQ2bnU2SE9JQWl3TG12SGFrRFlrNHdiNDBua2l2aVJ0R0R1LTI4NFc3OXIxYUN3ZTZLQWNmVkpUQ0FBMUloaUl2d1BqazFvM1QzYnFOYThNZGZHQ0NNcXJVVG1HaFVNYkRpTmtfWGtPMEgzQllPTURoR2pCU3FyblFpSlZXdm1qUkV5UDl0QlBubTkwTDRWRXUyVHJfLXhGTl8zdEJmdk5uLU5Zek1qcHZBYjRqT2lxMi04M2R0dUphU2Y0Mlppd1huUFdGbXPSAbcCQVVfeXFMTXlFOHdIMnhnRUF6bDFNMUYzZlZHNXphS3NhMjdaWHRWTDdFdWY2NTNLUXBDZDFKajFqeVNtUEtfWHlHZW1HSzItdUU2Y0tFN0FBLVM0QjExdmpZY0dHNE93UWkxQU1TaVk0UEoyODFLZG5ucUdxOS1RazIxOU9UZjlmUXFsNDlUWnY2UnNYNV8tc0NDYXFwNlpCbFl0LS1FaFdwQmJMd3dTeUdCdHFFTEtIUHg0RXVSWHI1UFh3RkRHdTMtOE1IYWhDdzUtNEtCVUpHNHQ2a3pVS3hmX3pWbWI3OVM1dGpCbERRUXF4azhnczh6REV4RzZZR0pUY0VQSGtoRmxSUmJlSzE2SzZNczU0bWh6d3pxNmNwMWZIc29yVWdDZDZldWtEV0FhSU5NWkVTSUFYQlU?oc=5",
-   "date": "2026-12-25T13:58:50+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2a62c896303e",
-   "title": "Luis Galarreta viaja a Estados Unidos en representación de Keiko Fujimori tras su declinación a participar en evento por el fenómeno El Niño",
-   "excerpt": "",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZU9pb3N0Z1FndXFoM2Z0VU5oeGQ0ZXV1cXBrWC14NU9NS0lMSjk1dzlzSl9Bb0ZhRWNab04zS1VweGhrSlNBdVprbzQzM2ZxejR2SHk5SzBoRjVHVjQ2bnU2SE9JQWl3TG12SGFrRFlrNHdiNDBua2l2aVJ0R0R1LTI4NFc3OXIxYUN3ZTZLQWNmVkpUQ0FBMUloaUl2d1BqazFvM1QzYnFOYThNZGZHQ0NNcXJVVG1HaFVNYkRpTmtfWGtPMEgzQllPTURoR2pCU3FyblFpSlZXdm1qUkV5UDl0QlBubTkwTDRWRXUyVHJfLXhGTl8zdEJmdk5uLU5Zek1qcHZBYjRqT2lxMi04M2R0dUphU2Y0Mlppd1huUFdGbXPSAbcCQVVfeXFMTXlFOHdIMnhnRUF6bDFNMUYzZlZHNXphS3NhMjdaWHRWTDdFdWY2NTNLUXBDZDFKajFqeVNtUEtfWHlHZW1HSzItdUU2Y0tFN0FBLVM0QjExdmpZY0dHNE93UWkxQU1TaVk0UEoyODFLZG5ucUdxOS1RazIxOU9UZjlmUXFsNDlUWnY2UnNYNV8tc0NDYXFwNlpCbFl0LS1FaFdwQmJMd3dTeUdCdHFFTEtIUHg0RXVSWHI1UFh3RkRHdTMtOE1IYWhDdzUtNEtCVUpHNHQ2a3pVS3hmX3pWbWI3OVM1dGpCbERRUXF4azhnczh6REV4RzZZR0pUY0VQSGtoRmxSUmJlSzE2SzZNczU0bWh6d3pxNmNwMWZIc29yVWdDZDZldWtEV0FhSU5NWkVTSUFYQlU?oc=5",
-   "date": "2026-12-25T13:54:39+00:00",
-   "state": "posando",
-   "place": null,
-   "next": {
-    "name": "Estados Unidos",
-    "abroad": true
-   }
   }
  ],
  "geocache": {
