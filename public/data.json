@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:27:08.903004+00:00",
+ "generated_at": "2026-12-28T02:48:46.782936+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -314,12 +314,12 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
-   "id": "3665bfc247a4",
-   "title": "Keiko Fujimori sobre huaico en San Gabán: \"Todavía faltan encontrar seis o siete cuerpos\"",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3MwQkZRblBrVV80VjlGeXFfZ2g0N041N243eU1zMTU3QWdobmFDUEVtdlN4VV9nWFZSa2Q2WXV2MlRwTVZ4MFo2VzhPcmlNS2dmbGlNazVBU2RrOU90anY4aEtKR1c1QWNOdG1CRDltR0dnVzRlS1FHZzJISTV5TmE5cHpEaVV0aGFTY2EwaENEeWxZLW1aM0QyVFFnLXVhTTRqbWU5R2hMTkgwNmlFMHlJYnFQTUhtamtjbWUzX1U5QXZRajZVNTlaOE1JSTQzZEV6c0paYmJIR1NSdmJodVAwNjFNdw?oc=5",
-   "date": "2026-12-28T02:25:35+00:00",
+   "id": "8de11632c0ac",
+   "title": "Keiko Fujimori pide ahorrar electricidad y anuncia flexibilización de normas ante riesgo en el suministro energético",
+   "excerpt": "La presidenta anunció que el Gobierno flexibilizará normas para que las distribuidoras adquieran materiales y herramientas adicionales. También convocará al sector privado para sumarse al ahorro energético",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/28/keiko-fujimori-pide-ahorrar-electricidad-y-anuncia-flexibilizacion-de-normas-ante-riesgo-en-el-suministro-energetico/",
+   "date": "2026-12-28T02:43:39+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -330,7 +330,18 @@
    "excerpt": "El canciller Carlos Espá asumirá la representación peruana en el encuentro internacional, mientras el jefe del Gabinete permanecerá en el país para atender la emergencia por los deslizamientos",
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/28/keiko-fujimori-anuncia-que-luis-galarreta-tampoco-viajara-a-la-cita-de-donald-trump-por-escudo-de-las-americas/",
-   "date": "2026-12-28T02:20:00+00:00",
+   "date": "2026-12-28T02:29:44+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "3665bfc247a4",
+   "title": "Keiko Fujimori sobre huaico en San Gabán: \"Todavía faltan encontrar seis o siete cuerpos\"",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3MwQkZRblBrVV80VjlGeXFfZ2g0N041N243eU1zMTU3QWdobmFDUEVtdlN4VV9nWFZSa2Q2WXV2MlRwTVZ4MFo2VzhPcmlNS2dmbGlNazVBU2RrOU90anY4aEtKR1c1QWNOdG1CRDltR0dnVzRlS1FHZzJISTV5TmE5cHpEaVV0aGFTY2EwaENEeWxZLW1aM0QyVFFnLXVhTTRqbWU5R2hMTkgwNmlFMHlJYnFQTUhtamtjbWUzX1U5QXZRajZVNTlaOE1JSTQzZEV6c0paYmJIR1NSdmJodVAwNjFNdw?oc=5",
+   "date": "2026-12-28T02:25:35+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1020,17 +1031,6 @@
    "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU05EVkJ0d1lLc1BMd1liRlEzb0czZVhDMW53RkxNSS1GSkxRaEVKU2haSE12dkdVTE9peVRObFpyOFdCbEptODR1aDJpRTJvLUlKVnRxQzB4WlNXUndHQWZ1SklMZ210OWlzUlg1a3FYLXBPMmRNUzV2aUJrcW9iaXRXbTBIdWRWX1FmQUpiZlp1YlFnQ3pGZTZFVkE5WjVrRzhBUmpyaw?oc=5",
    "date": "2026-12-24T23:50:01+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "964c7fcd71a1",
-   "title": "Keiko Fujimori envía mensaje por Navidad y expresa su solidaridad con las familias afectadas por las lluvias",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzd3X2h2dFp1Q0RKeWZXQjhWVGtxMWZVVjA1bmM4bUQwNjdaR1JhVGoyTUZWbXFEZThSdVVxa2lzMnFKUlF3M1poU09Ba1lCQnFvdzgyLVh2MENLZkNwV2d6d1FsMlBoQnJEakxTOFVmNTVDR0NGbS1wVFI4SlVOM2c1OGRibWc?oc=5",
-   "date": "2026-12-24T23:48:10+00:00",
    "state": "posando",
    "place": null,
    "next": null
