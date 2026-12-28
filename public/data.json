@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:23:20.754434+00:00",
+ "generated_at": "2026-12-28T06:44:45.289137+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Lima",
-   "lat": -12.046,
-   "lng": -77.043,
+   "name": "Arequipa",
+   "lat": -16.409,
+   "lng": -71.537,
    "abroad": false,
-   "city": "Lima"
+   "city": "Arequipa"
   },
-  "source": "Agencia Andina",
-  "date": "2026-12-28T06:14:35+00:00"
+  "source": "Diario Expreso",
+  "date": "2026-12-28T06:22:41+00:00"
  },
  "next": {
   "place": {
@@ -282,6 +282,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "a3144f28359e",
+   "title": "Gobierno atiende emergencias de El Niño: presidenta Keiko Fujimori dijo que 600 personas fueron evacuadas en Arequipa",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ29kdTRiV1JmLXQ0UGlWUG9uVXh0RFlOOWhOMHZEWGtjcFl6b3ZnVGxHZzJua2RydmotZVk1bVNMdmNKSUU3cVdhZmp1b05TazFYa2RkbXU3Nmk4TXFLem1oUFc4Njc2TEhZRWtmY01oV0FGMzJ5d2NGd0pZQkdOV1E5bkJoZ0ktZEt4eFh4WVRLWjJTQ0pNU1BpSnJNUE0wbWQxcWczajlXTkg3TVU1bWxlSU95dWVsalNITFhQS2Jzd0xJM3lZb1dGeHdRNmh1ak1qU2U5S2dZUW9jbFlVRWhZVkdfbjNHNzdQTk9CS1dxUXo2TkR2OFpKRnZqRE13?oc=5",
+   "date": "2026-12-28T06:22:41+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false,
+    "city": "Arequipa"
+   },
+   "next": null
+  },
+  {
    "id": "ee05fd642164",
    "title": "Presidenta Keiko Fujimori arribó a Lima con 85 evacuados de Arequipa",
    "excerpt": "",
@@ -369,9 +386,9 @@
    "id": "6e201ce25c86",
    "title": "Keiko Fujimori: Luis Galarreta ya no viajará a la cena de líderes del Escudo de las Américas con Donald Trump",
    "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQbk9FQ3ktNEpsSEwwRjMxWDFDZ2p1UC1lMzRKdU4tZ0VabmVxcWQyMG1ncHQ0aWNvLTBfanMyR1NBOWxIQkNVbGJRRlNtQmtCRDU5bFRLRlBQMUZheHlITzJzcnVRYmlVZndNUWRQR2hjMmt1ZTZiUFVpemRUV1phcVh3TWdwMXcxSGJ3eUtxeVhsY094eFAtZzJJS1djVV9QZ0lpQXo5Y1MxY2dvTkktSGRFZnp5V05rUkp3a2JiMEJ1T2RHbmZ4czU3NzFCbWVHb3o4aUJacHpBRnh1a1hyd0pwenEzRUhFMFNTWHM0YVRfTkpPS2twdFhWeGNYcVF1TFJINUd0bVhDTTJKaDFob1pSWHU?oc=5",
-   "date": "2026-12-28T03:00:05+00:00",
+   "source": "geniostv.pe",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVURKdGxEclR5MzRSbHU4N2ZOZkFQVDFIWG5jQV9sWVctbU9hdTlueHl4eEVOVHBrX3dmbWxSSjNBNXp3REhlS3E5RHl0MTBUX2MzUGZ2QjFVa1JYNHJxRGdKNTRJclZ0dWFBbGo4MzJnYXBUWG5VbzZhd2pxZDBuSjNkR01nbGdJazFaemhrMUUxZlJsaXQzVzQxcHZReVVySzRVYm5uYnBsVFhQeG1BR0JZXzZCYlhtSUJfVDF6OHhsNjRGZEd1Vk8wLTZMc3BmRVZqWDVNdw?oc=5",
+   "date": "2026-12-28T03:07:03+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -402,9 +419,9 @@
    "id": "3665bfc247a4",
    "title": "Keiko Fujimori sobre huaico en San Gabán: \"Todavía faltan encontrar seis o siete cuerpos\"",
    "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3MwQkZRblBrVV80VjlGeXFfZ2g0N041N243eU1zMTU3QWdobmFDUEVtdlN4VV9nWFZSa2Q2WXV2MlRwTVZ4MFo2VzhPcmlNS2dmbGlNazVBU2RrOU90anY4aEtKR1c1QWNOdG1CRDltR0dnVzRlS1FHZzJISTV5TmE5cHpEaVV0aGFTY2EwaENEeWxZLW1aM0QyVFFnLXVhTTRqbWU5R2hMTkgwNmlFMHlJYnFQTUhtamtjbWUzX1U5QXZRajZVNTlaOE1JSTQzZEV6c0paYmJIR1NSdmJodVAwNjFNdw?oc=5",
-   "date": "2026-12-28T02:25:35+00:00",
+   "source": "geniostv.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdGxuMlN2SUdLY0h2UWR5TUprdDVLZG5nU3gxLV9wWjlfem5CdmR1MmU2b1BhRzJ3MHU3VWx6U3JPYkdSSm5uME5UMGN0eFlibDM0WlE0SVRoMlJHTWhhbWRzVVF3cElJem9kWjl2X183MjFOVkJnbk9vWjMyLXpzOUR1bW8xeS15RHNRQi1BdkJybEJXam4ycDc0ZWdad3lNeTVETUF2RG12andET1otVDlBN1hiVXFxQTBZWG9jOExPTTQ?oc=5",
+   "date": "2026-12-28T02:32:03+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -471,6 +488,17 @@
    "next": null
   },
   {
+   "id": "8c58edc8975d",
+   "title": "Panamericana Sur: Keiko Fujimori anunció el cierre del tramo Ático-Ocoña por 15 días para reparar daños en la vía",
+   "excerpt": "",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRWQ2b25NSFBZYThfeF9laEt5RWhsZGhxN3FOSDlDWkVnOW0zc2hwVjU2Yl85NFQ0SE5uSFRCV0NBV2QyTHdKSWFNODh0aXdORWwycDU4RGFLSUpDZVBwQW03eUFfa1FyelpnY0RWSG81OGJMUnRXOUxjY3F4UFZXd09wUEhjQVl2ZVlQRy1DX05rRS0xNlF6Q1VUOERaQlNQWE8zVzlrbkFYMHBkWmoyLVVkeWJiVnlIeXBFTmpJaFBOcHFkSnBRZVlWS1Q5LU0zS2pFWU1vQUU5ZjVVcFlpdThJNA?oc=5",
+   "date": "2026-12-28T00:26:56+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "03b80139b90c",
    "title": "Declaraciones de la presidenta Keiko Fujimori y el Ministro de transporte en la base de la Joya en Arequipa",
    "excerpt": "",
@@ -485,17 +513,6 @@
     "abroad": false,
     "city": "Arequipa"
    },
-   "next": null
-  },
-  {
-   "id": "8c58edc8975d",
-   "title": "Panamericana Sur: Keiko Fujimori anunció el cierre del tramo Ático-Ocoña por 15 días para reparar daños en la vía",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNkdfYVl3RzAteVBWSXg4R2kyYTd6NFByQ2ljTFFEU3pWVEItd0FHMm5wTkZtV25VYXM1UjVuamJtTXk3bXFHVTZZSXQ4RkI3NDBSR0RkWDZTbUlNaDAzTHdVR1F6MzFEQmNKUHZlTGh0RGRCX3I2WTc4TmNVTWpzakZXZ19YQjU1Z3lEMEpHdGlNTmhMTkRBVE9Zem1hYy1GREpVOU9WZ2dKd3I4ZFhRY09xVm9hS2p2cVotTW9LdGx1ZzlNTkprOE5mZVVrSzNTMlFraTBCa2ZPaVRlNUdCMlJybE4zWDA3d0lPanVn?oc=5",
-   "date": "2026-12-28T00:06:44+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
@@ -699,6 +716,17 @@
    "next": null
   },
   {
+   "id": "5cdc5cf9ab2d",
+   "title": "Loreto: Keiko Fujimori pidió a los padres llevar a sus hijos a vacunarse contra el dengue ante el aumento de casos",
+   "excerpt": "",
+   "source": "https://geniostv.pe/",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTThLdzhQUWpPeVNEeTU2TU00RDhyWkxaNndidTdnNjBMdFlHSDFQaXJ1alIwVEZ4eHF1MnR5N3lIU1hQaGthNlJUSURIb29wNUdiVnI5Mi1CaWpucjhSemdtaTl2LWJsbC1WQXRTZnJ5ZzZPSTZuS1RZMF9kLUpid2RjdHI1WXRhVXRrLUd2aTUtTWI2bS1GNzNPQVI1Z1FiZ0txOUxHZ0ZJWFd5RjBGbmZCS1ZTNlhuVkx5RTAxWEtZcFFBamNfcE56NGJYaGlQQWZQa05zVTZfWnBqT2I0ZjdkZmp3Zw?oc=5",
+   "date": "2026-12-27T18:51:53+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "df9f16364e27",
    "title": "Presidenta Keiko Fujimori anuncia la evacuación de personas afectadas por activaciones de quebradas en Arequipa",
    "excerpt": "",
@@ -713,17 +741,6 @@
     "abroad": false,
     "city": "Arequipa"
    },
-   "next": null
-  },
-  {
-   "id": "5cdc5cf9ab2d",
-   "title": "Loreto: Keiko Fujimori pidió a los padres llevar a sus hijos a vacunarse contra el dengue ante el aumento de casos",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMW1EWnMxcWw2VlRfRkNQS0pDLTFNTlpUbHhfM2tDSlcwMDlVYWVQcDVfZHVnRHpXYlV6LXhDczNVdUxwZGhfN2JQS2h0N1FVd2tmX2xJNDloNm1BekpDZi1rdEp2a013Um5wM2VoSDc1NjA3dnVqQTJvRy1WSlBIVmhVUkJyVDhURXU3Ulk1RDBYWXcwMHJLOG8tVGZndDFsQnhJbVZuN1ZGQTgxX21DbHE4ZHJuS3E4ZERLakRuNUM3ZkoxTk8wNDY0UFpyaTdC?oc=5",
-   "date": "2026-12-27T18:24:18+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   },
   {
@@ -1009,17 +1026,6 @@
     "name": "Estados Unidos",
     "abroad": true
    }
-  },
-  {
-   "id": "6b49d49d0f96",
-   "title": "🔴🔵 Presidenta Keiko Fujimori envía Mensaje a la Nación por Navidad",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUl83a3dHZE5Ubm1zZm5Rakc3ZERYVkUwcjl5TUgtRWN1d2hmeUczZ1pqSnFXVU42RFZnOFk0RDJlNEFIb1l1ZGh4U2NlbkZLQVFlODhmR2xrXzRsRTF5Q1VKbVRSRnVFaW5HSXN0c1JwM0xKUUdRS2VqVXJlQmdBd2w1V1ItMjQ3aFF2b25yYmZnMUxrWTR4OHlGVzdHWVZjZnRvZA?oc=5",
-   "date": "2026-12-25T07:29:43+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
