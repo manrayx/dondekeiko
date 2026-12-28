@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:05:45.099962+00:00",
+ "generated_at": "2026-12-28T02:27:08.903004+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -132,6 +132,22 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-27T16:43:00-05:00",
+   "end": "2026-12-27T16:50:00-05:00",
+   "minutes": 7,
+   "subject": "Lidera la activación de un puente aéreo en La Joya, que permitió trasladar a Lima, en el avión presidencial, a más de 80 personas que quedaron varadas a consecuencia de los deslizamientos registrados en el tramo Atico–Ocoña de la carretera Panamericana Sur.",
+   "lugar": "Base Aérea Coronel FAP Víctor Maldonado Begazo, distrito de La Joya, región Arequipa",
+   "state": "posando",
+   "place": {
+    "name": "Base Aérea Coronel FAP Víctor Maldonado Begazo",
+    "full": "Base Aérea Coronel FAP Víctor Maldonado Begazo, distrito de La Joya, región Arequipa",
+    "city": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false
+   }
+  },
   {
    "start": "2026-12-27T10:00:00-05:00",
    "end": "2026-12-27T10:40:00-05:00",
@@ -294,9 +310,42 @@
    }
   }
  ],
- "agenda_minutes_7d": 252,
+ "agenda_minutes_7d": 259,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "3665bfc247a4",
+   "title": "Keiko Fujimori sobre huaico en San Gabán: \"Todavía faltan encontrar seis o siete cuerpos\"",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3MwQkZRblBrVV80VjlGeXFfZ2g0N041N243eU1zMTU3QWdobmFDUEVtdlN4VV9nWFZSa2Q2WXV2MlRwTVZ4MFo2VzhPcmlNS2dmbGlNazVBU2RrOU90anY4aEtKR1c1QWNOdG1CRDltR0dnVzRlS1FHZzJISTV5TmE5cHpEaVV0aGFTY2EwaENEeWxZLW1aM0QyVFFnLXVhTTRqbWU5R2hMTkgwNmlFMHlJYnFQTUhtamtjbWUzX1U5QXZRajZVNTlaOE1JSTQzZEV6c0paYmJIR1NSdmJodVAwNjFNdw?oc=5",
+   "date": "2026-12-28T02:25:35+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "4bb65aedaf0e",
+   "title": "Keiko Fujimori anuncia que Luis Galarreta tampoco viajará a la cita de Donald Trump por Escudo de las Américas",
+   "excerpt": "El canciller Carlos Espá asumirá la representación peruana en el encuentro internacional, mientras el jefe del Gabinete permanecerá en el país para atender la emergencia por los deslizamientos",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/28/keiko-fujimori-anuncia-que-luis-galarreta-tampoco-viajara-a-la-cita-de-donald-trump-por-escudo-de-las-americas/",
+   "date": "2026-12-28T02:20:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "5fb794949e6b",
+   "title": "Keiko Fujimori evade responsabilidad al responder por fallecidos a consecuencia del dengue",
+   "excerpt": "",
+   "source": "Agenda País",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJmSnpHTFRCTGM1NlB4aHR3U3Y5ZGkyT2pmY1lpZ1NybU5mMHFleHp5SUR1OW14ZjNWcVd1VmFWSGJDaDZpbFpQMlQ1Q1dUWTFEaHZMTjBPSDZnNk1pSWtqdlVrSmcyOW1Ra1Q3LWstU3hhSngtb1NEaEk5dUdCdUpKSFdIS3RneXQ2d2tsTDFyVTN0YVUyX0JkSlA1U1VjX1J4RnJQbnVZZF92QnN3NGR3SC13WHFDU3ZBWVV3?oc=5",
+   "date": "2026-12-28T02:17:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "37df4a902a97",
    "title": "Keiko Fujimori anuncia que premier Galarreta no asistirá a cena convocada por Donald Trump",
@@ -545,6 +594,23 @@
    "date": "2026-12-27T18:56:11+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "df9f16364e27",
+   "title": "Presidenta Keiko Fujimori anuncia la evacuación de personas afectadas por activaciones de quebradas en Arequipa",
+   "excerpt": "",
+   "source": "Exitosa Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblNFWlVkbk5BRlhraV9TZFJhcEZ3d2h6aDJ2NXZwaVpJZEl6WEE1bnY2M0dxYUVEckpSam41b1pRZktMMkZoRDA5d1Z0TnpZNUgtVmtrN2h3UU5ZZmp4QTNvRzZhZU9pS3NHZzBRMkljT2padUJ0UUlRRnJCbWtFN3RhdXJLOUtJdVBONy05RGtqYngtYTJ2enJ5UUpPSjFFcUhuckx0NnhzRUkzNlRvWDhaeVpkVmY2eXl5S1NkeGU0VEhOXzBRV3ktNnlIS1VrRk5rb2RmbjZMb0diS29yNw?oc=5",
+   "date": "2026-12-27T18:41:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false,
+    "city": "Arequipa"
+   },
    "next": null
   },
   {
@@ -968,56 +1034,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "f7c24bfbffc9",
-   "title": "Keiko Fujimori envía mensaje a la población por Navidad",
-   "excerpt": "",
-   "source": "América TV",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1RSTWt6UGpKa3RGTE1JYnZKaG9lSHpROTE0ZGloZ3VpWERwOTRWQmFta1RsVnNTV1pZcDZucDhCdnhka21SMHZwWU5CUUx5TUYxM3lzOUM2VWNaSEhSaDBEcFcyUVgzVEZENndwWkNsSzVDUC1pTXlhZW1oSG9aRkFaUW5aV01GQ3Ryc1psLWJXSEgyT2JPbmRhY2U0VXB3bmfSAacBQVVfeXFMTUowTUJzUlh0c2VpUHlwRGJ6ZW5iWExjWXlNTGdkdkdWLVZ6NndkU2JmSTRYdzd2T1pCazk0TEpzTjg0ZGdYRzJoOC1tTlRCbVhEd1libTg2QVJYVjlXQnVUS1JTNi1zdnAxME13aGlIYmZOaFRwbUJraVg3YVpBV2dGbWhtazVtUmVuRkpLR0g4R2Ffb09VcVhsYlB1QmstejdrRTBSSVk?oc=5",
-   "date": "2026-12-24T23:46:55+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "655f9eabdb35",
-   "title": "Presidenta Keiko Fujimori envía mensaje por Navidad y recuerda a familias afectadas en Piura, Huancavelica y Puno",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSlFIUjhkdW5PWHc0NUl1X29UV0J2QWxmcFAwNEZWTEZrOVRuSmxLd3hkeEh5SnNuVXhUWUhBaTFqLTluQmprcUN5dXpoZXRpRUdnTlV4VFZFTUY5eTBlU013Y1NuZVJXRUs2cENMV04tTG1PS3IzMnlWQnFrWTVYemtPNm40aXRSTW8zaWRSc0R5SUpLRkRTV3VpT0d2amxlLUV1b3M1eFlyZTE2YnNCUEdSLVlTcHdEVEZKVy1HQXBTWEdRWHN6emRFNlVjcmVWVTJIVDhiVUQ5ZlJwT0txak5SZw?oc=5",
-   "date": "2026-12-24T23:36:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Piura",
-    "lat": -5.194,
-    "lng": -80.632,
-    "abroad": false,
-    "city": "Piura"
-   },
-   "next": null
-  },
-  {
-   "id": "bb6548ddb5b1",
-   "title": "Cómo el \"mega Niño\" en el Perú se convirtió en la primera prueba de fuego del Gobierno de Keiko Fujimori",
-   "excerpt": "",
-   "source": "CNN en Español",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMklqcUQyLVg0WFpDWTN0MmhzeV9MMU5zckxfSG1JZEJCMDdTRWpXUUFIa2dMSTNsQXB2ZjAtMFFDUjFkTW95dmxEZ3dlV3AxRVNkWnpnQW1zbFBCN3JrMFBZaTVCdFRWYzZiUktSdDlNblFpYkRHX29fUjNrSG5xaktjdkRBV0JDZ2JuNzhnR1F0UjF5SGpId1E1TGRfUW5TNVUzM0JTRFNmdFJmamhV?oc=5",
-   "date": "2026-12-24T21:19:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "135569462b78",
-   "title": "Gas de Camisea: Congresistas exigen concurso público y rechazan ampliar hasta 2044 el contrato de TGP",
-   "excerpt": "Los parlamentarios pidieron a Keiko Fujimori rechazar la ampliación directa de TGP, evaluar escenarios con energía solar y transparentar las sanciones tras la deflagración en Camisea.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/24/gas-de-camisea-congresistas-exigen-concurso-publico-y-rechazan-ampliar-hasta-2044-el-contrato-de-tgp-hnews-1421688",
-   "date": "2026-12-24T18:05:02+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
   }
  ],
  "geocache": {
@@ -1262,6 +1278,8 @@
    -12.16879,
    -76.95061
   ],
-  "distrito de san juan bautista, region loreto, peru": null
+  "distrito de san juan bautista, region loreto, peru": null,
+  "base aerea coronel fap victor maldonado begazo, distrito de la joya, region arequipa, peru": null,
+  "base aerea coronel fap victor maldonado begazo, region arequipa, peru": null
  }
 }
