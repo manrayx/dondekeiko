@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T03:52:32.864849+00:00",
+ "generated_at": "2026-12-28T04:14:04.253503+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Arequipa"
   },
   "source": "Agencia Andina",
-  "date": "2026-12-28T03:30:21+00:00"
+  "date": "2026-12-28T04:07:30+00:00"
  },
  "next": {
   "place": {
@@ -314,23 +314,12 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
-   "id": "93b9988ce872",
-   "title": "Keiko Fujimori se pronuncia sobre huaico en San Gabán: “Todavía faltan encontrar seis o siete cuerpos”",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOenZ3c3Q5dXFRRktPZGJtQl9kTzREYklVQVVrQjNicVJGcGxiNm4yV3NhdldFTXJhNXNoa3RkQmVGTnlNamFzZGpXNVh3MzFXMENSZlp0X2JHaDE4LWpMWlRGbUthdjRfRHMtRzdOLVIzTlduejFodGt2X29QbHNnTTBPSl9ZNmQ2M2w4QnpmNjdGSTN4T19mOG9QVWhwT2tVQlkxNm45OHBjcXViLVQ4Sl9aVzRGbXhIUHVIYU9OYjhRNks3Nmk5NGdra195UHFVUG9RdVJNcGfSAewBQVVfeXFMUHJMWEgwQnptTUs5U2N0Yy04UVNubTU0N0JFb3pzczBVYUxTV0pSRzVxX1ZFdURadS04cXdMR2g3TmcwdTNoMmhBQXoyTUJZeXhwSzkyUFVlcnNneHJrVmk1NlJxZGI2UG9CeXpMMzRqd2g2VWRwSWtnYVhSZVdSbGVZQmtmeTlDTllUTGJWYVdWdVE5WFY4QkxCUVZ3a2g0SWRQdjJvLU9NbERmZmJjVWpjQ0lRMElqUnc5YmNDRmtndU5hcktiVmVxNFhsX2lZaVFSR3lmZ0JsSUpkbjc3R1FMbThXd1VNMnZzYUc?oc=5",
-   "date": "2026-12-28T03:40:07+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "6f79847a9c6d",
    "title": "Presidenta Keiko Fujimori lidera puente aéreo para evacuar a 85 personas varadas en Arequipa",
    "excerpt": "",
    "source": "Agencia Andina",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV2NmQ0dSZEFqbXBmQUN5bkpabVU4dEpoTTBYWFdZdU1OT1R5SWNMZ19yYVN1cUZabVhIODdBV2I1dnVBaHllTXRqdzlNR292dU5uclE2MUIyZGRIRGdwcXBKSTFkazA5ZlBhdmNubDZhMjlKUl84NVhRWGxxeVFrX292YjJNWHBHaTFBQUdUSVczWGl6VzBpQ0lyMEo2R0Jza3NiTFF5ZkcyWG1GR2pRc25xZERLdmlMSzg5QU5mcVdEamlRQVh3bVUtcVhqelU?oc=5",
-   "date": "2026-12-28T03:30:21+00:00",
+   "date": "2026-12-28T04:07:30+00:00",
    "state": "posando",
    "place": {
     "name": "Arequipa",
@@ -339,6 +328,17 @@
     "abroad": false,
     "city": "Arequipa"
    },
+   "next": null
+  },
+  {
+   "id": "93b9988ce872",
+   "title": "Keiko Fujimori se pronuncia sobre huaico en San Gabán: “Todavía faltan encontrar seis o siete cuerpos”",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOenZ3c3Q5dXFRRktPZGJtQl9kTzREYklVQVVrQjNicVJGcGxiNm4yV3NhdldFTXJhNXNoa3RkQmVGTnlNamFzZGpXNVh3MzFXMENSZlp0X2JHaDE4LWpMWlRGbUthdjRfRHMtRzdOLVIzTlduejFodGt2X29QbHNnTTBPSl9ZNmQ2M2w4QnpmNjdGSTN4T19mOG9QVWhwT2tVQlkxNm45OHBjcXViLVQ4Sl9aVzRGbXhIUHVIYU9OYjhRNks3Nmk5NGdra195UHFVUG9RdVJNcGfSAewBQVVfeXFMUHJMWEgwQnptTUs5U2N0Yy04UVNubTU0N0JFb3pzczBVYUxTV0pSRzVxX1ZFdURadS04cXdMR2g3TmcwdTNoMmhBQXoyTUJZeXhwSzkyUFVlcnNneHJrVmk1NlJxZGI2UG9CeXpMMzRqd2g2VWRwSWtnYVhSZVdSbGVZQmtmeTlDTllUTGJWYVdWdVE5WFY4QkxCUVZ3a2g0SWRQdjJvLU9NbERmZmJjVWpjQ0lRMElqUnc5YmNDRmtndU5hcktiVmVxNFhsX2lZaVFSR3lmZ0JsSUpkbjc3R1FMbThXd1VNMnZzYUc?oc=5",
+   "date": "2026-12-28T03:40:07+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -396,7 +396,7 @@
    "title": "Keiko Fujimori sobre huaico en San Gabán: \"Todavía faltan encontrar seis o siete cuerpos\"",
    "excerpt": "",
    "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcGZMNmhWQkJDbGxGZUNhVVdiUHlBcVcxZ3V2dkpyUXF3MTdVVFd2VGxSMlVLNXlHNU9nRVF0WUJ5V2ZzRzBTVlNLUUJlNWZyNGNIc2R5OFB5eVZ6X1gyNV9qbXcwX3ljeGRYclVCcTZnVWgzdjVnZnpQdkVhYW5rakdtWTJBYVVTNTU5UTNfMDFHQjMyNTNPU090S1ZLZGFNX3lhSXp1TVBnY2xSaDVTdUdRbWgtX05yc1FJTVNVcHR1Ykl4a2k0LUFNMm5wTW9QblFSX3l5b1dxMGxZOV9LWVo3TFhlSjQ5ZDZPMktuUDg3VTZmdEI2WTNIbw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3MwQkZRblBrVV80VjlGeXFfZ2g0N041N243eU1zMTU3QWdobmFDUEVtdlN4VV9nWFZSa2Q2WXV2MlRwTVZ4MFo2VzhPcmlNS2dmbGlNazVBU2RrOU90anY4aEtKR1c1QWNOdG1CRDltR0dnVzRlS1FHZzJISTV5TmE5cHpEaVV0aGFTY2EwaENEeWxZLW1aM0QyVFFnLXVhTTRqbWU5R2hMTkgwNmlFMHlJYnFQTUhtamtjbWUzX1U5QXZRajZVNTlaOE1JSTQzZEV6c0paYmJIR1NSdmJodVAwNjFNdw?oc=5",
    "date": "2026-12-28T02:25:35+00:00",
    "state": "posando",
    "place": null,
