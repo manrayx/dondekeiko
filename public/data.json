@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:59:34.407926+00:00",
+ "generated_at": "2026-12-28T20:04:56.596306+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "abroad": false
   },
   "source": "Infobae Perú",
-  "date": "2026-12-28T14:34:03+00:00"
+  "date": "2026-12-28T19:56:53+00:00"
  },
  "next": {
   "place": {
@@ -282,6 +282,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "8a1eed7b0f20",
+   "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
+   "excerpt": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir ministerios y recortar…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/",
+   "date": "2026-12-28T19:56:53+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Villa María",
+    "city": null,
+    "lat": -12.16879,
+    "lng": -76.95061,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
    "id": "46a6a9ae3bf9",
    "title": "No es realista anuncio de Keiko Fujimori de habilitar en 15 días Panamericana Sur, dañada en 8 puntos críticos por huaicos",
    "excerpt": "",
@@ -301,23 +318,6 @@
    "date": "2026-12-28T17:56:25+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "8a1eed7b0f20",
-   "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
-   "excerpt": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir ministerios y recortar…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/",
-   "date": "2026-12-28T14:34:03+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Villa María",
-    "city": null,
-    "lat": -12.16879,
-    "lng": -76.95061,
-    "abroad": false
-   },
    "next": null
   },
   {
@@ -799,17 +799,6 @@
    "next": null
   },
   {
-   "id": "da85c7119c0d",
-   "title": "Presidenta Fujimori lidera evacuación de más de 80 personas varadas de Arequipa a Lima",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlNXRUZrbGlfWnFHRUhFQVVUOHhVMWJ2S3g2d2VSSm9aVzhWdDhKNko2NkxRWXRkemlxYW8xbVV2Z1FMSG0zLUVqaGZTVnFYaTNqWFJFRjZsS1pJX2pWajlXdEhlVEtKV0xwaEczMXVjVTBPc2hsM1p3cmdDWHZ6bFhYLUtnamtXVE9hR2dxV3hRMG52LWh5SlF0MkpuSmE2eW83U3pFQjV4M2pIN3FmVWJhOUd4LTFhMnJlakJWRUQ?oc=5",
-   "date": "2026-12-27T21:15:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "04ed9ba4b76e",
    "title": "Presidenta Fujimori arribó a Lima con 85 personas evacuadas de Arequipa",
    "excerpt": "",
@@ -960,6 +949,17 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/27/gobierno-de-keiko-fujimori-designa-a-exministra-maritza-canales-como-agregada-de-consulado-en-italia-hnews-805518",
    "date": "2026-12-27T16:00:59+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "da85c7119c0d",
+   "title": "Presidenta Fujimori lidera evacuación de más de 80 personas varadas de Arequipa a Lima",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOEhMZ3VIYUM1NVlGUFZCZ05LbWtpdndja3lFTGhoOURDeWF2alVCWnE4SHBjWG1xUVNvbWo4YUZVVmJXWkdheW8zOEsxYk04b3RRMTdUWmVfblpSZDU3MmxOTTgxOUt3bEx2bF96MGxNTEE0TXBYNkxUVTQyM1dDenJXc1JiQ2ljWXExUFpJSTBzZFhGcTdjdk1BajRRYkx6WHB1d09BRnlqQ08wOGFiLXRZZnY0NW5DSXl3?oc=5",
+   "date": "2026-12-27T15:15:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
