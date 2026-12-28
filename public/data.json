@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T11:48:33.379638+00:00",
+ "generated_at": "2026-12-28T12:31:56.894176+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -281,6 +281,28 @@
  "agenda_minutes_7d": 210,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "eb350e62dbd3",
+   "title": "Huaico en San Gabán: “Todavía faltan encontrar seis o siete cuerpos”, afirmó Keiko Fujimori",
+   "excerpt": "El movimiento de lodo y piedras ocurrido la noche del 21 de diciembre arrastró autobuses interprovinciales y automóviles en Thiuni, cerca del centro poblado de Chacaneque, en la provincia de…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/28/huaico-en-san-gaban-todavia-faltan-encontrar-seis-o-siete-cuerpos-afirmo-keiko-fujimori/",
+   "date": "2026-12-28T12:25:48+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "792c9d8f5c2d",
+   "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
+   "excerpt": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
+   "date": "2026-12-28T12:22:06+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "42003e4b03d9",
    "title": "Rafael López Aliaga: “Quiero que (Keiko Fujimori) se quede y termine con triunfo su gestión (…) Espero que haga caso”",
@@ -976,17 +998,6 @@
    "next": null
   },
   {
-   "id": "792c9d8f5c2d",
-   "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
-   "excerpt": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
-   "date": "2026-12-25T23:50:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "be06ae58ab88",
    "title": "Presidenta Keiko Fujimori: “Que el nacimiento del Niño Jesús haga renacer la esperanza en el Perú”",
    "excerpt": "",
@@ -1015,17 +1026,6 @@
    "source": "La Lupa",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFprSFRVU1B0bUowbTJlazdLTkJzdFJxQms2OGtYX1l6X1J3SG9pMkdsQjNMM2ZkQU5PMXFNMkFKZDNqQS1Mek5XNzZUelNtbUExa29qRzVfOTh1MjMzMlRPR1dISnF4ck1hRjB3MVB3dWFsRmdXRVVxWHdneGxpSDdXOHQtQlNZUGZqWHhPTEZPWHRxSjlOcGlLOHhjRGdabndLSDlGUjEzbzQ?oc=5",
    "date": "2026-12-25T17:16:59+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7b5ad78fdf1d",
-   "title": "Keiko Fujimori en mensaje por Navidad: “Sé que no serán tiempos fáciles, pero también sé de lo que somos capaces los peruanos”",
-   "excerpt": "La presidenta Keiko Fujimori se dirigió a la ciudadanía a través de un mensaje a la Nación por Navidad y afirmó que si bien los próximos meses “no serán tiempos…",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNRU1wZDZGNG51TWd6N0pKTVpCUm9pM093WjR1ZklCS1U1Q082b0xhNnROQWk2cHBsMWdwd2NWZHY1b2h5VlpDM2xhdEl0bDVpOWNRYjBhZGJxc3FTTWJNSTg1WjNieXNOekxwbWJtb2REcWdLNHZWVnp4MC05RDRvSXBnZWxCZFhabUFmVlViWF96YlRscnlocUtLUkNiZktRZmNTb1doVUdPVUEzWU5QaDdCVjhsV19EZUJTeFN4YjZLbmdyY2Q1LWtSNVF5MVBZR2Z3bGdNel91OWxTbmtydFZvWEpNZUJTN29vdXNVNmE1ZGF0RWVKQ3g5MjZJVnZVMDhoR1FDbFE3ZzdpR2NISkN5cGN5akc1OVBKdkZGWXhFTWJfemRBRmpieDE0MUYyU2fSAcYCQVVfeXFMT0VuRnd5YUpITDJtVGNwY0t0alpsVHg0dHlTV2FPTHE2Y0FZLWQ1RlNzQklkRERtejFnRk03OW9uQnFZalJMc1FLU0NxZjFRNTRSM1NGQmREdTlIcElNMlBSbC1NZ3VHY2JTNXFXZUgwOVR2ekFHWUNmUHNfZUlLcE84SC14SDdfejJuc2w4dXZLNGxOVThteUVESlgtQ2JwZWNuLV9zTmktNzYyQjE0UTdvd2lKZGlOMEdscC1wYmlXOS1WSjVkUXZTUzdyWi1sU0FUUHk1dTNqX3k1OVVseTVsS2FtUDNxUlVIYTRUMFVMTWhyNmtjaFVPckZSQW5oT21zb2tkNFdYUnpxX1Yxc2kzaEUyZVpWeEVVWXp5T2ZwaENFQVNac0MzQVlLbkRxelVpa3BxMTJzdFlzcGxUTXJmYnFxQkE?oc=5",
-   "date": "2026-12-25T15:52:25+00:00",
    "state": "posando",
    "place": null,
    "next": null
