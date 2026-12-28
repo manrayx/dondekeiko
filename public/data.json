@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T03:09:57.579010+00:00",
+ "generated_at": "2026-12-28T03:31:21.468773+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Villa María",
-   "city": null,
-   "lat": -12.16879,
-   "lng": -76.95061,
-   "abroad": false
+   "name": "Arequipa",
+   "lat": -16.409,
+   "lng": -71.537,
+   "abroad": false,
+   "city": "Arequipa"
   },
-  "source": "Infobae Perú",
-  "date": "2026-12-28T00:47:44+00:00"
+  "source": "Agencia Andina",
+  "date": "2026-12-28T03:30:21+00:00"
  },
  "next": {
   "place": {
@@ -314,6 +314,40 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "6f79847a9c6d",
+   "title": "Presidenta Keiko Fujimori lidera puente aéreo para evacuar a 85 personas varadas en Arequipa",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV2NmQ0dSZEFqbXBmQUN5bkpabVU4dEpoTTBYWFdZdU1OT1R5SWNMZ19yYVN1cUZabVhIODdBV2I1dnVBaHllTXRqdzlNR292dU5uclE2MUIyZGRIRGdwcXBKSTFkazA5ZlBhdmNubDZhMjlKUl84NVhRWGxxeVFrX292YjJNWHBHaTFBQUdUSVczWGl6VzBpQ0lyMEo2R0Jza3NiTFF5ZkcyWG1GR2pRc25xZERLdmlMSzg5QU5mcVdEamlRQVh3bVUtcVhqelU?oc=5",
+   "date": "2026-12-28T03:30:21+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false,
+    "city": "Arequipa"
+   },
+   "next": null
+  },
+  {
+   "id": "ee05fd642164",
+   "title": "Presidenta Keiko Fujimori arribó a Lima con 85 evacuados de Arequipa",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUtiX0g4TjJ6YW1pUGItWEFhUXY4VWhpd0EyX19wLXFocjFwR0xmWnh6dTlKcXo3cUVoTDZ2c0tpVEtoRnRRUlVPeDNQbHM1QjNhTVhTQW5BT25XeXZhd2N6WXZYZ21mdnBLNlVBa1FvRG1MMUgtLTdDUGU1cjJsVDZsdlgwWEJGMjdQYm1CZ2c4LU5jVjFGb0hhMU1SX1RLaTRWaGRBc05EQWRm?oc=5",
+   "date": "2026-12-28T03:17:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Lima",
+    "lat": -12.046,
+    "lng": -77.043,
+    "abroad": false,
+    "city": "Lima"
+   },
+   "next": null
+  },
+  {
    "id": "6e201ce25c86",
    "title": "Keiko Fujimori: Luis Galarreta ya no viajará a la cena de líderes del Escudo de las Américas con Donald Trump",
    "excerpt": "",
@@ -351,7 +385,7 @@
    "title": "Keiko Fujimori sobre huaico en San Gabán: \"Todavía faltan encontrar seis o siete cuerpos\"",
    "excerpt": "",
    "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3MwQkZRblBrVV80VjlGeXFfZ2g0N041N243eU1zMTU3QWdobmFDUEVtdlN4VV9nWFZSa2Q2WXV2MlRwTVZ4MFo2VzhPcmlNS2dmbGlNazVBU2RrOU90anY4aEtKR1c1QWNOdG1CRDltR0dnVzRlS1FHZzJISTV5TmE5cHpEaVV0aGFTY2EwaENEeWxZLW1aM0QyVFFnLXVhTTRqbWU5R2hMTkgwNmlFMHlJYnFQTUhtamtjbWUzX1U5QXZRajZVNTlaOE1JSTQzZEV6c0paYmJIR1NSdmJodVAwNjFNdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcGZMNmhWQkJDbGxGZUNhVVdiUHlBcVcxZ3V2dkpyUXF3MTdVVFd2VGxSMlVLNXlHNU9nRVF0WUJ5V2ZzRzBTVlNLUUJlNWZyNGNIc2R5OFB5eVZ6X1gyNV9qbXcwX3ljeGRYclVCcTZnVWgzdjVnZnpQdkVhYW5rakdtWTJBYVVTNTU5UTNfMDFHQjMyNTNPU090S1ZLZGFNX3lhSXp1TVBnY2xSaDVTdUdRbWgtX05yc1FJTVNVcHR1Ykl4a2k0LUFNMm5wTW9QblFSX3l5b1dxMGxZOV9LWVo3TFhlSjQ5ZDZPMktuUDg3VTZmdEI2WTNIbw?oc=5",
    "date": "2026-12-28T02:25:35+00:00",
    "state": "posando",
    "place": null,
@@ -364,6 +398,17 @@
    "source": "Agenda País",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJmSnpHTFRCTGM1NlB4aHR3U3Y5ZGkyT2pmY1lpZ1NybU5mMHFleHp5SUR1OW14ZjNWcVd1VmFWSGJDaDZpbFpQMlQ1Q1dUWTFEaHZMTjBPSDZnNk1pSWtqdlVrSmcyOW1Ra1Q3LWstU3hhSngtb1NEaEk5dUdCdUpKSFdIS3RneXQ2d2tsTDFyVTN0YVUyX0JkSlA1U1VjX1J4RnJQbnVZZF92QnN3NGR3SC13WHFDU3ZBWVV3?oc=5",
    "date": "2026-12-28T02:17:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "e200020da727",
+   "title": "Keiko Fujimori anuncia cierre de la Panamericana Sur por 15 días",
+   "excerpt": "",
+   "source": "Evidencia.pe",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSGE1MjVyaUhSbWpjOUdVLTJJSU1jb3RWTGlXWEdOeWIwLWJEdkdNMTN4NGZja0g5cVdaUlN3OGU0WUpfN25CcjdxOWNlUkIta1RNX3VkVnowYi14enpDNEpvR18tRHhkekpZSE9UUmJfZVplYjlUaDljZklNNkdhTlppTFVnd2RrOFp5NTZKRQ?oc=5",
+   "date": "2026-12-28T01:51:21+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -557,7 +602,7 @@
    "title": "Loreto: Keiko Fujimori exhortó a los padres a vacunar a sus hijos ante el incremento de casos de dengue",
    "excerpt": "",
    "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaGRKVGwxYV9VaFRmUnR5OGNYZFlLV2xGQUJ4UWpPdm83NEtEbFZ5TEhtZm40WnZvSkxwNzZ5b21wVFRER2RFY0tXaU5Fa0R5SVpBV3B2REtEbnJXLWtXUjRyNUQwN1FiVXhGQ0RCbG9ZcWQtQkY2a1djVGpSZkdlZHplZkN4aVFxaVRsdThEUV9IVjcyM2RQYXJqYVV5RnVzdU9zZzc1akJGLUJ6c01EdEJFRUcxYmVRd3l4QVZXSFlmcUxkdVRMQmhYWUFSajBEWWpIcG1RNnp3S3Vv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaGRKVGwxYV9VaFRmUnR5OGNYZFlLV2xGQUJ4UWpPdm83NEtEbFZ5TEhtZm40WnZvSkxwNzZ5b21wVFRER2RFY0tXaU5Fa0R5SVpBV3B2REtEbnJXLWtXUjRyNUQwN1FiVXhGQ0RCbG9ZcWQtQkY2a1djVGpSZkdlZHplZkN4aVFxaVRsdThEUV9IVjcyM2RQYXJqYVV5RnVzdU9zZzc1akJGLUJ6c01EdEJFRUcxYmVRd3l4QVZXSFlmcUxkdVRMQmhYWUFSajBEWWpIcG1RNnp3S3Vv0gHwAUFVX3lxTE44SjRpSVRmVWQwVXh0Vm9uWmZhOHU1MHVCdjA2MnpwTUxyb0ZGRXBieG50eVVhMzNiOHZXTDZ1OUJrVW1VXzM2Xy1fM1FpajFVN0REZmd0cDdwMmpraFppME1WSFZabjJMQ3VJT2loanIyVnhFVFFBcGpBc19naUcxay12VHR3OHNxOHFsVW9sSzMxcFRDX01kV0VFcTBESUl3Q0hnV0d3NEdBYlRQcWQ5RUpjeTlLcnVYQVZDczJwUVgtSkJTeFZjNU52LWpfb1ctX2dUa2pMZ0dhZFAxSHZnRl9VMVZQOUFnM2RoS2tqZw?oc=5",
    "date": "2026-12-27T20:42:17+00:00",
    "state": "posando",
    "place": null,
@@ -992,45 +1037,6 @@
    "source": "Diario Correo",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVmJ1VnpwTlFJTTBEUktwcldKZm5VRmYxaTdvR3J3XzBTN1dmRnVIeHpncExVVjVJeTBxT2tQTjE0aHpyd3k0RS1FZzhDbnkyZWZpd2ZJMlNnSEF3WlItOWk4MmFHNTVEZFlvbDVVRV9vUG9Kb3VPRWprS2xRNmFEWUM0TVJPMWg1ci00eGJnMUNFOTBqczN0NXVpcExaRVRIdzNvYmE0VDFOUmp2ODd3dFkyNDJyQTZYTUgwU1otV0Z4UE9qMUFXdGZPUW5FZFhnemtkS1J30gHqAUFVX3lxTE9nTHRzVjBBRWhyNFNtMTJXbTA1bV8zV0V1Rks5QVFxX19ULV9oVko1VkJZaTNwdG5pOFN5a0d5VXRsMzJsdlF4Zm1xTEE3TjJvaHBkamhpOVFqRl82elA1VjI1SlBzbTNaUXNpVEluWWlORFhFM3dXczhzTUQ0b0s3UEF1RVEyeUFKcW5sMTNSREhZck1aa3V5VzBzbkpiVFVjRjdPejlVd3VFcWVzc0NBb3B4aHV0NnpMOEwxMGYzS3Q5U2hfMy14b2RKTjEzSm10X2dtNG1nbXVPQjBqOVpLOEJ2Q3BEUTh4UQ?oc=5",
    "date": "2026-12-25T00:33:25+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "fc3d1befacb0",
-   "title": "Keiko Fujimori llama a la unidad y la esperanza en su mensaje de Navidad desde Palacio: esto dijo la presidenta",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNazRKTUtiNzhCcXFfbWowUFplRzlqeXBZYTZmMnVYU1lQWmJ0UC1HV212SmxldGZHdTQ4Tk54ZG1NT0VJbU9Vc0RjTlVQVGRkb3IyT2EwM2tuT2Y1MUJDbUJmX3F2Y1ZVLTYtMXNIR2V3UWFoUnR4T1MxMDB0ZEptM1FSMUIzXzZ4bkpFMGVoU1hNNkh1c0poQUJYSHFUMzdGcHR3RWJsc1ZTdE5Ia2h5Vm9xWXFiUFZ5TlBEazFldGhuU1NTcHB0S2I5aVlaaEtIbkJqTEpiTEZKRS1PZVVpYVRVTFlQOHJBSGwwQmdBM0F6Sy14NFJLMw?oc=5",
-   "date": "2026-12-25T00:31:20+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "city": null,
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   },
-   "next": null
-  },
-  {
-   "id": "6399228ca0b8",
-   "title": "Keiko Fujimori expresa solidaridad con Piura, Huancavelica y Puno en mensaje navideño: \"Les prometo nos mantendremos a su lado\"",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWWFZY3pBeXJxQ0lIeEQxMS1BcmJraURxUk1wMTVpQWF6bEFHNDRVRHN5YVI1ZWdSYTFneWhxNWppSmY5YWpOdW5oRVpMcTY3Q3NHZVhzTmtDS00xdFFGeThSeTJRYWZnb2lSSTdZNW9yeXRMLW5YVXNrMXZrSnhPZ0xyMU5QMnB5cVk3ZUJ1cWpDVWdYeU9wcTZ1SXFJM3ZJa2R1dkdsVW5fSDlEN3c?oc=5",
-   "date": "2026-12-25T00:17:10+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b82ff0a16bb0",
-   "title": "Presidenta Keiko Fujimori envía mensaje por Navidad y promete apoyo a las familias afectadas: “Perú puede y va a levantarse”",
-   "excerpt": "La mandataria también reconoció a policías, militares, médicos y rescatistas que permanecerán en funciones durante la Nochebuena para atender emergencias",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQWFaUU8tUzBVUjBadWc2YURQNk5uWlFsZWtKdk1nWUdvZUFJb1l5MkhGX0xVZ2pibU9USEMyWVQxeFpLZHJlOGc0Tk5tNXVPOW5fWTZLVGZWU2FFZWFNUVY0eGp1UlpHd1lLQjhadUNoSHNfVGJBVGVKX0pnd2hCcjF6WGVhVjhkaWk2WTlaeXRORW5rVTJuM3owMGlWYkFKR1phQnVici1LQUxyN3dvMm4tRzBVaVVfRFlIUmVjVjdsMVNoSkF4Zl9jVjhNZ3Z2YUxEUWl5NXFDcUlpVUFTajJrX0hZNlN4cVB5SExiYTZIWGF50gGPAkFVX3lxTE9XQnotTG44SEJRVlZnVzBvaHpnOC16LVE2cGFjbkFUdFpXMElydGVhbXFTRHFoVDlOdGd4RkxMYXVzZXI3Z19kRl9ULWdhdExSN3lYckFlN1dCamI4Y1ZRYlZObFR6TTktMzNITmVwdEV5bUZPMXFKckQyUHZsWEN6OTh0bXdKU1R4MEtOZkJDdkJUM2xsZmhJemJlWjdpWVFwbFBDejhieHRGYjkzcUo4ODVJMXpfZG9uR1lHMlNDZUVVTThkOGlHbkZiQ2NzV0tKSk5aYUwyTWFFbURXQUo2VEhzTGZlcFJFbGlKajduZUZmTWZ6RWVsSUYxVlctX0YzYXM3UGUzNG1naEV2LUU?oc=5",
-   "date": "2026-12-25T00:10:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
