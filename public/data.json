@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:01:30.356529+00:00",
+ "generated_at": "2026-12-28T06:23:20.754434+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Arequipa",
-   "lat": -16.409,
-   "lng": -71.537,
+   "name": "Lima",
+   "lat": -12.046,
+   "lng": -77.043,
    "abroad": false,
-   "city": "Arequipa"
+   "city": "Lima"
   },
   "source": "Agencia Andina",
-  "date": "2026-12-28T04:07:30+00:00"
+  "date": "2026-12-28T06:14:35+00:00"
  },
  "next": {
   "place": {
@@ -282,6 +282,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ee05fd642164",
+   "title": "Presidenta Keiko Fujimori arribó a Lima con 85 evacuados de Arequipa",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUtiX0g4TjJ6YW1pUGItWEFhUXY4VWhpd0EyX19wLXFocjFwR0xmWnh6dTlKcXo3cUVoTDZ2c0tpVEtoRnRRUlVPeDNQbHM1QjNhTVhTQW5BT25XeXZhd2N6WXZYZ21mdnBLNlVBa1FvRG1MMUgtLTdDUGU1cjJsVDZsdlgwWEJGMjdQYm1CZ2c4LU5jVjFGb0hhMU1SX1RLaTRWaGRBc05EQWRm?oc=5",
+   "date": "2026-12-28T06:14:35+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Lima",
+    "lat": -12.046,
+    "lng": -77.043,
+    "abroad": false,
+    "city": "Lima"
+   },
+   "next": null
+  },
+  {
    "id": "883f6f3c2030",
    "title": "Loreto: Keiko Fujimori pidió a los padres llevar a sus hijos a vacunarse contra el dengue",
    "excerpt": "",
@@ -329,23 +346,6 @@
    "date": "2026-12-28T03:40:07+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "ee05fd642164",
-   "title": "Presidenta Keiko Fujimori arribó a Lima con 85 evacuados de Arequipa",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUtiX0g4TjJ6YW1pUGItWEFhUXY4VWhpd0EyX19wLXFocjFwR0xmWnh6dTlKcXo3cUVoTDZ2c0tpVEtoRnRRUlVPeDNQbHM1QjNhTVhTQW5BT25XeXZhd2N6WXZYZ21mdnBLNlVBa1FvRG1MMUgtLTdDUGU1cjJsVDZsdlgwWEJGMjdQYm1CZ2c4LU5jVjFGb0hhMU1SX1RLaTRWaGRBc05EQWRm?oc=5",
-   "date": "2026-12-28T03:17:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Lima",
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "city": "Lima"
-   },
    "next": null
   },
   {
@@ -613,6 +613,23 @@
    "date": "2026-12-27T21:15:00+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "04ed9ba4b76e",
+   "title": "Presidenta Fujimori arribó a Lima con 85 personas evacuadas de Arequipa",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeUphRks1c3h6c084MklGQ2hTQTZMOG5TaEI5VExoWnFPUUpyM2JIc0lEaGVia1hUYmZnTzA3cENMQXI3dmhhWHFCVjVCZ01SMDdjQU94UUdHSWhPQmk1SUpMXzhIMFRsYmg3RXlVSmFNMkxzUXBIVjNaVk5kSTdGYzRJNjAxWlFtQmhOMEZvcy1YQTFubGROUGdvc05ndC1KaHFIQWN1S3hUSzBERVpjLXQzZw?oc=5",
+   "date": "2026-12-27T21:15:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Lima",
+    "lat": -12.046,
+    "lng": -77.043,
+    "abroad": false,
+    "city": "Lima"
+   },
    "next": null
   },
   {
@@ -1000,17 +1017,6 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUl83a3dHZE5Ubm1zZm5Rakc3ZERYVkUwcjl5TUgtRWN1d2hmeUczZ1pqSnFXVU42RFZnOFk0RDJlNEFIb1l1ZGh4U2NlbkZLQVFlODhmR2xrXzRsRTF5Q1VKbVRSRnVFaW5HSXN0c1JwM0xKUUdRS2VqVXJlQmdBd2w1V1ItMjQ3aFF2b25yYmZnMUxrWTR4OHlGVzdHWVZjZnRvZA?oc=5",
    "date": "2026-12-25T07:29:43+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ab4fe7370fbf",
-   "title": "Presidenta Keiko Fujimori brinda mensaje de Navidad y llama a los peruanos a mantenerse unidos",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUXpBOXdIRlVOTzBIcWJNLU9EcFRGV1hhNWdweVNPOV91QVdKZUY5MWpuR29NMndUaHMyTTJ5X05yMTVibFh6Ulh0UTE3N05QNmEtSktpTWNTd3BEUXcwdHRqZnhGdE1yelZ2c2d6bVBEQXZQMEZVS3lNMVQ4THZBdWlJUXhadUtUWUVhcmo1elVCQUlYYm1Yc0Q1Y1FJSk45blhza1VieGpXYVpXVXFyNkpqeUM1OGpjZ1VJNkRGZmZsaVZDVE1fZGZBVmROQQ?oc=5",
-   "date": "2026-12-25T07:29:33+00:00",
    "state": "posando",
    "place": null,
    "next": null
