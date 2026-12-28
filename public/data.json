@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:53:26.584714+00:00",
+ "generated_at": "2026-12-28T13:14:49.018393+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -136,7 +136,7 @@
    "start": "2026-12-27T16:43:00-05:00",
    "end": "2026-12-27T16:50:00-05:00",
    "minutes": 7,
-   "subject": "Lidera la activación de un puente aéreo en La Joya, que permitió trasladar a Lima, en el avión presidencial, a más de 80 personas que quedaron varadas a consecuencia de los deslizamientos registrados en el tramo Atico–Ocoña de la carretera Panamericana Sur.",
+   "subject": "Lidera la activación de un puente aéreo en La Joya, que permitió trasladar a Lima, en el avión presidencial, a 85 personas que quedaron varadas a consecuencia de los deslizamientos registrados en el tramo Atico–Ocoña de la carretera Panamericana Sur.",
    "lugar": "Base Aérea Coronel FAP Víctor Maldonado Begazo, distrito de La Joya, región Arequipa",
    "state": "posando",
    "place": {
@@ -281,6 +281,17 @@
  "agenda_minutes_7d": 210,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "24eea0cc01b7",
+   "title": "Zunini exige a Fujimori condenar ataque de Estados Unidos a Cuba: “América Latina no es el patio trasero de nadie”",
+   "excerpt": "El diputado de Juntos por el Perú reclama que el Gobierno garantice que el país no firmará acuerdos que comprometan su territorio, sus Fuerzas Armadas o su política exterior en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/28/zunini-exige-a-keiko-fujimori-condenar-ataque-de-estados-unidos-a-cuba-america-latina-no-es-el-patio-trasero-de-nadie-hnews-2588488",
+   "date": "2026-12-28T13:10:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "f4263f65c5d8",
    "title": "Presidenta Fujimori traslada a Lima a 85 evacuados de Arequipa por corte en la Panamericana Sur",
@@ -554,6 +565,23 @@
    "next": null
   },
   {
+   "id": "b32ff2e97fcf",
+   "title": "Keiko Fujimori evacúa a 75 personas en avión presidencial por emergencia en Arequipa",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOa21jOGh2MDVVNEZmWW1YamZ0ZXhPeUFVcDh0WnN5Y29HWTN6UExscU1pR0h6NUlmanFlQ1RkUW9mUzhJU2tsSUVNVUZmMHNzQnlTRmxwM0Zod2Z1M2pvMWo4RWdVNWRicHZVT3VYMlppY05qY2Z6T1JqNzBNZUF2UmUwbHQ2NVpzZHFIQ0xQaHg1azgzajBKTUQ1UEdtdWhoVTliUENtdjNIZFdVVE9kcU51ZG5KWlV5TzBLSldWSHdUcm1qOUlPOXNremtEU3FYbXdVLXJMNVUzbTY1U3ZOT1ljQWpqRy1RZ2UxYUhLMUJQcWQ2TDJWOWRiS1RIMkhkVUZnUjNERTJ6bm4tOGdxWWRadGFSaWN6Vzd3?oc=5",
+   "date": "2026-12-28T01:22:31+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false,
+    "city": "Arequipa"
+   },
+   "next": null
+  },
+  {
    "id": "8a1eed7b0f20",
    "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
    "excerpt": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir de 19 a…",
@@ -605,6 +633,17 @@
    "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVotdENqRVY2YURkeU8xcTJMVFh2aF81U0p3TEpZM1FneGRzRFdUVlRXb3hYOG50ZV9OeWp0MmR2R29TYnZHZ01uR1ZVdGlSOWNBcXBjR2tYYXA2UkpUc0VTWlhtdEptVFBpcEJuOEhWUmpMbXN3anZ1YkQ4Vl9pX2d6TUxVWGowTjU5MW52VHd2OTBpOWdZXzZNTDByc2lTTGhtRg?oc=5",
    "date": "2026-12-27T23:59:36+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "33193cc69e06",
+   "title": "Arequipa: Keiko Fujimori anuncia cierre de la Panamericana Sur por 15 días tras colapso de carretera",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVEl1QklvZU14b1NxV1ByZlBEQUhKZDRGSng4MVR3TGcxNHR6V0lMOEQwb2VmOFBMYlAxajVLNS15WVl5ZXhEV0FoX1JfZHlHQUxWYW0zTV9YQ1dkRks4ZkszWkxYZnFZZ2dJLUx5OWVNbjNHUFJwemRQZTBTamdnVmV0R2x5bkw0eDNaLXc4QWk2bXBqMmVyRXBjeFVWYVIyMFgzMFBmLTRyVFhlZS1TRDE1ckJGVGp2STBFY3JxSTFCX0FfQjB2Z3RNQUtaMFYzVFVLWGh0U1Rva1BlVUx2V01BNWt4SGtydjJnai1OUWJETk1nQVE?oc=5",
+   "date": "2026-12-27T23:25:10+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -993,39 +1032,6 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbWdNeEhhSnN3X21XZGNVQ1QyM1F2Q1pXWm0zYlNTNURsb1I3MzhKSUl4RHhYbUJkX0NPTk1va2RJT0J3RkplZW40NmRpWHgwcFluSmJvM0NSRmkzWmtqcmhuQzJOMWExYXluaTF5SFZob0pfUGw4TmFDQ1gwcEhBZjBBMTlpMnJodkNZOE9kMFZBVzRhcjMyb0Ywa1FQVENTbjFFQlZDc3RQb2J4X0NZY21QX3BwR3lkeEZKVzVoX3NPVkxGSk1vQ2tZWQ?oc=5",
    "date": "2026-12-26T03:47:12+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "70d8a5be31ff",
-   "title": "Nombre del año 2027 en Perú: ¿cuándo se anunciará la denominación oficial y quién la elegirá?",
-   "excerpt": "La denominación será la primera aprobada durante el gobierno de Keiko Fujimori y deberá figurar en la documentación de las entidades públicas. Su publicación dependerá de la emisión de un…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/26/nombre-del-ano-2027-en-peru-cuando-se-anunciara-la-denominacion-oficial-y-quien-la-elegira/",
-   "date": "2026-12-26T01:15:57+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "be06ae58ab88",
-   "title": "Presidenta Keiko Fujimori: “Que el nacimiento del Niño Jesús haga renacer la esperanza en el Perú”",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkpneHRjZXc3ZVB0dndaanYzbGlCSlE4dVl5bXBkZ3JJYlN4NS1GZkpwRU9DWndmc0JLdTV1N3NNUV91VllTalB4SGFVT2RpZGtZRGtycTJOYjBRQnhfV1VkWnFabmhQbzVnV1BLMWg0U19fSHdGbTgzV2o0ajUzWG95cE1hTHRKd3hGbGQ3UXFoZXZFNE9lSUZEUWNCckFzemtLTkE0eUVueHBuTkY2aWYtSmlWVGI4M1E?oc=5",
-   "date": "2026-12-25T22:17:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "2f80fd5e0edb",
-   "title": "Estos son los únicos tres distritos de Lima Metropolitana que recibirán bono de S/200 ante el FEN",
-   "excerpt": "El bono preventivo FEN irá solo a los peruanos pobres y en pobreza extrema en 344 distritos priorizados. El gobierno de Keiko Fujimori solo considera a ciudadanos en tres en…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/25/estos-son-los-unicos-tres-distritos-de-lima-metropolitana-que-recibiran-bono-de-s200-ante-el-fen/",
-   "date": "2026-12-25T18:37:02+00:00",
    "state": "posando",
    "place": null,
    "next": null
