@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:34:08.527544+00:00",
+ "generated_at": "2026-12-28T00:17:19.907205+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -102,8 +102,8 @@
    "abroad": false,
    "city": "Arequipa"
   },
-  "source": "Diario Correo",
-  "date": "2026-12-27T23:11:52+00:00"
+  "source": "Agencia Andina",
+  "date": "2026-12-28T00:14:19+00:00"
  },
  "next": {
   "place": {
@@ -297,6 +297,34 @@
  "agenda_minutes_7d": 252,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "03b80139b90c",
+   "title": "Declaraciones de la presidenta Keiko Fujimori y el Ministro de transporte en la base de la Joya en Arequipa",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNemNjNlZmSUkyNmozZ2dtUHFKTFB4aDh4dUxZY0dFazNBUXo1d3pYd2hYblFtNmVOTC02cWJaRy1LaEM5bGZHMVRNVzJvVmt5dVQ2ZVdWanY0N3lvWHg2d083eWdBaXJNMjFReXpIQzN5c3Y2VmxWemxoMWRxVlo4TC1KNUJ0WHEtNzdCVU5HWXF3MjhsNTRvWkkxNUpYekRyWmxWQ2dveUttOVFuUllYWnNvZ3FYT0ZGbFBNRWVQOG9SeFJfNERBLXdRcWtLc00?oc=5",
+   "date": "2026-12-28T00:14:19+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false,
+    "city": "Arequipa"
+   },
+   "next": null
+  },
+  {
+   "id": "8c58edc8975d",
+   "title": "Panamericana Sur: Keiko Fujimori anunció el cierre del tramo Ático-Ocoña por 15 días para reparar daños en la vía",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNkdfYVl3RzAteVBWSXg4R2kyYTd6NFByQ2ljTFFEU3pWVEItd0FHMm5wTkZtV25VYXM1UjVuamJtTXk3bXFHVTZZSXQ4RkI3NDBSR0RkWDZTbUlNaDAzTHdVR1F6MzFEQmNKUHZlTGh0RGRCX3I2WTc4TmNVTWpzakZXZ19YQjU1Z3lEMEpHdGlNTmhMTkRBVE9Zem1hYy1GREpVOU9WZ2dKd3I4ZFhRY09xVm9hS2p2cVotTW9LdGx1ZzlNTkprOE5mZVVrSzNTMlFraTBCa2ZPaVRlNUdCMlJybE4zWDA3d0lPanVn?oc=5",
+   "date": "2026-12-28T00:06:44+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "7c7c6e6d496a",
    "title": "Arequipa: Keiko Fujimori anuncia cierre de la carretera Atico-Ocoña por 15 días y habilita ruta alterna hacia el sur",
@@ -987,28 +1015,6 @@
    "source": "El Men",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TbkRwODdleWlfbkFSbFN2MkRyS245M2s1Z3dsenJYN1FhWmZlbDJrNVMtanFYQmtPdHRUNGxyTlRrWXdkMUV3ZklBX1lLUTAtTXlKa1pLSEd3ODkzdk9aaDRGTkQ?oc=5",
    "date": "2026-12-24T14:52:49+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "329ad82e8900",
-   "title": "KEIKO FUJIMORI NO IRÁ con DONALD TRUMP y se queda en Perú diciendo que atiende El Niño (VIDEO)",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ1hqOTlTdTFEcV9TSUlnR2tyVHpTY3ZRc0hHVG5LdVFNODVUSFpxWnFZNTRtYWJUMTIwaG5JLXhFYnlUbllhRk5lQlpIR1N5QWdNVHd3QWJkOGpTRmhLZG9BTXJDVG5qeGphbTluUHd2SHV5STdHRzFyOG1wcVlYX3UxTHZxSDJ2YkoyTm9MSzZPb3dRVkZIOWVQUS1ZbWFnYnBEQTg0VmU3U3JEN2tMOEVjOWN5bC1YU3o0?oc=5",
-   "date": "2026-12-24T14:15:39+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "9b499ff51bad",
-   "title": "Keiko Fujimori cancela viaje a cena con Donald Trump por emergencias del Fenómeno El Niño (VIDEO)",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYjZia0taMlMzSjRUbmdYblh3WkpYY3F4azNhTGlraHZSQUItZ2JGR2pWQk1hZzQ2ZVlfa3NqUENuNUVHdW81ekxPbkQzUzNtbm9BX1lxM0JCX2xSRWhURTlfZHRHS2dMbkE0NERRMVFUS0Q3Wm5ZLUFaQzE3WXJhUFZ0RV85OXVPdTR0TlFTWDFscVVYcTZ2dzRkWm9FUUlXd2JLOW02Q0QxSmZsRUpkQ1h6NVRKNGMyT09kQ1k5bw?oc=5",
-   "date": "2026-12-24T14:11:53+00:00",
    "state": "posando",
    "place": null,
    "next": null
