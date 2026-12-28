@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T04:35:32.819031+00:00",
+ "generated_at": "2026-12-28T04:57:01.242641+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -355,6 +355,23 @@
     "lng": -77.043,
     "abroad": false,
     "city": "Lima"
+   },
+   "next": null
+  },
+  {
+   "id": "65494b1d5327",
+   "title": "Presidenta Fujimori lideró evacuación de pasajeros varados en Arequipa",
+   "excerpt": "",
+   "source": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3BYNmJJSExfWUxQd0F4cUtJQjVCbjNUNmdmcG9KSWJQNkxleE8xTkRja29wZ2NNUTgzTjdYdVRfTFhNX0o5VXNFWlJ4NGFlejA4MmJvMnJWYVFjUGtHSEowNFBmZ09IWDc1S3NWU0xTRV9OOFd6Y0s3ZkJZcWEtMkRueFd2ZGIxWldaUXBNQzNDSGF0V19jRmhhN2NNWGhKY0JN?oc=5",
+   "date": "2026-12-28T03:08:13+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false,
+    "city": "Arequipa"
    },
    "next": null
   },
@@ -1026,17 +1043,6 @@
    "source": "Noticias Trujillo",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWGkwQjg5Rm8xUVVnb0kyYTl5ekdNVHdFUUpzMDZXaUhiNVpmRGRBUGY5d1loMHVraVY4djhzOWtfRnc5QlVFUURxeWxIaExIUTRNcHJDZDZnYWoxQmJHNThGMVE4b21VS25nWXI3a1o4aDR3d2RsVGs1NXRMa1llYThKbGdTQ0ZEY3hKdVp2NzFKbDM2NWVwSkszWnpMX3p3SDdKUVBJTWpiWElPc1NmdVZRTG9WUVNKaTM2VVJ3?oc=5",
    "date": "2026-12-25T01:11:12+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "357a05397eb3",
-   "title": "Keiko Fujimori envía mensaje de Navidad solidario al Perú",
-   "excerpt": "",
-   "source": "Panorama Ecuador",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2JqTW1CSHlRUVFRMUdLX3NLTThnNE03bmJBaGxaS0F4RlVNankzNTBQRlNXSG82VFJVcGFSanpUaWxoSl9LSVJEZFM4dTFSdkVTYjVQMHpNa3ctWTR4bmZ4VEVXVkNiSzA2NVNzSWtES1k1d1dtOHY3dTU1cGVTLUxYZ29BX3FPY3JSMVJmYl9QalNkYno2MkltZlFzN2Q2a1g2dndn?oc=5",
-   "date": "2026-12-25T01:10:38+00:00",
    "state": "posando",
    "place": null,
    "next": null
