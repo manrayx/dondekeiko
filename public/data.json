@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:14:36.026142+00:00",
+ "generated_at": "2026-12-28T22:58:18.084640+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -122,8 +122,8 @@
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 1,
-  "posando": 59
+  "triste": 0,
+  "posando": 60
  },
  "total_7d": 60,
  "silence": {
@@ -682,6 +682,17 @@
    "next": null
   },
   {
+   "id": "dc9a4ab9a617",
+   "title": "Arequipa, abandonada entre huaicos y carreteras destruidas: ¿el gobierno de Keiko Fujimori sigue de vacaciones?",
+   "excerpt": "",
+   "source": "Lima Gris",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWVFWanlqbjRlRzdjb2FsSXpvamdEaVVCZ1B5bU1WOVRjUFlkcVp0RWxraDBDbEhWWl9NQTQ0MEV2ejM1Vmg5ZmQ1X0p5cDZOaFFmbUxWRjFFR29ENFBXN3B3TWZ2aXNLZnRSR1dXZ0dwTk9NSmxTb0EzVzltTkdrQTU1Vk1Rajh0UjljV0JIWjdjWjRyUF9yUlUwUlFYbUxlaVpkSlRqRV83UE13Yk4zeGtGTnpKZEVjeVNpYnQ4V19pRVlVOExMRA?oc=5",
+   "date": "2026-12-28T00:19:28+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "8c58edc8975d",
    "title": "Panamericana Sur: Keiko Fujimori anunció el cierre del tramo Ático-Ocoña por 15 días para reparar daños en la vía",
    "excerpt": "",
@@ -1016,17 +1027,6 @@
    "url": "https://larepublica.pe/politica/2026/12/26/jp-rechaza-posible-intervencion-de-ee-uu-en-cuba-ninguna-potencia-tiene-derecho-a-vulnerar-la-integridad-territorial-hnews-306930",
    "date": "2026-12-27T12:27:29+00:00",
    "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "c73f25238041",
-   "title": "Indira Huilca cuestiona la visita de Keiko Fujimori a Backus: “Debe dejar de comportarse como una impulsadora de marcas”",
-   "excerpt": "La diputada de Ahora Nación señaló que Backus tiene un amplio historial contra los derechos laborales y advirtió que el Estado no puede legitimar \"malas prácticas empresariales\". Además, cuestionó que…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/24/indira-huilca-cuestiona-la-visita-de-keiko-fujimori-a-backus-debe-dejar-de-comportarse-como-una-impulsadora-de-marcas-hnews-318696",
-   "date": "2026-12-27T12:26:47+00:00",
-   "state": "triste",
    "place": null,
    "next": null
   }
