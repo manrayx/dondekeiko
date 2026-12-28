@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:31:56.894176+00:00",
+ "generated_at": "2026-12-28T12:53:26.584714+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -281,6 +281,17 @@
  "agenda_minutes_7d": 210,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "f4263f65c5d8",
+   "title": "Presidenta Fujimori traslada a Lima a 85 evacuados de Arequipa por corte en la Panamericana Sur",
+   "excerpt": "",
+   "source": "Panorama Ecuador",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV25lV0VMa0hfSUNEX2ZsUUZvTlYwNUFtSkZ3eFN6WUJPcmdQcDdEWkpwNmtIaXV6YzFHSlp2SUYyMERzbXNFbHA0S1hDMWZIN0dSOXZuanhXVFZYc0diSjNreTcxR2xzUTFWeVlYNTVGSEZRSkYzQTZKSjRXQm1sbWUySWtfTm5tME9ySHo3U1FNV0FtZEJhNUFiLUtybmZBSS11SFM2UkM?oc=5",
+   "date": "2026-12-28T12:52:44+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "eb350e62dbd3",
    "title": "Huaico en San Gabán: “Todavía faltan encontrar seis o siete cuerpos”, afirmó Keiko Fujimori",
@@ -1015,17 +1026,6 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/25/estos-son-los-unicos-tres-distritos-de-lima-metropolitana-que-recibiran-bono-de-s200-ante-el-fen/",
    "date": "2026-12-25T18:37:02+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "d5d8025bb86f",
-   "title": "Homicidios en Perú: Keiko Fujimori asegura firmeza con seis muertes al día",
-   "excerpt": "",
-   "source": "La Lupa",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFprSFRVU1B0bUowbTJlazdLTkJzdFJxQms2OGtYX1l6X1J3SG9pMkdsQjNMM2ZkQU5PMXFNMkFKZDNqQS1Mek5XNzZUelNtbUExa29qRzVfOTh1MjMzMlRPR1dISnF4ck1hRjB3MVB3dWFsRmdXRVVxWHdneGxpSDdXOHQtQlNZUGZqWHhPTEZPWHRxSjlOcGlLOHhjRGdabndLSDlGUjEzbzQ?oc=5",
-   "date": "2026-12-25T17:16:59+00:00",
    "state": "posando",
    "place": null,
    "next": null
