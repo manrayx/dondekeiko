@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:55:03.128433+00:00",
+ "generated_at": "2026-12-28T09:37:50.876043+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -310,23 +310,6 @@
    "next": null
   },
   {
-   "id": "ee05fd642164",
-   "title": "Presidenta Keiko Fujimori arribó a Lima con 85 evacuados de Arequipa",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUtiX0g4TjJ6YW1pUGItWEFhUXY4VWhpd0EyX19wLXFocjFwR0xmWnh6dTlKcXo3cUVoTDZ2c0tpVEtoRnRRUlVPeDNQbHM1QjNhTVhTQW5BT25XeXZhd2N6WXZYZ21mdnBLNlVBa1FvRG1MMUgtLTdDUGU1cjJsVDZsdlgwWEJGMjdQYm1CZ2c4LU5jVjFGb0hhMU1SX1RLaTRWaGRBc05EQWRm?oc=5",
-   "date": "2026-12-28T06:14:35+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Lima",
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "city": "Lima"
-   },
-   "next": null
-  },
-  {
    "id": "883f6f3c2030",
    "title": "Loreto: Keiko Fujimori pidió a los padres llevar a sus hijos a vacunarse contra el dengue",
    "excerpt": "",
@@ -373,6 +356,23 @@
     "lng": -71.537,
     "abroad": false,
     "city": "Arequipa"
+   },
+   "next": null
+  },
+  {
+   "id": "ee05fd642164",
+   "title": "Presidenta Keiko Fujimori arribó a Lima con 85 evacuados de Arequipa",
+   "excerpt": "",
+   "source": "notiperú",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZi1vbksxbGpzcTljcUJULVJhYUhxQkphRHpzNlFLYVZaWVAzaXlMcExlN2dmWm53R0NiSmFsTjdTcm13eWRMYkhRTm1TbUFDb2FDY0RsVWlRdS1HY2w2TG5CM3gtS1gtNFBHRzNpOWp5RXZwVDhzTldpcFJJSzl2aWZtNE55cjBveFlzbThYdW5XMXUtaDFXTnpfNE1BbGJRckQxaFFFaERIeEpGdTlrSDZiLUdhaElKdzdZSl81anVCYmc?oc=5",
+   "date": "2026-12-28T03:18:49+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Lima",
+    "lat": -12.046,
+    "lng": -77.043,
+    "abroad": false,
+    "city": "Lima"
    },
    "next": null
   },
