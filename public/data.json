@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:18:27.580698+00:00",
+ "generated_at": "2026-12-28T05:40:06.029116+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -115,15 +115,15 @@
   "source": "Diario Correo",
   "date": "2026-12-27T20:21:36+00:00",
   "title": "Keiko Fujimori viaja a Arequipa para trasladar a Lima a personas varadas por huaicos",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNFZZS0ctQ1c1dXJZZ2dGandBV2pKTm9vR0x0VnRkaGRnb3B4aTgxcU5pTHUwWS1Ta014VmEzbmxGQmRpS2o1Si1kMnNMejFIUUhDWEVISmFxWnJUcTFDZjhCbGN6d3NubUV6WXh3UF9jbnJiaUNOVlJzQmhiOEFKOTFIZWptU2Zva2NnWWdDZllYY1E5Tms3Ty16R1dBempLV2h1a2ozVFJOWWl4MUVXWXFndTZKa1BUb1RBVm5RR2FqWEVwWWJLOC1Fc09OcEXSAeMBQVVfeXFMT1pDMDVYalhaM084S1FWc2tOWGlRZ1gwNk8zWU1UN01pZ3JSVllBRmdJc1V0bXZ2TjVWN1B2bUZuZks1V21RWkhDZkhMQjRyM0dpcGRRd3pLdGtfQlE3aWxHTVNfWWJkMm5UZmdfbkl3VjZfN0dVc3ZKNlJvZlFlSHR6MHY5aHc0ODBXV3hfMzNnS0VRU1RYMm9jZklKQk1PTlVNem52b3RyNjlhMWdaVnhwTmpndVBGNlVsX0tNS1c4RjljOVdURm91b2NLRVBvd0dhOFlkbkpIOXFfOEZOeWtvUlE?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNFZZS0ctQ1c1dXJZZ2dGandBV2pKTm9vR0x0VnRkaGRnb3B4aTgxcU5pTHUwWS1Ta014VmEzbmxGQmRpS2o1Si1kMnNMejFIUUhDWEVISmFxWnJUcTFDZjhCbGN6d3NubUV6WXh3UF9jbnJiaUNOVlJzQmhiOEFKOTFIZWptU2Zva2NnWWdDZllYY1E5Tms3Ty16R1dBempLV2h1a2ozVFJOWWl4MUVXWXFndTZKa1BUb1RBVm5RR2FqWEVwWWJLOC1Fc09OcEU?oc=5"
  },
  "counts_7d": {
   "transmitiendo": 0,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
-  "triste": 2,
-  "posando": 58
+  "triste": 1,
+  "posando": 59
  },
  "total_7d": 60,
  "silence": {
@@ -282,6 +282,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "883f6f3c2030",
+   "title": "Loreto: Keiko Fujimori pidió a los padres llevar a sus hijos a vacunarse contra el dengue",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOVJpYmlCemRoNjVTMUE1MWlVRllySXpXZmszb1dld3BVU1RpemQ3Y2ZuOVZRcnd3S2U1a2pnVWI2Q295a2sxVGFpdEl3MnJ1ZWlFVjR2akNEY196dkxHMzVCb1lZemlKUWZkQVJmWXY5QmtOTWtqU0poNEVRT1NUeFVzRHB1MGRwUWdicjlfYXlGajhUWDlLU1ZoamNRLXFidHBTQllQSkM5a3hTZVFMN2R4VFVMZTlUbXZXOVF1dU5XUVEwdXc?oc=5",
+   "date": "2026-12-28T05:26:15+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "42003e4b03d9",
+   "title": "Rafael López Aliaga: “Quiero que (Keiko Fujimori) se quede y termine con triunfo su gestión (…) Espero que haga caso”",
+   "excerpt": "El líder de Renovación Popular y primer regidor de Lima, Rafael López Aliaga, afirmó este domingo 27 de diciembre que su deseo es que la presidenta de la república, Keiko…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/actualidad/rafael-lopez-aliaga-quiero-que-keiko-fujimori-se-quede-y-termine-con-triunfo-su-gestion-espero-que-haga-caso-ultimas-noticia/",
+   "date": "2026-12-28T05:18:02+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "6f79847a9c6d",
    "title": "Presidenta Keiko Fujimori lidera puente aéreo para evacuar a 85 personas varadas en Arequipa",
    "excerpt": "",
@@ -313,9 +335,9 @@
    "id": "ee05fd642164",
    "title": "Presidenta Keiko Fujimori arribó a Lima con 85 evacuados de Arequipa",
    "excerpt": "",
-   "source": "notiperú",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZi1vbksxbGpzcTljcUJULVJhYUhxQkphRHpzNlFLYVZaWVAzaXlMcExlN2dmWm53R0NiSmFsTjdTcm13eWRMYkhRTm1TbUFDb2FDY0RsVWlRdS1HY2w2TG5CM3gtS1gtNFBHRzNpOWp5RXZwVDhzTldpcFJJSzl2aWZtNE55cjBveFlzbThYdW5XMXUtaDFXTnpfNE1BbGJRckQxaFFFaERIeEpGdTlrSDZiLUdhaElKdzdZSl81anVCYmc?oc=5",
-   "date": "2026-12-28T03:18:49+00:00",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUtiX0g4TjJ6YW1pUGItWEFhUXY4VWhpd0EyX19wLXFocjFwR0xmWnh6dTlKcXo3cUVoTDZ2c0tpVEtoRnRRUlVPeDNQbHM1QjNhTVhTQW5BT25XeXZhd2N6WXZYZ21mdnBLNlVBa1FvRG1MMUgtLTdDUGU1cjJsVDZsdlgwWEJGMjdQYm1CZ2c4LU5jVjFGb0hhMU1SX1RLaTRWaGRBc05EQWRm?oc=5",
+   "date": "2026-12-28T03:17:00+00:00",
    "state": "posando",
    "place": {
     "name": "Lima",
@@ -413,7 +435,7 @@
    "id": "37df4a902a97",
    "title": "Keiko Fujimori anuncia que premier Galarreta no asistirá a cena convocada por Donald Trump",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWkF0MTVKSTFUa083TG9helB0MVMxMDFSa05pZE9IMHV4VmY3Rnhsb25Hek5vZzFNODJFVzlxaEgxUDJ6ZE1pV3N1Um5DX2ZzZE9Zalc5djMzd3M4U3A0UUpPaXlxdUFvVHUxeDFxODBLYjNlY2FEaHUtUWI4TTl6SFZwWmI?oc=5",
    "date": "2026-12-28T01:50:53+00:00",
    "state": "posando",
@@ -480,7 +502,7 @@
    "id": "d0df156e5ff9",
    "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, pero que haga caso”",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVotdENqRVY2YURkeU8xcTJMVFh2aF81U0p3TEpZM1FneGRzRFdUVlRXb3hYOG50ZV9OeWp0MmR2R29TYnZHZ01uR1ZVdGlSOWNBcXBjR2tYYXA2UkpUc0VTWlhtdEptVFBpcEJuOEhWUmpMbXN3anZ1YkQ4Vl9pX2d6TUxVWGowTjU5MW52VHd2OTBpOWdZXzZNTDByc2lTTGhtRg?oc=5",
    "date": "2026-12-27T23:59:36+00:00",
    "state": "posando",
@@ -608,7 +630,7 @@
    "id": "291b9c8c79be",
    "title": "Keiko Fujimori atiende emergencia en Arequipa: avión presidencial trasladará a Lima a personas varadas",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ3U4QnJVOXhmdGlsYi14V1VYN0pfVVZRWDdWSnMtcmRjVzV2SUc4V1hxblE4dDZSc3hzY25jQjhRTDFnUVFZNldfTVhYNURpR3o3ZVNla1REaHR5Q3oybUhfRG42bUxpMGtad202NGItRmtZMER5RC00ZzhmTXNnRGkxLXJlN2FncTJOQUlTN0s?oc=5",
    "date": "2026-12-27T20:23:21+00:00",
    "state": "posando",
@@ -626,7 +648,7 @@
    "title": "Keiko Fujimori viaja a Arequipa para trasladar a Lima a personas varadas por huaicos",
    "excerpt": "",
    "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNFZZS0ctQ1c1dXJZZ2dGandBV2pKTm9vR0x0VnRkaGRnb3B4aTgxcU5pTHUwWS1Ta014VmEzbmxGQmRpS2o1Si1kMnNMejFIUUhDWEVISmFxWnJUcTFDZjhCbGN6d3NubUV6WXh3UF9jbnJiaUNOVlJzQmhiOEFKOTFIZWptU2Zva2NnWWdDZllYY1E5Tms3Ty16R1dBempLV2h1a2ozVFJOWWl4MUVXWXFndTZKa1BUb1RBVm5RR2FqWEVwWWJLOC1Fc09OcEXSAeMBQVVfeXFMT1pDMDVYalhaM084S1FWc2tOWGlRZ1gwNk8zWU1UN01pZ3JSVllBRmdJc1V0bXZ2TjVWN1B2bUZuZks1V21RWkhDZkhMQjRyM0dpcGRRd3pLdGtfQlE3aWxHTVNfWWJkMm5UZmdfbkl3VjZfN0dVc3ZKNlJvZlFlSHR6MHY5aHc0ODBXV3hfMzNnS0VRU1RYMm9jZklKQk1PTlVNem52b3RyNjlhMWdaVnhwTmpndVBGNlVsX0tNS1c4RjljOVdURm91b2NLRVBvd0dhOFlkbkpIOXFfOEZOeWtvUlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNFZZS0ctQ1c1dXJZZ2dGandBV2pKTm9vR0x0VnRkaGRnb3B4aTgxcU5pTHUwWS1Ta014VmEzbmxGQmRpS2o1Si1kMnNMejFIUUhDWEVISmFxWnJUcTFDZjhCbGN6d3NubUV6WXh3UF9jbnJiaUNOVlJzQmhiOEFKOTFIZWptU2Zva2NnWWdDZllYY1E5Tms3Ty16R1dBempLV2h1a2ozVFJOWWl4MUVXWXFndTZKa1BUb1RBVm5RR2FqWEVwWWJLOC1Fc09OcEU?oc=5",
    "date": "2026-12-27T20:21:36+00:00",
    "state": "posando",
    "place": null,
@@ -641,7 +663,7 @@
    "id": "1a80f5a490d8",
    "title": "Keiko Fujimori exhorta a los padres de Loreto a vacunar a sus hijos contra el dengue",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQzBmdEN3WHFTTWQwUXhycGRfclB2TUx2WUlUUWRmMjJvQlU2UEtvcXZKT0pGRTB2a0tZSHNWeWxPRzVaMkJBNHFwNGJZQ2x1Sll1eFhSb1dQaGNsc3JqRmpVSlU1UTR4TWVyLUxZYlV5eFdMZVJXSlhhdTRHQ3R1SnRwczQ4QVloMDZ0b2dvSHMyb3FVTEk5U3pLbmRrX2lH?oc=5",
    "date": "2026-12-27T19:06:40+00:00",
    "state": "posando",
@@ -989,28 +1011,6 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUXpBOXdIRlVOTzBIcWJNLU9EcFRGV1hhNWdweVNPOV91QVdKZUY5MWpuR29NMndUaHMyTTJ5X05yMTVibFh6Ulh0UTE3N05QNmEtSktpTWNTd3BEUXcwdHRqZnhGdE1yelZ2c2d6bVBEQXZQMEZVS3lNMVQ4THZBdWlJUXhadUtUWUVhcmo1elVCQUlYYm1Yc0Q1Y1FJSk45blhza1VieGpXYVpXVXFyNkpqeUM1OGpjZ1VJNkRGZmZsaVZDVE1fZGZBVmROQQ?oc=5",
    "date": "2026-12-25T07:29:33+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6e9494be5ff5",
-   "title": "🔴🔵 Presidente de junta vecinal de El Rosal cuestiona mensaje de Keiko Fujimori por Navidad",
-   "excerpt": "",
-   "source": "www.apnoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTDlqR012VzF5akxKN2I5S0VxT1p0ZXZab3dRNUx5dkFRVTFqd200dWpya3o3ckhtRlUtNllRNmlYZlQ3OFQyWmhmZzVnWE52ZXIxX1pmeVo2MHc5eWJLYVBnallxMFIxQWxkMlRBWkFUelkwMVVaakhnQkd0aEJiUF9zUTB3anNJeXl4ZjdqOEVQaVA1R2VJQjcwNVRQMWZZNjNZRnk2cGtHQnNMdFJBRzZXZVZqUWFjX1VkUkpkanF3blRR?oc=5",
-   "date": "2026-12-25T07:27:31+00:00",
-   "state": "triste",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "87578621529a",
-   "title": "Keiko Fujimori en mensaje navideño: “Hay que pensar en quienes no la están pasando bien”",
-   "excerpt": "",
-   "source": "Noticias Trujillo",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWGkwQjg5Rm8xUVVnb0kyYTl5ekdNVHdFUUpzMDZXaUhiNVpmRGRBUGY5d1loMHVraVY4djhzOWtfRnc5QlVFUURxeWxIaExIUTRNcHJDZDZnYWoxQmJHNThGMVE4b21VS25nWXI3a1o4aDR3d2RsVGs1NXRMa1llYThKbGdTQ0ZEY3hKdVp2NzFKbDM2NWVwSkszWnpMX3p3SDdKUVBJTWpiWElPc1NmdVZRTG9WUVNKaTM2VVJ3?oc=5",
-   "date": "2026-12-25T01:11:12+00:00",
    "state": "posando",
    "place": null,
    "next": null
