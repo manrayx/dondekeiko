@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T13:36:33.619953+00:00",
+ "generated_at": "2026-12-28T14:41:35.964013+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Arequipa",
-   "lat": -16.409,
-   "lng": -71.537,
-   "abroad": false,
-   "city": "Arequipa"
+   "name": "Villa María",
+   "city": null,
+   "lat": -12.16879,
+   "lng": -76.95061,
+   "abroad": false
   },
-  "source": "Diario Expreso",
-  "date": "2026-12-28T06:24:01+00:00"
+  "source": "Infobae Perú",
+  "date": "2026-12-28T14:34:03+00:00"
  },
  "next": {
   "place": {
@@ -281,6 +281,23 @@
  "agenda_minutes_7d": 210,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "8a1eed7b0f20",
+   "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
+   "excerpt": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir ministerios y recortar…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/",
+   "date": "2026-12-28T14:34:03+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Villa María",
+    "city": null,
+    "lat": -12.16879,
+    "lng": -76.95061,
+    "abroad": false
+   },
+   "next": null
+  },
   {
    "id": "a2dfd1b3d763",
    "title": "Miguel Torres, presidente del Congreso: Roberto Sánchez “es una pesadilla para el Perú”",
@@ -589,23 +606,6 @@
     "lng": -71.537,
     "abroad": false,
     "city": "Arequipa"
-   },
-   "next": null
-  },
-  {
-   "id": "8a1eed7b0f20",
-   "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
-   "excerpt": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir de 19 a…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/",
-   "date": "2026-12-28T00:47:44+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Villa María",
-    "city": null,
-    "lat": -12.16879,
-    "lng": -76.95061,
-    "abroad": false
    },
    "next": null
   },
