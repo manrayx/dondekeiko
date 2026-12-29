@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:27:41.608693+00:00",
+ "generated_at": "2026-12-29T22:49:30.965924+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,12 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Arequipa",
-   "lat": -16.409,
-   "lng": -71.537,
-   "abroad": false,
-   "city": "Arequipa"
+   "name": "España",
+   "abroad": true,
+   "city": "España"
   },
-  "source": "El Peruano",
-  "date": "2026-12-29T14:37:00+00:00"
+  "source": "La República",
+  "date": "2026-12-29T22:47:04+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -255,6 +253,54 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "94ed41a4996e",
+   "title": "Gobierno de Keiko Fujimori nombra en cargos diplomáticos a dos exministros que renunciaron por problemas de salud",
+   "excerpt": "Rafael Rey fue designado embajador del Perú en España y Maritza Canales ocupará el cargo de agregada en el Consulado General en Florencia, Italia.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/29/gobierno-de-keiko-fujimori-nombra-en-cargos-diplomaticos-a-dos-exministros-que-renunciaron-por-problemas-de-salud-hnews-2770196",
+   "date": "2026-12-29T22:47:04+00:00",
+   "state": "posando",
+   "place": {
+    "name": "España",
+    "abroad": true,
+    "city": "España"
+   },
+   "next": null
+  },
+  {
+   "id": "cd770cebc9ba",
+   "title": "Presidenta Fujimori descarta aumento de tarifas eléctricas por declaratoria de emergencia",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWVjbFJEUGJ2RHRDVDVjTUx3TmJZOE8xODVQbGs0c3BJNW5aRlBrZjNwdTVVZW5COTI1UWxiYmw3Wks3OWh1SzlaQ3NSbHBhcHNiMW51QXU3RExvenJ1d2NmWnRZN3gtNXM2UXFpQjRPZmVpYTV2VWlqTkRJVU5uNkNmZkZBMzhJQ0tYVGlodnpWUUNFXzczay1ORTg1MTRLMUVON0tuS3RIeWRWRnlBekpHMl9DMWZzeGlmaHFtQQ?oc=5",
+   "date": "2026-12-29T22:33:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "a1255d34137e",
+   "title": "Keiko Fujimori afirma que tarifas eléctricas se mantendrán pese a emergencia del sistema",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOEh4R3Nfd3BLOGpIQkJLN05PUG00THFFVTZDRDRqb2lpNU14dGpWU0F1U0gzUmZTcHlVWkRFWG1rMzJvZG5Mdl9VbXpLWTItSDhWMDd0ZEVjWHdOVjhROHFYaU1pektLaUV4TU1jSG1PR0pES1N3U1lqZlM1b0FEbjFCWElvN0hXc0VoUlVwQ0FNSTlaM0RCWi01bTNPU2NEa0JQdDlBYVhYYnExbnlFSldaZHVWZzBQb2xJQW9kRUdUeUpoaGFuN3BB0gHeAUFVX3lxTE84MThEa21sZjVfM0t1OGxEZFlwV2lBamFhZXJUcHlodTl0LTR4RW54VkhCRHNwQlBKQjl4M29PMVNYQW4waUxfanU0ODRLQVpIdVczU3hHNDFYVWlUdElxRWZ6NlYya19ULTN2d2hrUzJrSFhReFJIS2VjTVhjVHg0TFN0NVBCX21ucFpjYjE4WklZb3BjcHExbGRSS0R1R0FPTFRJQnVpQnhYYm9ld2NCOVJHY2QzMjVLczkxX0NvV2VXcE5wbXNmYlZ2Y2pZM3B6NG5LZE1LemM0VXk4UQ?oc=5",
+   "date": "2026-12-29T22:31:28+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ed2e7e2fc438",
+   "title": "Keiko Fujimori descarta aumento en las tarifas de luz por emergencia eléctrica: ¿qué pasará con los recibos?",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOEg1clNNcjhTVEpZcDlWcFlCbThQMEp1U2JzaGtWeUEzMlB1UVMwOG5QZk5teE81dENpTUVQa1NXVHQ0VlZIbEwzOTNnT1JCbF9RZlVvd0JEQzBzVTFhdTMxa3ZGakxvYW1DUGtJVW9vdGdXdzVWM0QzSDUxZXh5Um45SGxKQ2hoVGx4ZXFCSFNfQQ?oc=5",
+   "date": "2026-12-29T22:24:18+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "1e19f8737a96",
    "title": "Keiko Fujimori descarta alza en recibos de luz, pero decreto permite trasladar costos de emergencia a usuarios",
    "excerpt": "",
@@ -272,6 +318,17 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/29/keiko-fujimori-descarta-alza-en-las-tarifas-de-electricidad-y-atribuye-posibles-aumentos-al-mayor-consumo/",
    "date": "2026-12-29T21:44:50+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "f4347c61e3d1",
+   "title": "Keiko Fujimori descarta alza en tarifas eléctricas ante emergencia del sistema energético",
+   "excerpt": "",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB5QVJOZkRDQ2NvMTlsMnN0ektxTlU5MG1Md1Jhd2ttdHR1QWVuSEFDUjk4N2pDREI4eEg0?oc=5",
+   "date": "2026-12-29T21:16:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -891,67 +948,6 @@
    "source": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUmxLaERNQUVKVjA2U0tycUpWXzBYRjNXRDBLU0NaZklFUlNoMjZlZ3J0SDA3S1JaS0pPRmJFVlRaMnhfeGNxRUFudzRGNWNPd19pbk5GYnRqakZzenZOaEtoajFnQzRSdlhoOFNrRHlJUzhvektEa1hQcFRtbi1IZlB1V3VXb3hSTl9mRENzOHZLX1RaRlB4dXI2d1lkcE1VQUFwUTZvck9hQ1M3S05sUVdGbXp4aUFfUEEtVko5cFdVek44Vl9vNHJxM0ExYlB6Um51U2F2b1dmVlloVW42Undrb3VaVV9TWTlVNGFn0gGIAkFVX3lxTE5XdUdEa2ZaUUwySU9jOU1QYy1lVEMtN0F4UDVEYWJPMXZJaFBRZmxzVDdtQ0F0ZzlWWnVYT1EzVXFieTgtUkhTeTZLWUJCZThKSHh1Q2w5Y1Jyb1dTNFplSzJxekdVWHA4ZGRhdXVReGJyTXRpbTJ4d0xKdWk2TTVyVy1aWDhTWFJuWmpreC1KT1NaV2E0MG92V3B3S0poMFhjanI3UWVnMUJjZ09kaEpLTV8tOWNjclFNZzd0eWJKTEEwaFZuZk03WHI5UEZ1R0k4bHZTRjhTcDcySFpKSlA4c1lxZ0lqdDNvQ0tUWF8xeDRrTjJQenlfVVZ1bnJQdGV3Q3k0MzR0LQ?oc=5",
    "date": "2026-12-28T02:50:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "3665bfc247a4",
-   "title": "Keiko Fujimori sobre huaico en San Gabán: \"Todavía faltan encontrar seis o siete cuerpos\"",
-   "excerpt": "",
-   "source": "RPP",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3MwQkZRblBrVV80VjlGeXFfZ2g0N041N243eU1zMTU3QWdobmFDUEVtdlN4VV9nWFZSa2Q2WXV2MlRwTVZ4MFo2VzhPcmlNS2dmbGlNazVBU2RrOU90anY4aEtKR1c1QWNOdG1CRDltR0dnVzRlS1FHZzJISTV5TmE5cHpEaVV0aGFTY2EwaENEeWxZLW1aM0QyVFFnLXVhTTRqbWU5R2hMTkgwNmlFMHlJYnFQTUhtamtjbWUzX1U5QXZRajZVNTlaOE1JSTQzZEV6c0paYmJIR1NSdmJodVAwNjFNdw?oc=5",
-   "date": "2026-12-28T02:25:35+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "5fb794949e6b",
-   "title": "Keiko Fujimori evade responsabilidad al responder por fallecidos a consecuencia del dengue",
-   "excerpt": "",
-   "source": "Agenda País",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJmSnpHTFRCTGM1NlB4aHR3U3Y5ZGkyT2pmY1lpZ1NybU5mMHFleHp5SUR1OW14ZjNWcVd1VmFWSGJDaDZpbFpQMlQ1Q1dUWTFEaHZMTjBPSDZnNk1pSWtqdlVrSmcyOW1Ra1Q3LWstU3hhSngtb1NEaEk5dUdCdUpKSFdIS3RneXQ2d2tsTDFyVTN0YVUyX0JkSlA1U1VjX1J4RnJQbnVZZF92QnN3NGR3SC13WHFDU3ZBWVV3?oc=5",
-   "date": "2026-12-28T02:17:24+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "93fed7b38ede",
-   "title": "Presidenta Fujimori: 150 rescatistas están desplegados en Arequipa y refuerzos continuarán",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY0Z2VGQxMHFmVTBReFdyaG9yNWx3LWpIbHpXRUVvRllWdmg2OGhHV0xWWjhiVVptajJDWnVEUWpZY1pQNkxUVG93MVdHSVZ0S1VVTmRNQWVyOVc4Qng1WU53TDhQWmRTeVEtVHBkRVpJTVpFOWlUN292Q2RYQkFvSVdSRUdrblBZOHNrM21YZkRNSEFFNVZVRFdPVS1VdTVJRDVFY3NGbmRuTWptR3lFMlg0QXNtTjBQWXJsTFR1dTRJSGNMQzlnUmtMMlJfdw?oc=5",
-   "date": "2026-12-28T02:10:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Arequipa",
-    "lat": -16.409,
-    "lng": -71.537,
-    "abroad": false,
-    "city": "Arequipa"
-   },
-   "next": null
-  },
-  {
-   "id": "e200020da727",
-   "title": "Keiko Fujimori anuncia cierre de la Panamericana Sur por 15 días",
-   "excerpt": "",
-   "source": "Evidencia.pe",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSGE1MjVyaUhSbWpjOUdVLTJJSU1jb3RWTGlXWEdOeWIwLWJEdkdNMTN4NGZja0g5cVdaUlN3OGU0WUpfN25CcjdxOWNlUkIta1RNX3VkVnowYi14enpDNEpvR18tRHhkekpZSE9UUmJfZVplYjlUaDljZklNNkdhTlppTFVnd2RrOFp5NTZKRQ?oc=5",
-   "date": "2026-12-28T01:51:21+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "37df4a902a97",
-   "title": "Keiko Fujimori anuncia que premier Galarreta no asistirá a cena convocada por Donald Trump",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWkF0MTVKSTFUa083TG9helB0MVMxMDFSa05pZE9IMHV4VmY3Rnhsb25Hek5vZzFNODJFVzlxaEgxUDJ6ZE1pV3N1Um5DX2ZzZE9Zalc5djMzd3M4U3A0UUpPaXlxdUFvVHUxeDFxODBLYjNlY2FEaHUtUWI4TTl6SFZwWmI?oc=5",
-   "date": "2026-12-28T01:50:53+00:00",
    "state": "posando",
    "place": null,
    "next": null
