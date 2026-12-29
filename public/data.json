@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:57:34.042410+00:00",
+ "generated_at": "2026-12-29T04:23:51.709954+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -382,6 +382,17 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/28/gobierno-de-keiko-fujimori-respalda-a-estados-unidos-tras-ataque-a-cuba-el-regimen-debe-iniciar-una-transicion-democratica-hnews-333312",
    "date": "2026-12-28T17:56:25+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ee93e5e83aad",
+   "title": "Tesis de Martha Moyano: el silencio del Gobierno de Keiko Fujimori, aliados y opositores",
+   "excerpt": "",
+   "source": "Lima Gris",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONzBnUGx6LU56THZlemtIa1Vsd1dIc0pjMTlQQWktZ3FsRFB3c3BKaEtrZ3hkTDVSZlhpNDNqZ3dXNVpKN1lXb0dnaW15a2Z1cTFPNG5HTnBOWUh1MkZOdjE0VEtjbVhWcEJraWVDcHY0bDdvcDZJd1pHLUZpb04wNTVLLWU1UVpuSVdRVGNqUUJDdDk1bmF2M1dlMlljN1NfOFE4cmVKd2JaNF960gGyAUFVX3lxTFBlVUJfOXJwY2RpUEYwS00walN6RUxLNWstekxlQ2xDOHNMMGdCdk9YTFU4R3JNNXRvNERRMG56aWFKaDBmd3F5VTRpWVRybDFsQ1FBR2prSTVaNXZQU05mdklpaW92cmFOX2ozNUZDYXpIb2pzOXBqVXlHT3Vac0ZGZEl0dU95ZUU1aXc4aW9mUlkyeHlrU3czeDdESTB4Nkp1UTF1X0syTDRPTUZCanNtZVE?oc=5",
+   "date": "2026-12-28T17:51:22+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -1011,23 +1022,6 @@
    "date": "2026-12-27T17:28:10+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "7e01017b20b6",
-   "title": "Presidenta Keiko Fujimori inaugura carretera de S/154 millones en Loreto",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUM3YWJBekt0TFNUYWtSREFmM282LUQ3YVNQNmxxQ0k0WVpjbEZGUloxZW1lRUY0Qms0VC1jMlRQUzVINU9wUmJHeW45dVpZeWtoa0ZTTG53dFhrb3lXNWFOWldwZDJ5bTRITVFjeDE4bW93MFV0V0pJT1g4Ql9YNjFDd21xZkFxb0Fsajg1LW9MTU80ODRETE5PUjc4bGdiS1hReV9zc2I1d0Vwczd1dTRyQkUyUQ?oc=5",
-   "date": "2026-12-27T16:15:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Loreto",
-    "lat": -3.749,
-    "lng": -73.253,
-    "abroad": false,
-    "city": "Loreto"
-   },
    "next": null
   }
  ],
