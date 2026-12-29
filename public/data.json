@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:49:30.965924+00:00",
+ "generated_at": "2026-12-29T23:11:14.055237+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -101,7 +101,7 @@
    "city": "España"
   },
   "source": "La República",
-  "date": "2026-12-29T22:47:04+00:00"
+  "date": "2026-12-29T22:57:36+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -258,13 +258,24 @@
    "excerpt": "Rafael Rey fue designado embajador del Perú en España y Maritza Canales ocupará el cargo de agregada en el Consulado General en Florencia, Italia.",
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/29/gobierno-de-keiko-fujimori-nombra-en-cargos-diplomaticos-a-dos-exministros-que-renunciaron-por-problemas-de-salud-hnews-2770196",
-   "date": "2026-12-29T22:47:04+00:00",
+   "date": "2026-12-29T22:57:36+00:00",
    "state": "posando",
    "place": {
     "name": "España",
     "abroad": true,
     "city": "España"
    },
+   "next": null
+  },
+  {
+   "id": "9925f1123ec2",
+   "title": "Gobierno de Keiko Fujimori autoriza que gastos de empresas eléctricas sean cubiertos por los usuarios ante el FEN",
+   "excerpt": "El decreto supremo establece que los costos de estas medidas serán asumidos por todos los usuarios del sistema eléctrico entre enero y mayo de 2027. También modifica las compensaciones por…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/28/gobierno-de-keiko-fujimori-autoriza-que-gastos-de-empresas-electricas-sean-cubiertos-por-los-usuarios-ante-el-fenomeno-de-el-nino-hnews-1043868",
+   "date": "2026-12-29T22:54:24+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -583,17 +594,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWkI5NmVZVmFOcmFDc3pldVhKY01CbGVWc211VnAxUHJJR2ludF9RWFBobGdyLUFlYXk3T1J0MFdMUzNucF9GdE1SWXJCeG5qOUxZOUVZN0Y0eUZGNUlRbmltV21SSXJ0aVI5d1h2cWs0c0pLV1RZWkVHMmhWbDNaYkpSbHo0ZHNKQnpmTlh1QjM4V203Q3VwcnkxVy1TMFdjYjZRbW9wSl9hV3ZoaGhPMENn?oc=5",
    "date": "2026-12-29T02:23:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "9925f1123ec2",
-   "title": "Gobierno de Keiko Fujimori autoriza que gastos de empresas eléctricas sean cubiertos por los usuarios ante el FEN",
-   "excerpt": "El decreto supremo establece que los costos de las medidas extraordinarias serán repartidos entre toda la demanda del sistema eléctrico. La disposición regirá de enero a mayo de 2027 y…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/28/gobierno-de-keiko-fujimori-autoriza-que-gastos-de-empresas-electricas-sean-cubiertos-por-los-usuarios-ante-el-fenomeno-de-el-nino-hnews-1043868",
-   "date": "2026-12-29T02:19:51+00:00",
    "state": "posando",
    "place": null,
    "next": null
