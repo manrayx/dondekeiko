@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:49:54.854915+00:00",
+ "generated_at": "2026-12-29T19:11:40.330141+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Arequipa"
   },
   "source": "El Peruano",
-  "date": "2026-12-29T16:08:29+00:00"
+  "date": "2026-12-29T15:58:10+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -121,6 +121,23 @@
   "doing": "Sin agenda pública conocida. ¿Estará probándose sombreros?"
  },
  "agenda": [
+  {
+   "start": "2026-12-29T13:20:00-05:00",
+   "end": "2026-12-29T13:49:00-05:00",
+   "minutes": 29,
+   "subject": "Lidera informe sobre las acciones del gobierno frente al fenómeno de El Niño.",
+   "lugar": "Centro de Operaciones de Emergencia Nacional (COEN), Chorrillos",
+   "state": "posando",
+   "place": {
+    "name": "Centro de Operaciones de Emergencia Nacional (COEN)",
+    "full": "Centro de Operaciones de Emergencia Nacional (COEN), Chorrillos",
+    "city": null,
+    "lat": -12.046,
+    "lng": -77.043,
+    "abroad": false,
+    "approx": true
+   }
+  },
   {
    "start": "2026-12-27T16:43:00-05:00",
    "end": "2026-12-27T16:50:00-05:00",
@@ -234,9 +251,20 @@
    }
   }
  ],
- "agenda_minutes_7d": 136,
+ "agenda_minutes_7d": 165,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "e3c0ced6709a",
+   "title": "Keiko Fujimori brindó conferencia desde el COEN sobre medidas ante el Fenómeno El Niño",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOenVaWk9NVGFpQXlOTmlMaE4xbjN4NTAyWGxrWjU2M24wX1NxQ1NiMEQ2TUlCWUlEbnBIWG13TXQzbzk2RDcxSG1VRWhMM2I4YmdTSmNFOFMyYlBGVnVnU1FXYVFCR0pTbzdGXy1TRTZGZk1GNmlsYUM2RktkRTNCTHdRWDlMc1h3dUtSLWYyczZUNVJSa3RlZXdYT3p6eHNDX1JjdVl5MDFMaG9xb0JHME9zVGxuczRYMW9wRVF0eWhLV3UtR2Fj0gHbAUFVX3lxTFBURk54NnZWRU0xNEhURFEzMXRIM2J2Ulo2VGJCM3FQSXd2clhtb1N6alZnX3hDU09QeGFUQWtGclh0MlpHNF9pc3paazBxQy1zVjg1SkliMXQ3YmJBTk53Q0Q1TFpFWUd5QjVyTFgwNFA5Nnc2SFJ3VEpXMmx4TmsxVURVXzh3dFU3OHVnWEwzcGdjNTlTdUZjWnl3MVpvVXhfNDZ5QW1HN29pM252MkR2anNzWkkzVWdpQzk0RTdXc3lteFNONTdDRk8wRzA2Q1VENWtROXdocHlwaw?oc=5",
+   "date": "2026-12-29T18:56:27+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "e093208344da",
    "title": "Keiko Fujimori ofrece conferencia de prensa desde el COEN sobre acciones frente al Fenómeno El Niño",
@@ -276,7 +304,7 @@
    "excerpt": "",
    "source": "El Peruano",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEtUR0ZRcGxIVGZIcGFlWUdGejAzRkk0ZnFBR1BhZEQxQXd3UzRVeHhsTnNRXy02WUhIRl9xaHgxUzRpbXh3VkkzeURXSEtTaHR4cHZMRkRtTld3Qy03VFQyZUZXLUl5ZkJWRzRKNGtwbmF3N0JkVWRIY0k1aXZ1U2dRZk15M2JxQXdCTXVucFBZa3g3dlNEQ1V3V3BYUFVURERBRG5KVHRlekUzdkY3VmlwX1BlZzZYWXg1cGM5cF9mN3FaelJWYzlhRTlESlNUci1zUUhB?oc=5",
-   "date": "2026-12-29T16:08:29+00:00",
+   "date": "2026-12-29T15:58:10+00:00",
    "state": "posando",
    "place": {
     "name": "Arequipa",
@@ -302,7 +330,7 @@
    "id": "b4e5fa7bc304",
    "title": "Keiko Fujimori: histórico PUENTE MARÍTIMO permitió evacuar a 679 personas ante emergencia en el sur",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX2JIam5kWHRsa3NZTUhoaUpJUC1Ba21XblJSWDJFcUkxSm5fWGt2amNZeUJEVGdpOFZQLTk0RnZ3eFF0RXFONjBnelRzWjY3UUJuRVI4VnVjbnhXR1Rpa3lFTVpuQTB3QldoejVUNW9zcTRJMVFpaHU5Sm9HT1pEMDhGcW1uSktUX0lkdm5KYUFQVFg4OWdvN1lhUVQ1V2E3NUZUWU5ZNnZSSFFlMTJRaTl3WDlBdncyX1Bzb1pFM3ZOQQ?oc=5",
    "date": "2026-12-29T15:13:08+00:00",
    "state": "posando",
@@ -725,23 +753,12 @@
    "next": null
   },
   {
-   "id": "3665bfc247a4",
-   "title": "Keiko Fujimori sobre huaico en San Gabán: \"Todavía faltan encontrar seis o siete cuerpos\"",
-   "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdGxuMlN2SUdLY0h2UWR5TUprdDVLZG5nU3gxLV9wWjlfem5CdmR1MmU2b1BhRzJ3MHU3VWx6U3JPYkdSSm5uME5UMGN0eFlibDM0WlE0SVRoMlJHTWhhbWRzVVF3cElJem9kWjl2X183MjFOVkJnbk9vWjMyLXpzOUR1bW8xeS15RHNRQi1BdkJybEJXam4ycDc0ZWdad3lNeTVETUF2RG12andET1otVDlBN1hiVXFxQTBZWG9jOExPTTQ?oc=5",
-   "date": "2026-12-28T03:09:41+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "6e201ce25c86",
    "title": "Keiko Fujimori: Luis Galarreta ya no viajará a la cena de líderes del Escudo de las Américas con Donald Trump",
    "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVURKdGxEclR5MzRSbHU4N2ZOZkFQVDFIWG5jQV9sWVctbU9hdTlueHl4eEVOVHBrX3dmbWxSSjNBNXp3REhlS3E5RHl0MTBUX2MzUGZ2QjFVa1JYNHJxRGdKNTRJclZ0dWFBbGo4MzJnYXBUWG5VbzZhd2pxZDBuSjNkR01nbGdJazFaemhrMUUxZlJsaXQzVzQxcHZReVVySzRVYm5uYnBsVFhQeG1BR0JZXzZCYlhtSUJfVDF6OHhsNjRGZEd1Vk8wLTZMc3BmRVZqWDVNdw?oc=5",
-   "date": "2026-12-28T03:06:56+00:00",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQbk9FQ3ktNEpsSEwwRjMxWDFDZ2p1UC1lMzRKdU4tZ0VabmVxcWQyMG1ncHQ0aWNvLTBfanMyR1NBOWxIQkNVbGJRRlNtQmtCRDU5bFRLRlBQMUZheHlITzJzcnVRYmlVZndNUWRQR2hjMmt1ZTZiUFVpemRUV1phcVh3TWdwMXcxSGJ3eUtxeVhsY094eFAtZzJJS1djVV9QZ0lpQXo5Y1MxY2dvTkktSGRFZnp5V05rUkp3a2JiMEJ1T2RHbmZ4czU3NzFCbWVHb3o4aUJacHpBRnh1a1hyd0pwenEzRUhFMFNTWHM0YVRfTkpPS2twdFhWeGNYcVF1TFJINUd0bVhDTTJKaDFob1pSWHU?oc=5",
+   "date": "2026-12-28T03:00:05+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -764,6 +781,17 @@
    "source": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUmxLaERNQUVKVjA2U0tycUpWXzBYRjNXRDBLU0NaZklFUlNoMjZlZ3J0SDA3S1JaS0pPRmJFVlRaMnhfeGNxRUFudzRGNWNPd19pbk5GYnRqakZzenZOaEtoajFnQzRSdlhoOFNrRHlJUzhvektEa1hQcFRtbi1IZlB1V3VXb3hSTl9mRENzOHZLX1RaRlB4dXI2d1lkcE1VQUFwUTZvck9hQ1M3S05sUVdGbXp4aUFfUEEtVko5cFdVek44Vl9vNHJxM0ExYlB6Um51U2F2b1dmVlloVW42Undrb3VaVV9TWTlVNGFn0gGIAkFVX3lxTE5XdUdEa2ZaUUwySU9jOU1QYy1lVEMtN0F4UDVEYWJPMXZJaFBRZmxzVDdtQ0F0ZzlWWnVYT1EzVXFieTgtUkhTeTZLWUJCZThKSHh1Q2w5Y1Jyb1dTNFplSzJxekdVWHA4ZGRhdXVReGJyTXRpbTJ4d0xKdWk2TTVyVy1aWDhTWFJuWmpreC1KT1NaV2E0MG92V3B3S0poMFhjanI3UWVnMUJjZ09kaEpLTV8tOWNjclFNZzd0eWJKTEEwaFZuZk03WHI5UEZ1R0k4bHZTRjhTcDcySFpKSlA4c1lxZ0lqdDNvQ0tUWF8xeDRrTjJQenlfVVZ1bnJQdGV3Q3k0MzR0LQ?oc=5",
    "date": "2026-12-28T02:50:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "3665bfc247a4",
+   "title": "Keiko Fujimori sobre huaico en San Gabán: \"Todavía faltan encontrar seis o siete cuerpos\"",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3MwQkZRblBrVV80VjlGeXFfZ2g0N041N243eU1zMTU3QWdobmFDUEVtdlN4VV9nWFZSa2Q2WXV2MlRwTVZ4MFo2VzhPcmlNS2dmbGlNazVBU2RrOU90anY4aEtKR1c1QWNOdG1CRDltR0dnVzRlS1FHZzJISTV5TmE5cHpEaVV0aGFTY2EwaENEeWxZLW1aM0QyVFFnLXVhTTRqbWU5R2hMTkgwNmlFMHlJYnFQTUhtamtjbWUzX1U5QXZRajZVNTlaOE1JSTQzZEV6c0paYmJIR1NSdmJodVAwNjFNdw?oc=5",
+   "date": "2026-12-28T02:25:35+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -811,7 +839,7 @@
    "id": "37df4a902a97",
    "title": "Keiko Fujimori anuncia que premier Galarreta no asistirá a cena convocada por Donald Trump",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWkF0MTVKSTFUa083TG9helB0MVMxMDFSa05pZE9IMHV4VmY3Rnhsb25Hek5vZzFNODJFVzlxaEgxUDJ6ZE1pV3N1Um5DX2ZzZE9Zalc5djMzd3M4U3A0UUpPaXlxdUFvVHUxeDFxODBLYjNlY2FEaHUtUWI4TTl6SFZwWmI?oc=5",
    "date": "2026-12-28T01:50:53+00:00",
    "state": "posando",
@@ -864,17 +892,6 @@
    "next": null
   },
   {
-   "id": "8c58edc8975d",
-   "title": "Panamericana Sur: Keiko Fujimori anunció el cierre del tramo Ático-Ocoña por 15 días para reparar daños en la vía",
-   "excerpt": "",
-   "source": "https://geniostv.pe/",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRWQ2b25NSFBZYThfeF9laEt5RWhsZGhxN3FOSDlDWkVnOW0zc2hwVjU2Yl85NFQ0SE5uSFRCV0NBV2QyTHdKSWFNODh0aXdORWwycDU4RGFLSUpDZVBwQW03eUFfa1FyelpnY0RWSG81OGJMUnRXOUxjY3F4UFZXd09wUEhjQVl2ZVlQRy1DX05rRS0xNlF6Q1VUOERaQlNQWE8zVzlrbkFYMHBkWmoyLVVkeWJiVnlIeXBFTmpJaFBOcHFkSnBRZVlWS1Q5LU0zS2pFWU1vQUU5ZjVVcFlpdThJNA?oc=5",
-   "date": "2026-12-28T00:26:56+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "dc9a4ab9a617",
    "title": "Arequipa, abandonada entre huaicos y carreteras destruidas: ¿el gobierno de Keiko Fujimori sigue de vacaciones?",
    "excerpt": "",
@@ -903,10 +920,21 @@
    "next": null
   },
   {
+   "id": "8c58edc8975d",
+   "title": "Panamericana Sur: Keiko Fujimori anunció el cierre del tramo Ático-Ocoña por 15 días para reparar daños en la vía",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNkdfYVl3RzAteVBWSXg4R2kyYTd6NFByQ2ljTFFEU3pWVEItd0FHMm5wTkZtV25VYXM1UjVuamJtTXk3bXFHVTZZSXQ4RkI3NDBSR0RkWDZTbUlNaDAzTHdVR1F6MzFEQmNKUHZlTGh0RGRCX3I2WTc4TmNVTWpzakZXZ19YQjU1Z3lEMEpHdGlNTmhMTkRBVE9Zem1hYy1GREpVOU9WZ2dKd3I4ZFhRY09xVm9hS2p2cVotTW9LdGx1ZzlNTkprOE5mZVVrSzNTMlFraTBCa2ZPaVRlNUdCMlJybE4zWDA3d0lPanVn?oc=5",
+   "date": "2026-12-28T00:06:44+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "d0df156e5ff9",
    "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, pero que haga caso”",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVotdENqRVY2YURkeU8xcTJMVFh2aF81U0p3TEpZM1FneGRzRFdUVlRXb3hYOG50ZV9OeWp0MmR2R29TYnZHZ01uR1ZVdGlSOWNBcXBjR2tYYXA2UkpUc0VTWlhtdEptVFBpcEJuOEhWUmpMbXN3anZ1YkQ4Vl9pX2d6TUxVWGowTjU5MW52VHd2OTBpOWdZXzZNTDByc2lTTGhtRg?oc=5",
    "date": "2026-12-27T23:59:36+00:00",
    "state": "posando",
@@ -950,17 +978,6 @@
     "abroad": false,
     "city": "Arequipa"
    },
-   "next": null
-  },
-  {
-   "id": "879ebdb735e4",
-   "title": "KEIKO Y FERNANDO MELÉNDEZ DESTRABARÁN HOSPITAL IQUITOS",
-   "excerpt": "",
-   "source": "ProyContra",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbU9RbjdGTHM0Q3NJX1pxYk9pdmVIZW4yc0Z0Tl95TzgteUxlTVdMMTZMNnhxRUVfT3JoVlNfbnF4eDF2RTBOT3gzQldPOWtKTXhPbEI2c1dmNEFyVW5fa1YxTjZ5X0d6cUdJSHNuTERjWGJtZC1kclUtUE1ZZ2RBenVCVnNOZ01TZ0VmQU5lZExzblg4OEtR?oc=5",
-   "date": "2026-12-27T22:50:00+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
