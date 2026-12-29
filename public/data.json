@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:11:40.330141+00:00",
+ "generated_at": "2026-12-29T19:33:40.103222+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "city": "Arequipa"
   },
   "source": "El Peruano",
-  "date": "2026-12-29T15:58:10+00:00"
+  "date": "2026-12-29T14:37:00+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -255,6 +255,28 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "28b159bf86c2",
+   "title": "Keiko Fujimori sobre licencia de ministro Shinno: “Está en constante comunicación y de ser necesario estaría volviendo”",
+   "excerpt": "Keiko Fujimori se pronunció sobre la situación del ministro de Energía y Minas, Guillermo Shinno, quien solicitó una licencia sin goce de haber por motivos personales desde el 23 de…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-sobre-licencia-de-ministro-guillermo-shinno-esta-en-constante-comunicacion-y-de-ser-necesario-estaria-volviendo-ultimas-noticia/",
+   "date": "2026-12-29T19:25:38+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "7d68fe5682e5",
+   "title": "Keiko Fujimori anuncia puente aéreo y marítimo para rescatar a personas varadas tras colapso del puente Pariñas",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRVlaWDVUWENBUHdyRHZKd3JOYTB0NU1leWk1am9xbFExY2t1Tmtha1hKcTNFWlhCN1VNQllESlZRZWJsUXNZZHZiZHgxMzZyTkZWdDh1U3ppNm1ZQ2lHeGxhZlY0djhDQWhFM3RQS2l2RzU0MTFucXJTMmI1aXc1c044TndtRVlMbGFQZGpNeGsyV2lwMjg2TWF3R3Ayd1I2U19OdUE3ZkpZYUtOYkJOcFFacG5QRG5Td1VQb1lxeE43c0duVF9fQnJWZlB1ejhsQWZBb1JXclQ2QnlDdWpybHN2UkVxaXMzWXZ1NE1hZjdhUQ?oc=5",
+   "date": "2026-12-29T19:25:32+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e3c0ced6709a",
    "title": "Keiko Fujimori brindó conferencia desde el COEN sobre medidas ante el Fenómeno El Niño",
    "excerpt": "",
@@ -299,23 +321,6 @@
    "next": null
   },
   {
-   "id": "dbb52d3cbdc1",
-   "title": "Presidenta Fujimori destaca “puente marítimo histórico” para evacuar a personas varadas en Arequipa [video]",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEtUR0ZRcGxIVGZIcGFlWUdGejAzRkk0ZnFBR1BhZEQxQXd3UzRVeHhsTnNRXy02WUhIRl9xaHgxUzRpbXh3VkkzeURXSEtTaHR4cHZMRkRtTld3Qy03VFQyZUZXLUl5ZkJWRzRKNGtwbmF3N0JkVWRIY0k1aXZ1U2dRZk15M2JxQXdCTXVucFBZa3g3dlNEQ1V3V3BYUFVURERBRG5KVHRlekUzdkY3VmlwX1BlZzZYWXg1cGM5cF9mN3FaelJWYzlhRTlESlNUci1zUUhB?oc=5",
-   "date": "2026-12-29T15:58:10+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Arequipa",
-    "lat": -16.409,
-    "lng": -71.537,
-    "abroad": false,
-    "city": "Arequipa"
-   },
-   "next": null
-  },
-  {
    "id": "7e7df84e25fd",
    "title": "¡DESMENTIDA Y SIN EXCUSA! Alcaldes dejan mal parada a KEIKO FUJIMORI por ocultar desaparecidos (VIDEO)",
    "excerpt": "",
@@ -335,6 +340,23 @@
    "date": "2026-12-29T15:13:08+00:00",
    "state": "posando",
    "place": null,
+   "next": null
+  },
+  {
+   "id": "dbb52d3cbdc1",
+   "title": "Presidenta Fujimori destaca “puente marítimo histórico” para evacuar a personas varadas en Arequipa [video]",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEtUR0ZRcGxIVGZIcGFlWUdGejAzRkk0ZnFBR1BhZEQxQXd3UzRVeHhsTnNRXy02WUhIRl9xaHgxUzRpbXh3VkkzeURXSEtTaHR4cHZMRkRtTld3Qy03VFQyZUZXLUl5ZkJWRzRKNGtwbmF3N0JkVWRIY0k1aXZ1U2dRZk15M2JxQXdCTXVucFBZa3g3dlNEQ1V3V3BYUFVURERBRG5KVHRlekUzdkY3VmlwX1BlZzZYWXg1cGM5cF9mN3FaelJWYzlhRTlESlNUci1zUUhB?oc=5",
+   "date": "2026-12-29T14:37:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false,
+    "city": "Arequipa"
+   },
    "next": null
   },
   {
@@ -950,34 +972,6 @@
    "date": "2026-12-27T23:25:10+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "7c7c6e6d496a",
-   "title": "Arequipa: Keiko Fujimori anuncia cierre de la carretera Atico-Ocoña por 15 días y habilita ruta alterna hacia el sur",
-   "excerpt": "El buque BAP Paita y el avión presidencial se suman a las labores de traslado y evacuación de 75 personas afectadas por los derrumbes en la zona",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNW9waVBFVW5SaEZUeUI0Nkh5ek9nXzBjanl3VlZlejNHZVhDSEdaRFF1eTdzVVg2RHZvOXNhYUEtZ0RLc19CTGl6dXJNTXQ3Z1ZDcU5XMWFwd2RIRkktOTFVU0NjM0JMTDA4T1Fqc2RudVptVVBQR2xUTVZOTXRtUWxiZjhVLVROSGhoX3hzMW9MeFFFOHNMaGxEX19yU3pzZXVqSjctOUJnajdRa1YycEs3eUhQQUgyM3UyWFF0QktKbzhMQ0Q0WExWT0UxcmVHZ1c1akVMNHBrbmNJZ2NKdVpyYldiRllZUnZIeNIBhwJBVV95cUxOVVotVmNlNTJWQVhhV09ydXk1Q3lQTlpkYWZwLUI1S1FzWGxFa29uUnBYajlndjF2bDhvU05FeWI0NzNyTEM3SW02NGdlcFllYzJUVl9EWkdwYmx4ckRrNTI2Z2I1MzZpdS1wdVpGdzdtZlp4QkwyY3ZWczZnYS1rOWIyaUxHNWxQTThGd3N6WHAtR1hGTU85THRvdFIwdW1KTUs4amhwUFUtdllMNTM5VUlsR0x4eGdESkNGd0psT2NGQW9KOVc1UXozXzRDZnhxdkswc2pVczlRMnlidlQtZUZJLVdBSkdFOFBESm9YUkNhTkpPZ2RiNE84OGRWSll3cUxZNHZzbw?oc=5",
-   "date": "2026-12-27T23:15:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8f9accedc21a",
-   "title": "Keiko Fujimori anuncia cierre de la Panamericana Sur por 15 días entre Atico y Ocoña, en Arequipa",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM3R0OV9NcW5lNG5ydzUyRmxOekVqQlFzU3U0Y25zYTlscndzS0lodjd1VHQ0VUtJQUFobWYxNGxzNDZTNkNIWWJ0aTNIcXdaazdXQVFYOHJDZXFPcVBsMnBLa0pwU2tBeURYZ3B6SGFkd1ktLTNhY0VJc05ST2xocnU4SGo0Wi1zVEpvQlhYY1BsbWNsS21XZ3RwdVBUYm9SV3l6VlkwX3hsWGpPcUVuVndFTUgyNU1rdGVydkZhNHB2ZDI0cVRhV2VlU3htd1Vud1R3MdIB6AFBVV95cUxNellXUV9VdTRYSTB4UXZVZzhaSFR0QlIwVHZyY2lVaXpMdDhMTFBBOUFXdEktaHFtam95MTVGemNJTi1GRUZISVcwem9TU3d6c1p4S1VDcVNRNVotNkdja29WaFBhbE1oWk5VYlhVNTE4T3VDV3hvclRyb2ZkR2JGSy0xa21VRXJTRUdHcU0wRTlUUUJYUWJ2MGJ6OFg0SVZQbThob2RlUXpDRjdoRi1XT2Y3QnVORGk5RTJtamJmM0dvcW13elU2dkhvRmZmUGhHaXZfR25pTEJ5dnZSSDRYWG9hSkNGSUVC?oc=5",
-   "date": "2026-12-27T23:11:52+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Arequipa",
-    "lat": -16.409,
-    "lng": -71.537,
-    "abroad": false,
-    "city": "Arequipa"
-   },
    "next": null
   }
  ],
