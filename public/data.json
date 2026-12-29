@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:58:09.061181+00:00",
+ "generated_at": "2026-12-29T12:20:16.249549+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -249,6 +249,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "e1c6e06b2512",
+   "title": "Presidenta Fujimori ordena reposición del teniente general PNP Augusto Ríos Tiravanti",
+   "excerpt": "El número dos de la Policía Nacional está investigado por haber filtrado información personal sobre la salud del teniente general Fredy López Mendoza en un intento para que no asumiera…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/28/presidenta-fujimori-ordena-reposicion-del-teniente-general-pnp-augusto-rios-tiravanti-hnews-945378",
+   "date": "2026-12-29T12:03:29+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "bd07c19a4027",
    "title": "Keiko Fujimori fija \"pautas\" para racionar el uso de electrodomésticos por la emergencia eléctrica por El Niño | Al Vuelo",
    "excerpt": "",
@@ -338,17 +349,6 @@
    "source": "Noticias Trujillo",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlVpcndpeldHbTB1YVJQWHNmYWRmekdFOVdob000MktZY2FhX2xVM0w2UjI3OTZ3OVlfeTVTdEp3T0tnZ0VzNmhpRnU2OUp2ejJDM1hKcTdzQTRMZExOZnA1Mkp6R2Y4ZDc1TUZGQXhsdktXTVo4SHlwMm9vdmFMc2MtQTFLdUNlWm9IMC1aWThMeFhHaU5nMFE3Y0hNRXpGOVlRZjk3Ny13RGRNVVBuOExabm1OaVZzT3h5Wmdobw?oc=5",
    "date": "2026-12-29T00:26:40+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e1c6e06b2512",
-   "title": "Presidenta Fujimori ordena reposición del teniente general PNP Augusto Ríos Tiravanti",
-   "excerpt": "Exnúmero dos de la Policía Nacional está investigado por haber filtrado información personal sobre la salud del teniente general Fredy López Mendoza en un intento para que no asumiera como…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/28/presidenta-fujimori-ordena-reposicion-del-teniente-general-pnp-augusto-rios-tiravanti-hnews-945378",
-   "date": "2026-12-29T00:20:57+00:00",
    "state": "posando",
    "place": null,
    "next": null
