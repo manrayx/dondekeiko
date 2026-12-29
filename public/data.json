@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:26:27.418371+00:00",
+ "generated_at": "2026-12-29T00:48:00.968569+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -281,6 +281,28 @@
  "agenda_minutes_7d": 210,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "225f3895fb9c",
+   "title": "Autoridades de San Gabán contradicen a Keiko Fujimori: Falta recuperar 18 cuerpos tras el huaico",
+   "excerpt": "Hasta el momento, 80 víctimas perdieron la vida en el huaico de San Gabán. Los ronderos siguen buscando a más desaparecidos entre los escombros.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/28/autoridades-de-san-gaban-contradicen-a-keiko-fujimori-falta-recuperar-18-cuerpos-tras-el-huaico-hnews-816816",
+   "date": "2026-12-29T00:40:07+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "891e629bec09",
+   "title": "Gobierno de Keiko Fujimori pide a dictadura de Cuba iniciar transición a la democracia",
+   "excerpt": "",
+   "source": "Noticias Trujillo",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlVpcndpeldHbTB1YVJQWHNmYWRmekdFOVdob000MktZY2FhX2xVM0w2UjI3OTZ3OVlfeTVTdEp3T0tnZ0VzNmhpRnU2OUp2ejJDM1hKcTdzQTRMZExOZnA1Mkp6R2Y4ZDc1TUZGQXhsdktXTVo4SHlwMm9vdmFMc2MtQTFLdUNlWm9IMC1aWThMeFhHaU5nMFE3Y0hNRXpGOVlRZjk3Ny13RGRNVVBuOExabm1OaVZzT3h5Wmdobw?oc=5",
+   "date": "2026-12-29T00:26:40+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "e1c6e06b2512",
    "title": "Presidenta Fujimori ordena reposición del teniente general PNP Augusto Ríos Tiravanti",
@@ -1004,28 +1026,6 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/27/gobierno-de-keiko-fujimori-designa-a-exministra-maritza-canales-como-agregada-de-consulado-en-italia-hnews-805518",
    "date": "2026-12-27T16:00:59+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "da85c7119c0d",
-   "title": "Presidenta Fujimori lidera evacuación de más de 80 personas varadas de Arequipa a Lima",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOEhMZ3VIYUM1NVlGUFZCZ05LbWtpdndja3lFTGhoOURDeWF2alVCWnE4SHBjWG1xUVNvbWo4YUZVVmJXWkdheW8zOEsxYk04b3RRMTdUWmVfblpSZDU3MmxOTTgxOUt3bEx2bF96MGxNTEE0TXBYNkxUVTQyM1dDenJXc1JiQ2ljWXExUFpJSTBzZFhGcTdjdk1BajRRYkx6WHB1d09BRnlqQ08wOGFiLXRZZnY0NW5DSXl3?oc=5",
-   "date": "2026-12-27T15:15:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "42162b083a99",
-   "title": "Designan a exministra como agregada de consulado peruano en Italia",
-   "excerpt": "Maritza Canales Martínez fue titular del Ministerio de Desarrollo e Inclusión Social hasta el 17 de diciembre de este año, cuando se aceptó su renuncia al cargo. La presidenta Keiko…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/27/designan-a-exministra-como-agregada-de-consulado-peruano-en-italia/",
-   "date": "2026-12-27T14:33:48+00:00",
    "state": "posando",
    "place": null,
    "next": null
