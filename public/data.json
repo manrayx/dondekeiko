@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:13:25.773748+00:00",
+ "generated_at": "2026-12-29T15:34:48.689462+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -237,6 +237,17 @@
  "agenda_minutes_7d": 136,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "b4e5fa7bc304",
+   "title": "Keiko Fujimori: histórico PUENTE MARÍTIMO permitió evacuar a 679 personas ante emergencia en el sur",
+   "excerpt": "",
+   "source": "Perú21",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX2JIam5kWHRsa3NZTUhoaUpJUC1Ba21XblJSWDJFcUkxSm5fWGt2amNZeUJEVGdpOFZQLTk0RnZ3eFF0RXFONjBnelRzWjY3UUJuRVI4VnVjbnhXR1Rpa3lFTVpuQTB3QldoejVUNW9zcTRJMVFpaHU5Sm9HT1pEMDhGcW1uSktUX0lkdm5KYUFQVFg4OWdvN1lhUVQ1V2E3NUZUWU5ZNnZSSFFlMTJRaTl3WDlBdncyX1Bzb1pFM3ZOQQ?oc=5",
+   "date": "2026-12-29T15:13:08+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "c2099b81503f",
    "title": "Presidenta Keiko Fujimori lideró activación de puente aéreo en La Joya para evacuar a más de 80...",
@@ -968,17 +979,6 @@
     "abroad": false,
     "city": "Lima"
    },
-   "next": null
-  },
-  {
-   "id": "f1cd7f1c697e",
-   "title": "López Aliaga pide a Keiko reducir de 19 a seis ministerios",
-   "excerpt": "",
-   "source": "La Lupa",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON0FaNG1rcjU2aVZZTXFkODFlN3FkemR3Nm1QeEN6VDJNZzVSM0tYS3ZLTWRpQ21TNEM0eEUwalRydU0yYV9QbnNud0U0SmNDXzJtNEZCaThnTEZDRWcxSHpXb3lHWXhhUUNCTnNrR3NINkx5SDFHY0RBSmpMR2VDenJEOA?oc=5",
-   "date": "2026-12-27T20:47:33+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
