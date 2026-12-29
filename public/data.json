@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:00:37.595042+00:00",
+ "generated_at": "2026-12-29T21:22:02.141402+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,12 +107,12 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 0,
+  "transmitiendo": 1,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 0,
-  "posando": 60
+  "posando": 59
  },
  "total_7d": 60,
  "silence": {
@@ -284,6 +284,17 @@
    "url": "https://gestion.pe/peru/politica/keiko-fujimori-gobierno-esta-preparado-para-instalar-cientos-de-albergues-ante-emergencia-por-el-nino-noticia/",
    "date": "2026-12-29T19:42:30+00:00",
    "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "e15213adcbb2",
+   "title": "EN VIVO CONFERENCIA DE PRESIDENTA KEIKO FUJIMORI DESDE EL COEN | Diario Correo",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjZoY2t2cWRiM0NzU25FOWgzUE5oZ0otMmV1cmFpSXFnMFg2dThtZ01ITzliMFR5TlNIRV85aVVjV0NMemlmRWFqRVpJcUdhM3dQUF9fMG8yLS1RWWdxSUNhZThvNHR2QUMzVHNKaEc5amJPMHVCM2IwdHE5N3RKZmM0M2NBMjFyLUJ5QXdzbzdJa0RZcEd0a3NuRVFXZmZyUk0zdVpUZzduVnJFZWZjX1FUQTlQdw?oc=5",
+   "date": "2026-12-29T19:42:13+00:00",
+   "state": "transmitiendo",
    "place": null,
    "next": null
   },
@@ -955,17 +966,6 @@
     "abroad": false,
     "city": "Arequipa"
    },
-   "next": null
-  },
-  {
-   "id": "dc9a4ab9a617",
-   "title": "Arequipa, abandonada entre huaicos y carreteras destruidas: ¿el gobierno de Keiko Fujimori sigue de vacaciones?",
-   "excerpt": "",
-   "source": "Lima Gris",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWVFWanlqbjRlRzdjb2FsSXpvamdEaVVCZ1B5bU1WOVRjUFlkcVp0RWxraDBDbEhWWl9NQTQ0MEV2ejM1Vmg5ZmQ1X0p5cDZOaFFmbUxWRjFFR29ENFBXN3B3TWZ2aXNLZnRSR1dXZ0dwTk9NSmxTb0EzVzltTkdrQTU1Vk1Rajh0UjljV0JIWjdjWjRyUF9yUlUwUlFYbUxlaVpkSlRqRV83UE13Yk4zeGtGTnpKZEVjeVNpYnQ4V19pRVlVOExMRA?oc=5",
-   "date": "2026-12-28T00:19:28+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
