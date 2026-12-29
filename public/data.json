@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:22:02.141402+00:00",
+ "generated_at": "2026-12-29T22:05:42.797578+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -254,6 +254,28 @@
  "agenda_minutes_7d": 165,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "1e19f8737a96",
+   "title": "Keiko Fujimori descarta alza en recibos de luz, pero decreto permite trasladar costos de emergencia a usuarios",
+   "excerpt": "",
+   "source": "La República",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQk5OUXVBLWk2U0Vrcm1LLXBibldNNTJxd2w0RGFoZ1g4QVc3amNpSFpqWmlfOHVqSHhXZlpuNU1hT2VBZGRwUUdod21vMlhaOFU0NmNlZU9pUWExUzlPRC1Ham0tZ2FrT1JtcnpNc0oxdWc1UnZRbng2MGh4RE5GUVVFRGpYbFFJZXQzVnNucVRsUC1PY2U4N1c4cWc4UmVyeTVCR1Yzd0o2dG9BYWdqRmRFZkNXWHpHVkxPMFAzcEtveGRTbEpleXpjeFI3YXVzeTRYQlB5WHdLWWVKMUJCVGZ3RzV2YUwxY3NjVm81QXcyeFpNSzc4WXdR0gH_AUFVX3lxTE1FWUM1Tml0M1pYdDNmN2o1bE9pWENENzZkU0RBZnpWTDItR21OMlVZdUNad1piSm92Q2VjWkV3Q3JXdkhRQklHbnZoc2hjYWc2OTVNV2NBc3RLb1F0R0pCZEZvWm1IZ3hVWlZBMzhSQUtSRjktY0RucU1uWXpBMzJTLTRKTUZyeXZMdDJfd0l1OENMb3RZMllDOFBLSlIxem1qODZlQ2ZXNnhIRVJmcWVnQkYwSGxHeGxrR1hPdnJ2MURsaFVvX1JKWVpLcUNkXzNneVZaU21GbjRydmtHV1FxN0sybFlDaEZJZllIRF9ManN2bWctbVJiOV94NzZUOA?oc=5",
+   "date": "2026-12-29T21:50:41+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "76bc50c1abad",
+   "title": "Keiko Fujimori descarta alza en las tarifas de electricidad y atribuye posibles aumentos al mayor consumo",
+   "excerpt": "La mandataria aseguró que los pliegos tarifarios permanecerán sin modificaciones, aunque advirtió que los recibos podrían reflejar un mayor gasto por el uso de ventiladores y aires acondicionados ante las…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/29/keiko-fujimori-descarta-alza-en-las-tarifas-de-electricidad-y-atribuye-posibles-aumentos-al-mayor-consumo/",
+   "date": "2026-12-29T21:44:50+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "1fed852d4dfd",
    "title": "Keiko Fujimori descarta aumento de tarifas eléctricas por emergencia nacional %",
@@ -932,40 +954,6 @@
    "date": "2026-12-28T01:48:45+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "7e754fbdab5e",
-   "title": "Keiko Fujimori cerrará tramos colapsados de Panamericana Sur en Arequipa: ¿Cuál es la ruta alterna y cuánto durará el cierre?",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORFVzWUdGYUltNmpUcUFZMnBpaTdMZWdKOVhKTVRMY01jV0xudUZ4SVFlYV96YWdMTW5UUEhxQUVkRjR3cWRMQ25WdEdrT0pSNUM0S3RUYUtoWVl5b042MGVSYXRvNkE5ZUgwaFBvakdzM3JYeThZVXhCYkhLMm9idWpUeXJQOUNsT0M4ZmZlVHcxdzdnT1paSGdPQURhVlNTanFjVUxnQVlXVzFUXzhQOF9PSm94emxZdEd6MmJMc04ya2g1WWV1c2FyUTVYRk5LMDJWUTdkQWJZRjdKQjUtVG9IYw?oc=5",
-   "date": "2026-12-28T01:26:02+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Arequipa",
-    "lat": -16.409,
-    "lng": -71.537,
-    "abroad": false,
-    "city": "Arequipa"
-   },
-   "next": null
-  },
-  {
-   "id": "b32ff2e97fcf",
-   "title": "Keiko Fujimori evacúa a 75 personas en avión presidencial por emergencia en Arequipa",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOa21jOGh2MDVVNEZmWW1YamZ0ZXhPeUFVcDh0WnN5Y29HWTN6UExscU1pR0h6NUlmanFlQ1RkUW9mUzhJU2tsSUVNVUZmMHNzQnlTRmxwM0Zod2Z1M2pvMWo4RWdVNWRicHZVT3VYMlppY05qY2Z6T1JqNzBNZUF2UmUwbHQ2NVpzZHFIQ0xQaHg1azgzajBKTUQ1UEdtdWhoVTliUENtdjNIZFdVVE9kcU51ZG5KWlV5TzBLSldWSHdUcm1qOUlPOXNremtEU3FYbXdVLXJMNVUzbTY1U3ZOT1ljQWpqRy1RZ2UxYUhLMUJQcWQ2TDJWOWRiS1RIMkhkVUZnUjNERTJ6bm4tOGdxWWRadGFSaWN6Vzd3?oc=5",
-   "date": "2026-12-28T01:22:31+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Arequipa",
-    "lat": -16.409,
-    "lng": -71.537,
-    "abroad": false,
-    "city": "Arequipa"
-   },
    "next": null
   }
  ],
