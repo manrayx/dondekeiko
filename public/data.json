@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:20:22.823443+00:00",
+ "generated_at": "2026-12-29T00:26:27.418371+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "abroad": false
   },
   "source": "Infobae Perú",
-  "date": "2026-12-28T19:56:53+00:00"
+  "date": "2026-12-29T00:08:44+00:00"
  },
  "next": {
   "place": {
@@ -282,6 +282,34 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "e1c6e06b2512",
+   "title": "Presidenta Fujimori ordena reposición del teniente general PNP Augusto Ríos Tiravanti",
+   "excerpt": "Exnúmero dos de la Policía Nacional está investigado por haber filtrado información personal sobre la salud del teniente general Fredy López Mendoza en un intento para que no asumiera como…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/28/presidenta-fujimori-ordena-reposicion-del-teniente-general-pnp-augusto-rios-tiravanti-hnews-945378",
+   "date": "2026-12-29T00:20:57+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "8a1eed7b0f20",
+   "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
+   "excerpt": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir ministerios y recortar…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/",
+   "date": "2026-12-29T00:08:44+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Villa María",
+    "city": null,
+    "lat": -12.16879,
+    "lng": -76.95061,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
    "id": "a34438036a82",
    "title": "Alcalde de Chosica denuncia que Gobierno de Keiko Fujimori no destinó ni un sol a municipios en emergencia por el FEN",
    "excerpt": "Oswaldo Vargas afirmó que su municipalidad enfrenta los daños de las lluvias con maquinaria y presupuesto propios. Además, solicitó que parte de los S/8.000 millones anunciados para atender el fenómeno…",
@@ -301,23 +329,6 @@
    "date": "2026-12-28T21:43:16+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "8a1eed7b0f20",
-   "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
-   "excerpt": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir ministerios y recortar…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/",
-   "date": "2026-12-28T19:56:53+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Villa María",
-    "city": null,
-    "lat": -12.16879,
-    "lng": -76.95061,
-    "abroad": false
-   },
    "next": null
   },
   {
@@ -426,17 +437,6 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/actualidad/rafael-lopez-aliaga-quiero-que-keiko-fujimori-se-quede-y-termine-con-triunfo-su-gestion-espero-que-haga-caso-ultimas-noticia/",
    "date": "2026-12-28T11:32:42+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "e1c6e06b2512",
-   "title": "Presidenta Fujimori ordena reposición del teniente general PNP Augusto Ríos Tiravanti",
-   "excerpt": "Exnúmero dos de la Policía Nacional está investigado por haber filtrado información personal sobre la salud del teniente general Fredy López Mendoza en un intento para que no asumiera como…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/28/presidenta-fujimori-ordena-reposicion-del-teniente-general-pnp-augusto-rios-tiravanti-hnews-945378",
-   "date": "2026-12-28T11:32:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
