@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:48:00.968569+00:00",
+ "generated_at": "2026-12-29T02:36:15.031542+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -281,6 +281,17 @@
  "agenda_minutes_7d": 210,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "9925f1123ec2",
+   "title": "Gobierno de Keiko Fujimori autoriza que gastos de empresas eléctricas sean cubiertos por los usuarios ante el FEN",
+   "excerpt": "El decreto supremo establece que los costos de las medidas extraordinarias serán repartidos entre toda la demanda del sistema eléctrico. La disposición regirá de enero a mayo de 2027 y…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/28/gobierno-de-keiko-fujimori-autoriza-que-gastos-de-empresas-electricas-sean-cubiertos-por-los-usuarios-ante-el-fenomeno-de-el-nino-hnews-1043868",
+   "date": "2026-12-29T02:19:51+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "225f3895fb9c",
    "title": "Autoridades de San Gabán contradicen a Keiko Fujimori: Falta recuperar 18 cuerpos tras el huaico",
@@ -662,7 +673,7 @@
    "id": "37df4a902a97",
    "title": "Keiko Fujimori anuncia que premier Galarreta no asistirá a cena convocada por Donald Trump",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWkF0MTVKSTFUa083TG9helB0MVMxMDFSa05pZE9IMHV4VmY3Rnhsb25Hek5vZzFNODJFVzlxaEgxUDJ6ZE1pV3N1Um5DX2ZzZE9Zalc5djMzd3M4U3A0UUpPaXlxdUFvVHUxeDFxODBLYjNlY2FEaHUtUWI4TTl6SFZwWmI?oc=5",
    "date": "2026-12-28T01:50:53+00:00",
    "state": "posando",
@@ -740,7 +751,7 @@
    "id": "d0df156e5ff9",
    "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, pero que haga caso”",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVotdENqRVY2YURkeU8xcTJMVFh2aF81U0p3TEpZM1FneGRzRFdUVlRXb3hYOG50ZV9OeWp0MmR2R29TYnZHZ01uR1ZVdGlSOWNBcXBjR2tYYXA2UkpUc0VTWlhtdEptVFBpcEJuOEhWUmpMbXN3anZ1YkQ4Vl9pX2d6TUxVWGowTjU5MW52VHd2OTBpOWdZXzZNTDByc2lTTGhtRg?oc=5",
    "date": "2026-12-27T23:59:36+00:00",
    "state": "posando",
@@ -923,7 +934,7 @@
    "id": "1a80f5a490d8",
    "title": "Keiko Fujimori exhorta a los padres de Loreto a vacunar a sus hijos contra el dengue",
    "excerpt": "",
-   "source": "Perú21",
+   "source": "Perú 21",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQzBmdEN3WHFTTWQwUXhycGRfclB2TUx2WUlUUWRmMjJvQlU2UEtvcXZKT0pGRTB2a0tZSHNWeWxPRzVaMkJBNHFwNGJZQ2x1Sll1eFhSb1dQaGNsc3JqRmpVSlU1UTR4TWVyLUxZYlV5eFdMZVJXSlhhdTRHQ3R1SnRwczQ4QVloMDZ0b2dvSHMyb3FVTEk5U3pLbmRrX2lH?oc=5",
    "date": "2026-12-27T19:06:40+00:00",
    "state": "posando",
@@ -1017,17 +1028,6 @@
     "abroad": false,
     "city": "Loreto"
    },
-   "next": null
-  },
-  {
-   "id": "3ca96ae2aadb",
-   "title": "Gobierno de Keiko Fujimori designa a exministra Maritza Canales como agregada de consulado en Italia",
-   "excerpt": "La exministra de Desarrollo e Inclusión Social dejó el cargo hace 10 días, luego de cinco meses de gestión, por motivos de salud. En su lugar, la senadora Martha Moyano…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/27/gobierno-de-keiko-fujimori-designa-a-exministra-maritza-canales-como-agregada-de-consulado-en-italia-hnews-805518",
-   "date": "2026-12-27T16:00:59+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
