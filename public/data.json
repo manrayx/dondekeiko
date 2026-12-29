@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:42:16.520453+00:00",
+ "generated_at": "2026-12-29T13:04:13.387712+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -103,7 +103,7 @@
    "abroad": false
   },
   "source": "El Comercio",
-  "date": "2026-12-29T10:30:00+00:00"
+  "date": "2026-12-29T12:54:02+00:00"
  },
  "next": {
   "place": {
@@ -249,6 +249,23 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "55a967c41872",
+   "title": "Quién pone orden en el Congreso",
+   "excerpt": "Mientras la presidenta Keiko Fujimori y varios de sus ministros se esfuerzan frente al desastre de El Niño y del dengue por demostrar, con todas sus limitaciones, que el gobierno…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/opinion/columnistas/quien-pone-orden-en-el-congreso-por-juan-paredes-castro-noticia/",
+   "date": "2026-12-29T12:54:02+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Congreso",
+    "city": null,
+    "lat": -12.04814,
+    "lng": -77.02636,
+    "abroad": false
+   },
+   "next": null
+  },
+  {
    "id": "e1c6e06b2512",
    "title": "Presidenta Fujimori ordena reposición del teniente general PNP Augusto Ríos Tiravanti",
    "excerpt": "El número dos de la Policía Nacional está investigado por haber filtrado información personal sobre la salud del teniente general Fredy López Mendoza en un intento para que no asumiera…",
@@ -268,23 +285,6 @@
    "date": "2026-12-29T11:01:50+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "55a967c41872",
-   "title": "Quién pone orden en el Congreso",
-   "excerpt": "Mientras la presidenta Keiko Fujimori y varios de sus ministros se esfuerzan frente al desastre de El Niño y del dengue por demostrar, con todas sus limitaciones, que el gobierno…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/quien-pone-orden-en-el-congreso-por-juan-paredes-castro-noticia/",
-   "date": "2026-12-29T10:30:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Congreso",
-    "city": null,
-    "lat": -12.04814,
-    "lng": -77.02636,
-    "abroad": false
-   },
    "next": null
   },
   {
