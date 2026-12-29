@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T08:22:40.485231+00:00",
+ "generated_at": "2026-12-29T10:52:51.009830+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Villa María",
+   "name": "Congreso",
    "city": null,
-   "lat": -12.16879,
-   "lng": -76.95061,
+   "lat": -12.04814,
+   "lng": -77.02636,
    "abroad": false
   },
-  "source": "Infobae Perú",
-  "date": "2026-12-29T00:08:44+00:00"
+  "source": "El Comercio",
+  "date": "2026-12-29T10:30:00+00:00"
  },
  "next": {
   "place": {
@@ -248,6 +248,23 @@
  "agenda_minutes_7d": 136,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "55a967c41872",
+   "title": "Quién pone orden en el Congreso",
+   "excerpt": "Mientras la presidenta Keiko Fujimori y varios de sus ministros se esfuerzan frente al desastre de El Niño y del dengue por demostrar, con todas sus limitaciones, que el gobierno…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/opinion/columnistas/quien-pone-orden-en-el-congreso-por-juan-paredes-castro-noticia/",
+   "date": "2026-12-29T10:30:00+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Congreso",
+    "city": null,
+    "lat": -12.04814,
+    "lng": -77.02636,
+    "abroad": false
+   },
+   "next": null
+  },
   {
    "id": "465db85091e0",
    "title": "KEIKO FUJIMORI DEBERÁ CONCERTAR CON GOBERNADORES Y ALCALDES AJENOS A FUERZA POPULAR, ADVIERTE EXPERTO JOSÉ TELLO",
@@ -972,23 +989,6 @@
    "date": "2026-12-27T18:56:11+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "df9f16364e27",
-   "title": "Presidenta Keiko Fujimori anuncia la evacuación de personas afectadas por activaciones de quebradas en Arequipa",
-   "excerpt": "",
-   "source": "Exitosa Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblNFWlVkbk5BRlhraV9TZFJhcEZ3d2h6aDJ2NXZwaVpJZEl6WEE1bnY2M0dxYUVEckpSam41b1pRZktMMkZoRDA5d1Z0TnpZNUgtVmtrN2h3UU5ZZmp4QTNvRzZhZU9pS3NHZzBRMkljT2padUJ0UUlRRnJCbWtFN3RhdXJLOUtJdVBONy05RGtqYngtYTJ2enJ5UUpPSjFFcUhuckx0NnhzRUkzNlRvWDhaeVpkVmY2eXl5S1NkeGU0VEhOXzBRV3ktNnlIS1VrRk5rb2RmbjZMb0diS29yNw?oc=5",
-   "date": "2026-12-27T18:41:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Arequipa",
-    "lat": -16.409,
-    "lng": -71.537,
-    "abroad": false,
-    "city": "Arequipa"
-   },
    "next": null
   }
  ],
