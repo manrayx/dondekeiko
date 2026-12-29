@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T04:23:51.709954+00:00",
+ "generated_at": "2026-12-29T05:07:12.426192+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -243,44 +243,22 @@
     "lng": -74.976,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-12-21T15:05:00-05:00",
-   "end": "2026-12-21T15:51:00-05:00",
-   "minutes": 46,
-   "subject": "Lidera presentación del “Batallón de la salud contra el dengue”, integrado por profesionales y técnicos de la salud y del Ejército del Perú.",
-   "lugar": "Centro de Operaciones de Emergencia Nacional (COEN), Chorrillos",
-   "state": "posando",
-   "place": {
-    "name": "Centro de Operaciones de Emergencia Nacional (COEN)",
-    "full": "Centro de Operaciones de Emergencia Nacional (COEN), Chorrillos",
-    "city": null,
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "approx": true
-   }
-  },
-  {
-   "start": "2026-12-21T10:57:00-05:00",
-   "end": "2026-12-21T11:25:00-05:00",
-   "minutes": 28,
-   "subject": "Ceremonia de clausura del Año Lectivo 2026 de la Academia Diplomática del Perú “Javier Pérez de Cuéllar”, con la incorporación de 33 graduados de la 64.ª promoción “Embajadora Ana Cecilia Gervasi Díaz” al Servicio Diplomático de la República.",
-   "lugar": "Palacio de Torre Tagle, Cercado de Lima",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Torre Tagle",
-    "full": "Palacio de Torre Tagle, Cercado de Lima",
-    "city": "Lima",
-    "lat": -12.04851,
-    "lng": -77.02918,
-    "abroad": false
-   }
   }
  ],
- "agenda_minutes_7d": 210,
+ "agenda_minutes_7d": 136,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "465db85091e0",
+   "title": "KEIKO FUJIMORI DEBERÁ CONCERTAR CON GOBERNADORES Y ALCALDES AJENOS A FUERZA POPULAR, ADVIERTE EXPERTO JOSÉ TELLO",
+   "excerpt": "",
+   "source": "RCR Peru",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOVI2QWRQcGptcjkyaEZVOTdNdUxMZDg0clZUdXlhTTB2Um8zRHlLQXpSUTQtbllfR3ZmUXRYVGVqUTQxbW9kYkhSNDVZZl9Ec3d3Q3ZOUDVGaDI3dWt4cGVnaTdBdGtQWnhwY0R3eVBVMkw3OTRNNnFWaDZHZ2VwSUN0dEVCM1V2ZG1mRDA1WV9pcTE2b3JKSVVycFNtODhXSk9LbUMtbFVVR0tVSUtrZy1VU2REZndnRmx5UmYwMGtrZTM3NVYtOC12M3MweEVrT0E?oc=5",
+   "date": "2026-12-29T04:11:40+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "9925f1123ec2",
    "title": "Gobierno de Keiko Fujimori autoriza que gastos de empresas eléctricas sean cubiertos por los usuarios ante el FEN",
@@ -445,9 +423,9 @@
    "id": "eb350e62dbd3",
    "title": "Huaico en San Gabán: “Todavía faltan encontrar seis o siete cuerpos”, afirmó Keiko Fujimori",
    "excerpt": "El movimiento de lodo y piedras ocurrido la noche del 21 de diciembre arrastró autobuses interprovinciales y automóviles en Thiuni, cerca del centro poblado de Chacaneque, en la provincia de…",
-   "source": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/28/huaico-en-san-gaban-todavia-faltan-encontrar-seis-o-siete-cuerpos-afirmo-keiko-fujimori/",
-   "date": "2026-12-28T12:25:48+00:00",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ0p1V1d4cDFmaEptSHcwVVRVa2FLUW52YzZxbTZFOW5iRG1RVDB6Nmd5RXc3VGJfTXBoMHphN1pObXBFaXk2QUR2RWJnLVN3bmNHbTJIN3R6ZDhQeTdqX2VrZHJ5VXZSa0Rxa2NwQ0hPbHZrTTNQUVBlM1k4MXhGVXZ5d2R6dk5MYVpHdXRYZVBXQVdNQU4teXFJTjRBaE9aUFJkUFktWDZlaC1hdTFjbG1oVWZ3ZGI1bFgzRFhhblVSam9wMndB0gHiAUFVX3lxTE5fNkhNY3BPSzJtb1hpektOZ2FtV1l4bVJTWEtiTmZlaDd5aUZ3RXRUTGpNRF9JMXNCNE1KczlNSDNuUjl5SmRFazh4bndLUjlSVW1qVnpXV01rUHI1VTVsdURHaGRmcnZqUFFzV0lsRHZKLXZQSG9XTE82RkZDOEpUbm0tU2w0Rm9HMlZkMGtlekg4dFhFRGFKd05lbzlJVmRJdUo3X2tORkNoeVEtSEpYUnhjNTVKMzFsRXY1MXlnSzd3V3J4bUFONmh5T2VEcVJOejhfWXlldXZtZVBlcWtZVGc?oc=5",
+   "date": "2026-12-28T12:25:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -904,6 +882,17 @@
    "next": null
   },
   {
+   "id": "f1cd7f1c697e",
+   "title": "López Aliaga pide a Keiko reducir de 19 a seis ministerios",
+   "excerpt": "",
+   "source": "La Lupa",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON0FaNG1rcjU2aVZZTXFkODFlN3FkemR3Nm1QeEN6VDJNZzVSM0tYS3ZLTWRpQ21TNEM0eEUwalRydU0yYV9QbnNud0U0SmNDXzJtNEZCaThnTEZDRWcxSHpXb3lHWXhhUUNCTnNrR3NINkx5SDFHY0RBSmpMR2VDenJEOA?oc=5",
+   "date": "2026-12-27T20:47:33+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "254ce81050dd",
    "title": "Loreto: Keiko Fujimori exhortó a los padres a vacunar a sus hijos ante el incremento de casos de dengue",
    "excerpt": "",
@@ -998,28 +987,6 @@
    "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb3ZTX1k5emlYcXYxUE5UalRrR0ZnWkNzT1ZMdUpaQi1nSThMNzVsc3BJSnFJdWQtR3RsdGZZNGNhZHJvMnctNzE5UEhsanNyMnAtc1kwTUM1T3NUdWR2anJ2blNUR0R6UjlZT19YUmpiWDdNeUdMU1E4MjhBcENiYnRpWXlRRmZxUDkwZlM5bEZhQjI3bG9BNXd0ZU5HNWhFQk9ERU1PMmZPajNHRmlIYWdja0NKUEdkdXA0TlZwWkF1ZkozaTJ4WXFhTnV6TzhneFB5MlBuNmw3Zjl3amFBQzVxTWlWeGtjMG95Y2pIenlpb2s?oc=5",
    "date": "2026-12-27T18:23:35+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "faa8a9bd787c",
-   "title": "Loreto: Keiko Fujimori anuncia bono para transportistas fluviales ante alza de combustibles",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTm43LUFuUHFXS1V3TkV1S29zbWF5VUx0TTNtaXNYNXJxb1FOMnBmNkt5Tm1YX0FKZHJvbi1TT3dVN1ZiWWlZbURmTXFUUG9PWW5oVHpheHJ1UjEzenpXeGVGWGctU2NiZVR3QnFhNy1RcURyRDI5U2ZpX3ZRbUhzalFyRGFyajRJZmtfMDh2NEhJQWN0ZS1WbmNUczVtd3JzY3hTbmFkN1ZURlJ4Q0J3YVBITkMxcXJsN2NEMGhPU203a2JoQTBBMFZlQ23SAeABQVVfeXFMUHRKeEo3YjVzY1FMTWxqNkdwVS1YS2R6MmV6bE9NVl9tRDJEN3dYcFF1Tk1zUTNDNUJHZXlsT2hYRk55OTBENWFpZTNRaEl6RHZfMzl1WDlVNDdILUpid2l1OTFjVU84QWpjNmhieWRTMnd0WkFmXzYzSFdQNE5uVFBhSWxHbVpGSkhfbTEzSHk2WG16Q1ZlVEluWjVPX1VBYjUxaWxqZ0RwSUh3Wk9PUnpsYmdHTWF1dktPSVIyOVc0MFRQanFReWJfUjNMUjZ5VHdrek00U3Q4MFc1Rl80X1k?oc=5",
-   "date": "2026-12-27T18:09:57+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "393520753b25",
-   "title": "Keiko Fujimori anuncian subsidio para transportistas fluviales ante alza de combustibles",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWtiQ0NhRGxLbGpreUxhbkNwWnFSM1l6MGJEVWFpQkdQMU9oUWVCRTBodUJZa1JFTEhodVlYcXM4b3Voak5CeHlENkRoYTlxUFpYam9PTUhTOHJDeWhXQVZtOFU1NzBvVWJob0o2SWNvM19pcXlIaWx1bnd2cWxkbFFpaE1JNHExcGFTV1IxdUpFam1ndmdVRg?oc=5",
-   "date": "2026-12-27T17:28:10+00:00",
    "state": "posando",
    "place": null,
    "next": null
