@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:25:31.015076+00:00",
+ "generated_at": "2026-12-29T13:47:12.857892+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -105,18 +105,7 @@
   "source": "El Comercio",
   "date": "2026-12-29T12:54:02+00:00"
  },
- "next": {
-  "place": {
-   "name": "Arequipa",
-   "lat": -16.409,
-   "lng": -71.537,
-   "abroad": false
-  },
-  "source": "Diario Correo",
-  "date": "2026-12-27T20:21:36+00:00",
-  "title": "Keiko Fujimori viaja a Arequipa para trasladar a Lima a personas varadas por huaicos",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNFZZS0ctQ1c1dXJZZ2dGandBV2pKTm9vR0x0VnRkaGRnb3B4aTgxcU5pTHUwWS1Ta014VmEzbmxGQmRpS2o1Si1kMnNMejFIUUhDWEVISmFxWnJUcTFDZjhCbGN6d3NubUV6WXh3UF9jbnJiaUNOVlJzQmhiOEFKOTFIZWptU2Zva2NnWWdDZllYY1E5Tms3Ty16R1dBempLV2h1a2ozVFJOWWl4MUVXWXFndTZKa1BUb1RBVm5RR2FqWEVwWWJLOC1Fc09OcEXSAeMBQVVfeXFMT1pDMDVYalhaM084S1FWc2tOWGlRZ1gwNk8zWU1UN01pZ3JSVllBRmdJc1V0bXZ2TjVWN1B2bUZuZks1V21RWkhDZkhMQjRyM0dpcGRRd3pLdGtfQlE3aWxHTVNfWWJkMm5UZmdfbkl3VjZfN0dVc3ZKNlJvZlFlSHR6MHY5aHc0ODBXV3hfMzNnS0VRU1RYMm9jZklKQk1PTlVNem52b3RyNjlhMWdaVnhwTmpndVBGNlVsX0tNS1c4RjljOVdURm91b2NLRVBvd0dhOFlkbkpIOXFfOEZOeWtvUlE?oc=5"
- },
+ "next": null,
  "counts_7d": {
   "transmitiendo": 0,
   "entrevista": 0,
@@ -248,6 +237,17 @@
  "agenda_minutes_7d": 136,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "c2099b81503f",
+   "title": "Presidenta Keiko Fujimori lideró activación de puente aéreo en La Joya para evacuar a más de 80...",
+   "excerpt": "",
+   "source": "Panorama Ecuador",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObGd3a3p2NFZmTno4Z0xfX0x1OEdiV2dDTW44bTR2bnJ3enVtRnFvVmhVQWNHWG9idERydFV0R3p6ckl0TU14ZU5fVjdfNGpYcWd5ak5hdWwtMDJWYW1zbXRxS01PcnZFR0FxQ3Q3LTZYMG02eHZkUVZ6N1hOZHFaOHNPam1QdVVGNzJEVnZJS2Rqa3dMcTBLeHkwakk1TGRwbjljNHlGbWxfMDNMUm5JQVJpRFVvZ1haZ2gyejdhSEFnSUpybFhwZ3Z5UnRrX1E?oc=5",
+   "date": "2026-12-29T12:59:08+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "55a967c41872",
    "title": "Quién pone orden en el Congreso",
@@ -974,22 +974,6 @@
    "state": "posando",
    "place": null,
    "next": null
-  },
-  {
-   "id": "862305bdcf9b",
-   "title": "Keiko Fujimori viaja a Arequipa para trasladar a Lima a personas varadas por huaicos",
-   "excerpt": "",
-   "source": "Diario Correo",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNFZZS0ctQ1c1dXJZZ2dGandBV2pKTm9vR0x0VnRkaGRnb3B4aTgxcU5pTHUwWS1Ta014VmEzbmxGQmRpS2o1Si1kMnNMejFIUUhDWEVISmFxWnJUcTFDZjhCbGN6d3NubUV6WXh3UF9jbnJiaUNOVlJzQmhiOEFKOTFIZWptU2Zva2NnWWdDZllYY1E5Tms3Ty16R1dBempLV2h1a2ozVFJOWWl4MUVXWXFndTZKa1BUb1RBVm5RR2FqWEVwWWJLOC1Fc09OcEXSAeMBQVVfeXFMT1pDMDVYalhaM084S1FWc2tOWGlRZ1gwNk8zWU1UN01pZ3JSVllBRmdJc1V0bXZ2TjVWN1B2bUZuZks1V21RWkhDZkhMQjRyM0dpcGRRd3pLdGtfQlE3aWxHTVNfWWJkMm5UZmdfbkl3VjZfN0dVc3ZKNlJvZlFlSHR6MHY5aHc0ODBXV3hfMzNnS0VRU1RYMm9jZklKQk1PTlVNem52b3RyNjlhMWdaVnhwTmpndVBGNlVsX0tNS1c4RjljOVdURm91b2NLRVBvd0dhOFlkbkpIOXFfOEZOeWtvUlE?oc=5",
-   "date": "2026-12-27T20:21:36+00:00",
-   "state": "posando",
-   "place": null,
-   "next": {
-    "name": "Arequipa",
-    "lat": -16.409,
-    "lng": -71.537,
-    "abroad": false
-   }
   }
  ],
  "geocache": {
