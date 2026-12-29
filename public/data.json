@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:22:29.024048+00:00",
+ "generated_at": "2026-12-29T17:43:58.643569+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -244,6 +244,17 @@
    "source": "https://geniostv.pe/",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVjZ5SVgtd3hUNEhaTm9EWFp5SlJmMUhoUlJwclBqUkI4d3gxQ1dFTi05aU9WaHZhV3N3ZklIWVRRTVQ2Z3pLa0tiRkFJMkFwb1EwTFFYZE1XQWVIdzFJVm9ydEFVR3Z6dWdub2RRSERYQ0k3TW1Qb3pCZHQxVmE0Z2RrbTRJQ0FIZEVIOF9peENaeXE4ZGtLMm9GQ1YtSmc3U05wb3ZmQng3X2h1X0dJV3RMOWFmeUJiWExiSFdidkxWYVhvSUFxRWlVZTU?oc=5",
    "date": "2026-12-29T17:08:06+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "4c6d2692daad",
+   "title": "Choque de cifras por El Niño: Lo que dijeron los alcaldes de San Gabán y Chosica sobre los datos del gobierno de Keiko Fujimori (VIDEO)",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNWpFX0YtMVQ2Z1Q2aDJmZTRjdTh5N19KRHQtYnYtLTRZaFNqV2hUQUhlWmg1UGxQb0dkV1NhYVk4UTlSX0NxOGtyRFpRTjhGbDU5VW5seUJLTHh1ci11WHQybmpiVzhGdDdtNXhGTVQxV2x5MlN0aFR5cWl2Y19yX3lxYl92ZXlCelhrN0xDWkRTVklUZDBXSFRVNnA4clVQYnpxekstX3d4ZzZkbEVYU250SXljLWpTaWNnLUFjOFVMdnJkLTVzY0NZVW5wc2gzdjIzelZUZXp5eG83akVUc05rbi1HWXpFcVN1cnhWT2I?oc=5",
+   "date": "2026-12-29T16:36:47+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -950,23 +961,6 @@
    "date": "2026-12-27T22:50:00+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "cd7a3967f0c8",
-   "title": "Keiko Fujimori: salud ante el dengue en Loreto depende de gobernadores",
-   "excerpt": "",
-   "source": "La Lupa",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXIzZVk5Xy0tXzhPX0UwSGZHQ0F4RVI1eU5xaVgyQ3VyOGt2bjNWVU9nSXpkOWwxcFMzUkdPeWhWTTJuNWhnbUNTUU9xWWxHMzJDODJFTHZpcmVSR1dnRWdfWEpWMTl3SVo0aldJRkRwdmZrclJWN0o4SXMxaXhkUHNnVVVtY3ZKLWRpLVgySjFaRXhtSWRZUk1hWTJ5T3IzQ1RZYV9R?oc=5",
-   "date": "2026-12-27T22:18:12+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Loreto",
-    "lat": -3.749,
-    "lng": -73.253,
-    "abroad": false,
-    "city": "Loreto"
-   },
    "next": null
   }
  ],
