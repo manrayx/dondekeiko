@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:34:48.689462+00:00",
+ "generated_at": "2026-12-29T16:18:23.636998+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -96,14 +96,14 @@
  "silence_limit": 24,
  "last_place": {
   "place": {
-   "name": "Congreso",
-   "city": null,
-   "lat": -12.04814,
-   "lng": -77.02636,
-   "abroad": false
+   "name": "Arequipa",
+   "lat": -16.409,
+   "lng": -71.537,
+   "abroad": false,
+   "city": "Arequipa"
   },
-  "source": "El Comercio",
-  "date": "2026-12-29T12:54:02+00:00"
+  "source": "El Peruano",
+  "date": "2026-12-29T15:58:10+00:00"
  },
  "next": null,
  "counts_7d": {
@@ -237,6 +237,45 @@
  "agenda_minutes_7d": 136,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "586af9803737",
+   "title": "Puente marítimo trasladó a 679 personas a Matarani en cuatro días, informa Keiko Fujimori",
+   "excerpt": "Un total de 679 personas fueron trasladadas a Matarani mediante un puente marítimo habilitado para atender las emergencias registradas en el país, informó Keiko Fujimori a través de una publicación…",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/puente-maritimo-traslado-a-679-personas-a-matarani-en-cuatro-dias-informa-keiko-fujimori-noticia/",
+   "date": "2026-12-29T16:13:22+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "dbb52d3cbdc1",
+   "title": "Presidenta Fujimori destaca “puente marítimo histórico” para evacuar a personas varadas en Arequipa [video]",
+   "excerpt": "",
+   "source": "El Peruano",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEtUR0ZRcGxIVGZIcGFlWUdGejAzRkk0ZnFBR1BhZEQxQXd3UzRVeHhsTnNRXy02WUhIRl9xaHgxUzRpbXh3VkkzeURXSEtTaHR4cHZMRkRtTld3Qy03VFQyZUZXLUl5ZkJWRzRKNGtwbmF3N0JkVWRIY0k1aXZ1U2dRZk15M2JxQXdCTXVucFBZa3g3dlNEQ1V3V3BYUFVURERBRG5KVHRlekUzdkY3VmlwX1BlZzZYWXg1cGM5cF9mN3FaelJWYzlhRTlESlNUci1zUUhB?oc=5",
+   "date": "2026-12-29T15:58:10+00:00",
+   "state": "posando",
+   "place": {
+    "name": "Arequipa",
+    "lat": -16.409,
+    "lng": -71.537,
+    "abroad": false,
+    "city": "Arequipa"
+   },
+   "next": null
+  },
+  {
+   "id": "7e7df84e25fd",
+   "title": "¡DESMENTIDA Y SIN EXCUSA! Alcaldes dejan mal parada a KEIKO FUJIMORI por ocultar desaparecidos (VIDEO)",
+   "excerpt": "",
+   "source": "El Búho.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV0paN005OU5pSXBnWWV3UExYbzBiaUZBT3dSRlhpejJzREVpd3ZOTm5jTHRudTYxTHgxcHJIcWotV3RlWXVUWWIza0Q3THpZc1M1RGMtNm04Z2lKZjFqNkZ3b2gxblBnTlg4ZXpJTndabENWczdmY1VsbHJ1RDJPNFpzVm9MQkRIOEVCc1E2MXQ1U19HMFhDcnlnQmpzbWJhaU56X0FkYWphdE5VOXh4VEhURUYzOEZzdEVtQmhUcnA2UHM?oc=5",
+   "date": "2026-12-29T15:54:41+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "b4e5fa7bc304",
    "title": "Keiko Fujimori: histórico PUENTE MARÍTIMO permitió evacuar a 679 personas ante emergencia en el sur",
@@ -454,6 +493,17 @@
    "source": "Congreso",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX2Q3U1VENjU4b2NLc3dySnZOVVRTMzRXUTh2V1NDWjhDNHZQX2N5OEFmWkhXYktxY1RudUlQUVlZUVUtRXY0dWVOSkVoV0JfWTRmdXZCNXZkZ3ZEUWs4UVJVYlh2bC1mMlZvWWgtcTlnMG9jMkltNGd0bmgyb3BRSE5wenhNaTh0dDFBVnZTQnVubExRaS1FamZIZWJmcGlBSjQ1Mk5vNi1SOFZOc2Z6RnpWZloza2ZfNk11QzRCWUs1RS1fbjFMc1BTREFfUQ?oc=5",
    "date": "2026-12-28T14:33:22+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "587536035156",
+   "title": "Keiko Fujimori en mensaje por Navidad: No serán...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMF9tQ1FLZ1lfRFBnRnI0cVFoS25sT3VacHgzX04ybk4ya0IyalN6NFMyQ1JsYllyR0pmQ3B3V0d5SmtfZzA1OEU1Z2s3eFpuelQ2V1VxSTFRSkJ3TzByTFJhQlcwQk9NbjdhajZSMDRNZ2thaGlVS0tnbU43SFg2V0JRWDRSVFdyWUVkclBfcFdLcTBiTDJuRkQ3cHFnYk4xYUJ6R3RB0gGrAUFVX3lxTE9UaFJza3l4SkFTVzNVX3oyODN3S1dGTkhXeUtQMjZCSG1WdXY1SkFiSVhJV1JPSGY3aVhSc291OHF2Q3RfWGtHcE1YYVkzdGdPVDRfTGRFeHF2ZUV4eFhjWHVjMVdxMktoZlExYnk3RkUxVFBmUlk5ZDRYd3dSeUhsUXlVR2l3blE2UHhpSm1Hend4UU1reXNyWlZnS3dVYjlhQzhkQjFEY2hnTQ?oc=5",
+   "date": "2026-12-28T14:30:46+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -923,62 +973,6 @@
    "date": "2026-12-27T21:50:37+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "89445166f543",
-   "title": "Lucho se va a la guerra, una crónica de Fernando Vivas sobre Galarreta y la cita del ‘Escudo de las Américas’",
-   "excerpt": "Keiko anunció que en su lugar irá Luis Galarreta a la cena del ‘Escudo de las Américas’ convocada por Trump para el martes 29. Es el primer viaje de alto…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/lucho-se-va-a-la-guerra-una-cronica-de-fernando-vivas-sobre-galarreta-y-la-cita-del-escudo-de-las-americas-donald-trump-estados-unidos-keiko-fujimori-noticia/",
-   "date": "2026-12-27T21:50:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "06f505d560fb",
-   "title": "Keiko Fujimori dispone el envío del avión presidencial a La Joya para el traslado de las personas varadas por huaicos en Arequipa",
-   "excerpt": "",
-   "source": "Trome.com",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMDhEZjE3b0VYeE9nU1VBQUtrYV9NY2Y5RzJpZkJSMWpneDVuRWFnaF9HdDZHUkdWUlh0ZXNNaEJyREN3OE9BZUhYUWpaeVJCZHBHYjM0T0RvSW8wLTBSVTFWTG1ETXlubmk4MkRuYlFzVjUyWDA0aTJaSnBtWk1WM3hOOWNmcEgtZURfZXBuR2t5djlSTFM0MXZmczhYX2hzbFN4Qnl1M3FPZGhGbW13dVlvbW5sU3ZwRmNwYkRhYXNhNWlBbi1fMFhnaWgwdHBIZFZiYkRNZ9IB6wFBVV95cUxNTHI0RUtScDU2cmRyRW1PRk52LVJ2WVlZVXdySlV6UG9uczNpbGtLVUpwcFM2VkpCb3VfWnVIaVBSQ2hONDgzSF9lNzVVMW9SbGZqQTVaZDZlVmlfaU12YXI1V0dJdXU2LUc0cjBWMGUyRXJNUjllT0FzMlNlRU5KQTZJMmR4QkNwT0hFQVVTRnJTOWY2X0NNZjBnZHZDMXZmNmRZS1ZJRVRCblZUNGpUaldmNGUxZTF6bXUtRmhUOU1XQ3NTODRPYTZ5TGpYc09TQ2dlUmhBaW0zcFJTeUJrTEVVMFhuU2xkOW5F?oc=5",
-   "date": "2026-12-27T21:32:04+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Arequipa",
-    "lat": -16.409,
-    "lng": -71.537,
-    "abroad": false,
-    "city": "Arequipa"
-   },
-   "next": null
-  },
-  {
-   "id": "93232233c6bc",
-   "title": "Presidenta Fujimori lidera evacuación de 75 personas varadas de Arequipa a Lima",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbGtUZ0xHWnFQUWVMTXVLYlBIYS1sbjY5S0lFZWszZnAzMUlMVk9QNndHbWNLLXlFYWhVdWEyaFZuYlFvN3JHVUxFbVRuYXQxUWVlNl9COTNraVFkVXRCWGM1N0RvWG12YmpVcUx0cldOS29QRmhkblVwVzZfQUVHZHFhV2JnZkpKeVJUOWJyVWVvbUFLNTdjRzA4cG05cFdaZFAtcWVLdWJmVXdjXzdKdWpuejVUcldNcWFWeGt3?oc=5",
-   "date": "2026-12-27T21:15:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "04ed9ba4b76e",
-   "title": "Presidenta Fujimori arribó a Lima con 85 personas evacuadas de Arequipa",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeUphRks1c3h6c084MklGQ2hTQTZMOG5TaEI5VExoWnFPUUpyM2JIc0lEaGVia1hUYmZnTzA3cENMQXI3dmhhWHFCVjVCZ01SMDdjQU94UUdHSWhPQmk1SUpMXzhIMFRsYmg3RXlVSmFNMkxzUXBIVjNaVk5kSTdGYzRJNjAxWlFtQmhOMEZvcy1YQTFubGROUGdvc05ndC1KaHFIQWN1S3hUSzBERVpjLXQzZw?oc=5",
-   "date": "2026-12-27T21:15:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Lima",
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "city": "Lima"
-   },
    "next": null
   }
  ],
