@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:13:30.632565+00:00",
+ "generated_at": "2026-12-30T13:35:09.293698+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -188,6 +188,17 @@
  "agenda_minutes_7d": 81,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "56598aefb9ab",
+   "title": "Presidenta Keiko Fujimori descarta aumento de las tarifas de luz %",
+   "excerpt": "",
+   "source": "La Razón",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXNBVWhmT1Z0bVRPcnpzZkpYLUdtUF9naEVMWVhxcmo0RlZLaGFIS2k5SUR0ZjJhV3dldXVoSFJmbTZrSUxNYzh0VGx1OC1IY2l0Q1NWTWpQN1RraUhIdTBESDdiaG1iaXpTYmM1cW82Y3BVajhVbzNjMExhYmdka3YyNVZwQjVjQWhTVw?oc=5",
+   "date": "2026-12-30T13:32:45+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "d3c1c4526019",
    "title": "Keiko Fujimori: Presidenta cierra el año con al menos 10 cuestionamientos",
@@ -849,17 +860,6 @@
    "source": "La Lupa",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbERJNlBrdXhjVXIwVlVDeUlhTnhYb2hHRzJGSFYySHdGWEZaMlBXYWloZ0R3amdDdVpaUUJUSXd6QVV2c0dGVlYtOW51a0V2MGtjdHRicE9fTVJCeUxIS25PaGQ2cEt1cHp3UC1QbkhQLWc4bVNNQkpSMU1qbUUzOFdqcUpGb3BIU3UzMERB?oc=5",
    "date": "2026-12-28T11:48:17+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "42003e4b03d9",
-   "title": "Rafael López Aliaga: “Quiero que (Keiko Fujimori) se quede y termine con triunfo su gestión (…) Espero que haga caso”",
-   "excerpt": "El líder de Renovación Popular y primer regidor de Lima, Rafael López Aliaga, afirmó este domingo 27 de diciembre que su deseo es que la presidenta de la república, Keiko…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/actualidad/rafael-lopez-aliaga-quiero-que-keiko-fujimori-se-quede-y-termine-con-triunfo-su-gestion-espero-que-haga-caso-ultimas-noticia/",
-   "date": "2026-12-28T11:32:42+00:00",
    "state": "posando",
    "place": null,
    "next": null
