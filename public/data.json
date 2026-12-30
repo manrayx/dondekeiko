@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:40:52.911976+00:00",
+ "generated_at": "2026-12-30T09:59:32.420415+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -195,6 +195,17 @@
    "source": "www.apnoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdVo2S2dFTDBuenpxN0NicjJnSDF4VWVySnQtWGJHTjRQSWp0SzlHOHFXbWxRSnlOSWtBSGdwY254VUhqRV9nTW1PNGtuQUx2WjhJUGE2STV4Q1NUTWVlOW5FdjJNT3QxUV9aSWRlc2NiaXYtZVNJNUlMZkZIRkhHZERrdnFqVjlNZ2trSUI1U1NaRENmaUlyb1dNTnJvd29NTXpfX09WMzdHTGpRNHBDX3ZXVTFOM1VvdlRwQ2ItYkx2QlY5SDYzdXc1Yk9vS25KUDFJSHNR?oc=5",
    "date": "2026-12-30T05:26:42+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "b9fc38104353",
+   "title": "El Niño: Keiko Fujimori descarta alza de tarifas de luz por emergencia eléctrica | Correo",
+   "excerpt": "",
+   "source": "www.apnoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRUE4VnpXRDFNb2tZUUZ1TkJKVlhHa0h1UWpUWnpadHZxWDJjNzNHTlllR2VQejZBck1naXJyM3BubHR1dFNxc3FxSXBNclVRVzJLZ1l6R3IwdkU5cjBtdEtYai1BSXE5QjIzNkJET1VjVHJlSll3a0ZwX29yRFVpQmRiNjRFMUZkMnZyTU9FX1JYOTRaTlFKYjRFNDBPRC1xb25nWXZYUUJxanhGLU1iaDZOR0luU25TNV9MbFJYUGdwdTg?oc=5",
+   "date": "2026-12-30T03:39:58+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -851,23 +862,6 @@
    "date": "2026-12-28T07:00:57+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "a3144f28359e",
-   "title": "Gobierno atiende emergencias de El Niño: presidenta Keiko Fujimori dijo que 600 personas fueron evacuadas en Arequipa",
-   "excerpt": "",
-   "source": "Diario Expreso",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ29kdTRiV1JmLXQ0UGlWUG9uVXh0RFlOOWhOMHZEWGtjcFl6b3ZnVGxHZzJua2RydmotZVk1bVNMdmNKSUU3cVdhZmp1b05TazFYa2RkbXU3Nmk4TXFLem1oUFc4Njc2TEhZRWtmY01oV0FGMzJ5d2NGd0pZQkdOV1E5bkJoZ0ktZEt4eFh4WVRLWjJTQ0pNU1BpSnJNUE0wbWQxcWczajlXTkg3TVU1bWxlSU95dWVsalNITFhQS2Jzd0xJM3lZb1dGeHdRNmh1ak1qU2U5S2dZUW9jbFlVRWhZVkdfbjNHNzdQTk9CS1dxUXo2TkR2OFpKRnZqRE13?oc=5",
-   "date": "2026-12-28T06:24:01+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Arequipa",
-    "lat": -16.409,
-    "lng": -71.537,
-    "abroad": false,
-    "city": "Arequipa"
-   },
    "next": null
   }
  ],
