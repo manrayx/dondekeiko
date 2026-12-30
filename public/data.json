@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:04:14.819421+00:00",
+ "generated_at": "2026-12-30T12:08:47.470642+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -188,6 +188,17 @@
  "agenda_minutes_7d": 81,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "d3c1c4526019",
+   "title": "Keiko Fujimori: Presidenta cierra el año con al menos 10 cuestionamientos",
+   "excerpt": "",
+   "source": "Diario Correo",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUIyS3VhcWp1MU96bGdXci1UNFNzSk1Fc3lhZUpsUkZJY0UzSnRvd3QwY0JuanVyT1lsR0VfOEtHczhRQ3cwT09CaDl1ajFhaUVoVld0cXV4b2U3eFctUnI4U0NnSzRtX3pCZ0hUekluM2Zab3ppaUZFTF81UkhjUVA2dEoxRXhzeHRXRF9URGNONWlqTmVEVzdfX3ptMUdmLWppVGRVQjZwT0ZRZ3F0MHUzSDPSAcgBQVVfeXFMT0Q0TFd1aFNodk1JVC1kd3pBRURyQnhnbzJmUEMxb2lZbVUwMkRCcE1CdXRDZVI2aUN5TG40Y0lPVWdoc3hZN3VyZGFWRXpRdVRYb21RNGcwOFBYa29zQmlsYzgwdy1RbXNMUEZtWW1uQXE4RzhwNEVaYXlpV2twX2VTR3lpTTZ2a0RyMlJtZHZYNjNkUU1wckRhQnpSNGJjdXdBMzJWc2ltdU9oZWRVQm9DZ2ZuaFVaTGwtWlcxZDFaa01paGZBMEU?oc=5",
+   "date": "2026-12-30T12:00:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "c45df519f5d5",
    "title": "Keiko Fujimori aclara que tarifa de luz no va a subir ante crisis energética, solo los hogares que hagan uso de electrodomésticos en horas punta | Al Vuelo",
@@ -849,17 +860,6 @@
    "source": "El Comercio",
    "url": "https://elcomercio.pe/politica/actualidad/rafael-lopez-aliaga-quiero-que-keiko-fujimori-se-quede-y-termine-con-triunfo-su-gestion-espero-que-haga-caso-ultimas-noticia/",
    "date": "2026-12-28T11:32:42+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "1022b03ab8c9",
-   "title": "Gobierno gastará más de US$ 4.500 en viaje de Luis Galarreta y su adecán a la Cena de Líderes del Escudo de las Américas",
-   "excerpt": "Los detalles de los gastos fueron oficializados el pasado 24 de diciembre. Galarreta participará en la cena junto a Donald Trump en representación de la presidenta Keiko Fujimori en medio…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/27/gobierno-gastara-mas-de-us-4500-en-viaje-de-luis-galarreta-y-su-adecan-a-la-cena-de-lideres-del-escudo-de-las-americas-hnews-1751139",
-   "date": "2026-12-28T10:17:03+00:00",
    "state": "posando",
    "place": null,
    "next": null
