@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:54:41.442878+00:00",
+ "generated_at": "2026-12-30T00:15:56.403854+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -265,6 +265,17 @@
     "abroad": true,
     "city": "España"
    },
+   "next": null
+  },
+  {
+   "id": "abf0c7db9ff7",
+   "title": "Keiko Fujimori plantea puentes aéreos y marítimos tras corte del puente Pariñas",
+   "excerpt": "",
+   "source": "Diario Expreso",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbTJTc1pKa3VYSDZOTGNiOWJvTHlldEZxcnVrNnpKY2E1d2ZZUkZYQ0hxNzg2SkVOQmFnNGhsNWtVYlpXQlJTRXFFb0x2ZkpnMGpablBuMW40YXBPNnBhTHUxb2EwOUdPdlRhQ3hLM1F4VzNqX2JTaFhkZlZ2ak9ZaWUwTjJWMldiMjIxekhsLVJBaFVwU2FSQy1saUZxSzFaNVdGb1ZiS3VKNUoyZkVHa0I3Tno5X2ppZEFybTFBZm1YZWxHVHVvRkprUEhHMXJpTzEyQ19MMUhtZE4zcXVhVXZjZ1hCMDMyeVoyN2VRWk1NellBb1VDUWt1bW1Tenc4R2kyUnZpU0kyRmhUblNJ?oc=5",
+   "date": "2026-12-29T22:55:52+00:00",
+   "state": "posando",
+   "place": null,
    "next": null
   },
   {
@@ -932,23 +943,6 @@
     "lng": -77.043,
     "abroad": false,
     "city": "Lima"
-   },
-   "next": null
-  },
-  {
-   "id": "65494b1d5327",
-   "title": "Presidenta Fujimori lideró evacuación de pasajeros varados en Arequipa",
-   "excerpt": "",
-   "source": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3BYNmJJSExfWUxQd0F4cUtJQjVCbjNUNmdmcG9KSWJQNkxleE8xTkRja29wZ2NNUTgzTjdYdVRfTFhNX0o5VXNFWlJ4NGFlejA4MmJvMnJWYVFjUGtHSEowNFBmZ09IWDc1S3NWU0xTRV9OOFd6Y0s3ZkJZcWEtMkRueFd2ZGIxWldaUXBNQzNDSGF0V19jRmhhN2NNWGhKY0JN?oc=5",
-   "date": "2026-12-28T03:11:59+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Arequipa",
-    "lat": -16.409,
-    "lng": -71.537,
-    "abroad": false,
-    "city": "Arequipa"
    },
    "next": null
   }
