@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:15:56.403854+00:00",
+ "generated_at": "2026-12-30T00:59:17.748398+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -252,6 +252,17 @@
  "agenda_minutes_7d": 165,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "752eb0273251",
+   "title": "Keiko Fujimori descarta aumento de tarifas eléctricas tras declaratoria de emergencia",
+   "excerpt": "",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMFI0NTMwRWViTXJvQlNhbUpQSUNPc3kzUzZhWmxrbHlFT1dubWJ0ZVRvQ05QTmpZVDNxdm1MeEtsYlk2LUxZUnBnSHhHMWthT2c4bTVHUTBwUDJhUGpCdlZWQjNIWXpTVXlVX3FGX0ZBdGE0MUVDOElfeXh2SGJtTThGNGpKTHMwR3VJcDBMdjdTR1ZLNWNMZ2RlUXpfbVFKTHRTUFN2YlFrSmdCeEtjWXlDaklKOF9KWmxLZkRCTURfWDE5c2xnMWZWRmxLcHZOZmpQQtIB6AFBVV95cUxOLUFtbUxaV0ExSWdaR1pHY2t5a0Y4aEZCcnBJVDVwV2d2aWtJMDRLa0hoekhpd2xZWU9TSTZ2OUx1NHZPNkdfN3ZuVkhWYzVncVFVaVFvZDdobktrbXdSVGhCTExRYzhsbzJCLTdGckJmQ3Jxc0lIT29uUVYzb2pfTGZiekt0WS1NaGd0NzhnX01rajh5WEZnMDVLZkpYVzFGQ1dtakwzVm1CZVo2NmJkTVFNMFZnNVVNUmdydkRWMnNCQWRXYWJ4SHI3Z1hEOElyaGtLcUkzUXdGV2ZKQ1hDLXFOWkZXcS1v?oc=5",
+   "date": "2026-12-30T00:30:50+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "94ed41a4996e",
    "title": "Gobierno de Keiko Fujimori nombra en cargos diplomáticos a dos exministros que renunciaron por problemas de salud",
@@ -927,23 +938,6 @@
    "date": "2026-12-28T03:21:30+00:00",
    "state": "posando",
    "place": null,
-   "next": null
-  },
-  {
-   "id": "ee05fd642164",
-   "title": "Presidenta Keiko Fujimori arribó a Lima con 85 evacuados de Arequipa",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUtiX0g4TjJ6YW1pUGItWEFhUXY4VWhpd0EyX19wLXFocjFwR0xmWnh6dTlKcXo3cUVoTDZ2c0tpVEtoRnRRUlVPeDNQbHM1QjNhTVhTQW5BT25XeXZhd2N6WXZYZ21mdnBLNlVBa1FvRG1MMUgtLTdDUGU1cjJsVDZsdlgwWEJGMjdQYm1CZ2c4LU5jVjFGb0hhMU1SX1RLaTRWaGRBc05EQWRm?oc=5",
-   "date": "2026-12-28T03:17:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Lima",
-    "lat": -12.046,
-    "lng": -77.043,
-    "abroad": false,
-    "city": "Lima"
-   },
    "next": null
   }
  ],
