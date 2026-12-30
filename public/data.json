@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:59:17.748398+00:00",
+ "generated_at": "2026-12-30T02:47:35.265110+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -253,17 +253,6 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
-   "id": "752eb0273251",
-   "title": "Keiko Fujimori descarta aumento de tarifas eléctricas tras declaratoria de emergencia",
-   "excerpt": "",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMFI0NTMwRWViTXJvQlNhbUpQSUNPc3kzUzZhWmxrbHlFT1dubWJ0ZVRvQ05QTmpZVDNxdm1MeEtsYlk2LUxZUnBnSHhHMWthT2c4bTVHUTBwUDJhUGpCdlZWQjNIWXpTVXlVX3FGX0ZBdGE0MUVDOElfeXh2SGJtTThGNGpKTHMwR3VJcDBMdjdTR1ZLNWNMZ2RlUXpfbVFKTHRTUFN2YlFrSmdCeEtjWXlDaklKOF9KWmxLZkRCTURfWDE5c2xnMWZWRmxLcHZOZmpQQtIB6AFBVV95cUxOLUFtbUxaV0ExSWdaR1pHY2t5a0Y4aEZCcnBJVDVwV2d2aWtJMDRLa0hoekhpd2xZWU9TSTZ2OUx1NHZPNkdfN3ZuVkhWYzVncVFVaVFvZDdobktrbXdSVGhCTExRYzhsbzJCLTdGckJmQ3Jxc0lIT29uUVYzb2pfTGZiekt0WS1NaGd0NzhnX01rajh5WEZnMDVLZkpYVzFGQ1dtakwzVm1CZVo2NmJkTVFNMFZnNVVNUmdydkRWMnNCQWRXYWJ4SHI3Z1hEOElyaGtLcUkzUXdGV2ZKQ1hDLXFOWkZXcS1v?oc=5",
-   "date": "2026-12-30T00:30:50+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "94ed41a4996e",
    "title": "Gobierno de Keiko Fujimori nombra en cargos diplomáticos a dos exministros que renunciaron por problemas de salud",
    "excerpt": "Rafael Rey fue designado embajador del Perú en España y Maritza Canales ocupará el cargo de agregada en el Consulado General en Florencia, Italia.",
@@ -378,12 +367,34 @@
    "next": null
   },
   {
+   "id": "c7faa447ed31",
+   "title": "Keiko Fujimori descarta alza de tarifas de luz, pero advierte mayor gasto por ventiladores",
+   "excerpt": "",
+   "source": "Latina Noticias",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZlVRbU1ITWg5M010aUtDNkVfbWVvVTYya2poV25tLTBuU1NQRDBlR0xncm5JWHRJREdFT1FKWVltUFR2Rzc3MkRCRmx3MWk4OEd4elZ6QUJMQ2NCTkV1RlZNSkwyZDlwSlhGel84MHhWblpHYnNlZkpkSDQwVVVhTk0xUUVfZDV6LXVITGJoNnZHQjMwS2Vaa0F2QWVxdDFiRW0tWlgxc0Q1ZmUxOHQ2Y09RWUV6U1F2Zzg2Y3phR25QV3U1SDdCWk53MmRweHM?oc=5",
+   "date": "2026-12-29T21:05:03+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "e7b6a9f6c284",
    "title": "Keiko Fujimori descarta aumento de tarifas eléctricas por emergencia del sistema",
    "excerpt": "",
    "source": "Diario Expreso",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRURWS1ZYeEotdWltQ2tuLTVIckZPV2VWTzJqUkxlQ29UN0daTkJybVo1VUhNTm9vbm8zU0R4RGxZdkwtcWVjMnk5U3hWLW9wNjZWaDhsZmxiQUl0ZG9OOFV6WG5oY095UlBaOEdlVWRhelZVVUhJNDZCRG0yNmV4eTZDdl9CQVkyOWhPeGJ3TDlEdnNKczZZZmltR3Z3ZE1GZEthSWJ6b3Z5azUyb0pSY3NONGI5SzBXSFg0aGpWMDhTQ3ZiakNVZEN0dHJVbFJMUWZsZUxub3F6U2xFal9TLVlfZmVRYjlIVHhWYllfVXBzcjZyMktv?oc=5",
    "date": "2026-12-29T20:53:32+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "752eb0273251",
+   "title": "Keiko Fujimori descarta aumento de tarifas eléctricas tras declaratoria de emergencia",
+   "excerpt": "",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMFI0NTMwRWViTXJvQlNhbUpQSUNPc3kzUzZhWmxrbHlFT1dubWJ0ZVRvQ05QTmpZVDNxdm1MeEtsYlk2LUxZUnBnSHhHMWthT2c4bTVHUTBwUDJhUGpCdlZWQjNIWXpTVXlVX3FGX0ZBdGE0MUVDOElfeXh2SGJtTThGNGpKTHMwR3VJcDBMdjdTR1ZLNWNMZ2RlUXpfbVFKTHRTUFN2YlFrSmdCeEtjWXlDaklKOF9KWmxLZkRCTURfWDE5c2xnMWZWRmxLcHZOZmpQQtIB6AFBVV95cUxOLUFtbUxaV0ExSWdaR1pHY2t5a0Y4aEZCcnBJVDVwV2d2aWtJMDRLa0hoekhpd2xZWU9TSTZ2OUx1NHZPNkdfN3ZuVkhWYzVncVFVaVFvZDdobktrbXdSVGhCTExRYzhsbzJCLTdGckJmQ3Jxc0lIT29uUVYzb2pfTGZiekt0WS1NaGd0NzhnX01rajh5WEZnMDVLZkpYVzFGQ1dtakwzVm1CZVo2NmJkTVFNMFZnNVVNUmdydkRWMnNCQWRXYWJ4SHI3Z1hEOElyaGtLcUkzUXdGV2ZKQ1hDLXFOWkZXcS1v?oc=5",
+   "date": "2026-12-29T20:52:43+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -927,17 +938,6 @@
     "abroad": false,
     "city": "Arequipa"
    },
-   "next": null
-  },
-  {
-   "id": "51ac2c2d146b",
-   "title": "Keiko Fujimori anuncia subsidio de combustible también para los transportistas fluviales",
-   "excerpt": "",
-   "source": "El Potosí",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd2tSY01iWm14V2RncmFuZndCeWhRbHdYVC1GVV9aTTQwTVhjeG9jU3BIbFFzekVzRzFQTzJ3eFByY3k4ZGZxaEQ3WFNSSUJ6SHA5OGxaSlZTTDlLZmpFWGc4UV9WUE1FNFlWa285VWszUlVNT2N0MW1jeWcyUmJCRldYQ25Ub2JOT244ZzJUQm4xVkU0eUpqQ282N3ktNDNKODlPenpwMDZuRXk4YTBZejRieFdIdEFTNnd0eTdDUjhkN3ZkUk0tbA?oc=5",
-   "date": "2026-12-28T03:21:30+00:00",
-   "state": "posando",
-   "place": null,
    "next": null
   }
  ],
