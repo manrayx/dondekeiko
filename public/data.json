@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:39:40.508130+00:00",
+ "generated_at": "2026-12-31T00:22:18.295722+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -107,10 +107,10 @@
  "counts_7d": {
   "transmitiendo": 1,
   "entrevista": 0,
-  "celebrando": 0,
+  "celebrando": 1,
   "molesta": 0,
   "triste": 0,
-  "posando": 59
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -777,6 +777,17 @@
    "next": null
   },
   {
+   "id": "5dc9c4dabf72",
+   "title": "¿Blindaje? Presidenta Fujimori ordena reponer a exjefe de Región Policial-La Libertad",
+   "excerpt": "",
+   "source": "Noticias Trujillo",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGFfcXlPUEZSTVFPTzFzYW52dWV5cE5GbEl5SDRZME9xVVdaQXp6ZGR1WHhsOUNMZFh4MHdEcmRQRlVzQS04YUNuMHdNSDFQVC16M0F6Y3BpMEVLbEttb0VIMDczeUJuS2Nrc011bXhBWW9DYUNuRmZGRnpWRF9xdWhwUU1MUlJ1bTlGR2YtdERyOHhiZU1mc3hZTnlzNXVKRkNtSmNaNnJBWHJGYmdSVXNNZUpYMGZnZGtN?oc=5",
+   "date": "2026-12-29T00:56:40+00:00",
+   "state": "celebrando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "225f3895fb9c",
    "title": "Autoridades de San Gabán contradicen a Keiko Fujimori: Falta recuperar 18 cuerpos tras el huaico",
    "excerpt": "Hasta el momento, 80 víctimas perdieron la vida en el huaico de San Gabán. Los ronderos siguen buscando a más desaparecidos entre los escombros.",
@@ -849,17 +860,6 @@
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUE41eDB0ZEFFN0RkengzWVVNR205ZmxZOE1heFJDeEk1UmJqSzB1alZSTmdlR0hpTl9LS1NFalFhcW9OSXRUZmgybGFBdXZZRlRZVHJya0R6cWY0YUpNSDNvSlJjbC1vNWh5eFdwT0YwdmgwSlUybWItU21OV2Vhd1dvaGRLUWtNYWF0Y250bzAxZGpvbDBtcnQxMW1qOHFHcVdqb09Ca2FXZ1ZSU1QzM0FQQl9MZ0F0LW91TFZ0ZXl1RXJ1WGtDWGRCbHVrSWVMM1lFS3RwODR6V0ZqSHJkVnln?oc=5",
    "date": "2026-12-28T18:46:15+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "96550ab63f5d",
-   "title": "Alberto Fujimori se encuentra en UCI tras fractura de cadera, informó Keiko Fujimori",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGItN0pmRUxWekM2bkM5SUlWeTlUMmZSLU9scFpuWmRSMDc0WU1jRWg5SWNYNkFORy1SQVYwdjBMcEotMHljS3RHUTZkWWNyMUZlTXFOSk8wNGdoV1V3b21nTzYwcWNzUEhNUnFSU0hrRFRQOHpMb283UHl0YzhweUtvaFN6YkR3Ri1OR3k4bUZrLWtvcWljVlRVd3ByX2t4UnpMbGhzOHFxTlBvQWxFVkE0bC1pTHRWWEE?oc=5",
-   "date": "2026-12-28T18:31:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
