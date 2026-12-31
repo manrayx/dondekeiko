@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:42:24.397729+00:00",
+ "generated_at": "2026-12-31T05:04:00.152954+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -188,6 +188,17 @@
  "agenda_minutes_7d": 81,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "2ca98f99681c",
+   "title": "Del ‘Chifagate’ al regreso de Keiko Fujimori: el convulsionado año político que vivió el Perú",
+   "excerpt": "",
+   "source": "Willax",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTJpZEQwbjlid1dPRU9fZHFxMWE4aU9aTlZYZS1PX04wV1Fib1RvcEFTZ2ZyYUpLNWw2RldzS0wzdnVjVldNYUQ2YVNVS1UzaGxhT1JjUGtYbDJHT3FWTFNqSW9TWVhsTjltMnNQUmVsYjJMd2Q5aS1OdGNDNEhLcUhsbjZYdXNNUEltalRhRmZoRmczZE5XVkQyTHJFQWlobDhwNlE5eHFjNXlZRGJvc0ZLVXhqYnI4?oc=5",
+   "date": "2026-12-31T04:03:28+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "99c19bc31384",
    "title": "Gobierno de Keiko Fujimori retira a Martín Vizcarra las Palmas Magisteriales tras ratificación de su condena por corrupción",
@@ -448,6 +459,17 @@
   {
    "id": "1e19f8737a96",
    "title": "Keiko Fujimori descarta alza en recibos de luz, pero decreto permite trasladar costos de emergencia a usuarios",
+   "excerpt": "",
+   "source": "La República",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQk5OUXVBLWk2U0Vrcm1LLXBibldNNTJxd2w0RGFoZ1g4QVc3amNpSFpqWmlfOHVqSHhXZlpuNU1hT2VBZGRwUUdod21vMlhaOFU0NmNlZU9pUWExUzlPRC1Ham0tZ2FrT1JtcnpNc0oxdWc1UnZRbng2MGh4RE5GUVVFRGpYbFFJZXQzVnNucVRsUC1PY2U4N1c4cWc4UmVyeTVCR1Yzd0o2dG9BYWdqRmRFZkNXWHpHVkxPMFAzcEtveGRTbEpleXpjeFI3YXVzeTRYQlB5WHdLWWVKMUJCVGZ3RzV2YUwxY3NjVm81QXcyeFpNSzc4WXdR0gH_AUFVX3lxTE1FWUM1Tml0M1pYdDNmN2o1bE9pWENENzZkU0RBZnpWTDItR21OMlVZdUNad1piSm92Q2VjWkV3Q3JXdkhRQklHbnZoc2hjYWc2OTVNV2NBc3RLb1F0R0pCZEZvWm1IZ3hVWlZBMzhSQUtSRjktY0RucU1uWXpBMzJTLTRKTUZyeXZMdDJfd0l1OENMb3RZMllDOFBLSlIxem1qODZlQ2ZXNnhIRVJmcWVnQkYwSGxHeGxrR1hPdnJ2MURsaFVvX1JKWVpLcUNkXzNneVZaU21GbjRydmtHV1FxN0sybFlDaEZJZllIRF9ManN2bWctbVJiOV94NzZUOA?oc=5",
+   "date": "2026-12-29T21:50:41+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "4b9ebafc3051",
+   "title": "Keiko Fujimori descarta alza en recibos de luz, pero decreto permite cobrar gastos extraordinarios a usuarios",
    "excerpt": "",
    "source": "La República",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQk5OUXVBLWk2U0Vrcm1LLXBibldNNTJxd2w0RGFoZ1g4QVc3amNpSFpqWmlfOHVqSHhXZlpuNU1hT2VBZGRwUUdod21vMlhaOFU0NmNlZU9pUWExUzlPRC1Ham0tZ2FrT1JtcnpNc0oxdWc1UnZRbng2MGh4RE5GUVVFRGpYbFFJZXQzVnNucVRsUC1PY2U4N1c4cWc4UmVyeTVCR1Yzd0o2dG9BYWdqRmRFZkNXWHpHVkxPMFAzcEtveGRTbEpleXpjeFI3YXVzeTRYQlB5WHdLWWVKMUJCVGZ3RzV2YUwxY3NjVm81QXcyeFpNSzc4WXdR0gH_AUFVX3lxTE1FWUM1Tml0M1pYdDNmN2o1bE9pWENENzZkU0RBZnpWTDItR21OMlVZdUNad1piSm92Q2VjWkV3Q3JXdkhRQklHbnZoc2hjYWc2OTVNV2NBc3RLb1F0R0pCZEZvWm1IZ3hVWlZBMzhSQUtSRjktY0RucU1uWXpBMzJTLTRKTUZyeXZMdDJfd0l1OENMb3RZMllDOFBLSlIxem1qODZlQ2ZXNnhIRVJmcWVnQkYwSGxHeGxrR1hPdnJ2MURsaFVvX1JKWVpLcUNkXzNneVZaU21GbjRydmtHV1FxN0sybFlDaEZJZllIRF9ManN2bWctbVJiOV94NzZUOA?oc=5",
@@ -838,28 +860,6 @@
    "source": "Noticias Trujillo",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlVpcndpeldHbTB1YVJQWHNmYWRmekdFOVdob000MktZY2FhX2xVM0w2UjI3OTZ3OVlfeTVTdEp3T0tnZ0VzNmhpRnU2OUp2ejJDM1hKcTdzQTRMZExOZnA1Mkp6R2Y4ZDc1TUZGQXhsdktXTVo4SHlwMm9vdmFMc2MtQTFLdUNlWm9IMC1aWThMeFhHaU5nMFE3Y0hNRXpGOVlRZjk3Ny13RGRNVVBuOExabm1OaVZzT3h5Wmdobw?oc=5",
    "date": "2026-12-29T00:26:40+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "8a1eed7b0f20",
-   "title": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
-   "excerpt": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir ministerios y recortar…",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQY3pEdmVINXpRTjBSOGRNM1IxY2l1WUhKYkxyZ2EyazM2a2J2eDhXSklLM3lIX0N0ZXNFQjU2SDhFVnJwNW52YzNwTUdNS1Z2Qlk1N0otWC01b0E1M3NUNE9ENWFhN1ZZNy1DOEhLcDRNUjBFLUF5ellXX29jR2V0bExEOUhZeWpNeGt1ZlF1VU5TZHZYRzdYYk1WS0U1UHpJWEU0V3F6YXVHc19MeldGZHctTUxPRUtnS3BCVjRRNlVWbzMxb0ZGWEhJbEVUUTJ6dnRTcXZiNUNBNW1QeV9tQklmbWNNcHFUODVZdjkyZ23SAYsCQVVfeXFMUGJKanRVRVdjWFpGd0M5OTAxUGs1eElqd3hhVHpGNnZteWpWQmZGWXlzdEVVLXQzNXZORTlxMjRZc0dlVFdyMzB6Wk9PUUN1WVpnbVJ1NndFYkhZSTVnQjJ3TzY3dFMzZncwbncyc2xVMFp2cjExN1VJWTRwbmc1bUhxNElGal9aTnlzRFczRmc2M2g0bGliWlFmbmhCOFl6MlI3cy1DbWEwVnFoMVRldjYtUDQyMi1SOGFuXzVRYlViU1F6cVhUNXpURkJMaEdoV0FrMmwzdUtVU1o2MEJ6Rzc2aFFXT2lVNU1tLWhyX0UyLUJpWFBHNmhyaVdpNW5aQ250MHhpdkRUQUc4?oc=5",
-   "date": "2026-12-29T00:08:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "a34438036a82",
-   "title": "Alcalde de Chosica denuncia que Gobierno de Keiko Fujimori no destinó ni un sol a municipios en emergencia por el FEN",
-   "excerpt": "Oswaldo Vargas afirmó que su municipalidad enfrenta los daños de las lluvias con maquinaria y presupuesto propios. Además, solicitó que parte de los S/8.000 millones anunciados para atender el fenómeno…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/28/alcalde-de-chosica-denuncia-que-gobierno-de-keiko-fujimori-no-destino-ni-un-sol-a-municipios-en-emergencia-por-el-fen-hnews-1038408",
-   "date": "2026-12-28T23:12:12+00:00",
    "state": "posando",
    "place": null,
    "next": null
