@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:24:10.041089+00:00",
+ "generated_at": "2026-12-31T10:45:29.440645+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -189,6 +189,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "bfb98213fc05",
+   "title": "Fenómeno El Niño: Óscar Reto exige al Gobierno de Keiko Fujimori implementar medidas como ampliación de bonos",
+   "excerpt": "Entre las propuestas figura ampliar el bono para familias damnificadas, fortalecer el COEN y mejorar los pronósticos del Senamhi con información meteorológica, hidrológica y agrometeorológica.",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/30/fenomeno-el-nino-oscar-reto-exige-al-gobierno-de-keiko-fujimori-implementar-medidas-como-ampliacion-de-bonos-hnews-1738800",
+   "date": "2026-12-31T10:31:11+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ddb081b9a2fd",
    "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
    "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
@@ -217,17 +228,6 @@
    "source": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOX25kVFI4RVlWdTdKaHV5M09qaGhTS2lIOEJGTTJsU0RGVG1hRlc5bVo0OUhxQ250cjFjaUFuU2pkTENWTnhrc2ROemtFYWNUbGJmZXVCZ0hEU1ViOTUwRWNWY0plS19zeDRLbDdzVkJnV3U5enptYzdTcUZvcktZRFI2cmlseVZ5TWJRU3NBeExFbkVLY0I5ck9KTFNuZjNCSWZ6bnQ1Z2pBMVN2QktqNEhqb0FrYWExSnJDSEJnQmctdDlHYXBtZ0FLUUFTWmg1Y19Bem5HZGRTdmlSazcxaTZobFBUS0JpeGdHSm4yT0dwRG5wdEJJ0gGSAkFVX3lxTFBIWS1qd05UbzJqX3JoYkFZYWQ5dUFBQko1OXhfYnRrU21CbHpDU093SWNfWllDZFVZX1hOVGNiSXJKZFozSk1rN1Q3WndnT2w5eC1Tb0tac2s0MDI2LVdiNTVsd2JicWthS1RRUzFzWkl3TF93MzF6dzBpY0YwTWxrMDVjOF9GLXhiMzAxV3VzbjJnRDZybWNwWnNxN2Z4cWVkekFXbmZDY0JOOGw3NXhibWRWazVwSXp2ZzZaX2k5b0V2cGVQRFVJN3NUSDlMaDQ3N3VncmZNZUh5ak1hWmVSVDgwSUJ1b2VEVXcyVW41cDRucHpIYWw1MjRRd2ZGcHBDWXNBTHNrdktvMXliTkU2YUE?oc=5",
    "date": "2026-12-31T00:31:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "bfb98213fc05",
-   "title": "Fenómeno El Niño: Óscar Reto exige al Gobierno de Keiko Fujimori implementar medidas como ampliación de bonos",
-   "excerpt": "Entre las propuestas figura ampliar el bono para familias damnificadas, fortalecer el COEN y mejorar los pronósticos del Senamhi con información meteorológica, hidrológica y agrometeorológica.",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/30/fenomeno-el-nino-oscar-reto-exige-al-gobierno-de-keiko-fujimori-implementar-medidas-como-ampliacion-de-bonos-hnews-1738800",
-   "date": "2026-12-30T23:27:31+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -460,7 +460,7 @@
    "id": "ed2e7e2fc438",
    "title": "Keiko Fujimori descarta aumento en las tarifas de luz por emergencia eléctrica: ¿qué pasará con los recibos?",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOEg1clNNcjhTVEpZcDlWcFlCbThQMEp1U2JzaGtWeUEzMlB1UVMwOG5QZk5teE81dENpTUVQa1NXVHQ0VlZIbEwzOTNnT1JCbF9RZlVvd0JEQzBzVTFhdTMxa3ZGakxvYW1DUGtJVW9vdGdXdzVWM0QzSDUxZXh5Um45SGxKQ2hoVGx4ZXFCSFNfQQ?oc=5",
    "date": "2026-12-29T22:24:18+00:00",
    "state": "posando",
@@ -691,7 +691,7 @@
    "id": "b4e5fa7bc304",
    "title": "Keiko Fujimori: histórico PUENTE MARÍTIMO permitió evacuar a 679 personas ante emergencia en el sur",
    "excerpt": "",
-   "source": "Perú 21",
+   "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX2JIam5kWHRsa3NZTUhoaUpJUC1Ba21XblJSWDJFcUkxSm5fWGt2amNZeUJEVGdpOFZQLTk0RnZ3eFF0RXFONjBnelRzWjY3UUJuRVI4VnVjbnhXR1Rpa3lFTVpuQTB3QldoejVUNW9zcTRJMVFpaHU5Sm9HT1pEMDhGcW1uSktUX0lkdm5KYUFQVFg4OWdvN1lhUVQ1V2E3NUZUWU5ZNnZSSFFlMTJRaTl3WDlBdncyX1Bzb1pFM3ZOQQ?oc=5",
    "date": "2026-12-29T15:13:08+00:00",
    "state": "posando",
