@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:26:48.629759+00:00",
+ "generated_at": "2026-12-31T21:48:01.541558+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -189,6 +189,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ed8d7f67db1c",
+   "title": "Perú tuvo tres presidentes en 2026: la caída de José Jerí, la transición de José María Balcázar y la llegada de Keiko Fujimori a Palacio",
+   "excerpt": "La crisis institucional, los cambios en el Ejecutivo y el proceso electoral marcaron un año de sucesivos relevos en el poder, hasta la investidura de la nueva mandataria para el…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/31/peru-tuvo-tres-presidentes-en-2026-la-caida-de-jose-jeri-la-transicion-de-jose-maria-balcazar-y-la-llegada-de-keiko-fujimori-a-palacio/",
+   "date": "2026-12-31T21:34:30+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "ddb081b9a2fd",
    "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
    "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
@@ -205,7 +216,7 @@
    "excerpt": "",
    "source": "El Búho.pe",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNTRUh0eWtOQ0RfOE8tdUVXYjgyYTN5MkZxWDlia2JSSThMLW1mQ0lKMU8wbFVHTG93TWdlZGI1N0tLV09zR0g3SDk0MUhJaTBmaFZjWmtoN0xfOGVpV3JXVTg4TGdxX2JkSW5wNWZSYTJLNDRMdFFQYW5yR2dKV2ViTnUyM1hmSVdScVdnbTZ1VkVQZ1VvaFRGU3ZxbXRsS3FxRHRnOEFQaWlpRnl6YlU0MWlTSkZxR2c?oc=5",
-   "date": "2026-12-31T15:27:05+00:00",
+   "date": "2026-12-31T15:27:11+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -650,17 +661,6 @@
    "source": "Trome.com",
    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOUnRNVlNkaUp5a3h1QlRERm9wVENfUmxEdUhBNU9DR2haQUkzbEpmRklVcXB5emtmQ2JTR0tkWlBDR2ZldndKdG1sZTI4alFQSEtiOWI3LVRoMm5zQUp4WDE4d24zcnhSSWlOcWRUWVk2eUMwSlZRZ1ZJV0N0Rk1ueXV4Wnh6Zi1pdDR5Sy12eEUxYTEzQmRqQUM2cFJzejJ5eWxmeTVYRVdZbnJYV3RWZS1TOWJBd200TTNQVjVaSGtNWFdMS3hNcllGZUgzbkt1cnVjdDhuX29Ld3A0M1RZT2JaaV9BM25FM2hmRFlubmJiSlJzMVFRaXA0eEp5TzQ1ejZZNHVob0pwYXJzNE1NLWR4RGZwUTVkXzRV0gGvAkFVX3lxTE5HdFJlblgydDlwQ2R0bjVfajhmVmdlQWZZMlNmMFFjbEVvVE5fMUhTb1E5V1dwVzJ0RWltQUxLNEZER2c3WXFYQk5UVWR2RWQ2dmZNRFRMaGYzUUttU21nRFFsdWpqSGV6SFJxbURCSkVyamJxSXA1UjBBdnlqaVFvc0hJNkQwSFJKeGFrcnU2Q0JIQmt4cHFEMXpZdXpDQllqTWI0TWtsT1dZTllXajJCM2p4cU1CcXdBT2V0REtKR2luWW5CUkI2czEtbEVGelY0QzBrR0V5aGFBWXpQLUF5andyWE00S0RUU0taMjVEMWJBMGxTRWF3cWJqd2I3ODRFdnp6TXQ3RUc3eWhVQzBiSC03RF9qdzhseG1YN25LNC04YzRwWVJPZHJ6WjFJbw?oc=5",
    "date": "2026-12-29T20:26:19+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b9870b11c9da",
-   "title": "Keiko Fujimori: No hay diferencias políticas...",
-   "excerpt": "",
-   "source": "Panamericana TV",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVV5ME9NajlqekVpU0hFSDA1U20zd2liZV95M19BMFlYaFJCbU96OXRDUGR6cXN6RjFMS1JrREdrQUJTVU81cUg3dllkek05NHBPbEh3V0tiUFJCaGRYWWpjYkFQOU1nZHR1Y0VRWmJXNVB6VUhUVzFkWVFPZjg1Tkg4VzJfN195QUgtQUJOZU9EazVfamZiUFY3SkVkdzBWYXhuQnd3YmJEV1NJ0gGyAUFVX3lxTFBsbEdLQ3E5UndHbFlVdnREbHlPVlNNNE5Nb1pBU2FOM192YjRjcGVSV1hPeWFMdk1wUnE1MEVvSU8xVVNaY201LVhRX3dEZS1mbHdjdVRBSGJLdlpSUkkwU2R0RHJxb3NKNnEyWjdCNmY3dUdQNkpsMG9SUWxxay1XcU5yQ1hGZ3RLWVZnLVhrNjBQQ3RpaWMzZVFRckxtbmk1LXFkSVNhMTlJZVRoQjIyYXc?oc=5",
-   "date": "2026-12-29T20:05:37+00:00",
    "state": "posando",
    "place": null,
    "next": null
