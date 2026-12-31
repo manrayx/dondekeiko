@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:04:00.152954+00:00",
+ "generated_at": "2026-12-31T07:55:46.730903+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -188,6 +188,17 @@
  "agenda_minutes_7d": 81,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-31T07:47:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "2ca98f99681c",
    "title": "Del ‘Chifagate’ al regreso de Keiko Fujimori: el convulsionado año político que vivió el Perú",
@@ -849,17 +860,6 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/28/autoridades-de-san-gaban-contradicen-a-keiko-fujimori-falta-recuperar-18-cuerpos-tras-el-huaico-hnews-816816",
    "date": "2026-12-29T00:40:07+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "891e629bec09",
-   "title": "Gobierno de Keiko Fujimori pide a dictadura de Cuba iniciar transición a la democracia",
-   "excerpt": "",
-   "source": "Noticias Trujillo",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlVpcndpeldHbTB1YVJQWHNmYWRmekdFOVdob000MktZY2FhX2xVM0w2UjI3OTZ3OVlfeTVTdEp3T0tnZ0VzNmhpRnU2OUp2ejJDM1hKcTdzQTRMZExOZnA1Mkp6R2Y4ZDc1TUZGQXhsdktXTVo4SHlwMm9vdmFMc2MtQTFLdUNlWm9IMC1aWThMeFhHaU5nMFE3Y0hNRXpGOVlRZjk3Ny13RGRNVVBuOExabm1OaVZzT3h5Wmdobw?oc=5",
-   "date": "2026-12-29T00:26:40+00:00",
    "state": "posando",
    "place": null,
    "next": null
