@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:13:40.501518+00:00",
+ "generated_at": "2026-12-31T19:39:30.096160+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -457,17 +457,6 @@
    "next": null
   },
   {
-   "id": "78b9c2837886",
-   "title": "Presidenta Fujimori anuncia medidas de respuesta del Gobierno ante emergencias por lluvias",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQzNUUm54NGxYcGZlNklNRUpPU3lIYlJCQWRhaWhoV0NMam52NzVBOWpkS2tZX0ltcDJxY3FwOE1HSHRIbVF5YS1QZlROUDk0OElCcHJGYjdHbktFTXNuRkIxR0xNeE5RZU16bFpRTnRadGJDTnIyVnpMZnJDcnVOVDVmOTF6aVdDR3NhMXZidjB1ZEpWano4Mkd4WVRDRWxMRTZLcDhYeGpteFktZUVaT0ZFbnFwcVpWbGdpUUZ5dw?oc=5",
-   "date": "2026-12-30T02:23:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
    "id": "232b26752e20",
    "title": "Alberto Fujimori pide a autoridades respetar “el derecho a la libertad” de su hija Keiko",
    "excerpt": "",
@@ -496,6 +485,17 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/28/gobierno-de-keiko-fujimori-autoriza-que-gastos-de-empresas-electricas-sean-cubiertos-por-los-usuarios-ante-el-fenomeno-de-el-nino-hnews-1043868",
    "date": "2026-12-29T22:54:24+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "78b9c2837886",
+   "title": "Presidenta Fujimori anuncia medidas de respuesta del Gobierno ante emergencias por lluvias",
+   "excerpt": "",
+   "source": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQzNUUm54NGxYcGZlNklNRUpPU3lIYlJCQWRhaWhoV0NMam52NzVBOWpkS2tZX0ltcDJxY3FwOE1HSHRIbVF5YS1QZlROUDk0OElCcHJGYjdHbktFTXNuRkIxR0xNeE5RZU16bFpRTnRadGJDTnIyVnpMZnJDcnVOVDVmOTF6aVdDR3NhMXZidjB1ZEpWano4Mkd4WVRDRWxMRTZLcDhYeGpteFktZUVaT0ZFbnFwcVpWbGdpUUZ5dw?oc=5",
+   "date": "2026-12-29T22:34:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -691,8 +691,8 @@
    "id": "28b159bf86c2",
    "title": "Keiko Fujimori sobre licencia de ministro Shinno: “Está en constante comunicación y de ser necesario estaría volviendo”",
    "excerpt": "Keiko Fujimori se pronunció sobre la situación del ministro de Energía y Minas, Guillermo Shinno, quien solicitó una licencia sin goce de haber por motivos personales desde el 23 de…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-sobre-licencia-de-ministro-guillermo-shinno-esta-en-constante-comunicacion-y-de-ser-necesario-estaria-volviendo-ultimas-noticia/",
+   "source": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZzhRYVpkMDBrRkRULUYtc191b3E1VXZVZzNlZHU4eVJjdHFsMEd2cEk1U1VtbUJELWx4VFpmZHgzdjVUbm9Idmw4QlZrdEItUmROZkNxNWRidnRKN3Q0SW40VGhHc0R6NE9BVU5YR1RNVXY3aDdURmZ2bmdlNlBGcnhQRm9FVmlHSmJvajJKbXZBcFFVZjZObEJOWUhBSUpIdmg3cHdvcW5XVndVT3VNaTVMa0lsV3YxZkl4SlQyOWhFckpnZXE5WFpKcXE0WnZ6VE1JeVdMV3VVUnY0UVRuSklpczREVGJqa1BBTHNBRFpMTUgyaENQMkFGSlpuVHUtVkxIWFRhMUhmVk85ZXRPNNIBpAJBVV95cUxOalBpdGktd09iRFNZWTdMUU1DX3ZGT1d2N3p1cExIQlAxRUF4bG8ySXdFclFoWVlVSWFsaVhIenNSNW8zUGsxbkh4R1hJNllnS1pqVnFWeFA2MDhheUp3S2szdlJYUFFBQm0xWE4wRk9RaU0tQ0JxRUNxSlFxNFZJcXh3OE5Dd3BJc3dxVTNLeXNCRUNaM3dtXzZISXhDQldJNG9jR2xhRENYUkNfZm5EbGNEdW9ZdW5CZzVzR0JWTUR0clo0bjVxTXROOUFPcmp6S0RMR1psT1Rja1NHb0JEY21wdkZVRks2b3IxQ1RhN2V3Y3lkVjg4MDRELUtBYVJvU3RQQnBWck1CNVg2b3BvMVZGekx0em9sZ1FBcUZlQUxmZEZT?oc=5",
    "date": "2026-12-29T19:25:38+00:00",
    "state": "posando",
    "place": null,
