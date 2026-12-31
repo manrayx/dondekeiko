@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:48:04.028518+00:00",
+ "generated_at": "2026-12-31T17:52:28.618295+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -189,6 +189,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2026-12-31T17:47:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "c042206ceb54",
    "title": "Ana Jara: Keiko no fue electa para administrar el recuerdo de su padre",
    "excerpt": "",
@@ -250,17 +261,6 @@
    "source": "La República",
    "url": "https://larepublica.pe/politica/2026/12/30/fenomeno-el-nino-oscar-reto-exige-al-gobierno-de-keiko-fujimori-implementar-medidas-como-ampliacion-de-bonos-hnews-1738800",
    "date": "2026-12-31T10:31:11+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-31T07:47:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
