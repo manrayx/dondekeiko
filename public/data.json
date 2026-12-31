@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:21:57.039729+00:00",
+ "generated_at": "2026-12-31T21:26:48.629759+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -228,6 +228,17 @@
    "source": "Perú21",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNWxJeWdEdVR2Zzl1NVZjM2VIeVJhOU55aDFiWS03QmpmZGdycDk1RER0UWZ4Tnl5WVIyQ2ZMYldTTTBpaG53Y0d3eW1xQ21BZk82NFV4QjItVUtFUEdLNU9LdjZ3Ul84RE5pSGItV0x0Q0V2X2M3QXpmSzFMWkloLURXSERLaTBEZkJnZWxUYm5BMWlFalNScU51dTfSAaIBQVVfeXFMTjcxNC1KMXBvZnNwSlZ2MHRJbVJkdUhGSHMxOGRJMVYzeDYzRk1pUXpDWlRaN1NFdWdGM183ekt1V2NQUmllRDRqLVo4RTl2aGpTX1pOYlM3aS0xOGFHVEU0RHNaM3F2aHFJZzEwTXA3dGF6aHVuaGJmRl84aFlBRGFYYzctZ3lyVFQ1TTZacUVPMm1KM0x4YTFLaXlPbWlqQjhR?oc=5",
    "date": "2026-12-31T12:05:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "2c4b6c8b8e2f",
+   "title": "Keiko Fujimori se reunirá con el emperador...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1hHUE44bFZpM2FLT2VLOFRlbHJkbi1KUk9BSGdHZlZ1MzJabkhBUEY2am5BME95ZWQ2MW5iaFduWUJoMEJhMUIxT1FUS3JNMnJuVEQ4UGdnaUxwcVdXNXlzQWZFcUZRNW1GQjNuNjFObDNNQmt5NDM0TGRNSXFtWU45ZENnbncwbnJBZmRRRVBMVWtjYW9NNk0yUEVLTmlWVnlfaTVmdXl4Q3dTOG45UtIBtgFBVV95cUxQSXY3U0FRc3ZoWlQxRkZ3VFZ3bjFZaVZFQnBjSC0zWHgxU1dkeTAtcUNKOUd3SXhneDB4U2tVcmVpUVpidWdZZU1qZVRNRWpta3FHNm5zcFpVV3NFLU5LakkxVmoyXzFndmhzWXJQZkhFakhkeExISmJfSmhOWmJOb0ZBelAzSFJvazRzc29kT0FPaG1RaFIxY1lJWGM1clFMdkhiaDlkRllGNXJkTWpTNWxxdWR1QQ?oc=5",
+   "date": "2026-12-31T11:15:32+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -644,6 +655,17 @@
    "next": null
   },
   {
+   "id": "b9870b11c9da",
+   "title": "Keiko Fujimori: No hay diferencias políticas...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVV5ME9NajlqekVpU0hFSDA1U20zd2liZV95M19BMFlYaFJCbU96OXRDUGR6cXN6RjFMS1JrREdrQUJTVU81cUg3dllkek05NHBPbEh3V0tiUFJCaGRYWWpjYkFQOU1nZHR1Y0VRWmJXNVB6VUhUVzFkWVFPZjg1Tkg4VzJfN195QUgtQUJOZU9EazVfamZiUFY3SkVkdzBWYXhuQnd3YmJEV1NJ0gGyAUFVX3lxTFBsbEdLQ3E5UndHbFlVdnREbHlPVlNNNE5Nb1pBU2FOM192YjRjcGVSV1hPeWFMdk1wUnE1MEVvSU8xVVNaY201LVhRX3dEZS1mbHdjdVRBSGJLdlpSUkkwU2R0RHJxb3NKNnEyWjdCNmY3dUdQNkpsMG9SUWxxay1XcU5yQ1hGZ3RLWVZnLVhrNjBQQ3RpaWMzZVFRckxtbmk1LXFkSVNhMTlJZVRoQjIyYXc?oc=5",
+   "date": "2026-12-29T20:05:37+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "87abb33ed269",
    "title": "Keiko Fujimori: Gobierno está preparado para instalar cientos de albergues ante El Niño",
    "excerpt": "La presidenta de la república, Keiko Fujimori, informó que el Gobierno está preparado para instalar cientos de albergues en diferentes regiones del país, de ser necesario, ante la emergencia generada…",
@@ -832,34 +854,6 @@
    "source": "Panorama Ecuador",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObGd3a3p2NFZmTno4Z0xfX0x1OEdiV2dDTW44bTR2bnJ3enVtRnFvVmhVQWNHWG9idERydFV0R3p6ckl0TU14ZU5fVjdfNGpYcWd5ak5hdWwtMDJWYW1zbXRxS01PcnZFR0FxQ3Q3LTZYMG02eHZkUVZ6N1hOZHFaOHNPam1QdVVGNzJEVnZJS2Rqa3dMcTBLeHkwakk1TGRwbjljNHlGbWxfMDNMUm5JQVJpRFVvZ1haZ2gyejdhSEFnSUpybFhwZ3Z5UnRrX1E?oc=5",
    "date": "2026-12-29T12:59:08+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "55a967c41872",
-   "title": "Quién pone orden en el Congreso",
-   "excerpt": "Mientras la presidenta Keiko Fujimori y varios de sus ministros se esfuerzan frente al desastre de El Niño y del dengue por demostrar, con todas sus limitaciones, que el gobierno…",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/quien-pone-orden-en-el-congreso-por-juan-paredes-castro-noticia/",
-   "date": "2026-12-29T12:54:02+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Congreso",
-    "city": null,
-    "lat": -12.04814,
-    "lng": -77.02636,
-    "abroad": false
-   },
-   "next": null
-  },
-  {
-   "id": "e1c6e06b2512",
-   "title": "Presidenta Fujimori ordena reposición del teniente general PNP Augusto Ríos Tiravanti",
-   "excerpt": "El número dos de la Policía Nacional está investigado por haber filtrado información personal sobre la salud del teniente general Fredy López Mendoza en un intento para que no asumiera…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/12/28/presidenta-fujimori-ordena-reposicion-del-teniente-general-pnp-augusto-rios-tiravanti-hnews-945378",
-   "date": "2026-12-29T12:03:29+00:00",
    "state": "posando",
    "place": null,
    "next": null
