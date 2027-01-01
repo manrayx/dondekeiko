@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T01:23:41.174652+00:00",
+ "generated_at": "2027-01-01T01:44:53.445508+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -105,12 +105,12 @@
  },
  "next": null,
  "counts_7d": {
-  "transmitiendo": 1,
+  "transmitiendo": 2,
   "entrevista": 0,
   "celebrando": 0,
   "molesta": 0,
   "triste": 0,
-  "posando": 59
+  "posando": 58
  },
  "total_7d": 60,
  "silence": {
@@ -188,6 +188,39 @@
  "agenda_minutes_7d": 81,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "1b819f7d60d0",
+   "title": "Keiko Fujimori envía mensaje de Año Nuevo ante la emergencia climática y sanitaria: “No escatimaremos esfuerzos para salvar vidas”",
+   "excerpt": "La presidenta de la República llamó a superar las diferencias políticas en el 2027 y se comprometió a atender a las familias damnificadas y reconstruir las zonas afectadas por los…",
+   "source": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/01/keiko-fujimori-envia-mensaje-de-ano-nuevo-ante-la-emergencia-climatica-y-sanitaria-no-escatimaremos-esfuerzos-para-salvar-vidas/",
+   "date": "2027-01-01T01:43:06+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "28af9f4d2adc",
+   "title": "Keiko Fujimori envía mensaje por Año Nuevo: “Vamos a enfrentar la adversidad con determinación”",
+   "excerpt": "En un mensaje publicado en sus redes sociales a pocas horas de la llegada del Año Nuevo 2027, la presidenta de la república, Keiko Fujimori, aseguró que su gobierno va…",
+   "source": "El Comercio",
+   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-envia-mensaje-por-ano-nuevo-vamos-a-enfrentar-la-adversidad-con-determinacion-ultimas-noticia/",
+   "date": "2027-01-01T01:32:02+00:00",
+   "state": "transmitiendo",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "ebf16ef83705",
+   "title": "Keiko Fujimori cierra 2026 con mensaje enfocado en la emergencia: “Vamos a enfrentar la adversidad con determinación”",
+   "excerpt": "",
+   "source": "RPP",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNd0hpVlVHRmJKU2QwOGV1OVlVaDQ5bXdRcnh2c2p0ZHpHdWM2TXA5TXJvcFkwb3BPek1jYjBKYUhtMEpzOE1QMUdtNnl3bnNsdXQxbUlSYmVtcGxoUjVmZEhVZzFuUkdLeExoWEZveTNzbFZ4SG5KQjNFWUZOTTNFdzBYX2VfanRiaXBXMUlybXZQb3lLWXhxeW1FQlFBeEtUUkdUZkQ3bGZycFNMWk5qWGFfWXAwcUJwbjRZVGFvbm1sRllIcWtvOGg5U0VtMTBYSnhWa252RnR4V1Z3Q2xucy01UDBFdVNlRlY0bE1tYjluWVBXMGc?oc=5",
+   "date": "2027-01-01T01:32:01+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "fae42651b316",
    "title": "Keiko Fujimori lideró sesión del Consejo de Ministros para evaluar medidas ante el fenómeno El Niño",
@@ -699,6 +732,17 @@
    "next": null
   },
   {
+   "id": "b9870b11c9da",
+   "title": "Keiko Fujimori: No hay diferencias políticas...",
+   "excerpt": "",
+   "source": "Panamericana TV",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVV5ME9NajlqekVpU0hFSDA1U20zd2liZV95M19BMFlYaFJCbU96OXRDUGR6cXN6RjFMS1JrREdrQUJTVU81cUg3dllkek05NHBPbEh3V0tiUFJCaGRYWWpjYkFQOU1nZHR1Y0VRWmJXNVB6VUhUVzFkWVFPZjg1Tkg4VzJfN195QUgtQUJOZU9EazVfamZiUFY3SkVkdzBWYXhuQnd3YmJEV1NJ0gGyAUFVX3lxTFBsbEdLQ3E5UndHbFlVdnREbHlPVlNNNE5Nb1pBU2FOM192YjRjcGVSV1hPeWFMdk1wUnE1MEVvSU8xVVNaY201LVhRX3dEZS1mbHdjdVRBSGJLdlpSUkkwU2R0RHJxb3NKNnEyWjdCNmY3dUdQNkpsMG9SUWxxay1XcU5yQ1hGZ3RLWVZnLVhrNjBQQ3RpaWMzZVFRckxtbmk1LXFkSVNhMTlJZVRoQjIyYXc?oc=5",
+   "date": "2026-12-29T20:05:37+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "87abb33ed269",
    "title": "Keiko Fujimori: Gobierno está preparado para instalar cientos de albergues ante El Niño",
    "excerpt": "La presidenta de la república, Keiko Fujimori, informó que el Gobierno está preparado para instalar cientos de albergues en diferentes regiones del país, de ser necesario, ante la emergencia generada…",
@@ -804,56 +848,6 @@
    "source": "Gestión",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUy1fLVNRNXJiUm5ET3U4Rl9GaXVHbjFqa3hRM0lkNU0ydHJZdHVKZmpCR2NlV05iX3Rub1pzN2llaHQtTEltdnluakt1TjJJeWVWakppWHdTSHo4bHlzNW5NWFVOcTJKVnVOVUctR28zT1NHUE1iOFFieHZzSEtiSUx6T3BfcFY0LVl5eUpOR2hpQ3dWQ2g2ZDZCSjBySlAwOFA1ODNJdUNDMWxhU0tFaUFTSEdLeFpjTDBmcHFB?oc=5",
    "date": "2026-12-29T16:13:22+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "7e7df84e25fd",
-   "title": "¡DESMENTIDA Y SIN EXCUSA! Alcaldes dejan mal parada a KEIKO FUJIMORI por ocultar desaparecidos (VIDEO)",
-   "excerpt": "",
-   "source": "El Búho.pe",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV0paN005OU5pSXBnWWV3UExYbzBiaUZBT3dSRlhpejJzREVpd3ZOTm5jTHRudTYxTHgxcHJIcWotV3RlWXVUWWIza0Q3THpZc1M1RGMtNm04Z2lKZjFqNkZ3b2gxblBnTlg4ZXpJTndabENWczdmY1VsbHJ1RDJPNFpzVm9MQkRIOEVCc1E2MXQ1U19HMFhDcnlnQmpzbWJhaU56X0FkYWphdE5VOXh4VEhURUYzOEZzdEVtQmhUcnA2UHM?oc=5",
-   "date": "2026-12-29T15:54:41+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "b4e5fa7bc304",
-   "title": "Keiko Fujimori: histórico PUENTE MARÍTIMO permitió evacuar a 679 personas ante emergencia en el sur",
-   "excerpt": "",
-   "source": "Perú21",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX2JIam5kWHRsa3NZTUhoaUpJUC1Ba21XblJSWDJFcUkxSm5fWGt2amNZeUJEVGdpOFZQLTk0RnZ3eFF0RXFONjBnelRzWjY3UUJuRVI4VnVjbnhXR1Rpa3lFTVpuQTB3QldoejVUNW9zcTRJMVFpaHU5Sm9HT1pEMDhGcW1uSktUX0lkdm5KYUFQVFg4OWdvN1lhUVQ1V2E3NUZUWU5ZNnZSSFFlMTJRaTl3WDlBdncyX1Bzb1pFM3ZOQQ?oc=5",
-   "date": "2026-12-29T15:13:08+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "dbb52d3cbdc1",
-   "title": "Presidenta Fujimori destaca “puente marítimo histórico” para evacuar a personas varadas en Arequipa [video]",
-   "excerpt": "",
-   "source": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEtUR0ZRcGxIVGZIcGFlWUdGejAzRkk0ZnFBR1BhZEQxQXd3UzRVeHhsTnNRXy02WUhIRl9xaHgxUzRpbXh3VkkzeURXSEtTaHR4cHZMRkRtTld3Qy03VFQyZUZXLUl5ZkJWRzRKNGtwbmF3N0JkVWRIY0k1aXZ1U2dRZk15M2JxQXdCTXVucFBZa3g3dlNEQ1V3V3BYUFVURERBRG5KVHRlekUzdkY3VmlwX1BlZzZYWXg1cGM5cF9mN3FaelJWYzlhRTlESlNUci1zUUhB?oc=5",
-   "date": "2026-12-29T14:37:00+00:00",
-   "state": "posando",
-   "place": {
-    "name": "Arequipa",
-    "lat": -16.409,
-    "lng": -71.537,
-    "abroad": false,
-    "city": "Arequipa"
-   },
-   "next": null
-  },
-  {
-   "id": "6d54d6763e74",
-   "title": "Keiko Fujimori no acude a audiencia de prisión preventiva en su contra",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOXzVMSzZRRXlacHl4ZC1ZUnpDSFJXWmZMUG04X19QUkxvWjlqaGlsakxNd25CeUctZDFENjlwX1RybGw2VlZCUmJZVHVZUXlNcWx6a3dNN1QweVVnd2s5N3hkZ0plX1RKdDNhZ2R1RVpqS0t0VG5sSi1CNnhsOFJhNHBtd0NYdmZIMnIyMlRvWlgzcVFoQnlSdlZyQVdYRS14Mm1fZHpOa1hPSWtDYmtYNVhB?oc=5",
-   "date": "2026-12-29T13:55:17+00:00",
    "state": "posando",
    "place": null,
    "next": null
