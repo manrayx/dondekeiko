@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:31:49.646126+00:00",
+ "generated_at": "2027-01-01T03:52:51.912019+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -189,6 +189,17 @@
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
   {
+   "id": "ddb081b9a2fd",
+   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
+   "source": "La República",
+   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+   "date": "2027-01-01T03:47:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "8524a52aa5b5",
    "title": "Fujimori llama a dejar de lado las diferencias políticas para enfrentar la emergencia",
    "excerpt": "Fujimori llama a dejar de lado las diferencias políticas para enfrentar la emergencia. Presidenta reafirma compromiso de atender la emergencia climática y sanitaria y reconstruir las zonas afectadas.",
@@ -316,17 +327,6 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/31/peru-tuvo-tres-presidentes-en-2026-la-caida-de-jose-jeri-la-transicion-de-jose-maria-balcazar-y-la-llegada-de-keiko-fujimori-a-palacio/",
    "date": "2026-12-31T21:34:30+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "ddb081b9a2fd",
-   "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-   "excerpt": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en…",
-   "source": "La República",
-   "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
-   "date": "2026-12-31T17:47:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
