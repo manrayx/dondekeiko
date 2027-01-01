@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:10:47.754961+00:00",
+ "generated_at": "2027-01-01T03:31:49.646126+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -228,6 +228,17 @@
    "source": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2027/01/01/keiko-fujimori-envia-mensaje-de-ano-nuevo-ante-la-emergencia-climatica-y-sanitaria-no-escatimaremos-esfuerzos-para-salvar-vidas/",
    "date": "2027-01-01T01:43:06+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
+   "id": "b348787195da",
+   "title": "Presidenta Fujimori: Cerramos un año muy difícil para todos los peruanos",
+   "excerpt": "",
+   "source": "América TV",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMWl5WFJIWUhqeW12eWFGNDBfTXphQkFWc01uX052M0JwTFhlU2JiSEJGU3hwY1FvREo2aXFoRWxjajZGV0tjMDl3YzNzZmNSOFBPNUgwUDFCaHFSVUlPRWFWdG1OZTZqWFNVTlFfLXZxVHNfbXVjSmcwSXVPOHhaWGRxYk04RTVqc1JEdmlBRXVxSmEwM3hvcEl4Y0ZSVENwRDVITHpwZTVRSS1HMUgyQ1cxTDU3MTTSAbwBQVVfeXFMTUxYWDVEUHlDZ083a3c4WTAwV0hsZlYyMk5PeDNTSERQM2E3WDlseHRMTUlla1hPS0l5eThBbmJSQ3FOLWhyYzZvYUo1c3huYmJnTXBPRkYxTzItYmxzdU9vbGhkNUJJdVN1a3ZLLXV4bjZNYmxzZGNiM2V3MnJOTTV3OVljQ1o5a3I0cjVZN2hwbzRIR2UzTkExQ0s2bDA5Q0ZqcW92R2t1UWEwd2w5TkpsRlhmLWgzZTkwQTc?oc=5",
+   "date": "2027-01-01T01:41:42+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -837,17 +848,6 @@
    "source": "El Comercio Perú",
    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZzhRYVpkMDBrRkRULUYtc191b3E1VXZVZzNlZHU4eVJjdHFsMEd2cEk1U1VtbUJELWx4VFpmZHgzdjVUbm9Idmw4QlZrdEItUmROZkNxNWRidnRKN3Q0SW40VGhHc0R6NE9BVU5YR1RNVXY3aDdURmZ2bmdlNlBGcnhQRm9FVmlHSmJvajJKbXZBcFFVZjZObEJOWUhBSUpIdmg3cHdvcW5XVndVT3VNaTVMa0lsV3YxZkl4SlQyOWhFckpnZXE5WFpKcXE0WnZ6VE1JeVdMV3VVUnY0UVRuSklpczREVGJqa1BBTHNBRFpMTUgyaENQMkFGSlpuVHUtVkxIWFRhMUhmVk85ZXRPNNIBpAJBVV95cUxOalBpdGktd09iRFNZWTdMUU1DX3ZGT1d2N3p1cExIQlAxRUF4bG8ySXdFclFoWVlVSWFsaVhIenNSNW8zUGsxbkh4R1hJNllnS1pqVnFWeFA2MDhheUp3S2szdlJYUFFBQm0xWE4wRk9RaU0tQ0JxRUNxSlFxNFZJcXh3OE5Dd3BJc3dxVTNLeXNCRUNaM3dtXzZISXhDQldJNG9jR2xhRENYUkNfZm5EbGNEdW9ZdW5CZzVzR0JWTUR0clo0bjVxTXROOUFPcmp6S0RMR1psT1Rja1NHb0JEY21wdkZVRks2b3IxQ1RhN2V3Y3lkVjg4MDRELUtBYVJvU3RQQnBWck1CNVg2b3BvMVZGekx0em9sZ1FBcUZlQUxmZEZT?oc=5",
    "date": "2026-12-29T19:25:38+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "05675ab99bd1",
-   "title": "Keiko descarta alza en recibo de luz por emergencia",
-   "excerpt": "",
-   "source": "América TV",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRDFoYUZuazAydmVSc0NpeEpWUWdkcU5SczRHVmNsb3Vrd1RhY3V4TmlxSThuZHNZSGZpb0QzTGJwQkQ5ZjN5SkJTalc0MGlYWGtPS0hrWGFUSFVha3ZfaVk2eEpYYU4xd2FVTWNrMmFfZW9LODg2RHlWd2NKNWoxRnJoYnJ3R2pHUW1JbWlRTmVCTm9HNkY0ZnpFTExiWm0xclNfMXNoQ2l6a3F1d01hVjNxVWLSAboBQVVfeXFMUGUwYWJxUUtSb25uSi15UWVGbEpzNFRjVFhwRjcxM1ZxaFQ2N1lfQ1hMY2ZLQnU2RGJIeGk1STZta2hKbWhQT2xXVmlPMXR5Q1ZwOU9JSmp3VkRhUEtZdndnVnJsVW9RQTNNbmtfdVlfXzh3QVpEN29yQ18wVkxkaEFiaEl1RlVTZWJlTEF4SEpkQ0xBTEk3ZkNoemw1MTZuLWhVLUhOR3k2SER4amUtNTRnOUpWRFFLOEVn?oc=5",
-   "date": "2026-12-29T19:17:37+00:00",
    "state": "posando",
    "place": null,
    "next": null
