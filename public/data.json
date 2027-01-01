@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:36:09.534045+00:00",
+ "generated_at": "2027-01-01T05:18:23.987822+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -167,27 +167,22 @@
     "lng": -73.253,
     "abroad": false
    }
-  },
-  {
-   "start": "2026-12-24T18:30:00-05:00",
-   "end": "2026-12-24T18:35:00-05:00",
-   "minutes": 5,
-   "subject": "Mensaje a la Nación por Navidad.",
-   "lugar": "Palacio de Gobierno",
-   "state": "posando",
-   "place": {
-    "name": "Palacio de Gobierno",
-    "full": "Palacio de Gobierno",
-    "city": "Lima",
-    "lat": -12.04491,
-    "lng": -77.0298,
-    "abroad": false
-   }
   }
  ],
- "agenda_minutes_7d": 81,
+ "agenda_minutes_7d": 76,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "172a65143dfc",
+   "title": "Presidenta Keiko Fujimori lideró una nueva sesión del Consejo de Ministros",
+   "excerpt": "",
+   "source": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS2N1N25YVE1PRHd1d1FIYU1BRzlWcE50alhhN0xDVFUxdk5xZ0JVVU42RDlHUlJWZ3RQSnBVU0YyNmxYelZXdGJPOWRYbG5LajhvakU3c3lXdjVXX1p5dWpFYzRway1PU2ZJbGdDN3ZRWDVSTjFVVkdsUzNQTXdYbEcxSlZURVU4dFgyQWp6VDJCWEdsVDJraXJ4aENnS2F5RUNTQlJVdHZ6Z0taLVF6czJVWWtnLTYtZmc?oc=5",
+   "date": "2027-01-01T05:06:41+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "ddb081b9a2fd",
    "title": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
@@ -288,6 +283,17 @@
    "next": null
   },
   {
+   "id": "eccfd6f757c5",
+   "title": "Keiko Fujimori envió mensaje a pocas horas del Año Nuevo: Mira aquí lo que señaló",
+   "excerpt": "",
+   "source": "Latina Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZk9wTy05S3pmSUNlNzBpTGhqSlhBNXpXRERaQjd4MnZSQzZyUnlEcW1wdFFRUmhDU1hFQTF6SkR3aGgtQkcxWTMzSnhIb2pCVGRIX2RPa1VRSFpYMXRYR2xURUNkb2h5NXZsMndmRFJMMW9mUG9xWVNyem5UNXVTZm5YWk0xaEdpM1RwNVlzUUstYTY3UWdfYzlXam5YOEZhUmhrTERCMzJSM3VtaTMxdHBOZUhsdjVDek1hTTV0X2ZDODQ?oc=5",
+   "date": "2027-01-01T01:26:00+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
+  {
    "id": "1fea49f26e3c",
    "title": "Keiko Fujimori envía mensaje por Año Nuevo y promete ayuda ante la emergencia del FEN y el dengue",
    "excerpt": "",
@@ -316,17 +322,6 @@
    "source": "tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQi1adWRHeUFKZkVqZFlPMWNJY1ZES0lIdkYwNVF0cXVwN3lubEtjV1gxZHBQLTAyMnlqTW56ek5obDJON2RRckQ4RmxiMlJaLVN4a2QtMjlUMDRpYmMtVkc5QTJTazlOY1dLTV9LUXE0Q3NyaDhWLUxvV2xQY1RmYUE3XzdOWGp2NWFwWVJSb3M4enJQT0k3alRsWURPbmVGZGpZNVd5V1o2akF2Y2lXeElMR2xRVjdPLXZmbnFHY2w?oc=5",
    "date": "2026-12-31T23:37:20+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "172a65143dfc",
-   "title": "Presidenta Keiko Fujimori lideró una nueva sesión del Consejo de Ministros",
-   "excerpt": "",
-   "source": "Agencia Andina",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS2N1N25YVE1PRHd1d1FIYU1BRzlWcE50alhhN0xDVFUxdk5xZ0JVVU42RDlHUlJWZ3RQSnBVU0YyNmxYelZXdGJPOWRYbG5LajhvakU3c3lXdjVXX1p5dWpFYzRway1PU2ZJbGdDN3ZRWDVSTjFVVkdsUzNQTXdYbEcxSlZURVU4dFgyQWp6VDJCWEdsVDJraXJ4aENnS2F5RUNTQlJVdHZ6Z0taLVF6czJVWWtnLTYtZmc?oc=5",
-   "date": "2026-12-31T23:02:00+00:00",
    "state": "posando",
    "place": null,
    "next": null
@@ -837,17 +832,6 @@
    "source": "RPP",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRVlaWDVUWENBUHdyRHZKd3JOYTB0NU1leWk1am9xbFExY2t1Tmtha1hKcTNFWlhCN1VNQllESlZRZWJsUXNZZHZiZHgxMzZyTkZWdDh1U3ppNm1ZQ2lHeGxhZlY0djhDQWhFM3RQS2l2RzU0MTFucXJTMmI1aXc1c044TndtRVlMbGFQZGpNeGsyV2lwMjg2TWF3R3Ayd1I2U19OdUE3ZkpZYUtOYkJOcFFacG5QRG5Td1VQb1lxeE43c0duVF9fQnJWZlB1ejhsQWZBb1JXclQ2QnlDdWpybHN2UkVxaXMzWXZ1NE1hZjdhUQ?oc=5",
    "date": "2026-12-29T19:26:26+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "28b159bf86c2",
-   "title": "Keiko Fujimori sobre licencia de ministro Shinno: “Está en constante comunicación y de ser necesario estaría volviendo”",
-   "excerpt": "Keiko Fujimori se pronunció sobre la situación del ministro de Energía y Minas, Guillermo Shinno, quien solicitó una licencia sin goce de haber por motivos personales desde el 23 de…",
-   "source": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZzhRYVpkMDBrRkRULUYtc191b3E1VXZVZzNlZHU4eVJjdHFsMEd2cEk1U1VtbUJELWx4VFpmZHgzdjVUbm9Idmw4QlZrdEItUmROZkNxNWRidnRKN3Q0SW40VGhHc0R6NE9BVU5YR1RNVXY3aDdURmZ2bmdlNlBGcnhQRm9FVmlHSmJvajJKbXZBcFFVZjZObEJOWUhBSUpIdmg3cHdvcW5XVndVT3VNaTVMa0lsV3YxZkl4SlQyOWhFckpnZXE5WFpKcXE0WnZ6VE1JeVdMV3VVUnY0UVRuSklpczREVGJqa1BBTHNBRFpMTUgyaENQMkFGSlpuVHUtVkxIWFRhMUhmVk85ZXRPNNIBpAJBVV95cUxOalBpdGktd09iRFNZWTdMUU1DX3ZGT1d2N3p1cExIQlAxRUF4bG8ySXdFclFoWVlVSWFsaVhIenNSNW8zUGsxbkh4R1hJNllnS1pqVnFWeFA2MDhheUp3S2szdlJYUFFBQm0xWE4wRk9RaU0tQ0JxRUNxSlFxNFZJcXh3OE5Dd3BJc3dxVTNLeXNCRUNaM3dtXzZISXhDQldJNG9jR2xhRENYUkNfZm5EbGNEdW9ZdW5CZzVzR0JWTUR0clo0bjVxTXROOUFPcmp6S0RMR1psT1Rja1NHb0JEY21wdkZVRks2b3IxQ1RhN2V3Y3lkVjg4MDRELUtBYVJvU3RQQnBWck1CNVg2b3BvMVZGekx0em9sZ1FBcUZlQUxmZEZT?oc=5",
-   "date": "2026-12-29T19:25:38+00:00",
    "state": "posando",
    "place": null,
    "next": null
