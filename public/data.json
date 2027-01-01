@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:18:50.136631+00:00",
+ "generated_at": "2027-01-01T00:40:32.887203+00:00",
  "states": {
   "transmitiendo": {
    "label": "En vivo",
@@ -188,6 +188,17 @@
  "agenda_minutes_7d": 81,
  "agenda_page": "https://visitas.servicios.gob.pe/visitas/agenda/?ruc=20161704378",
  "items": [
+  {
+   "id": "fae42651b316",
+   "title": "Keiko Fujimori lideró sesión del Consejo de Ministros para evaluar medidas ante el fenómeno El Niño",
+   "excerpt": "",
+   "source": "Perú 21",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORmMyc0R3TFpTem9MeDVUMnFJZV8tSjIyVWZSZTVIVURPT2hYTVJYRWtkZkRXVjhyaGhnN21mU0Ytd2ZpaHRJMWVrQVUyOFFHbGc0RkZaYW5LaTVkeFVkbFNhZ0dCSmtvWThsS2NPTXl2ZTBQdkZidHVtLXVXdGtMVFZWcUYyVWY5LTlOQTRmQkp1OVl0MUV1LVNxVWZNZmFUcTc5ZWpqZ3VUQmNJNDRiZzBhWHFYNEUwaDF2aDBHVVctX05jZ1E?oc=5",
+   "date": "2026-12-31T23:44:26+00:00",
+   "state": "posando",
+   "place": null,
+   "next": null
+  },
   {
    "id": "c715246ecd1e",
    "title": "Presidenta Fujimori lidera sesión del Consejo de Ministros para evaluar medidas por El Niño",
@@ -843,17 +854,6 @@
    "source": "El Peruano",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYXdWRXZhSW9ZZmQ4dkhJNS1hR0luekRaMnAyYlFJRVhaNXZSZ0N3LVBoX1pBMU9VRWxYZm5SaE1WYnJEc1ZUUG9kS0JkS2xIZmhQOTFhamJQa1U3bjVUMXlWZnJnUjJvN3NHT1FVZEFwalk3UXhsYnUwN21YczFZb2JBUUFaYXFwZEtqUUlkckV2MjZpbGZLbmpsZkVLaFM0SXRhVHVKX2xfamY1ejNuaHdmLUxFaEtTYVkxd1QwZHJxSGNYSFppcEJuUld6aE0x?oc=5",
    "date": "2026-12-29T14:11:00+00:00",
-   "state": "posando",
-   "place": null,
-   "next": null
-  },
-  {
-   "id": "6d54d6763e74",
-   "title": "Keiko Fujimori no acude a audiencia de prisión preventiva en su contra",
-   "excerpt": "",
-   "source": "tvperu.gob.pe",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOXzVMSzZRRXlacHl4ZC1ZUnpDSFJXWmZMUG04X19QUkxvWjlqaGlsakxNd25CeUctZDFENjlwX1RybGw2VlZCUmJZVHVZUXlNcWx6a3dNN1QweVVnd2s5N3hkZ0plX1RKdDNhZ2R1RVpqS0t0VG5sSi1CNnhsOFJhNHBtd0NYdmZIMnIyMlRvWlgzcVFoQnlSdlZyQVdYRS14Mm1fZHpOa1hPSWtDYmtYNVhB?oc=5",
-   "date": "2026-12-29T13:55:17+00:00",
    "state": "posando",
    "place": null,
    "next": null
